@@ -170,7 +170,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 97.052,Federal Emergency Management Agency - Emergency Operations Center Community Project Grants,DHS,2026,,,,,,
 97.022,Federal Emergency Management Agency - Federal Insurance & Mitigation Administration: Claims and Non-Claims,DHS,2021,0,0,,,0,
 97.022,Federal Emergency Management Agency - Federal Insurance & Mitigation Administration: Claims and Non-Claims,DHS,2022,0,0,,,0,
-97.160,Federal Emergency Management Agency - Federation Internationale de Football Association World Cup Grant Program,DHS,2026,,,,,,
+97.160,Federal Emergency Management Agency - Fédération Internationale de Football Association World Cup Grant Program,DHS,2026,,,,,,
 97.046,Federal Emergency Management Agency - Fire Management Assistance Grant Program,DHS,2026,,,,,,
 97.029,Federal Emergency Management Agency - Flood Mitigation Assistance,DHS,2026,,,,,,
 97.050,Federal Emergency Management Agency - Funeral Assistance,DHS,2022,0,0,,,0,dhs-federal-emergency-management-agency-funeral-assistance
@@ -287,13 +287,14 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 97.106,Federal Emergency Management Agency - Securing the Cities Program,DHS,2026,,,,,,
 97.110,Federal Emergency Management Agency - Severe Repetitive Loss Program,DHS,2026,,,,,,
 97.141,Federal Emergency Management Agency - Shelter and Services Program,DHS,2026,,,,,,
-97.149,Federal Emergency Management Agency - Shelter and Services Program - Competitive,DHS,2026,,,,,,
+97.149,Federal Emergency Management Agency - Shelter and Services Program – Competitive,DHS,2026,,,,,,
 97.159,Federal Emergency Management Agency - State Border Security Reinforcement Fund,DHS,2026,,,,,,
 97.132,Federal Emergency Management Agency - Targeted Violence and Terrorism Prevention,DHS,2026,,,,,,
 97.005,Federal Emergency Management Agency - Training Grants,DHS,2021,0,0,,,0,
 97.005,Federal Emergency Management Agency - Training Grants,DHS,2022,0,0,,,0,
 97.075,Federal Emergency Management Agency - Transit Security Grant Program,DHS,2026,,,,,,
-97.043,Federal Emergency Management Agency - United States Fire Administration,DHS,2026,,,,,,
+97.043,Federal Emergency Management Agency – United States Fire Administration,DHS,2021,0,0,,,0,
+97.043,Federal Emergency Management Agency – United States Fire Administration,DHS,2022,0,0,,,0,
 97.025,Federal Emergency Management Agency - Urban Search and Rescue,DHS,2012,0,0,,,,
 97.025,Federal Emergency Management Agency - Urban Search and Rescue,DHS,2013,0,0,,,,
 97.025,Federal Emergency Management Agency - Urban Search and Rescue,DHS,2014,9,0,,,,
@@ -907,7 +908,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 15.222,Cooperative Inspection Agreements with States and Tribes,DOI,2026,,,,,,
 15.669,Cooperative Landscape Conservation,DOI,2026,,,,,,
 15.956,Cooperative Management of Ebey's Landing National Historical Reserve.,DOI,2026,,,,,,
-15.945,Cooperative Research and Training Programs - Resources of the National Park System ,DOI,2026,,,,,,
+15.945,Cooperative Research and Training Programs – Resources of the National Park System ,DOI,2026,,,,,,
 15.812,Cooperative Research Units,DOI,2026,,,,,,
 15.554,Cooperative Watershed Management,DOI,2026,,,,,,
 15.556,Crow Tribe Water Rights Settlement,DOI,2026,,,,,,
@@ -1105,7 +1106,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 15.929,Save America's Treasures,DOI,2026,,,,,,
 15.255,Science and Technology Projects Related to Coal Mining and Reclamation,DOI,2026,,,,,,
 15.234,Secure Rural Schools and Community Self-Determination ,DOI,2026,,,,,,
-15.560,SECURE Water Act - Research Agreements ,DOI,2026,,,,,,
+15.560,SECURE Water Act – Research Agreements ,DOI,2026,,,,,,
 15.991,September 11 National Memorial Trail,DOI,2026,,,,,,
 15.025,"Services to Indian Children, Elderly and Families",DOI,2026,,,,,,
 15.074,Small Surface Water and Groundwater Storage Projects,DOI,2026,,,,,,
@@ -1156,7 +1157,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 15.037,Water Resources on Indian Lands ,DOI,2026,,,,,,
 15.574,Water Storage Enhancement,DOI,2026,,,,,,
 15.981,Water Use and Data Research,DOI,2026,,,,,,
-15.507,WaterSMART (Sustain and Manage America's Resources for Tomorrow) ,DOI,2026,,,,,,
+15.507,WaterSMART (Sustain and Manage America’s Resources for Tomorrow) ,DOI,2026,,,,,,
 15.590,WaterSMART Drought Response Program ,DOI,2026,,,,,,
 15.579,WaterSMART Enhancing Water Resources Projects ,DOI,2026,,,,,,
 15.558,White Mountain Apache Tribe Rural Water System,DOI,2026,,,,,,
@@ -1559,8 +1560,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 17.274,Employment & Training Administration - YouthBuild,DOL,2022,0,0,,,0,
 17.401,International Labor Affairs Bureau,DOL,2021,0,0,,,0,
 17.401,International Labor Affairs Bureau,DOL,2022,0,0,,,0,
-17.601,Mine Health and Safety and Safety Counseling and Technical Assistance,DOL,2021,0,0,,,0,
-17.601,Mine Health and Safety and Safety Counseling and Technical Assistance,DOL,2022,0,0,,,0,
+17.601,Mine Health and Safety Counseling and Technical Assistance,DOL,2026,,,,,,
 17.603,Mine Safety and Health Administration - Brookwood-Sago Grant,DOL,2026,,,,,,
 17.600,Mine Safety and Health Administration - Mine Health and Safety Project Grants,DOL,2026,,,,,,
 17.604,Mine Safety and Health Administration - Safety and Health Cooperative Grants,DOL,2026,,,,,,
@@ -1582,7 +1582,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 17.801,Veterans Employment Training Service - Jobs for Veterans State Grants,DOL,2022,0,0,,,0,
 17.807,Veterans Employment Training Service - Transition Assistance Program Employment Workshop,DOL,2021,0,0,,,0,
 17.807,Veterans Employment Training Service - Transition Assistance Program Employment Workshop,DOL,2022,0,0,,,0,
-17.701,Women's Bureau - Women in Apprenticeship and Nontraditional Occupations Technical Assistance,DOL,2026,,,,,,
+17.701,Women’s Bureau - Women in Apprenticeship and Nontraditional Occupations Technical Assistance,DOL,2026,,,,,,
 17.700,Women's Bureau,DOL,2021,0,0,,,0,
 17.700,Women's Bureau,DOL,2022,0,0,,,0,
 20.109,FAA Air Transportation Centers of Excellence,DOT,2026,,,,,,
@@ -1614,28 +1614,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 20.224,FHWA Federal Lands Access Program,DOT,2026,,,,,,
 20.260,FHWA Federal Lands Transportation Program,DOT,2026,,,,,,
 20.293,FHWA Garrett A. Morgan Technology and Transportation Education Program,DOT,2026,,,,,,
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2004,0,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2005,0,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2006,35571,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2007,33347,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2008,32190,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2009,40442,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2010,44187,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2011,48142,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2012,45897,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2013,41455,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2014,44660.180797,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2015,44424.554999,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2016,43307.01419,0,,,32.390792,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2017,43909.35839058,0,,,,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2018,45004.60094532,0,,,18.96242759,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2019,44998.84899358,395.69306891,2017-10-01,2018-09-30,0,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2020,46083.80863329,172.05765957,2018-10-01,2019-09-30,0,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2021,49471.971,696.668,2019-10-01,2020-09-01,0,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2022,48440.126,548.953,2020-10-01,2021-09-01,0,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2023,51107.26937164,23.57226803,2021-10-01,2022-09-01,0,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2024,54459.5535,1068.361172,2022-10-01,2023-09-01,0,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
-20.205,Federal Highway Administration Highway Planning and Construction,DOT,2025,61788.5874,2387.9867,2023-10-01,2024-09-30,0,dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
+20.205,FHWA Highway Planning and Construction,DOT,2026,,,,,,
 20.225,FHWA Highway Research & Development Program,DOT,2026,,,,,,
 20.272,FHWA Highway Safety Improvement Program,DOT,2026,,,,,,
 20.294,FHWA Highway Training & Education Local Technical Assistance (504b),DOT,2026,,,,,,
@@ -2068,7 +2047,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 84.422,American History and Civics Education,ED,2021,0,0,,,0,
 84.274,American Overseas Research Centers,ED,2026,,,,,,
 84.153,Business and International Education Projects,ED,2026,,,,,,
-84.051,Career and Technical Education -- National Programs,ED,2026,,,,,,
+84.051,Career and Technical Education - National Programs,ED,2021,0,0,,,0,
 84.220,Centers for International Business Education,ED,2021,0,0,,,0,
 84.004,Civil Rights Training and Advisory Services (also known as Equity Assistance Centers),ED,2026,,,,,,
 84.417,Directed Grants and Awards,ED,2026,,,,,,
@@ -2267,7 +2246,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 32.009,FCC Emergency Connectivity Fund (ECF),FCC,2022,0,0,,,0,
 32.010,FCC Secured & Trusted Communications Network Reimbursement Program (STCNRP),FCC,2022,0,0,,,0,fcc-fcc-secured-trusted-communications-network-reimbursement-eb443136
 32.010,FCC Secured & Trusted Communications Network Reimbursement Program (STCNRP),FCC,2026,414.85,0.52,2024-10-01,2025-09-30,0,fcc-fcc-secured-trusted-communications-network-reimbursement-eb443136
-32.007,Universal Service Fund – Connected Care Pilot Program,FCC,2026,,,,,,
+32.007,Universal Service Fund - Connected Care Pilot Program,FCC,2022,0,0,,,0,
 32.012,Universal Service Fund – Cybersecurity Pilot Program,FCC,2026,,,,,,
 32.002,Universal Service Fund - High Cost Legacy,FCC,2004,0,0,,,,fcc-universal-service-fund-high-cost-legacy
 32.002,Universal Service Fund - High Cost Legacy,FCC,2005,0,0,,,,fcc-universal-service-fund-high-cost-legacy
@@ -2292,7 +2271,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 32.002,Universal Service Fund - High Cost Legacy,FCC,2024,1835.09,81.75,2023-01-01,2023-12-01,0,fcc-universal-service-fund-high-cost-legacy
 32.002,Universal Service Fund - High Cost Legacy,FCC,2025,1911.35,62.25,2023-01-01,2023-12-31,0,fcc-universal-service-fund-high-cost-legacy
 32.002,Universal Service Fund - High Cost Legacy,FCC,2026,1680.52,30.62,2024-01-01,2024-12-31,0,fcc-universal-service-fund-high-cost-legacy
-32.002,Universal Service Fund – High Cost Modernized,FCC,2026,,,,,,
+32.002,Universal Service Fund - High Cost Modernized,FCC,2026,,,,,,
 32.003,Universal Service Fund – Lifeline,FCC,2004,0,0,,,,fcc-universal-service-fund-lifeline
 32.003,Universal Service Fund – Lifeline,FCC,2005,0,0,,,,fcc-universal-service-fund-lifeline
 32.003,Universal Service Fund – Lifeline,FCC,2006,0,0,,,,fcc-universal-service-fund-lifeline
@@ -2316,7 +2295,17 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 32.003,Universal Service Fund – Lifeline,FCC,2024,784.82,46.9,2023-01-01,2023-12-01,0,fcc-universal-service-fund-lifeline
 32.003,Universal Service Fund – Lifeline,FCC,2025,829.6,75.63,2024-01-01,2024-12-31,0,fcc-universal-service-fund-lifeline
 32.003,Universal Service Fund – Lifeline,FCC,2026,924.05,133.55,2025-01-01,2025-12-31,0,fcc-universal-service-fund-lifeline
-32.005,Universal Service Fund – Rural Health Care,FCC,2026,,,,,,
+32.005,Universal Service Fund - Rural Health Care,FCC,2012,0,0,,,,
+32.005,Universal Service Fund - Rural Health Care,FCC,2013,0,0,,,,
+32.005,Universal Service Fund - Rural Health Care,FCC,2014,0,0,,,,
+32.005,Universal Service Fund - Rural Health Care,FCC,2015,0,0,,,,
+32.005,Universal Service Fund - Rural Health Care,FCC,2016,0,0,,,,
+32.005,Universal Service Fund - Rural Health Care,FCC,2017,0,0,,,,
+32.005,Universal Service Fund - Rural Health Care,FCC,2018,0,0,,,,
+32.005,Universal Service Fund - Rural Health Care,FCC,2019,298.455172,34.19,2018-01-01,2018-12-31,0,
+32.005,Universal Service Fund - Rural Health Care,FCC,2020,251.01,15.67,2019-01-20,2019-12-19,0,
+32.005,Universal Service Fund - Rural Health Care,FCC,2021,297.91,8.25,2020-01-01,2020-12-01,0,
+32.005,Universal Service Fund - Rural Health Care,FCC,2022,0,0,,,0,
 32.004,Universal Service Fund - Schools and Libraries,FCC,2004,0,0,,,,fcc-universal-service-fund-schools-and-libraries
 32.004,Universal Service Fund - Schools and Libraries,FCC,2005,0,0,,,,fcc-universal-service-fund-schools-and-libraries
 32.004,Universal Service Fund - Schools and Libraries,FCC,2006,0,0,,,,fcc-universal-service-fund-schools-and-libraries
@@ -2678,7 +2667,6 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.770,Medicare Prescription Drug Benefit (Part D),HHS,2025,105559.08,4225.8,2023-01-01,2023-12-31,0,hhs-medicare-prescription-drug-benefit-part-d
 93.770,Medicare Prescription Drug Benefit (Part D),HHS,2026,134092.86,5162.91,2024-01-01,2024-12-31,0,hhs-medicare-prescription-drug-benefit-part-d
 93.791,Money Follows the Person Rebalancing Demonstration,HHS,2026,,,,,,
-93.332,Cooperative Agreement to Support Navigators in Federally-facilitated Exchanges,HHS,2026,,,,,,
 93.423,1332 State Innovation Waivers,HHS,2026,,,,,,
 93.796,State Survey Certification of Health Care Providers and Suppliers (Title XIX) Medicaid,HHS,2026,,,,,,
 93.777,State Survey and Certification of Health Care Providers and Suppliers (Title XVIII) Medicare,HHS,2026,,,,,,
@@ -2687,7 +2675,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.654,Indian Health Service Behavioral Health Programs,HHS,2026,,,,,,
 93.383,Public Health Nursing,HHS,2026,,,,,,
 93.193,Urban Indian Health Services,HHS,2026,,,,,,
-93.384,Adavanced Research Projects Agency for Health (ARPA-H),HHS,2026,,,,,,
+93.384,Advanced Research Projects Agency for Health (ARPA-H),HHS,2026,,,,,,
 93.865,Child Health and Human Development Extramural Research,HHS,2026,,,,,,
 93.350,National Center for Advancing Translational Sciences,HHS,2026,,,,,,
 93.213,Research and Training in Complementary and Integrative Health,HHS,2026,,,,,,
@@ -2736,7 +2724,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.788,Opioid STR,HHS,2022,0,0,,,0,
 93.959,Block Grants for Prevention and Treatment of Substance Abuse,HHS,2026,,,,,,
 93.496,Family Violence Prevention and Services/Culturally Specific Domestic Violence and Sexual Violence Services,HHS,2022,0,0,,,0,
-93.714,ARRA - Emergency Contingency Fund for Temporary Assistance for Needy Families (TANF) State Program,HHS,2026,,,,,,
+93.714,ARRA – Emergency Contingency Fund for Temporary Assistance for Needy Families (TANF) State Program,HHS,2026,,,,,,
 93.489,Child Care Disaster Relief,HHS,2026,,,,,,
 93.601,Child Support Enforcement Demonstrations and Special Projects,HHS,2026,,,,,,
 93.327,Demonstration Grants for Domestic Victims of Human Trafficking,HHS,2022,0,0,,,0,
@@ -2746,8 +2734,8 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.594,Tribal Work Grants,HHS,2022,0,0,,,0,
 93.579,U.S. Repatriation,HHS,2022,0,0,,,0,
 93.595,"Welfare Reform Research, Evaluations and National Studies",HHS,2022,0,0,,,0,
-93.734,Empowering Older Adults and Adults with Disabilities through Chronic Disease Self-Management Education Programs - financed by Prevention and Public Health Funds (PPHF),HHS,2026,,,,,,
-93.698,Elder Justice Act - Adult Protective Services,HHS,2026,,,,,,
+93.734,Empowering Older Adults and Adults with Disabilities through Chronic Disease Self-Management Education Programs – financed by Prevention and Public Health Funds (PPHF),HHS,2026,,,,,,
+93.698,Elder Justice Act – Adult Protective Services,HHS,2026,,,,,,
 93.761,Evidence-Based Falls Prevention Programs Financed Solely by Prevention and Public Health Funds (PPHF),HHS,2026,,,,,,
 93.071,Medicare Enrollment Assistance Program,HHS,2026,,,,,,
 93.823,"Public Health Response, Forecasting, and Analytic Capacities Related to Disease Outbreaks, Epidemics, and Pandemics",HHS,2026,,,,,,
@@ -2809,8 +2797,8 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.HDM,Child Health and Human Development Implementing a Maternal health and PRegnancy Outcomes Vision for Everyone (IMPROVE) Initiative,HHS,2026,,,,,,
 93.HDT,Child Health and Human Development Other Research,HHS,2026,,,,,,
 93.HDC,Child Health and Human Development Research Centers,HHS,2026,,,,,,
-93.HDD,Child Health and Human Development Research Training - Individual Awards,HHS,2026,,,,,,
-93.HDN,Child Health and Human Development Research Training - Institutional Awards,HHS,2026,,,,,,
+93.HDD,Child Health and Human Development Research Training – Individual Awards,HHS,2026,,,,,,
+93.HDN,Child Health and Human Development Research Training – Institutional Awards,HHS,2026,,,,,,
 93.HDS,Child Health and Human Development Small Business Innovation Research & Small Business Technology Transfer Research,HHS,2026,,,,,,
 93.318,"Protecting and Improving Health Globally: Building and Strengthening Public Health Impact, Systems, Capacity and Security",HHS,2026,,,,,,
 93.197,"Childhood Lead Poisoning Prevention Projects, State and Local Childhood Lead Poisoning Prevention and Surveillance of Blood Lead Levels in Children",HHS,2026,,,,,,
@@ -2870,10 +2858,10 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.089,Emergency System for Advance Registration of Volunteer Health Professionals,HHS,2026,,,,,,
 93.317,Emerging Infections Programs,HHS,2026,,,,,,
 93.860,Emerging Infections Sentinel Networks,HHS,2026,,,,,,
-93.686,Ending the HIV Epidemic:  A Plan for America - Ryan White HIV/AIDS Program Parts A and B,HHS,2026,,,,,,
+93.686,Ending the HIV Epidemic:  A Plan for America — Ryan White HIV/AIDS Program Parts A and B,HHS,2026,,,,,,
 93.684,Engaging State and Local Emergency Management Agencies to Improve Ability to Prepare for and Respond to All - Hazards Events,HHS,2026,,,,,,
 93.878,Enhance the Ability of Emergency Medical Services (EMS) to transport patients with highly infectious diseases (HID),HHS,2026,,,,,,
-93.346,Enhancing the Logical Observation Identifiers Names and Codes (LOINC) Standard to meet U.S. Interoperability Needs,HHS,2026,,,,,,
+93.346,Enhancing the Logical Observation Identifiers Names and Codes (LOINC®) Standard to meet U.S. Interoperability Needs,HHS,2026,,,,,,
 93.113,Environmental Health,HHS,2026,,,,,,
 93.303,Nurse Corps Scholarship,HHS,2026,,,,,,
 93.ESF,Environmental Health Sciences - Individual Training,HHS,2026,,,,,,
@@ -2914,13 +2902,13 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.165,Grants to States for Loan Repayment,HHS,2026,,,,,,
 93.913,Grants to States for Operation of State Offices of Rural Health,HHS,2026,,,,,,
 93.236,Grants to States to Support Oral Health Workforce Activities,HHS,2026,,,,,,
-93.SR0,Hazardous Substances Research and Training Program - Other Research,HHS,2026,,,,,,
-93.SRP,Hazardous Substances Research and Training Program - Research Centers,HHS,2026,,,,,,
+93.SR0,Hazardous Substances Research and Training Program – Other Research,HHS,2026,,,,,,
+93.SRP,Hazardous Substances Research and Training Program – Research Centers,HHS,2026,,,,,,
 93.162,National Health Service Corps Loan Repayment,HHS,2026,,,,,,
 93.SRR,Hazardous Substances Research and Training Program - Research Projects,HHS,2026,,,,,,
-93.SRS,Hazardous Substances Research and Training Program - SBIR,HHS,2026,,,,,,
-93.WTP,Hazardous Waste Worker Health and Safety Training Program - Other Research,HHS,2026,,,,,,
-93.WTS,Hazardous Waste Worker Health and Safety Training Program - SBIR,HHS,2026,,,,,,
+93.SRS,Hazardous Substances Research and Training Program – SBIR,HHS,2026,,,,,,
+93.WTP,Hazardous Waste Worker Health and Safety Training Program – Other Research,HHS,2026,,,,,,
+93.WTS,Hazardous Waste Worker Health and Safety Training Program – SBIR,HHS,2026,,,,,,
 93.893,Health Care and Public Health (HPH) Sector Information Sharing and Analysis Organization (ISAO),HHS,2026,,,,,,
 93.822,Health Careers Opportunity Program (HCOP),HHS,2026,,,,,,
 93.695,Health Data Access Program (HeDAP),HHS,2026,,,,,,
@@ -3073,13 +3061,13 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.00P,Native Public Health Resilience,HHS,2026,,,,,,
 93.682,Native Public Health Resilience Planning,HHS,2026,,,,,,
 93.431,Networking2Save: CDC's National Network Approach to Preventing and Controlling Tobacco-related Cancers in Special Populations,HHS,2026,,,,,,
-93.NS4,Neurosciences and Neurological Disorders - Other Research (OR),HHS,2026,,,,,,
-93.NS3,Neurosciences and Neurological Disorders - Research Centers (RC),HHS,2026,,,,,,
-93.NS1,Neurosciences and Neurological Disorders - Research Projects (RP),HHS,2026,,,,,,
-93.NS2,Neurosciences and Neurological Disorders - SBIR-STTR (SB),HHS,2026,,,,,,
-93.NS5,"Neurosciences and Neurological Disorders - Training, Individual (TR)",HHS,2026,,,,,,
+93.NS4,Neurosciences and Neurological Disorders – Other Research (OR),HHS,2026,,,,,,
+93.NS3,Neurosciences and Neurological Disorders – Research Centers (RC),HHS,2026,,,,,,
+93.NS1,Neurosciences and Neurological Disorders – Research Projects (RP),HHS,2026,,,,,,
+93.NS2,Neurosciences and Neurological Disorders – SBIR-STTR (SB),HHS,2026,,,,,,
+93.NS5,"Neurosciences and Neurological Disorders – Training, Individual (TR)",HHS,2026,,,,,,
 93.592,Family Violence Prevention and Services/Discretionary,HHS,2026,,,,,,
-93.NS6,"Neurosciences and Neurological Disorders - Training, Institutional (TI)",HHS,2026,,,,,,
+93.NS6,"Neurosciences and Neurological Disorders – Training, Institutional (TI)",HHS,2026,,,,,,
 93.142,NIEHS Hazardous Waste Worker Health and Safety Training,HHS,2026,,,,,,
 93.143,NIEHS Superfund Hazardous Substances Basic Research and Education,HHS,2026,,,,,,
 93.DSS,NIH Office of Data Science Strategy (ODSS),HHS,2026,,,,,,
@@ -3088,13 +3076,13 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.WHR,NIH Office of Research on Women's Health - ORWH,HHS,2026,,,,,,
 93.591,Family Violence Prevention and Services/State Domestic Violence Coalitions,HHS,2026,,,,,,
 93.THR,NIH Tribal Health Research Office (THRO),HHS,2026,,,,,,
-93.1CM,NIMHD Research - Congressional Mandates,HHS,2026,,,,,,
-93.10R,NIMHD Research - Other Research (OR),HHS,2026,,,,,,
-93.1RC,NIMHD Research - Research Centers (RC),HHS,2026,,,,,,
+93.1CM,NIMHD Research – Congressional Mandates,HHS,2026,,,,,,
+93.10R,NIMHD Research – Other Research (OR),HHS,2026,,,,,,
+93.1RC,NIMHD Research – Research Centers (RC),HHS,2026,,,,,,
 93.1RP,NIMHD Research - Research Projects (RP),HHS,2026,,,,,,
-93.1SB,NIMHD Research - SBIR/STTR (SB),HHS,2026,,,,,,
-93.1TR,"NIMHD Research - Training, Individual (TR)",HHS,2026,,,,,,
-93.1T1,"NIMHD Research - Training, Institutional (TI)",HHS,2026,,,,,,
+93.1SB,NIMHD Research – SBIR/STTR (SB),HHS,2026,,,,,,
+93.1TR,"NIMHD Research – Training, Individual (TR)",HHS,2026,,,,,,
+93.1T1,"NIMHD Research – Training, Institutional (TI)",HHS,2026,,,,,,
 93.124,Nurse Anesthetist Traineeship,HHS,2026,,,,,,
 93.359,"Nurse Education, Practice Quality and Retention Grants",HHS,2026,,,,,,
 93.367,Flexible Funding Model - Infrastructure Development and Maintenance for State Manufactured Food Regulatory Programs,HHS,2026,,,,,,
@@ -3226,7 +3214,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.482,Telehealth Training and Workforce Development,HHS,2026,,,,,,
 93.334,"The Healthy Brain Initiative: Technical Assistance to Implement Public Health Actions related to Cognitive Health, Cognitive Impairment, and Caregiving at the State and Local Levels",HHS,2026,,,,,,
 93.426,The National Cardiovascular Health Program,HHS,2026,,,,,,
-93.HEA,The National Institute of Neurological Disorders and Stroke (NINDS) Helping to End Addiction Long-term (HEAL) Initiative,HHS,2026,,,,,,
+93.HEA,The National Institute of Neurological Disorders and Stroke (NINDS) Helping to End Addiction Long-term® (HEAL) Initiative,HHS,2026,,,,,,
 93.881,The Reduction of Issuer Burden Through Technology Grant Program and The Health Insurance Enforcement and Consumer Protections Grant Program,HHS,2026,,,,,,
 93.413,The State Flexibility to Stabilize the Market Grant Program,HHS,2026,,,,,,
 93.UDN,The Undiagnosed Disease Network,HHS,2026,,,,,,
@@ -3255,7 +3243,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.436,Well-Integrated Screening and Evaluation for Women Across the Nation (WISEWOMAN),HHS,2026,,,,,,
 93.00B,Youth Regional Treatment Center Aftercare Programs,HHS,2026,,,,,,
 93.00R,988 and Behavioral Health Crisis Services Programs,HHS,2026,,,,,,
-93.762,A Comprehensive Approach to Good Health and Wellness in Indian County - financed solely by Prevention and Public Health,HHS,2026,,,,,,
+93.762,A Comprehensive Approach to Good Health and Wellness in Indian County – financed solely by Prevention and Public Health,HHS,2026,,,,,,
 93.586,State Court Improvement Program,HHS,2026,,,,,,
 93.968,Achieving Healthcare Efficiency through Accountable Design (AHEAD) Model,HHS,2026,,,,,,
 93.843,ACL Assistive Technology State Grants for Protection and Advocacy,HHS,2026,,,,,,
@@ -3272,13 +3260,13 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.534,Affordable Care Act Program for Early Detection of Certain Medical Conditions Related to Environmental Health Hazards,HHS,2026,,,,,,
 93.211,Telehealth Programs,HHS,2026,,,,,,
 93.484,AIDS Education and Training Centers (AETC) Program,HHS,2026,,,,,,
-93.AA5,Alcohol Research Programs - Other Research,HHS,2026,,,,,,
-93.AA6,Alcohol Research Programs - Research Centers,HHS,2026,,,,,,
-93.AA1,Alcohol Research Programs - Research Projects,HHS,2026,,,,,,
-93.8NB,Alcohol Research Programs - SBIR/STTR,HHS,2026,,,,,,
-93.AA3,"Alcohol Research Programs - Training, Individual",HHS,2026,,,,,,
+93.AA5,Alcohol Research Programs – Other Research,HHS,2026,,,,,,
+93.AA6,Alcohol Research Programs – Research Centers,HHS,2026,,,,,,
+93.AA1,Alcohol Research Programs – Research Projects,HHS,2026,,,,,,
+93.8NB,Alcohol Research Programs – SBIR/STTR,HHS,2026,,,,,,
+93.AA3,"Alcohol Research Programs – Training, Individual",HHS,2026,,,,,,
 93.310,Trans-NIH Research Support,HHS,2026,,,,,,
-93.AA4,"Alcohol Research Programs - Training, Institutional",HHS,2026,,,,,,
+93.AA4,"Alcohol Research Programs – Training, Institutional",HHS,2026,,,,,,
 93.051,Alzheimer's Disease Demonstration Grants to States,HHS,2026,,,,,,
 93.763,Alzheimer's Disease Initiative: Specialized Supportive Services Project (ADI-SSS) thru Prevention and Public Health Funds (PPHF),HHS,2026,,,,,,
 93.341,"Analyses, Research and Studies to Address the Impact of CMS' Programs on American Indian/Alaska Native (AI/AN) Beneficiaries and the Health Care System Serving these Beneficiaries",HHS,2026,,,,,,
@@ -3288,6 +3276,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 93.AR5,"Arthritis, Musculoskeletal and Skin Diseases Research - Research Centers (RC)",HHS,2026,,,,,,
 93.AR1,"Arthritis, Musculoskeletal and Skin Diseases Research - Research Projects",HHS,2026,,,,,,
 93.AR3,"Arthritis, Musculoskeletal and Skin Diseases Research - Training Individual (TR)",HHS,2026,,,,,,
+93.332,Cooperative Agreement to Support Navigators in Federally-facilitated Exchanges,HHS,2022,0,0,,,0,
 14.889,Choice Neighborhoods Implementation Grants,HUD,2026,,,,,,
 14.892,Choice Neighborhoods Planning Grants ,HUD,2026,,,,,,
 14.259,Community Compass Technical Assistance and Capacity Building,HUD,2026,,,,,,
@@ -3494,7 +3483,7 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 43.001,Radioisotope Power,NASA,2022,0,0,,,0,
 43.001,Responsive Science Initiative (RSI),NASA,2026,,,,,,
 43.009,RMB-ARMD Programmatic Reimbursables,NASA,2021,0,0,,,0,
-43.009,RMB_ESMD Institution (706Q),NASA,2026,,,,,,
+43.009,RMB‑ESMD Institution (706Q),NASA,2026,,,,,,
 43.009,RMB-ESMD Programmatic Program,NASA,2026,,,,,,
 43.009,RMB-OIG Institution (171G),NASA,2026,,,,,,
 43.009,RMB-Reim Space Tech Programmatic Program (446T),NASA,2026,,,,,,
@@ -3528,14 +3517,13 @@ program_id,improper_payment_program_name,agency,fiscal_year,outlays,improper_pay
 43.012,Technology Maturation,NASA,2022,0,0,,,0,
 43.002,Transformative Aero Concepts Program,NASA,2021,0,0,,,0,
 43.002,Transformative Aero Concepts Program,NASA,2022,0,0,,,0,
-43.003,Transformative Aero Concepts Program,NASA,2021,0,0,,,0,
-43.003,Transformative Aero Concepts Program,NASA,2022,0,0,,,0,
+43.003,xEVA and Human Surface Mobility Program,NASA,2026,,,,,,
 90.601,Northern Border Regional Development,NBRC,2026,,,,,,
 44.002,Community Development Revolving Loan Fund Program for Credit Unions (CDLRF),NCUA,2026,,,,,,
 45.025,Promotion of the Arts - Grants and Partnerships,NEA,2026,,,,,,
 45.201,Promotion of the Arts - Grants and Partnerships,NEA,2026,,,,,,
 45.024,Promotion of the Arts - Grants and Partnerships,NEA,2026,,,,,,
-45.035,National Endowment for the Humanities Collaborative Research,NEA,2026,,,,,,
+45.035,National Endowment for the Humanities Collaborative Research,NEH,2026,,,,,,
 45.130,Promotion of the Humanities Challenge Grants,NEH,2022,0,0,,,0,
 45.149,Promotion of the Humanities Division of Preservation and Access,NEH,2026,,,,,,
 45.129,Promotion of the Humanities Federal/State Partnership,NEH,2022,0,0,,,0,
@@ -4971,21 +4959,7 @@ TC.117,Work opportunity tax credit,TREASURY,2026,,,,,,
 10.557,"WIC Special Supplemental Nutrition Program for Women, Infants, and Children",USDA,2022,2648.01,47.78,2015-05-01,2016-05-01,0,
 10.557,"WIC Special Supplemental Nutrition Program for Women, Infants, and Children",USDA,2023,3586.76,64.21,2021-10-01,2022-09-01,0,
 10.557,"WIC Special Supplemental Nutrition Program for Women, Infants, and Children",USDA,2024,4426.09,62.85,2022-10-01,2023-09-01,0,
-10.559,Summer Food Service Program for Children,USDA,2012,0,0,,,,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2013,0,0,,,,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2014,0,0,,,,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2015,0,0,,,,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2016,0,0,,,,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2017,0,0,,,,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2018,0,0,,,,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2019,0,0,,,,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2020,481.03,0,2018-10-01,2019-09-30,0,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2021,4308.96,0,2022-01-01,2022-01-01,0,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2022,0,0,,,0,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2023,0,0,,,0,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2024,0,0,,,0,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2025,0,0,,,,usda-summer-food-service-program-for-children
-10.559,Summer Food Service Program for Children,USDA,2026,781.7,70.66,2023-08-01,2024-08-01,0,usda-summer-food-service-program-for-children
+10.559,Summer Food Service Program for Children ,USDA,2026,,,,,,
 10.551,Supplemental Nutrition Assistance Program,USDA,2004,24298,0,,,,usda-supplemental-nutrition-assistance-program
 10.551,Supplemental Nutrition Assistance Program,USDA,2005,24128,0,,,,usda-supplemental-nutrition-assistance-program
 10.551,Supplemental Nutrition Assistance Program,USDA,2006,28160,0,,,,usda-supplemental-nutrition-assistance-program
@@ -5032,7 +5006,6 @@ TC.117,Work opportunity tax credit,TREASURY,2026,,,,,,
 10.903,Soil Survey,USDA,2022,0,0,,,0,
 10.935,Urban Agriculture and Innovative Production Grants Program (UAIP),USDA,2026,,,,,,
 10.929,Water Bank Program,USDA,2026,,,,,,
-10.996,Rural Development Policy Public Service and Leadership Development Program,USDA,2026,,,,,,
 10.450,Federal Crop Insurance Corporation (FCIC),USDA,2004,2500,0,,,,usda-federal-crop-insurance-corporation-fcic
 10.450,Federal Crop Insurance Corporation (FCIC),USDA,2005,3170,0,,,,usda-federal-crop-insurance-corporation-fcic
 10.450,Federal Crop Insurance Corporation (FCIC),USDA,2006,3206,0,,,,usda-federal-crop-insurance-corporation-fcic
@@ -5173,8 +5146,8 @@ TC.117,Work opportunity tax credit,TREASURY,2026,,,,,,
 10.975,Emergency Relief Program Outreach Education and Technical Assistance,USDA,2026,,,,,,
 10.923,Emergency Watershed Protection Program,USDA,2021,0,0,,,0,
 10.923,Emergency Watershed Protection Program,USDA,2022,0,0,,,0,
-10.927,Emergency Watershed Protection Program - Disaster Relief Appropriations Act,USDA,2026,,,,,,
-10.928,Emergency Watershed Protection Program - Floodplain Easements & Disaster Relief Appropriations Act,USDA,2026,,,,,,
+10.927,Emergency Watershed Protection Program – Disaster Relief Appropriations Act,USDA,2026,,,,,,
+10.928,Emergency Watershed Protection Program – Floodplain Easements & Disaster Relief Appropriations Act,USDA,2026,,,,,,
 10.603,Emerging Markets Program,USDA,2021,0,0,,,0,
 10.603,Emerging Markets Program,USDA,2022,0,0,,,0,
 10.912,Environmental Quality Incentives Program,USDA,2026,,,,,,
@@ -5210,7 +5183,7 @@ TC.117,Work opportunity tax credit,TREASURY,2026,,,,,,
 10.971,"Farm Service Agency (FSA) Urban Agriculture and Urban County Committee Outreach, Technical Assistance, and Education",USDA,2026,,,,,,
 10.575,Farm to School Grant Program,USDA,2026,,,,,,
 10.645,Farm to School State Formula Grant,USDA,2026,,,,,,
-10.545,Farmers' Market Supplemental Nutrition Assistance Program Support Grants,USDA,2026,,,,,,
+10.545,Farmers’ Market Supplemental Nutrition Assistance Program Support Grants,USDA,2026,,,,,,
 10.934,Feral Swine Eradication and Control Pilot Program,USDA,2026,,,,,,
 10.558,Child and Adult Care Food Program,USDA,2025,4245,445.79,2015-12-01,2018-01-30,0,usda-child-and-adult-care-food-program
 10.558,Child and Adult Care Food Program,USDA,2026,4246.42,449.82,2017-02-01,2018-01-01,0,usda-child-and-adult-care-food-program
@@ -5221,7 +5194,7 @@ TC.117,Work opportunity tax credit,TREASURY,2026,,,,,,
 10.600,Foreign Market Development Cooperator Program,USDA,2026,,,,,,
 10.582,Fresh Fruit and Vegetable Program,USDA,2026,,,,,,
 10.125,Hazardous Waste Management,USDA,2026,,,,,,
-10.128,Heirs' Property Relending Program,USDA,2026,,,,,,
+10.128,Heirs’ Property Relending Program,USDA,2026,,,,,,
 10.619,International Agricultural Education Fellowship Program,USDA,2026,,,,,,
 10.089,Livestock Forage Disaster Program,USDA,2026,,,,,,
 10.601,Market Access Program,USDA,2026,,,,,,
@@ -5235,7 +5208,7 @@ TC.117,Work opportunity tax credit,TREASURY,2026,,,,,,
 10.913,Natural Resources Conservation Service (NRCS) Farm and Ranch Lands Protection Program,USDA,2026,,,,,,
 10.936,Natural Resources Conservation Service (NRCS) Gulf Coast Ecosystem Restoration Council Comprehensive Plan Component Program,USDA,2026,,,,,,
 10.940,Natural Resources Conservation Service (NRCS) Office of Urban Agriculture and Innovative Production,USDA,2026,,,,,,
-10.939,Natural Resources Conservation Service (NRCS) People's Garden Initiative Cooperative Agreements Program,USDA,2026,,,,,,
+10.939,Natural Resources Conservation Service (NRCS) People’s Garden Initiative Cooperative Agreements Program,USDA,2026,,,,,,
 10.072,Natural Resources Conservation Service (NRCS) Wetlands Reserve Program ,USDA,2026,,,,,,
 10.914,Natural Resources Conservation Service (NRCS) Wildlife Habitat Incentive Program,USDA,2026,,,,,,
 10.777,Norman E. Borlaug International Agricultural Science and Technology Fellowship,USDA,2026,,,,,,
@@ -5300,7 +5273,7 @@ TC.117,Work opportunity tax credit,TREASURY,2026,,,,,,
 10.684,International Forestry Programs,USDA,2026,,,,,,
 10.707,Research Joint Venture and Cost Reimbursable Agreements,USDA,2026,,,,,,
 10.691,Good Neighbor Authority,USDA,2026,,,,,,
-10.733,Bipartisan Infrastructure Law - Removal and Production of Flammable Vegetation to Produce Biochar and Innovative Wood Products,USDA,2026,,,,,,
+10.733,Bipartisan Infrastructure Law – Removal and Production of Flammable Vegetation to Produce Biochar and Innovative Wood Products,USDA,2026,,,,,,
 10.708,Community Wood Energy and Wood Innovation Program,USDA,2026,,,,,,
 10.705,Cooperative Forest Road Agreements,USDA,2026,,,,,,
 10.664,Cooperative Forestry Assistance,USDA,2026,,,,,,
@@ -5363,7 +5336,7 @@ TC.117,Work opportunity tax credit,TREASURY,2026,,,,,,
 10.515,Renewable Resources Extension Act,USDA,2026,,,,,,
 10.516,Rural Health and Safety Education Competitive Grants Program,USDA,2026,,,,,,
 10.511,Smith-Lever Extension Funding,USDA,2026,,,,,,
-10.244,"Special Supplemental Nutrition Program for Women, Infants, and Children - National Workforce Strategy Development",USDA,2026,,,,,,
+10.244,"Special Supplemental Nutrition Program for Women, Infants, and Children — National Workforce Strategy Development",USDA,2026,,,,,,
 10.517,Tribal Colleges Extension Programs,USDA,2026,,,,,,
 10.318,"Women and Minorities in Science, Technology, Engineering, and Mathematics Fields",USDA,2026,,,,,,
 10.329,Crop Protection and Pest Management Competitive Grants Program,USDA,2026,,,,,,
@@ -5669,4 +5642,5 @@ TC.117,Work opportunity tax credit,TREASURY,2026,,,,,,
 10.987,Emergency Livestock Relief Program 2023 and 2024 Flood and Wildfire,USDA,2026,,,,,,
 10.112,Price Loss Coverage Program,USDA,2026,,,,,,
 10.113,Agriculture Risk Coverage Program,USDA,2026,478.02,30.39,2024-10-01,2025-09-30,0,usda-agriculture-risk-coverage-program
-93.353,21st Century Cures Act - Beau Biden Cancer Moonshot,HHS,2026,,,,,,
+93.353,21st Century Cures Act – Beau Biden Cancer Moonshot,HHS,2026,,,,,,
+10.996,Rural Development Policy Public Service and Leadership Development Program,USDA,2026,,,,,,

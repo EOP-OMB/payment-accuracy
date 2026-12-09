@@ -165,12 +165,12 @@ detail_Executive_Summary: 'The Improper Payments Information Act of 2002, as ame
   The FLRA is required by the PIIA to assess the risk of improper payments during
   the disbursement process. FLRA uses a shared service provider to complete this risk
   assessment on the mandated three-year cycle. The most recent risk assessment, completed
-  in FY 2025, consisted of five payment types and concluded that the FLRA’s programs
+  in FY 2025, consisted of five payment types and concluded that the FLRA''s programs
   were at a low risk for improper payments. No risk assessments were performed in
   the current reporting period in accordance with the three-year cycle. Improper payments
   for programs did not exceed $10.0 million and 1.5 percent of the program total expenditures
   or $100.0 million of the total program expenditures. No programs are subject to
-  reporting as “susceptible to significant improper payments” in the FY 2026 submission.
+  reporting as "susceptible to significant improper payments" in the FY 2026 submission.
   During off cycle years, the FLRA has effective procedures and controls in place
   for its payment and disbursement processes that it relies on; and is in compliance
   with the PIIA.

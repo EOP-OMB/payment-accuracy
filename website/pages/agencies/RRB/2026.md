@@ -153,14 +153,14 @@ detail_Executive_Summary: "The RRB has benefit paying and non-benefit paying pro
   \ The benefit paying programs consist of railroad retirement and survivor benefit\
   \ (RRA) payments and railroad unemployment and sickness insurance benefit (RUIA)\
   \ payments. Non-benefit paying programs include vendor payments and employee payments.\
-  \  The RRB’s benefit paying and non-benefit paying programs have consistently fallen\
-  \ below the statutory thresholds for “significant improper payments” as defined\
+  \  The RRB's benefit paying and non-benefit paying programs have consistently fallen\
+  \ below the statutory thresholds for \"significant improper payments\" as defined\
   \ by the PIIA. As a result, these programs operate under Phase 1 guidance under\
   \ OMB Circular A-123, Appendix C (M-21-19), which places them in a three-year risk\
   \ assessment cycle unless there are major changes to the program that would require\
-  \ an earlier assessment.\n\nThe RRB’s OIG found the agency compliant with the PIIA\
-  \ in their most recent audit, “The Railroad Retirement Board Complied with the Payment\
-  \ Integrity Information Act for Fiscal Year 2024 (25-05).” One of the recommendations\
+  \ an earlier assessment.\n\nThe RRB's OIG found the agency compliant with the PIIA\
+  \ in their most recent audit, \"The Railroad Retirement Board Complied with the\
+  \ Payment Integrity Information Act for Fiscal Year 2024 (25-05).\" One of the recommendations\
   \ focused on consolidating the payment integrity portions of the separate assessable\
   \ units within the Bureau of Fiscal Operations (BFO) and the Office of Programs\
   \ (OP), into one Payment Integrity Assessable Unit (AU) for the entire agency. The\
@@ -169,11 +169,11 @@ detail_Executive_Summary: "The RRB has benefit paying and non-benefit paying pro
   \ evaluate payment integrity risks and controls across BFO and OP, and will undergo\
   \ full testing of control techniques in fiscal year 2027. The Payment Integrity\
   \ AU has officials from both BFO and OP who are responsible for certifying each\
-  \ organization’s payment integrity controls.  The RRB is confident that this new\
+  \ organization's payment integrity controls.  The RRB is confident that this new\
   \ AU will maintain and strengthen payment integrity for the agency.\n\nThe RRA program\
   \ underwent its regularly scheduled risk assessment in FY 2026. The assessment reflected\
   \ that the program continues to report estimates under the statutory thresholds\
-  \ of “significant improper payments” and should remain under Phase 1 guidelines.\
+  \ of \"significant improper payments\" and should remain under Phase 1 guidelines.\
   \ As a result, the next scheduled risk assessment for the RRA program will be in\
   \ fiscal year 2029.  In the interim, the program will continue to undergo monitoring\
   \ which includes quality assurance and validation reviews. The RRA program also\
@@ -187,21 +187,21 @@ detail_Executive_Summary: "The RRB has benefit paying and non-benefit paying pro
   \ change to the RUIA program requiring an off-cycle assessment. OMB Circular A-123,\
   \ Appendix C, indicates agencies have discretion to determine whether or not to\
   \ proceed with such an assessment and should only do so if a particular factor (i.e.\
-  \ REEF) would be significant enough to “cause the program to become likely to make\
-  \ IPs and UPs that would collectively be above the statutory threshold.” Because\
+  \ REEF) would be significant enough to \"cause the program to become likely to make\
+  \ IPs and UPs that would collectively be above the statutory threshold.\" Because\
   \ agency systems were reprogrammed to prevent sequestration cuts, and REEF required\
   \ retroactive payments for known amounts resulting from claims previously paid,\
   \ REEF would not cause the program to become likely to make future IPs and UPs.\
   \ Therefore, the agency did not complete an off-cycle assessment in FY 2026.\n\n\
-  Non-benefits-paying programs’ also conducted risk assessments in FY 2026 and results\
+  Non-benefits-paying programs' also conducted risk assessments in FY 2026 and results\
   \ concluded that both vendor payments and employee payments continue to report under\
-  \ the statutory thresholds of $100 million or 10 million and 1.5% of each program’s\
+  \ the statutory thresholds of $100 million or 10 million and 1.5% of each program's\
   \ outlays and should continue to report under Phase 1 guidelines. As a result, the\
   \ vendor payments and employee payments programs are scheduled to conduct risk assessments\
   \ in fiscal year 2029. Quality Assurance Reports (QARs) are performed by the Management\
   \ Controls and Compliance Section and conducted annually during on-cycle and off-cycle\
   \ years for Vendor and Employee Payment programs. QARs are used to validate the\
-  \ effectiveness and compliance of each program’s internal processes and procedures.\
+  \ effectiveness and compliance of each program's internal processes and procedures.\
   \ The new Payment Integrity AU will further strengthen payment integrity efforts\
   \ for the vendor payment and employee payment programs."
 detail_OIG_Recommendations: null
@@ -217,7 +217,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "The agency remains diligent i
   \ that consistently yields a zero percent error rate. The most recent results for\
   \ Fiscal Year 2025 showed no evidence of improper payments. \n\nAdditionally, the\
   \ agency performs a bi-weekly payroll review that includes comparing an HR Links\
-  \ report—showing hours certified by supervisors—with a General Services Administration\
+  \ report-showing hours certified by supervisors-with a General Services Administration\
   \ (GSA) report identifying payroll amounts for the same period. The totals from\
   \ these two reports are reconciled. To date, this process has revealed no indication\
   \ of improper payroll payments. \n\nGiven the effectiveness of current internal\

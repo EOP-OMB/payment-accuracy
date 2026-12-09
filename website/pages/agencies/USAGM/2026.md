@@ -230,8 +230,8 @@ detail_Executive_Summary: "On March 2, 2020, the President signed into law the P
   \ efforts to combat improper payments by reinforcing the payment reporting requirements\
   \ of the Federal Government. The Act requires agencies to review all programs and\
   \ activities for the risk of improper payment to determine whether those programs\
-  \ are “susceptible to significant improper payments”. Due to USAGM’s low risk of\
-  \ improper payments, USAGM conducts comprehensive risk assessments on a three-year\
+  \ are \"susceptible to significant improper payments\". Due to USAGM's low risk\
+  \ of improper payments, USAGM conducts comprehensive risk assessments on a three-year\
   \ cycle of all agency programs with payments of $10 million or greater during the\
   \ assessment period. USAGM utilizes an alternative assessment period from Quarter\
   \ 4 of the prior fiscal year through Quarter 3 of the current fiscal year. \n\n\
@@ -266,15 +266,15 @@ detail_OIG_Recommendations: 'For FY2025, OIG concluded that USAGM did not comply
   the required payment integrity disclosures with its FY2025 financial statements
   or in the required accompanying materials and did not include the required link
   to PaymentAccuracy.gov in its FY2025 Agency Financial Report. OIG attributed these
-  reporting deficiencies, in part, to reductions in USAGM’s workforce and organizational
-  changes that affected the Agency’s financial reporting environment and its ability
+  reporting deficiencies, in part, to reductions in USAGM''s workforce and organizational
+  changes that affected the Agency''s financial reporting environment and its ability
   to prepare a complete Agency Financial Report. OIG nevertheless found that USAGM
   conducted the required program-specific risk assessments and made appropriate conclusions
   regarding whether the assessed programs exceeded the applicable statutory improper-payment
-  thresholds, and OIG did not identify needed improvements related to the Agency’s
+  thresholds, and OIG did not identify needed improvements related to the Agency''s
   improper and unknown payment determinations or prevention and reduction efforts.
-  OIG made one recommendation to improve USAGM’s compliance with PIIA, and, based
-  on USAGM’s response to the draft report, OIG considered the recommendation resolved
+  OIG made one recommendation to improve USAGM''s compliance with PIIA, and, based
+  on USAGM''s response to the draft report, OIG considered the recommendation resolved
   pending further action. In response, USAGM is reestablishing and strengthening the
   processes necessary to collect, review, and report required payment integrity information,
   improving coordination among responsible offices, and addressing the payment integrity
@@ -282,27 +282,27 @@ detail_OIG_Recommendations: 'For FY2025, OIG concluded that USAGM did not comply
   USAGM is completing its required three-year-cycle risk assessment activities, preparing
   the required payment integrity disclosures and accompanying materials, coordinating
   their incorporation into the FY2026 Agency Financial Report, and ensuring that the
-  required reference and link to PaymentAccuracy.gov are included. USAGM’s corrective
+  required reference and link to PaymentAccuracy.gov are included. USAGM''s corrective
   actions are intended to address each reporting deficiency identified by OIG and
   establish sufficient processes and resources to consistently meet applicable PIIA
-  reporting requirements. The Agency’s goal is to complete these corrective actions
+  reporting requirements. The Agency''s goal is to complete these corrective actions
   as part of the FY2026 reporting cycle and achieve compliance with applicable payment
   integrity requirements.
 
   '
 detail_Overpayment_Conditions_And_Methods: null
-detail_PIIA_Incentives: "The CFO’s performance plan for the current rating period\
+detail_PIIA_Incentives: "The CFO's performance plan for the current rating period\
   \ has not yet been finalized and approved. The CFO has submitted proposed performance\
   \ standards that specifically address financial governance, internal controls, payment\
   \ integrity, compliance, and the timely implementation of corrective actions and\
   \ remediation milestones. Under the proposed plan, successful efforts to bring the\
-  \ agency into compliance with PIIA requirements would be reflected in the CFO’s\
+  \ agency into compliance with PIIA requirements would be reflected in the CFO's\
   \ performance evaluation through demonstrated improvements in control effectiveness,\
   \ remediation of deficiencies, and reduction of financial and compliance risk; failure\
   \ to make adequate progress would negatively affect the applicable performance rating.\
   \ Once finalized, the performance plan will provide the formal mechanism for holding\
   \ the CFO accountable for these responsibilities and for recognizing performance\
-  \ that materially improves the agency’s compliance posture. \n"
+  \ that materially improves the agency's compliance posture. \n"
 detail_PIIA_Official: 'Anthony Smith, Chief Financial Officer
 
   Angela Vohwinkel, Senior Financial Operations Analyst

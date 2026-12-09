@@ -4,7 +4,7 @@ Agency_Name: Department of Transportation
 Data_By_Year:
 - Agency_Needs_Satisfied: At the Federal level, the program maintains its foundationally
     strong internal controls and skilled workforce capabilities. Ongoing evaluation
-    and continuous improvement efforts will further strengthen the program’s improper
+    and continuous improvement efforts will further strengthen the program's improper
     payment testing program, increase fiscal integrity and accountability, and ensure
     compliance with Federal standards. Targeted investments in data systems/technology
     would further enhance the agency's ability to ensure sound financial stewardship.
@@ -88,14 +88,14 @@ Data_By_Year:
     As a result of the new requirements, FHWA transitioned to a one-to-one program
     assessment methodology. This approach aligns improper payment testing with current
     federal requirements, strengthen (improper payment testing) program integrity,
-    and enhance the accuracy and accountability of FHWA’s financial oversight processes.
+    and enhance the accuracy and accountability of FHWA's financial oversight processes.
   Program_Design_or_Structural_Issue: 219.2485
-  Resources_Requested_For_IP: FHWA’s administrative funding supports salaries and
+  Resources_Requested_For_IP: FHWA's administrative funding supports salaries and
     benefits for approximately 2,100 employees, as well as rent, communications, utilities,
     contractual services, travel, supplies, and equipment to support the delivery
-    of FHWA’s programs. The FY 2027 Administrative Expenses request will be used to
+    of FHWA's programs. The FY 2027 Administrative Expenses request will be used to
     effectively deliver and manage the $66.2 billion requested in the FY 2027 Budget
-    for FHWA’s programs.
+    for FHWA's programs.
   Start_Date: 10/2024
   Technical_IP_Actions_Planned: Training
   Technical_IP_Actions_Taken: Training
@@ -108,7 +108,7 @@ Data_By_Year:
     \ Requirements of Program Were Not Met. Furthermore, six (6) FHWA programmatic\
     \ root causes were identified; 1) Contractual Non- Compliance; 2) Incorrect Federal\
     \ Share; 3) Administrative Error; 4) Insufficient Documentation; and 5) Financial\
-    \ System Control Error; and 6) Process Error – Non-Contract.  Specific scenarios\
+    \ System Control Error; and 6) Process Error - Non-Contract.  Specific scenarios\
     \ that caused improper payments included: federal share calculation errors; incorrectly\
     \ charged project; incorrectly charged quantities, inadequate documentation, duplicate\
     \ payment, pay item error.   \n\nThe largest IPs were due to asphalt not meeting\
@@ -116,7 +116,7 @@ Data_By_Year:
     \ been reduced by 20% per the contract.  FHWA Divisions will advise the State\
     \ DOTs to confirm that all contractual components are in place prior to incurring\
     \ costs and that invoiced amounts have been calculated correctly, in accordance\
-    \ with contractual terms, by reperforming the vendor’s computation and/or confirming\
+    \ with contractual terms, by reperforming the vendor's computation and/or confirming\
     \ quantity and quality of goods received."
   detail_No_Estimates_Why: null
   detail_Overpayments_Due_To_Data_DNE: '0.0'

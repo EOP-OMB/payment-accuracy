@@ -52,12 +52,12 @@ detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
 detail_DNP_Discussion: The Federal Maritime Commission (FMC), through its shared service
-  provider, the U.S. Department of the Treasury’s Bureau of the Fiscal Service (BFS),
+  provider, the U.S. Department of the Treasury's Bureau of the Fiscal Service (BFS),
   utilizes the Do Not Pay (DNP) Working System to support payment verification and
   compliance with federal payment integrity requirements. The DNP Working System provides
   an additional layer of preventive controls by screening payment information against
   authoritative data sources to identify potential eligibility concerns and payment
-  risks. Given the Commission’s historically low improper payment rate, the FMC considers
+  risks. Given the Commission's historically low improper payment rate, the FMC considers
   DNP screening an important component of its overall internal control framework.
   The Commission continues to leverage this system, in conjunction with established
   pre-payment reviews and financial oversight procedures, to promote payment accuracy,

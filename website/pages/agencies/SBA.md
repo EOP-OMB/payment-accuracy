@@ -502,17 +502,17 @@ Payment_Accuracy_Rates: '[95.80447179816824, 78.32275223823234, 81.4859545696676
 Risks:
   AdditionalInformation: null
   Assessments:
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: 504 Certified Development Loans Approvals
     Slug: sba-504-certified-development-loans-approvals
     Susceptible: 'Yes'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: 7(a) Loan Guarantees Approvals
     Slug: sba-7-a-loan-guarantees-approvals
     Susceptible: 'Yes'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: 7(a) Loan Guarantees Purchases
     Slug: sba-7-a-loan-guarantees-purchases
@@ -542,16 +542,16 @@ Risks:
     Program_Name: Cybersecurity for Small Business Pilot Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Disaster Assistance Loans
     Slug: sba-disaster-assistance-loans
     Susceptible: 'Yes'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Economic Injury Disaster Loan Emergency Advance
     Slug: sba-economic-injury-disaster-loan-emergency-advance
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal and State Technology Partnership Program
@@ -587,16 +587,16 @@ Risks:
     Program_Name: Ombudsman and Regulatory Fairness Boards
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Paycheck Protection Program (PPP) Loan Forgiveness
     Slug: sba-paycheck-protection-program-ppp-loan-forgiveness
     Susceptible: 'Yes'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Paycheck Protection Program (PPP) Loan Guaranty Purchases
     Slug: sba-paycheck-protection-program-ppp-loan-guaranty-purchases
-    Susceptible: 'Yes'
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Prime Technical Assistance
@@ -632,11 +632,11 @@ Risks:
     Program_Name: Service Corps of Retired Executives Program (SCORE)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Shuttered Venue Operators Grant Program
     Slug: sba-shuttered-venue-operators-grant-program
-    Susceptible: 'Yes'
+    Susceptible: null
   - Fiscal_Year: '2022'
     MethodologyChanged: 0
     Program_Name: Small Business Development Center (SBDC)
@@ -694,24 +694,24 @@ Years_Available:
 detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Non-Compliant
-detail_DNP_Discussion: "The Small Business Administration (SBA) has integrated Treasury’s\
+detail_DNP_Discussion: "The Small Business Administration (SBA) has integrated Treasury's\
   \ Do Not Pay (DNP) Initiative into its payment integrity and pre-award screening\
   \ workflows. Programmatic loan disbursements are systematically validated against\
-  \ DNP both pre-award and pre-loan disbursement. For SBA’s grant programs, Grant\
+  \ DNP both pre-award and pre-loan disbursement. For SBA's grant programs, Grant\
   \ Solutions Recipient Data Insights, an integrated DNP capability within Grant Solutions,\
   \ is used. \n \n1. DNP Databases & Verification Sources Used \nTo ensure comprehensive\
   \ screening across death records, exclusions, sanctions, and credit risks, the SBA\
   \ leverages daily API connectivity to query key federal DNP databases, including:\
-  \ \n•\tDepartment of Defense Death Source (DOD) \n•\tDepartment of State Death Source\
-  \ (DOS) \n•\tDeath Master File (DMF) \n•\tObituary Death Source (AIS-OBIT) \n•\t\
-  Probate Death Source (AIS-PROB) \n•\tSystem for Award Management (SAM) Entity Registration\
-  \ \n•\tList of Excluded Individuals/Entities (LEIE-PUB) – Screening individuals\
+  \ \n-\tDepartment of Defense Death Source (DOD) \n-\tDepartment of State Death Source\
+  \ (DOS) \n-\tDeath Master File (DMF) \n-\tObituary Death Source (AIS-OBIT) \n-\t\
+  Probate Death Source (AIS-PROB) \n-\tSystem for Award Management (SAM) Entity Registration\
+  \ \n-\tList of Excluded Individuals/Entities (LEIE-PUB) - Screening individuals\
   \ and entities excluded from participating in Medicare, Medicaid, and other federal\
-  \ healthcare programs. \n•\tOffice of Foreign Assets Control (OFAC) – Identifying\
+  \ healthcare programs. \n-\tOffice of Foreign Assets Control (OFAC) - Identifying\
   \ blocked assets and sanctioned entities/persons prohibited from conducting business\
-  \ with U.S. parties. \n•\tCredit Alert Verification Reporting System (CAIVRS) –\
-  \ Credit alert and delinquent federal debt screening. \n•\tTreasury Offset Program\
-  \ (TOP) – Debt check screening. \n  \n2. Frequency of Review & System Automation\
+  \ with U.S. parties. \n-\tCredit Alert Verification Reporting System (CAIVRS) -\
+  \ Credit alert and delinquent federal debt screening. \n-\tTreasury Offset Program\
+  \ (TOP) - Debt check screening. \n  \n2. Frequency of Review & System Automation\
   \ \nPre-award and pre-disbursement checks are automated via daily API calls integrated\
   \ directly into agency financial management systems, enabling real-time verification.\
   \ During Fiscal Year 2026, the SBA executed 2,146,970 DNP API calls to maintain\
@@ -720,10 +720,10 @@ detail_DNP_Discussion: "The Small Business Administration (SBA) has integrated T
   \ transactions, totaling more than $1.133 billion in program outlays.  \n \n4. Improper\
   \ Payments Prevented & Corrective Actions \nThrough rigorous pre-award screening,\
   \ DNP checks served as an effective front-end control by stopping 7,472 applications\
-  \ from becoming loans during FY 2026.  \n•\tPre-Disbursement Controls: When DNP\
+  \ from becoming loans during FY 2026.  \n-\tPre-Disbursement Controls: When DNP\
   \ match anomalies are flagged prior to disbursement, the SBA requires the intended\
   \ recipient to successfully resolve the finding before becoming eligible for SBA\
-  \ funding. \n•\tPost-Disbursement Remediation: For anomalies identified on disbursements\
+  \ funding. \n-\tPost-Disbursement Remediation: For anomalies identified on disbursements\
   \ already released, the SBA immediately places a hold code on the loan or grant\
   \ and/or denies future financial assistance, loan relief, or awards until the recipient\
   \ fully resolves the DNP finding."
@@ -736,14 +736,14 @@ detail_Executive_Summary: "The Payment Integrity Information Act of 2019 (PIIA) 
   \ payments. PIIA requires agencies to estimate improper payments and report on actions\
   \ to reduce improper payments. In accordance with Office of Management and Budget\
   \ (OMB) Circular A-123, Appendix C, Requirements for Payment Integrity Improvement\
-  \ (M-21-19) (hereafter referred to as “Appendix C”), agencies are required to identify,\
-  \ assess, prioritize, and respond to payment integrity risks to prevent improper\
-  \ payments in the most appropriate manner. This report will discuss the SBA’s efforts\
-  \ and results related to improper payment assessment and reviews. More detailed\
-  \ information on improper payments and information previously reported in the AFR\
-  \ that is not included in the FY 2026 AFR can be found on PaymentAccuracy.gov. \n\
-  \nThe SBA’s improper payment reviews are a multi-layered process that starts with\
-  \ a risk assessment. If a risk assessment indicates that a program is susceptible\
+  \ (M-21-19) (hereafter referred to as \"Appendix C\"), agencies are required to\
+  \ identify, assess, prioritize, and respond to payment integrity risks to prevent\
+  \ improper payments in the most appropriate manner. This report will discuss the\
+  \ SBA's efforts and results related to improper payment assessment and reviews.\
+  \ More detailed information on improper payments and information previously reported\
+  \ in the AFR that is not included in the FY 2026 AFR can be found on PaymentAccuracy.gov.\
+  \ \n\nThe SBA's improper payment reviews are a multi-layered process that starts\
+  \ with a risk assessment. If a risk assessment indicates that a program is susceptible\
   \ to improper payments, then testing is performed using a statistically valid sampling\
   \ technique. Based upon the testing results, a corrective action plan is developed\
   \ to prevent and remediate the types of errors uncovered. If testing finds a significant\
@@ -780,11 +780,11 @@ detail_Executive_Summary: "The Payment Integrity Information Act of 2019 (PIIA) 
   \ 2.69%, for a total estimated amount of $203.77 million. Compared to the prior\
   \ reporting period, this was a reduction in both percentage and dollars, down from\
   \ 4.58% and $338.42 million in FY 2025.   \nThe primary causes of improper payments\
-  \ included: CDCs’ failure to perform due diligence on borrowers and collateral and\
-  \ CDCs’ failure to adequately address job creation requirements.  \nThe reduction\
-  \ can be accredited to the Agency’s continuous quarterly lender training and quality\
+  \ included: CDCs' failure to perform due diligence on borrowers and collateral and\
+  \ CDCs' failure to adequately address job creation requirements.  \nThe reduction\
+  \ can be accredited to the Agency's continuous quarterly lender training and quality\
   \ reviews by the Sacramento Loan Processing Center (SLPC), as most loans selected\
-  \ for the PIIA reviews were submitted under lenders’ non-delegated authority.  \
+  \ for the PIIA reviews were submitted under lenders' non-delegated authority.  \
   \ \nTo reduce future improper payments, a Corrective Action Plan has been formalized.\
   \  Specific corrective actions are determined based upon the primary reason for\
   \ the improper payment with the purpose of both remedying the improper payment and\
@@ -806,7 +806,7 @@ detail_Executive_Summary: "The Payment Integrity Information Act of 2019 (PIIA) 
   For FY 2026 7(a) Approvals, the improper payment rate was calculated at 8.31%, for\
   \ an estimated amount of $1985.9 million. Compared to the prior reporting period,\
   \ this is an increase from 6.13% ($1632.51 million) in FY 2025.  \nThe primary causes\
-  \ of improper payments included lenders’ failure to verify all components of loan\
+  \ of improper payments included lenders' failure to verify all components of loan\
   \ eligibility (program integrity or project structure issues), failure to provide\
   \ required loan documentation, and data entry errors.  \nThis increase is attributed\
   \ to unintentional lender underwriting errors and insufficient documentation under\
@@ -858,7 +858,7 @@ detail_Executive_Summary: "The Payment Integrity Information Act of 2019 (PIIA) 
   \ of the PPP program.   \nThe primary causes of improper payments included missing\
   \ or incomplete documentation, as well as borrower and lender calculation errors.\
   \ The increase in rate was primarily caused by the inability to obtain supporting\
-  \ documentation from borrowers/lenders for historical 2019–2021 records due to the\
+  \ documentation from borrowers/lenders for historical 2019-2021 records due to the\
   \ passage of time.  \nThe Agency plans to execute a quality control review process,\
   \ internally escalate complex loan reviews, and refer false certifications to the\
   \ SBA OIG in FY 2027 to work toward its 10.0% statutory reduction target.  \n\n\
@@ -866,7 +866,7 @@ detail_Executive_Summary: "The Payment Integrity Information Act of 2019 (PIIA) 
   \ payment rate was calculated at 1.15% ($23.82 million). Compared to the prior reporting\
   \ period, this was a significant reduction from an improper payment rate of 5.17%\
   \ and an unknown payment rate of 8.11% with a total estimated rate of 13.28% ($185.74\
-  \ million) in FY 2025.  \nThe primary causes of improper payments included lenders’\
+  \ million) in FY 2025.  \nThe primary causes of improper payments included lenders'\
   \ failure to verify that the borrower was in business on February 20, 2020, failure\
   \ to verify average monthly payroll, and unacceptable or missing borrower identification.\
   \  \nThis reduction represents a major improvement in payment integrity, bringing\

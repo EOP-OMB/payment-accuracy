@@ -51,9 +51,9 @@ Data_By_Year:
   Outlays: 48440.126
   Outlays_Current_Year_Plus_1_Amount: 50235
   Payment_Accuracy_Rate: 98.86673911624425
-  Program_Additional_Information: FHWA’s Highway Planning and Construction (HPC) program
+  Program_Additional_Information: FHWA's Highway Planning and Construction (HPC) program
     supports State and local governments in the design, construction, and maintenance
-    of the Nation’s highway system. Additionally, the program includes relief and
+    of the Nation's highway system. Additionally, the program includes relief and
     infrastructure supplemental funding for the repair or reconstruction of highways
     and roads which have suffered serious damage because of natural disasters or catastrophic
     failures from external causes. The program is susceptible to significant improper
@@ -78,7 +78,7 @@ Data_By_Year:
   Tolerable_Rate_Not_Determined_Reason: 'FHWA intends to evaluate and consider establishing
     a tolerable rate using OMB guidance throughout FYs 2023 and 2024. It is anticipated
     that a reasonable tolerable rate will be between 1 and 1.5%. This considers the
-    fact that proper payment cost controls are significantly out of the Federal agency’s
+    fact that proper payment cost controls are significantly out of the Federal agency''s
     control due to statutory implementation requirements that provides that the State
     grant recipients assume substantial responsibility for administering the program.
 
@@ -182,9 +182,9 @@ Data_By_Year:
   Outlays: 51107.26937164
   Outlays_Current_Year_Plus_1_Amount: 55050.35
   Payment_Accuracy_Rate: 99.9538768783388
-  Program_Additional_Information: FHWA’s Highway Planning and Construction (HPC) program
+  Program_Additional_Information: FHWA's Highway Planning and Construction (HPC) program
     supports State and local governments in the design, construction, and maintenance
-    of the Nation’s highway system. Additionally, the program includes relief and
+    of the Nation's highway system. Additionally, the program includes relief and
     infrastructure supplemental funding for the repair or reconstruction of highways
     and roads which have suffered serious damage because of natural disasters or catastrophic
     failures from external causes. The program is susceptible to significant improper
@@ -204,7 +204,7 @@ Data_By_Year:
   Tolerable_Rate_Not_Determined_Reason: 'FHWA intends to evaluate and consider establishing
     a tolerable rate using OMB guidance throughout FY 2024. It is anticipated that
     a reasonable tolerable rate will be between 1 and 1.5%. This considers the fact
-    that proper payment cost controls are significantly out of the Federal agency’s
+    that proper payment cost controls are significantly out of the Federal agency''s
     control due to statutory implementation requirements that provides that the State
     grant recipients assume substantial responsibility for administering the program.
 
@@ -370,9 +370,9 @@ Data_By_Year:
   Outlays: 54459.5535
   Outlays_Current_Year_Plus_1_Amount: 57418.889
   Payment_Accuracy_Rate: 98.03824838189318
-  Program_Additional_Information: FHWA’s Highway Planning and Construction program
+  Program_Additional_Information: FHWA's Highway Planning and Construction program
     supports State and local governments in the design, construction, and maintenance
-    of the Nation’s highway system. Additionally, the program includes relief and
+    of the Nation's highway system. Additionally, the program includes relief and
     infrastructure supplemental funding for the repair or reconstruction of highways
     and roads which have suffered serious damage because of natural disasters or catastrophic
     failures from external causes. The program is susceptible to significant improper
@@ -380,25 +380,25 @@ Data_By_Year:
   Program_Design_or_Structural_Issue: 3.626828
   Resources_Requested_For_IP: The Bipartisan Infrastructure Law provides additional
     resources for administrative expenses as takedowns from the Highway Infrastructure
-    Programs (HIP).  FHWA’s administrative funding supports salaries and benefits
+    Programs (HIP).  FHWA's administrative funding supports salaries and benefits
     for approximately 2,800 employees, as well as rent, communications, utilities,
     contractual services, travel, supplies, and equipment to support the delivery
-    of FHWA’s programs. The FY 2025 Administrative Expenses request will be used to
+    of FHWA's programs. The FY 2025 Administrative Expenses request will be used to
     effectively deliver and manage the $71.5 billion requested in the FY 2025 Budget
-    for FHWA’s programs.
+    for FHWA's programs.
   Start_Date: 10/2022
   Technical_IP_Actions_Planned: Training
   Technical_IP_Actions_Taken: Training
   Technical_IP_Amount: '3.626828'
   Technical_IP_Causes: FHWA identified one technically improper payment in FY 2024.
     The technically improper payment was not made in accordance with all applicable
-    requirements since the payment did not comply with the State DOT’s standard specifications
+    requirements since the payment did not comply with the State DOT's standard specifications
     for road and bridge construction. Specifically, a certification was missing two
     Buy American components even though the right amount was paid to the right recipient.
   Tolerable_Rate_Not_Determined_Reason: 'FHWA intends to evaluate and consider establishing
     a tolerable rate using OMB guidance throughout FY 2025. It is anticipated that
     a reasonable tolerable rate will be between 1 and 1.5%. This considers the fact
-    that proper payment cost controls are significantly out of the Federal agency’s
+    that proper payment cost controls are significantly out of the Federal agency''s
     control due to statutory implementation requirements that provides that the State
     grant recipients assume substantial responsibility for administering the program.
 
@@ -454,7 +454,7 @@ Data_By_Year:
     Value: '0.798271'
 - Agency_Needs_Satisfied: At the Federal level, the program maintains its foundationally
     strong internal controls and skilled workforce capabilities. Ongoing evaluation
-    and continuous improvement efforts will further strengthen the program’s improper
+    and continuous improvement efforts will further strengthen the program's improper
     payment testing program, increase fiscal integrity and accountability, and ensure
     compliance with Federal standards. Targeted investments in data systems/technology
     would further enhance the agency's ability to ensure sound financial stewardship.
@@ -538,15 +538,15 @@ Data_By_Year:
     Listing Numbers (ALNs). As a result of the new requirements, FHWA will transition
     to a one-to-one program assessment methodology. This approach will align improper
     payment testing with current federal requirements, strengthen (improper payment
-    testing) program integrity, and enhance the accuracy and accountability of FHWA’s
+    testing) program integrity, and enhance the accuracy and accountability of FHWA's
     financial oversight processes.
   Program_Design_or_Structural_Issue: 277.0818
-  Resources_Requested_For_IP: FHWA’s administrative funding supports salaries and
+  Resources_Requested_For_IP: FHWA's administrative funding supports salaries and
     benefits for approximately 2,100 employees, as well as rent, communications, utilities,
     contractual services, travel, supplies, and equipment to support the delivery
-    of FHWA’s programs. The FY 2026 Administrative Expenses request will be used to
+    of FHWA's programs. The FY 2026 Administrative Expenses request will be used to
     effectively deliver and manage the $72.6 billion requested in the FY 2026 Budget
-    for FHWA’s programs.
+    for FHWA's programs.
   Start_Date: 10/2023
   Technical_IP_Actions_Planned: Training
   Technical_IP_Actions_Taken: Training
@@ -667,7 +667,6 @@ Scorecard_Links:
 Technically_Improper_Amounts: '[516.098, 0, 3.626828, 277.0818]'
 Underpayment_Amounts: '[0.105, 3.10659903, 0.798271, 88.2421]'
 Unknown_Amounts: '[0, 0, 0, 0]'
-fpi_link: https://fpi.omb.gov/program/20.205
 layout: program-specific
 permalink: program/dot-federal-highway-administration-highway-planning-and-cons-c624cb7b
 ---

@@ -1959,20 +1959,20 @@ Years_Available:
 detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
-detail_DNP_Discussion: "OMB requires agencies to report their use of Treasury’s Do\
+detail_DNP_Discussion: "OMB requires agencies to report their use of Treasury's Do\
   \ Not Pay (DNP) service and evaluate whether it has reduced improper payments or\
-  \ awards in support of Executive Order 14249, Protecting America’s Bank Account\
+  \ awards in support of Executive Order 14249, Protecting America's Bank Account\
   \ Against Fraud, Waste, and Abuse. NASA is committed to maintaining payment integrity\
   \ and complying with EO 14249 and the Payment Integrity Information Act of 2019\
   \ (PIIA). NASA has utilized DNP since FY 2014 to help identify and prevent improper\
-  \ payments. DNP matches NASA’s payment files against the Social Security Administration’s\
+  \ payments. DNP matches NASA's payment files against the Social Security Administration's\
   \ Death Master File to identify potential payments to deceased individuals. NASA\
   \ conducts a daily review of DNP results. \n\nSince the FY 2026 DNP onboarding initiative,\
-  \ Treasury screened 75,706 NASA payments totaling $11,236,466,171. NASA’s review,\
+  \ Treasury screened 75,706 NASA payments totaling $11,236,466,171. NASA's review,\
   \ combined with DNP matching, identified no improper payments in FY 2026. Following\
   \ completion of required DNP technical onboarding, NASA will expand its use of DNP\
   \ in FY 2027 to consider available data sources and continue implementation of Phase\
-  \ II and Phase III requirements. \n\nThese efforts are supported by NASA’s strong\
+  \ II and Phase III requirements. \n\nThese efforts are supported by NASA's strong\
   \ internal controls, including preventive controls such as payment approval processes,\
   \ detective controls, and continuous monitoring."
 detail_DNP_Frequency_Identify: My agency did not identify any incorrect information
@@ -1980,26 +1980,27 @@ detail_DNP_Reduced: 'Yes'
 detail_DNP_Used: 'Yes'
 detail_Disposition_of_Funds: null
 detail_Executive_Summary: 'The NASA Office of Inspector General (OIG), in its FY 2025
-  review of NASA’s compliance with the Payment Integrity Information Act (Report IG-26-009),
-  concluded that NASA complied with PIIA requirements. This finding provides assurance
-  that NASA’s payment integrity processes and controls operate in accordance with
-  applicable federal requirements.
+  review of NASA''s compliance with the Payment Integrity Information Act (Report
+  IG-26-009), concluded that NASA complied with PIIA requirements. This finding provides
+  assurance that NASA''s payment integrity processes and controls operate in accordance
+  with applicable federal requirements.
 
 
   NASA conducted its FY 2026 Payment Integrity Risk Assessment in accordance with
   OMB Circular A-123, Appendix C, Requirements for Payment Integrity Improvement.
   NASA annually updates its risk assessment methodology to reflect changes in federal
-  laws and guidance, the Agency’s operating environment, external audit recommendations,
-  and other relevant factors. For FY 2026, NASA’s methodology incorporated seven risk
-  conditions aligned with the eleven OMB-designated risk factors. Consistent with
-  OMB guidance (M-21-19), programs with annual outlays exceeding $10 million are classified
-  as either Phase 1 or Phase 2 based on their likelihood of exceeding the statutory
-  threshold for improper and unknown payments. NASA currently has no Phase 2 programs.
+  laws and guidance, the Agency''s operating environment, external audit recommendations,
+  and other relevant factors. For FY 2026, NASA''s methodology incorporated seven
+  risk conditions aligned with the eleven OMB-designated risk factors. Consistent
+  with OMB guidance (M-21-19), programs with annual outlays exceeding $10 million
+  are classified as either Phase 1 or Phase 2 based on their likelihood of exceeding
+  the statutory threshold for improper and unknown payments. NASA currently has no
+  Phase 2 programs.
 
 
   For the FY 2026 assessment, NASA reviewed $27.25 billion in FY 2025 disbursements
   and identified 82 programs with annual outlays exceeding $10 million. As part of
-  the Agency’s triennial full assessment cycle, NASA conducted risk assessments for
+  the Agency''s triennial full assessment cycle, NASA conducted risk assessments for
   all 82 programs, regardless of whether they were assessed in the prior two years.
   In off-cycle years, NASA assesses newly identified programs that exceed the $10
   million threshold, as well as existing programs with significant changes that may
@@ -2016,7 +2017,7 @@ detail_Recovery_Justifications_Audits: null
 detail_Recovery_Not_Cost_Effective_Justification: 'Consistent with OMB Circular A-123,
   Appendix C, NASA has determined that formal recovery audits are not cost-effective
   and therefore does not include them in its Payment Integrity Improvement Program.
-  NASA’s analysis determined that the anticipated costs of conducting recovery audits
+  NASA''s analysis determined that the anticipated costs of conducting recovery audits
   would exceed the expected recovery of improper payments.
 
 

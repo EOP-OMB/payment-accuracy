@@ -123,14 +123,14 @@ Years_Available:
 detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
-detail_DNP_Discussion: EXIM utilizes Treasury’s Do Not Pay services as part of Treasury’s
+detail_DNP_Discussion: EXIM utilizes Treasury's Do Not Pay services as part of Treasury's
   payment process. All disbursements undergo payment integration, during which the
   Do Not Pay portal automatically matches files against the Death Master File and
   System for Award Management (SAM) exclusion records. EXIM has documented examples
   demonstrating that this control is functioning as intended; however, EXIM has not
   identified evidence during the reporting period demonstrating that use of the Do
   Not Pay Working System reduced or prevented improper payments or awards. Accordingly,
-  EXIM has reported “No” in response to DPA2.
+  EXIM has reported "No" in response to DPA2.
 detail_DNP_Frequency_Identify: My agency did not identify any incorrect information
 detail_DNP_Reduced: 'No'
 detail_DNP_Used: 'Yes'

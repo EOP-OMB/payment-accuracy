@@ -108,7 +108,7 @@ Data_By_Year:
   Program_Additional_Information: "Temporary Assistance for Needy Families is a $16.5\
     \ billion block grant program that fosters family economic security and stability.\
     \ Temporary Assistance for Needy Families funds a wide range of services that\
-    \ address the program’s four broad purposes, which are to:\n \n-Provide assistance\
+    \ address the program's four broad purposes, which are to:\n \n-Provide assistance\
     \ to needy families so that children can be cared for in their own homes;\n-Reduce\
     \ the dependency of needy parents by promoting job preparation, work and marriage;\n\
     -Prevent and reduce the incidence of out-of-wedlock pregnancies; and\n-Encourage\
@@ -124,7 +124,7 @@ Data_By_Year:
     \ required information needed to develop a Temporary Assistance for Needy Families\
     \ improper payment measurement or corrective action plans. \nSection 411 of the\
     \ Social Security Act lists the exact data elements that HHS can collect from\
-    \ Temporary Assistance for Needy Families  agencies and therefore limits the agency’s\
+    \ Temporary Assistance for Needy Families  agencies and therefore limits the agency's\
     \ ability to measure and oversee payment integrity.  Under section 417 of the\
     \ Social Security Act, HHS cannot collect data elements other than those listed.\
     \  \n\nDespite these limitations, HHS is committed to ensuring all Temporary Assistance\
@@ -133,7 +133,7 @@ Data_By_Year:
     \  HHS is exploring  strategies to use data reporting and technical assistance\
     \ to monitor and support Temporary Assistance for Needy Families agencies in this\
     \ effort.  For example, HHS  proposed new statutory authority, included in the\
-    \ FY 2024 President’s Budget request, that would allow Temporary Assistance for\
+    \ FY 2024 President's Budget request, that would allow Temporary Assistance for\
     \ Needy Families  to collect information from states needed to calculate and report\
     \ an improper payment estimate, identify root causes of improper payments, and\
     \ develop and monitor corrective actions.  States also utilize data sources such\
@@ -267,15 +267,15 @@ Data_By_Year:
   Program_Additional_Information: "The following information provides context on the\
     \ statutory limits that prevent HHS from calculating and reporting an improper\
     \ or unknown payment error rate for the Temporary Assistance for Needy Families\
-    \ (TANF) program, as well as HHS’ efforts to strengthen payment integrity.\nTANF\
+    \ (TANF) program, as well as HHS' efforts to strengthen payment integrity.\nTANF\
     \ is a $16.5 billion block grant program that promotes family economic security\
-    \ and stability. It funds services that support four broad purposes:\n•\tAssisting\
-    \ needy families so children can be cared for in their own homes;\n•\tReducing\
-    \ dependency by promoting job preparation, work, and marriage;\n•\tPreventing\
-    \ and reducing out-of-wedlock pregnancies; and\n•\tEncouraging the formation and\
+    \ and stability. It funds services that support four broad purposes:\n-\tAssisting\
+    \ needy families so children can be cared for in their own homes;\n-\tReducing\
+    \ dependency by promoting job preparation, work, and marriage;\n-\tPreventing\
+    \ and reducing out-of-wedlock pregnancies; and\n-\tEncouraging the formation and\
     \ maintenance of two-parent families.\nEstablished under section 401 of the Social\
-    \ Security Act, TANF’s broad use-of-funds policy gives states flexibility to design\
-    \ programs tailored to their populations’ needs. However, sections 411 and 417\
+    \ Security Act, TANF's broad use-of-funds policy gives states flexibility to design\
+    \ programs tailored to their populations' needs. However, sections 411 and 417\
     \ of the Act limit the data HHS can collect, excluding information needed to calculate\
     \ an improper or unknown payment error rate.\nDespite these limitations, HHS is\
     \ committed to ensuring TANF funds are used as authorized by Congress and to strengthening\
@@ -331,15 +331,15 @@ Data_By_Year:
   Program_Additional_Information: "The following information provides context on the\
     \ statutory limits that prevent HHS from calculating and reporting an improper\
     \ or unknown payment error rate for the Temporary Assistance for Needy Families\
-    \ (TANF) program, as well as HHS’ efforts to strengthen payment integrity. \n\n\
+    \ (TANF) program, as well as HHS' efforts to strengthen payment integrity. \n\n\
     TANF is a $16.5 billion block grant program that promotes family economic security\
     \ and stability. It funds services that support four broad purposes: \n\nAssisting\
     \ needy families so children can be cared for in their own homes; \n\nReducing\
     \ dependency by promoting job preparation, work, and marriage; \n\nPreventing\
     \ and reducing out-of-wedlock pregnancies; and \n\nEncouraging the formation and\
     \ maintenance of two-parent families. \n\nEstablished under section 401 of the\
-    \ Social Security Act, TANF’s broad use-of-funds policy gives states flexibility\
-    \ to design programs tailored to their populations’ needs. However, sections 411\
+    \ Social Security Act, TANF's broad use-of-funds policy gives states flexibility\
+    \ to design programs tailored to their populations' needs. However, sections 411\
     \ and 417 of the Act limit the data HHS can collect, excluding information needed\
     \ to calculate an improper or unknown payment error rate. \n\nDespite these limitations,\
     \ HHS is committed to ensuring TANF funds are used as authorized by Congress and\

@@ -399,7 +399,7 @@ Data_By_Year:
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: HHS evaluates its processes and controls each year
     in accordance with the requirements of the Office of Management and Budget Circular
-    A-123, Management’s Responsibility for Enterprise Risk Management and Internal
+    A-123, Management's Responsibility for Enterprise Risk Management and Internal
     Controls, which includes Appendix C, Requirements for Payment Integrity Improvement.
     As part of this annual assessment, HHS requires its offices to complete an Internal
     Control and Risk Management Certification that is signed by a senior member of
@@ -413,7 +413,7 @@ Data_By_Year:
     Administrative Requirements, Cost Principles, and Audit Requirements for Federal
     Awards, that was in effect during 2023, required Single Audits for nonfederal
     entities that expend $750,000 or more in federal awards during the nonfederal
-    entity’s fiscal year. With the Office of Management and Budget's April 2024 released
+    entity's fiscal year. With the Office of Management and Budget's April 2024 released
     revisions to the Uniform Guidance, the threshold increases to $1,000,000 effective
     October 01, 2024. In addition to the improper payment error rate calculation activities,
     overpayments are identified and recovered through Single Audits and HHS Office
@@ -554,7 +554,7 @@ Data_By_Year:
     are warranted or whether existing controls are appropriately cost-effective in
     managing improper and unknown payments.
   Confidence_Level: 90% to <95%
-  Corrective_Actions_Adequacy_Association_Implementation: 'HHS’s planned and completed
+  Corrective_Actions_Adequacy_Association_Implementation: 'HHS''s planned and completed
     actions to address Improper and Unknown Payments in the Head Start program are
     based on the specific errors identified during the improper payment review. Targeted
     technical assistance will be provided to funding recipients to address the underlying
@@ -610,14 +610,14 @@ Data_By_Year:
 
     Finally, HHS will continue the implementation and monitoring of Defend the Spend
     notifications to help ensure proper drawdown approvals and strengthen real-time
-    fiscal oversight. Collectively, these actions—initiated or scheduled for completion
-    throughout FY2026—provide a comprehensive, preventative, and corrective framework
+    fiscal oversight. Collectively, these actions-initiated or scheduled for completion
+    throughout FY2026-provide a comprehensive, preventative, and corrective framework
     to reduce improper and unknown payments across HHS programs.'
   Corrective_Actions_Proportion: HHS will closely monitor how corrective actions are
     implemented and assess their interim effectiveness. This monitoring will help
     determine whether further steps are needed to ensure stronger controls. The approach
     is intended to be responsive and adaptable as results are evaluated over time.
-    Importantly, HHS’s corrective actions are proportional to the severity and rate
+    Importantly, HHS's corrective actions are proportional to the severity and rate
     of errors identified. They are also carefully aligned with the root causes of
     errors at both the federal and recipient levels to strengthen overall program
     integrity.
@@ -647,14 +647,14 @@ Data_By_Year:
     executive managers, program officials, and, where appropriate, state and local
     governments are held accountable for meeting improper payment reduction goals.
     Each year, HHS conducts a comprehensive assessment of internal controls in accordance
-    with OMB Circular A-123, Management’s Responsibility for Enterprise Risk Management
+    with OMB Circular A-123, Management''s Responsibility for Enterprise Risk Management
     and Internal Controls, including Appendix C, which specifically addresses payment
     integrity improvement. As part of this process, senior officials in each HHS office
     must complete and sign an Internal Control and Risk Management Certification,
     affirming their responsibility for maintaining effective controls that prevent,
     detect, and reduce improper payments. Operating Divisions also submit annual assurance
     statements, which require leadership to evaluate and attest to the adequacy of
-    internal controls over operations, financial reporting, and compliance—including
+    internal controls over operations, financial reporting, and compliance-including
     controls related to payment accuracy.
 
     Beyond federal leadership accountability, HHS ensures that states, local governments,
@@ -689,14 +689,14 @@ Data_By_Year:
   Program_Additional_Information: 'In addition to the actions already described, the
     Head Start program continues to strengthen its overall payment integrity posture
     by fostering a culture of accountability, transparency, and continuous improvement.
-    Head Start’s long-standing emphasis on fiscal responsibility is reflected in its
-    integrated system of financial oversight, which combines recipient self-monitoring,
+    Head Start''s long-standing emphasis on fiscal responsibility is reflected in
+    its integrated system of financial oversight, which combines recipient self-monitoring,
     federal monitoring reviews, and periodic independent audits. These layers of oversight
     help ensure that federal funds are used effectively to support children and families,
     while also enabling HHS to identify patterns, share best practices, and target
     assistance to recipients that need additional support.
 
-    Another important element of the program’s payment integrity story is its investment
+    Another important element of the program''s payment integrity story is its investment
     in building recipient capacity. Many Head Start recipients operate in underserved
     communities with limited administrative resources, and HHS works to mitigate these
     challenges by offering ongoing training, technical assistance, and tools designed
@@ -704,21 +704,21 @@ Data_By_Year:
     help reduce improper and unknown payments but also enhance long-term organizational
     stability and fiscal stewardship among recipients.
 
-    Finally, Head Start’s commitment to continuous learning and improvement extends
+    Finally, Head Start''s commitment to continuous learning and improvement extends
     to the development of new methodologies for estimating improper and unknown payments.
     As the program now enters its second year under a revised methodology, HHS is
     using these early results to refine processes, improve data quality, and enhance
-    future reporting. This iterative approach ensures that the agency’s understanding
+    future reporting. This iterative approach ensures that the agency''s understanding
     of payment risks evolves over time and supports informed decision-making. Collectively,
-    these efforts underscore Head Start’s dedication to protecting taxpayer resources
+    these efforts underscore Head Start''s dedication to protecting taxpayer resources
     while maintaining its mission to promote school readiness and support the well-being
     of children and families.'
   Program_Design_or_Structural_Issue: 188.38
   Resources_Requested_For_IP: In the most recent budget submission, HHS requested
-    resources that support the agency’s broader effort to strengthen payment integrity
+    resources that support the agency's broader effort to strengthen payment integrity
     within the Head Start program. The FY 2026 Justification of Estimates includes
     reform principles focused on improving efficiency and modernizing program operations,
-    which indirectly enhance the agency’s capacity to prevent and detect improper
+    which indirectly enhance the agency's capacity to prevent and detect improper
     and unknown payments. By maintaining the $21 million set-aside to supplement federal
     administrative costs and evaluation activities, the budget request ensures continued
     support for oversight functions, data analysis, and financial management systems
@@ -765,21 +765,21 @@ Data_By_Year:
     Failure_to_Access_Data: 5.47
     Inability_to_Access_Data: 0.0
     Underpayments_Amount: '5.47'
-- Agency_Needs_Satisfied: OHS has implemented core internal controls and infrastructure,
+- Agency_Needs_Satisfied: 'OHS has implemented core internal controls and infrastructure,
     including standardized data validation and strengthened fiscal monitoring protocols,
-    that are demonstrably reducing documentation‑related unknowns and improving transaction
+    that are demonstrably reducing documentation-related unknowns and improving transaction
     integrity without disproportionate incremental cost. While OHS is looking to expand
     internal staffing capacity, it is currently using the National Center to support
     external capacity building through specialized training, forums, and 1:1 technical
-    assistance, allowing tailored support to high‑risk recipients while maintaining
-    oversight. Given the rear‑facing nature of measurement and the observed rate reductions,
+    assistance, allowing tailored support to high-risk recipients while maintaining
+    oversight. Given the rear-facing nature of measurement and the observed rate reductions,
     OHS assesses that it possesses the essential controls and staffing (internal and
     external) to continue lowering improper and unknown payments toward the statutory
     threshold, with any additional investments targeted to tooling (e.g., required
-    scanner usage) and adjudication where marginal returns remain positive. 
+    scanner usage) and adjudication where marginal returns remain positive. '
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy_Association_Implementation: "OHS implemented a root‑cause\
-    \ aligned corrective action framework consistent with OMB A‑136 (May 2026), explicitly\
+  Corrective_Actions_Adequacy_Association_Implementation: "OHS implemented a root-cause\
+    \ aligned corrective action framework consistent with OMB A-136 (May 2026), explicitly\
     \ mapping actions to three root causes: missing/insufficient documentation, failure\
     \ to access data, and statutory requirements not met. Implementation is prioritized\
     \ by risk cohort (e.g., Stratum 5 recipients and those with repeated issues) and\
@@ -787,68 +787,68 @@ Data_By_Year:
     \ next), using standardized supports (Data Validation Tool), targeted training,\
     \ and retest/final adjudication to close findings and validate remediation. Adequacy\
     \ is demonstrated by measurable improvements at each step: >90% documentation\
-    \ completeness post‑training, ~15% fewer extensions with timeline changes, and\
-    \ sharply reduced follow‑ups among scanner users (1–2 vs. 3–5). \n\nThese actions\
+    \ completeness post-training, ~15% fewer extensions with timeline changes, and\
+    \ sharply reduced follow-ups among scanner users (1-2 vs. 3-5). \n\nThese actions\
     \ are reducing error rates. The FY2025 final adjudication lowered the rate from\
     \ 10.29% to 0.84%, and FY2026 results indicate a 2.52% IP+UP rate with continued\
     \ adjudication planned to further decrease residual risk. Because the IPR measurement\
-    \ is rear‑facing, OHS set realistic, staged reduction targets and expects the\
+    \ is rear-facing, OHS set realistic, staged reduction targets and expects the\
     \ full impact of corrective actions to be reflected in subsequent reporting cycles\
     \ (FY2028 for certain initiatives), with interim gains already visible."
   Corrective_Actions_Appropriateness: "To address failure to access data/information,\
     \ OHS updated the Improper Payment Review (IPR) timeline in January 2026 to lengthen\
     \ lead time and improve early submission of transaction data and supporting documentation.\
-    \ This change reduced extension requests by over 15%, enabled earlier follow‑ups,\
+    \ This change reduced extension requests by over 15%, enabled earlier follow-ups,\
     \ and shortened Phase Two documentation delays (completed in FY2026). OHS also\
     \ deployed a Data Validation Tool in January 2026 to let recipients reconcile\
-    \ Phase One transaction‑level data prior to submission; 101 of 198 participants\
-    \ used the tool and experienced 1–2 follow‑ups versus 3–5 for non‑users (completed\
+    \ Phase One transaction-level data prior to submission; 101 of 198 participants\
+    \ used the tool and experienced 1-2 follow-ups versus 3-5 for non-users (completed\
     \ in FY2026). Building on these results, OHS plans to require use of the Data\
     \ Validation Tool beginning January 2027 (FY2027 planning milestone) to consistently\
-    \ reduce additional follow‑ups and accelerate movement into Phase Two documentation\
+    \ reduce additional follow-ups and accelerate movement into Phase Two documentation\
     \ collection. \n\nTo address missing or insufficient documentation, OHS issued\
     \ FY2025 IPR results and initiated a retest/final adjudication cycle in February\
     \ 2026, providing recipients an opportunity to cure identified improper payments\
     \ and submit corrective action plans. Through targeted 1:1 technical assistance,\
-    \ follow‑ups, and corrective action reviews, OHS reduced the final adjudicated\
+    \ follow-ups, and corrective action reviews, OHS reduced the final adjudicated\
     \ FY2025 rate from 10.29% to 0.84% (completed in FY2026). OHS conducted a specialized\
     \ Phase Two documentation training on May 20, 2026, after noting that ~90% of\
-    \ submissions risked being deemed “unknown” due to missing proofs of payment and\
-    \ cost‑allocation re‑performance issues; over 90% of recipients attended, and\
-    \ post‑training submissions showed >90% completeness and accuracy (completed in\
-    \ FY2026). \n\nTo address statutory requirements not met (technically improper\
-    \ payments and overpayments), OHS piloted a 2‑day Fiscal Integrity Forum in April\
-    \ 2026 for high‑risk and Stratum 5 recipients, granting automatic extensions for\
+    \ submissions risked being deemed \"unknown\" due to missing proofs of payment\
+    \ and cost-allocation re-performance issues; over 90% of recipients attended,\
+    \ and post-training submissions showed >90% completeness and accuracy (completed\
+    \ in FY2026). \n\nTo address statutory requirements not met (technically improper\
+    \ payments and overpayments), OHS piloted a 2-day Fiscal Integrity Forum in April\
+    \ 2026 for high-risk and Stratum 5 recipients, granting automatic extensions for\
     \ Phase Two submissions and providing targeted fiscal monitoring guidance; of\
-    \ 22 recipients (54 participants), fewer than 50% required additional follow‑up\
+    \ 22 recipients (54 participants), fewer than 50% required additional follow-up\
     \ (completed in FY2026). OHS will scale this approach via the Fiscal Accountability,\
     \ Integrity and Risk (FAIR) Forum between September 2026 and January 2027 (planned),\
-    \ paired with expanded 1:1 technical assistance (January–July 2027) and disallowances\
-    \ (July–September 2027) under internal process where appropriate. \n\nFinally,\
+    \ paired with expanded 1:1 technical assistance (January-July 2027) and disallowances\
+    \ (July-September 2027) under internal process where appropriate. \n\nFinally,\
     \ to mitigate residual delays in documentation collection, OHS plans to lengthen\
-    \ the review window by 3–4 weeks for the FY2027 cycle (December 2026–January 2027),\
-    \ aiming to reduce extension requests by at least 25% and bring follow‑ups earlier\
+    \ the review window by 3-4 weeks for the FY2027 cycle (December 2026-January 2027),\
+    \ aiming to reduce extension requests by at least 25% and bring follow-ups earlier\
     \ in the sequence, shortening time lags in Phase Two documentation collection."
   Corrective_Actions_Proportion: OHS calibrated action intensity to the severity and
     volume of findings. Where unknown payments were driven largely by documentation
-    gaps and data access barriers, OHS deployed enterprise‑wide training (covering
-    >90% of participants) and a Data Validation Tool that materially reduced follow‑ups
+    gaps and data access barriers, OHS deployed enterprise-wide training (covering
+    >90% of participants) and a Data Validation Tool that materially reduced follow-ups
     and accelerated completion, which was a proportional response targeting the largest
     error driver by volume. The FY2025 retest/final adjudication cycle concentrated
     effort on transactions with the highest risk and monetary exposure, producing
     an outsized impact by reducing the adjudicated rate from 10.29% to 0.84%. For
     recipients struggling with statutory compliance (technically improper payments
-    and overpayments), OHS targeted high‑risk strata with intensive supports (e.g.,
+    and overpayments), OHS targeted high-risk strata with intensive supports (e.g.,
     the Fiscal Integrity Forum), then scaled the model via the planned FAIR Forums
     and expanded 1:1 technical assistance, matching resource level to risk concentration.
-    Process changes, such as lengthening the review window by 3–4 weeks and requiring
+    Process changes, such as lengthening the review window by 3-4 weeks and requiring
     use of the Data Validation Tool beginning January 2027, address systemic workflow
     delays and quality issues commensurate with their contribution to prior year error
     rates. OHS set a FY2026 reduction target of 9.87% and achieved a preliminary FY2026
     IP+UP rate of 2.52% ($309.83M), indicating that the intensity and scope of corrective
     actions are sufficient to drive statistically meaningful improvements. The planned
     FY2026 retest/final adjudication (October 2026) is expected to yield an additional
-    ≥25% decrease, aligning effort with remaining residual risk.
+    >=25% decrease, aligning effort with remaining residual risk.
   End_Date: 09/2025
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
   Hide_Improper_Payment_Estimates_Doughnut_Stats: false
@@ -871,24 +871,24 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: HHS requires agency senior leadership review and
+  IP_Accountability_Description: 'HHS requires agency senior leadership review and
     approval prior to submission of Payment Integrity surveys, and for FY 2026 introduced
     a Senior Leadership Review and Approval Form that divisions must complete and
     retain, of which strengthens formal accountability and documentation of executive
     oversight. OHS integrates reduction targets and corrective action milestones into
     program oversight routines using the IPR cycle, retest/final adjudication, and
-    follow‑up closures as performance checkpoints for managers and teams. Where documentation
+    follow-up closures as performance checkpoints for managers and teams. Where documentation
     or statutory compliance deficits persist, OHS escalates through targeted 1:1 technical
     assistance and, when necessary, disallowance actions under internal process, which
     links remediation expectations to recipient accountability. Programs are expected
     to demonstrate timely detection and resolution (e.g., cure periods and adjudication
     windows), with training and forums tied to improvements in compliance behaviors
     at scale. At the Department level, accountability mechanisms are reinforced via
-    cross‑cutting corrective actions and reporting that inform executive evaluations
+    cross-cutting corrective actions and reporting that inform executive evaluations
     against published reduction targets and corrective action plan execution quality.
-    OHS will continue documenting leadership‑level performance against these controls
+    OHS will continue documenting leadership-level performance against these controls
     and milestones within the annual appraisal cycle to ensure that actions to reduce
-    improper and unknown payments translate into durable improvements in program outcomes. 
+    improper and unknown payments translate into durable improvements in program outcomes. '
   IP_Unknown_Target_Rate: 0.0747
   Improper_Payments_Rate: 0.8214749838
   Insufficient_Documentation_to_Determine: 208.7
@@ -898,33 +898,33 @@ Data_By_Year:
   Overpayment_Combined_Mitigations_Planned: Audit, Automation, Training
   Overpayment_Combined_Mitigations_Taken: Audit, Automation, Training
   Payment_Accuracy_Rate: 97.48343079922027
-  Program_Additional_Information: 'OHS’s review design is two‑phased: Phase One requires
-    recipient transaction‑level data matching drawdowns for the review period, followed
+  Program_Additional_Information: 'OHS''s review design is two-phased: Phase One requires
+    recipient transaction-level data matching drawdowns for the review period, followed
     by Phase Two sample documentation review of selected expenditures. This design
-    ensures both data‑level integrity and evidence‑level propriety are examined, which
-    is essential to diagnosing and correcting documentation‑driven unknowns and technically
+    ensures both data-level integrity and evidence-level propriety are examined, which
+    is essential to diagnosing and correcting documentation-driven unknowns and technically
     improper payments. OHS stratifies recipients by award amounts into five strata
     (~200 recipients; 1,980 transactions), aligning sampling with risk while maintaining
     representativeness. This design supports baseline establishment and realistic
-    year‑over‑year reduction targets. Because IPR measurements are rear‑facing, OHS
-    sets targets that acknowledge time‑to‑impact for corrective actions, projecting
+    year-over-year reduction targets. Because IPR measurements are rear-facing, OHS
+    sets targets that acknowledge time-to-impact for corrective actions, projecting
     meaningful effects in FY2028 while still capturing interim gains (e.g., preliminary
-    FY2026 IP+UP rate of 2.52%, with adjudication underway). OHS’s approach of combining
+    FY2026 IP+UP rate of 2.52%, with adjudication underway). OHS''s approach of combining
     standardized tools (Data Validation Tool), tailored supports (forums and technical
     assistance), and structured adjudication is yielding measurable improvements in
     documentation completeness, process timeliness, and error rate reduction, and
-    will continue to be refined in alignment with A‑136 corrective action plan requirements. '
+    will continue to be refined in alignment with A-136 corrective action plan requirements. '
   Program_Design_or_Structural_Issue: 96.58
-  Resources_Requested_For_IP: At the Department level, HHS’s most recent reporting
-    highlights cross‑cutting investments to strengthen payment integrity, including
-    Do Not Pay pre‑ and post‑payment screening upgrades, expanded data analytics tools,
+  Resources_Requested_For_IP: 'At the Department level, HHS''s most recent reporting
+    highlights cross-cutting investments to strengthen payment integrity, including
+    Do Not Pay pre- and post-payment screening upgrades, expanded data analytics tools,
     and targeted training and technical assistance. These identified resources emphasize
-    the program‑specific corrective actions implemented in FY2026. Within OHS, the
-    FY2026 mitigation strategy emphasizes sustaining PRA‑approved data validation
+    the program-specific corrective actions implemented in FY2026. Within OHS, the
+    FY2026 mitigation strategy emphasizes sustaining PRA-approved data validation
     tooling, scaled fiscal forums, and enhanced monitoring protocols, resourced through
     existing program integrity budgets and partner coordination, with incremental
     requests aligned to expanding mandatory tool adoption and 1:1 technical assistance
-    deployments across high‑risk cohorts. 
+    deployments across high-risk cohorts. '
   Start_Date: 10/2024
   Technical_IP_Actions_Planned: Audit, Automation, Training
   Technical_IP_Actions_Taken: Audit, Automation, Training
@@ -936,7 +936,7 @@ Data_By_Year:
   Unknown_Payments_Rate: 1.6950942170240415
   Year: 2026
   detail_IP_Causes: "The primary causes of improper payments in the Head Start program\
-    \ stem from accounting‑related errors and documentation deficiencies in the financial\
+    \ stem from accounting-related errors and documentation deficiencies in the financial\
     \ records of sampled recipients. In several cases, funds were charged to incorrect\
     \ accounts at the time of payment, and although recipients later corrected allocations,\
     \ the transactions were still deemed improper because corrections occurred outside\
@@ -947,24 +947,24 @@ Data_By_Year:
     \ of improper and especially unknown payments was the absence of required supporting\
     \ documentation. Even when reviewers could determine the likelihood that a payment\
     \ might be proper, the lack of complete documentation, such as proof of payment,\
-    \ cost‑allocation details, or salary/fringe support, prevented OHS from making\
+    \ cost-allocation details, or salary/fringe support, prevented OHS from making\
     \ a definitive determination. As a result, these transactions were classified\
     \ as unknown payments, consistent with federal guidance that requires full documentation\
     \ for validation. This pattern of documentation gaps aligns with the broader concern\
     \ that some recipients lacked financial management systems capable of producing\
-    \ the required transaction‑level detail. \n\nA significant subset of unknown payments\
-    \ arose from failure to access needed data, particularly cost‑allocation information.\
+    \ the required transaction-level detail. \n\nA significant subset of unknown payments\
+    \ arose from failure to access needed data, particularly cost-allocation information.\
     \ In many instances, documentation did exist but could not be located or provided\
-    \ during the review period, leading reviewers to classify these cases under “failure\
-    \ to access data.” This inability to access critical source documentation prevented\
-    \ verification of payment accuracy and directly contributed to the high proportion\
-    \ of unknowns observed in earlier review cycles. \n\nFinally, some improper payments\
-    \ were linked to statutory requirements not being met, resulting in technically\
-    \ improper payments. These include payments made in the correct amount to the\
-    \ correct vendor but processed in ways that did not fully comply with federal\
-    \ requirements, such as missing approvals, incomplete certifications, or improper\
-    \ timing of accounting entries. These types of errors reflect structural issues\
-    \ in certain recipients’ fiscal processes, including inconsistent application\
+    \ during the review period, leading reviewers to classify these cases under \"\
+    failure to access data.\" This inability to access critical source documentation\
+    \ prevented verification of payment accuracy and directly contributed to the high\
+    \ proportion of unknowns observed in earlier review cycles. \n\nFinally, some\
+    \ improper payments were linked to statutory requirements not being met, resulting\
+    \ in technically improper payments. These include payments made in the correct\
+    \ amount to the correct vendor but processed in ways that did not fully comply\
+    \ with federal requirements, such as missing approvals, incomplete certifications,\
+    \ or improper timing of accounting entries. These types of errors reflect structural\
+    \ issues in certain recipients' fiscal processes, including inconsistent application\
     \ of federal standards, weak internal controls, or lack of automated safeguards\
     \ to prevent misclassification or delayed corrections."
   detail_No_Estimates_Why: null

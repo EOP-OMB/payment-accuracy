@@ -159,12 +159,12 @@ Years_Available:
 detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
-detail_DNP_Discussion: PBGC participates in the U.S. Department of the Treasury’s
+detail_DNP_Discussion: PBGC participates in the U.S. Department of the Treasury's
   DNP program. For example, under the Payments to Contractors stream, pre-payment
   verification procedures are performed so vendors are screened in the DNP prior to
-  certification in the U.S. Treasury’s Secure Payment System (SPS). In addition, prior
+  certification in the U.S. Treasury's Secure Payment System (SPS). In addition, prior
   to payment, PBGC verifies that contractors are properly registered in the General
-  Services Administration’s System for Award Management (SAM), have not been debarred
+  Services Administration's System for Award Management (SAM), have not been debarred
   or suspended from contracting in the federal sector. For FY 2026, PBGC did not identify
   any improper payments using the DNP process for the Payment to Contractors payment
   stream.
@@ -214,7 +214,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Benefit Payments disburses ov
   \ error, and other risk factors to determine whether amounts are due to PBGC. PBGC\
   \ has established procedures to recapture overpayments through recovery payments,\
   \ installment repayment agreements, offsets against other continuing benefits to\
-  \ recoup amounts owed by the participant, or referrals to the Department of Treasury’s\
+  \ recoup amounts owed by the participant, or referrals to the Department of Treasury's\
   \ Centralized Receivables Service. In some cases, recapture of payments may not\
   \ be sought based on demonstration that a participant is experiencing financial\
   \ hardship or other reasons. Contractor Payments includes the disbursement of over\
@@ -230,12 +230,12 @@ detail_Recovery_Not_Cost_Effective_Justification: "Benefit Payments disburses ov
   \ previous payments are made are generally subject to adjustment based on over or\
   \ under payments and any amounts due are normally addressed prior to or at contract\
   \ closeout. Payments to Federal Employees includes disbursement of over $180 million\
-  \ annually. PBGC’s payroll and other employee payments are processed by the Department\
-  \ of the Interior’s (DOI) Interior Business Center (IBC). PBGC receives a Statement\
+  \ annually. PBGC's payroll and other employee payments are processed by the Department\
+  \ of the Interior's (DOI) Interior Business Center (IBC). PBGC receives a Statement\
   \ on Standards for Attestation Engagements (SSAE) No. 18 report that reports on\
   \ the DOI IBC payment operations. No weaknesses related to payroll and other employee\
-  \ payments were reported in the most recent SSAE No. 18. Included in PBGC’s and\
-  \ DOI’s internal controls are that a series of personnel actions are needed to change\
+  \ payments were reported in the most recent SSAE No. 18. Included in PBGC's and\
+  \ DOI's internal controls are that a series of personnel actions are needed to change\
   \ salaries or process bonus payments. Also, employees receive a payroll statement\
   \ every two weeks. While mistakes can occur in any operation, PBGC has not experienced\
   \ significant levels of improper payroll payments. Also, if a mistake is identified,\
@@ -256,16 +256,16 @@ detail_Recovery_Not_Cost_Effective_Justification: "Benefit Payments disburses ov
   \ is eligible to receive ongoing assistance from the PBGC. Additionally, multiemployer\
   \ plans are required to provide documentation to support estimates of future expenses\
   \ prior to receiving financial assistance on a yearly, semi annually, quarterly,\
-  \ or monthly basis. The PBGC’s Multiemployer Program Division (MEPD) reviews all\
+  \ or monthly basis. The PBGC's Multiemployer Program Division (MEPD) reviews all\
   \ financial assistance requests in accordance with established policies and procedures\
   \ to verify requests are reasonable, complete, accurate, and comply with ERISA.\
   \ MEPD rejects or reduces the amount of financial assistance requested by plans\
   \ if the administrative and/or benefit expenses do not agree to supporting documentation\
   \ or if there was a prior overpayment. Additionally, throughout the year, plans\
-  \ submit documentation to support actual expenses incurred to validate a plan’s\
+  \ submit documentation to support actual expenses incurred to validate a plan's\
   \ previous estimate of plan expenses and adjust the most recent financial assistance\
   \ request amount if the actual amount of expenses significantly varied from the\
-  \ plan’s initial estimate, and MEPD auditors review this documentation and perform\
+  \ plan's initial estimate, and MEPD auditors review this documentation and perform\
   \ a detailed reconciliation. Multiemployer plans are insolvent and generally have\
   \ no other sources of financial resources beyond PBGC. A review of the following\
   \ did not identify significant payment issues: >improper payment risk assessment\
@@ -279,7 +279,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Benefit Payments disburses ov
   \ basis. All premium refund requests are subject to review prior to disbursement\
   \ with larger payments subjected to additional approvals. Given that each pension\
   \ plan has an ongoing account with PBGC as to premium amounts due, any adjustments\
-  \ for under or over payments can be reflected in the PBGC’s Statement of Account\
+  \ for under or over payments can be reflected in the PBGC's Statement of Account\
   \ for each plan. Plans may contest any attempt to recapture overpayments. A review\
   \ of the following did not identify significant payment issues: > Improper payment\
   \ risk, > General reviews, >Government Accountability Office reports, and >results\

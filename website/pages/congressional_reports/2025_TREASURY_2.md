@@ -31,7 +31,7 @@ ProgramSurveyData:
     Answer: "The IRS has undertaken several targeted corrective actions across its\
       \ refundable tax credit (RTC) programs to address and reduce improper and unknown\
       \ payments. These actions, all scheduled for completion by Q4 of FY 2026, reflect\
-      \ the agency’s cross-functional collaboration and data-driven process improvement\
+      \ the agency's cross-functional collaboration and data-driven process improvement\
       \ strategy.\n\nFor ACTC, the IRS conducted its annual Dependent Database (DDb)\
       \ meeting with stakeholders from Taxpayer Services (TS), Small Business & Self-Employed\
       \ (SBSE), and IT divisions. These meetings were designed to recalibrate prior-year\
@@ -70,7 +70,7 @@ ProgramSurveyData:
   - Agency: TREASURY
     Answer: 'The IRS has undertaken several targeted corrective actions across its
       refundable tax credit programs to address and reduce improper and unknown payments.
-      These actions, all scheduled for completion by Q4 of FY 2026, reflect the agency’s
+      These actions, all scheduled for completion by Q4 of FY 2026, reflect the agency''s
       cross-functional collaboration and data-driven process improvement strategy.
 
 
@@ -90,7 +90,7 @@ ProgramSurveyData:
       to improve taxpayer and preparer understanding of RTC eligibility rules, thereby
       addressing root causes of improper payments due to preparer error or misunderstanding.
       All actions outlined were completed or are planned for completion in Q4 FY 2026,
-      consistent with IRS’s commitment to continuous improvement.'
+      consistent with IRS''s commitment to continuous improvement.'
     Heading: Actions Intended to Prevent Future Improper Payments and Unknown Payments
     Key: atpapp30_1
     SortOrder: 4
@@ -167,7 +167,7 @@ ProgramSurveyData:
   - Agency: TREASURY
     Answer: 'The IRS has undertaken several targeted corrective actions across its
       refundable tax credit programs to address and reduce improper and unknown payments.
-      These actions, all scheduled for completion by Q4 of FY 2026, reflect the agency’s
+      These actions, all scheduled for completion by Q4 of FY 2026, reflect the agency''s
       cross-functional collaboration and data-driven process improvement strategy.
 
 
@@ -194,7 +194,7 @@ ProgramSurveyData:
       to improve taxpayer and preparer understanding of RTC eligibility rules, thereby
       addressing root causes of improper payments due to preparer error or misunderstanding.
       All actions outlined were completed or are planned for completion in Q4 FY 2026,
-      consistent with IRS’s commitment to continuous improvement.'
+      consistent with IRS''s commitment to continuous improvement.'
     Heading: Actions Intended to Prevent Future Improper Payments and Unknown Payments
     Key: atpapp30_1
     SortOrder: 4

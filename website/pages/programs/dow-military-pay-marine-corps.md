@@ -12,7 +12,7 @@ Data_By_Year:
     Human Capital:
 
     The USMC has the human capital it needs to reduce improper payments in the Military
-    Pay program to the levels the Department has targeted.  However, as the USMC’s
+    Pay program to the levels the Department has targeted.  However, as the USMC''s
     Military Pay program evolves and DoD operations change, additional skill sets
     and personnel resources may be needed to sustain and advance the program.
 
@@ -85,7 +85,7 @@ Data_By_Year:
     are two examples of how the system of internal controls within the Department
     of the Navy ensure that payments totaling over $30 billion annually are calculated
     and paid correctly to service members in support of their service to the Nation.  This
-    reflects the Department of the Navy’s commitment to taking care of people.  The
+    reflects the Department of the Navy's commitment to taking care of people.  The
     extremely low improper payment rates, at times 0.00%, also provides Congress and
     taxpayers assurances that funds received and used in payments to our service members
     are legal and proper.  When errors occur, the Department of the Navy has processes
@@ -112,7 +112,7 @@ Data_By_Year:
     that has been approved by the DoD OIG to produce more reliable estimates and sufficient
     sample sizes by testing higher and lower risk payment types accordingly. This
     new formula and process will produce estimates that are more reliable and streamline
-    the Department’s efforts to achieve Payment Integrity Information Act (PIIA) Compliance
+    the Department's efforts to achieve Payment Integrity Information Act (PIIA) Compliance
     during the FY 2023 Payment Integrity compliance audit. Once the Department has
     DoD OIG confirmed reliable estimates; the Department will be able to establish
     effective and cost beneficial tolerable rates for the Payment Integrity programs.
@@ -149,14 +149,14 @@ Data_By_Year:
     The US Marine Corps (USMC) has a robust and highly effective internal controls
     in place that support the continued effectiveness in delivering timely and proper
     payments. These USMC internal controls assist in mitigating the inherent risks
-    associated with improper payments within the Department’s Military Pay - Marine
+    associated with improper payments within the Department''s Military Pay - Marine
     Corps program.
 
 
     Human Capital:
 
     The USMC has the human capital it needs to reduce improper payments in the Military
-    Pay program to the levels the Department has targeted. However, as the USMC’s
+    Pay program to the levels the Department has targeted. However, as the USMC''s
     Military Pay program evolves and DoD operations change, additional skill sets,
     and personnel resources may be needed to sustain and advance the program.
 

@@ -79,7 +79,7 @@ Data_By_Year:
     Overpayments_Within_Control_Amount: '26.65934114'
     Overpayments_Within_Control_Why: The root cause for 7(a) loan guaranty purchases
       improper payments was identified as Failure to Access Data/Information. Improper
-      payments generally arose when purchase processors failed to identify lenders’
+      payments generally arose when purchase processors failed to identify lenders'
       deficiencies in the evaluating, processing, closing, disbursing, servicing,
       liquidating, or litigating an SBA guaranteed loan.
   overpayments_outside:
@@ -131,11 +131,11 @@ Data_By_Year:
     \ Guaranty Purchase program centers. Specific corrective actions are determined\
     \ based upon the primary reason for the error with the purpose of both remedying\
     \ the error and preventing recurrence. \n\nPlans for improvement include the following:\n\
-    • Collaborating with the oversight office to inform the office of specific lender\
+    - Collaborating with the oversight office to inform the office of specific lender\
     \ deficiencies for further monitoring and potential incorporation into Risk Based\
-    \ Reviews;\n• Collaborating with the policy office to inform the office of deficiencies\
+    \ Reviews;\n- Collaborating with the policy office to inform the office of deficiencies\
     \ identified for potential incorporation into policy, regulatory, or standard\
-    \ operating procedure rewrite or update; and,\n• Training for staff on policy\
+    \ operating procedure rewrite or update; and,\n- Training for staff on policy\
     \ requirements governing eligibility, and appropriate loan structure.\nSBA anticipates\
     \ that training and internal collaboration will continue to be effective."
   End_Date: 03/2023
@@ -198,13 +198,13 @@ Data_By_Year:
       \ guaranty purchase process. A lender may demand that SBA honor its guaranty\
       \ on a loan if a borrower is in default or files for federal bankruptcy protection.\
       \ During the loan guaranty purchase process, the SBA will purchase (also called\
-      \ “honor”) the guaranty on a defaulted SBA loan. \n\nThe 7(a) Loan Guaranty\
+      \ \"honor\") the guaranty on a defaulted SBA loan. \n\nThe 7(a) Loan Guaranty\
       \ Purchase reviews were conducted to determine whether lenders complied materially\
       \ with the 7(a) loan program origination requirements, including statutory provisions,\
       \ SBA regulations, any agreement the lender executed with the SBA, standard\
       \ operating procedures, loan authorizations, and official SBA notices and forms\
       \ applicable to the 7(a) loan program. \n\nImproper payments generally arose\
-      \ when SBA's purchase processors failed to identify lenders’ deficiencies during\
+      \ when SBA's purchase processors failed to identify lenders' deficiencies during\
       \ the evaluating, processing, closing, disbursing, servicing, liquidating, or\
       \ litigating of an SBA guaranteed loan."
   overpayments_eligibility:
@@ -281,7 +281,7 @@ Data_By_Year:
     the primary reason for the error to prevent recurrence of improper payments
   Corrective_Actions_Association: "The root cause for 7(a) Loan Guaranty Purchases\
     \ improper payments was identified as Failure to Access Data/ Information when\
-    \ Improper payments when purchase processors failed to identify lenders’ deficiencies\
+    \ Improper payments when purchase processors failed to identify lenders' deficiencies\
     \ during the evaluating, processing, closing, disbursing, servicing, liquidating,\
     \ or litigating of an SBA guaranteed loan.   \n\nInternal training in these areas\
     \ will focus on the causes of improper payments."
@@ -293,14 +293,14 @@ Data_By_Year:
     PIIA reviews have been resolved through obtaining additional documentation, referral
     for denial review, collection of funds from the lender, or reimbursement to the
     lender.
-  Corrective_Actions_Proportion: ". The Corrective Action Plan includes: \n•\tInternal\
+  Corrective_Actions_Proportion: ". The Corrective Action Plan includes: \n-\tInternal\
     \ training for purchase processors, reviewers, and approvers to determine proper\
     \ recommendation of guaranty purchase or denial: ensuring that borrower and loan\
     \ eligibility requirements are met; ensuring that liquidation expenses are appropriate\
     \ and/or approved, verifying the documentation and accuracy of calculations, ensuring\
     \ that documentation for account reconciliation is complete, and verifying the\
     \ proper use of proceeds and reviewing expenses for eligibility of reimbursement.\
-    \ \n•\tInternal feedback was provided to center staff regarding the specific loan-level\
+    \ \n-\tInternal feedback was provided to center staff regarding the specific loan-level\
     \ deficiency upon detection. \n"
   End_Date: 03/2024
   Future_Outlook_Has_Baseline: 'Yes'
@@ -338,7 +338,7 @@ Data_By_Year:
   Insufficient_Documentation_to_Determine: 0.0
   Is_Lowest_IP_And_Unknown_Rate: 'Yes'
   Is_Tolerable_Why: Management established this tolerable rate range mindful of the
-    extent to which applying further payment controls would undercut the program’s
+    extent to which applying further payment controls would undercut the program's
     mission or resource management.
   Margin_of_Error: '2.51'
   Non_Monetary_Loss_Amount: '9.73724852'
@@ -347,7 +347,7 @@ Data_By_Year:
   Overpayment_Mitigations_Planned: Training
   Overpayment_Mitigations_Taken: Training
   Payment_Accuracy_Rate: 94.65683450918795
-  Program_Additional_Information: "The 7(a) Loan program is the SBA’s most common\
+  Program_Additional_Information: "The 7(a) Loan program is the SBA's most common\
     \ loan program. The 7(a) Loan program provides small businesses with short- and\
     \ long-term working capital, capital to refinance current business debt, and capital\
     \ for specific business expenditures. Key eligibility factors are based on what\
@@ -357,12 +357,12 @@ Data_By_Year:
     \ Guaranty Purchases describes the loan guaranty purchase process. A lender may\
     \ demand that the SBA honor its guaranty on a loan if a borrower is in default\
     \ or files for federal bankruptcy protection. During the loan guaranty purchase\
-    \ process, the SBA will purchase (also called “honor”) the guaranty on a defaulted\
+    \ process, the SBA will purchase (also called \"honor\") the guaranty on a defaulted\
     \ SBA loan. \n\nDuring the loan guaranty purchase review process, the SBA reviews\
     \ the 7(a) loan guaranty purchase to determine that the honoring of the guaranty\
     \ was done appropriately:  that the lender complied materially with Loan Program\
     \ Requirements as defined in 13 CFR 120.110; that the lender made, closed, serviced,\
-    \ and liquidated the loan in a prudent manner; that the lender’s improper action\
+    \ and liquidated the loan in a prudent manner; that the lender's improper action\
     \ or inaction did not place SBA at risk; that the lender did not misrepresent\
     \ or fail to disclose a material fact regarding the loan.  \n\n"
   Program_Design_or_Structural_Issue: 0.0
@@ -393,7 +393,7 @@ Data_By_Year:
       program. The reviewers determined whether the lender (1) originated, serviced,
       and liquidated the loan in a prudent and commercially reasonable manner, (2)
       misrepresented or failed to disclose a material fact to the SBA, and/or (3)
-      put the SBA’s financial interest at risk.  Loans in the 7(a) Loan Guaranty Purchase
+      put the SBA's financial interest at risk.  Loans in the 7(a) Loan Guaranty Purchase
       Program are reviewed at the time of guaranty purchase, after SBA has honored
       its guaranty.
   overpayments_eligibility:
@@ -450,7 +450,7 @@ Data_By_Year:
     the specific loan-level deficiency upon detection. Corrective actions were generally
     completed at the loan level within 60 days, and all actions were taken by the
     end of the fiscal year.'
-  Corrective_Actions_Proportion: The agency’s corrective action plan focuses on ensuring
+  Corrective_Actions_Proportion: The agency's corrective action plan focuses on ensuring
     that deficiencies leading to Improper Payments and Unknown Payments are identified,
     corrected, and prevented. OFPO recently updated the 7(a) Guaranty Purchase SOP
     and has updated and published all related job aids and resources. As of the date
@@ -459,10 +459,10 @@ Data_By_Year:
     findings identified through PIIA reviews. OFPO provides feedback to lenders and
     employees, obtains additional documentation from lenders when necessary, and will
     recapture funds when improper payments are confirmed. Significant lender-level
-    deficiencies—based on severity or recurring patterns—are shared with the Office
+    deficiencies-based on severity or recurring patterns-are shared with the Office
     of Credit Risk Management (OCRM) for consideration in its risk-based review process
     and with the Office of Financial Assistance (OFA) to support policy refinement.
-    These corrective actions together ensure that the agency’s response is proportional
+    These corrective actions together ensure that the agency's response is proportional
     to the underlying root causes and supports measurable reductions in Improper Payments
     and Unknown Payments.
   End_Date: 03/2025
@@ -527,7 +527,7 @@ Data_By_Year:
   Unknown_Payments_Rate: 0.44017962656582366
   Year: 2025
   detail_IP_Causes: "The root cause was identified as Failure to Access Data/ Information.\
-    \ Improper payments occurred when purchase processors failed to identify lenders’\
+    \ Improper payments occurred when purchase processors failed to identify lenders'\
     \ deficiencies during the evaluating, processing, closing, disbursing, servicing,\
     \ liquidating, or litigating of an SBA guaranteed loan. The root cause was identified\
     \ as Statutory Requirements of Program Were Not Met when the source of equity\
@@ -589,7 +589,7 @@ Data_By_Year:
     deficiency upon detection. Corrective actions were generally completed at the
     loan level within 60 days, and all actions were taken by the end of the fiscal
     year.'
-  Corrective_Actions_Proportion: The agency’s corrective action plan focuses on ensuring
+  Corrective_Actions_Proportion: The agency's corrective action plan focuses on ensuring
     that deficiencies leading to Improper Payments and Unknown Payments are identified,
     corrected, and prevented. OFPO recently updated the 7(a) Guaranty Purchase SOP
     and has updated and published all related job aids and resources. As of the date
@@ -601,7 +601,7 @@ Data_By_Year:
     deficiencies, based on severity or recurring patterns, are shared with the Office
     of Credit Risk Management (OCRM) for consideration in its risk-based review process
     and with the Office of Financial Assistance (OFA) to support policy refinement.
-    These corrective actions together ensure that the agency’s response is proportional
+    These corrective actions together ensure that the agency's response is proportional
     to the underlying root causes and supports measurable reductions in Improper Payments
     and Unknown Payments.
   End_Date: 03/2026
@@ -664,7 +664,7 @@ Data_By_Year:
   Unknown_Payments_Rate: 0
   Year: 2026
   detail_IP_Causes: "The root cause was identified as Failure to Access Data/ Information.\
-    \ Improper payments occurred when purchase processors failed to identify lenders’\
+    \ Improper payments occurred when purchase processors failed to identify lenders'\
     \ deficiencies during the evaluating, processing, closing, disbursing, servicing,\
     \ liquidating, or litigating of an SBA guaranteed loan. The root cause was identified\
     \ as Statutory Requirements of Program Were Not Met when the source of equity\

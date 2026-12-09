@@ -165,11 +165,11 @@ Risks:
       Grants
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of the Inspector General
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Repairs and Restoration
@@ -209,12 +209,12 @@ detail_DNP_Reduced: 'No'
 detail_DNP_Used: 'Yes'
 detail_Disposition_of_Funds: null
 detail_Executive_Summary: "NARA complies with the Payment Integrity Information Act\
-  \ (PIIA) of 2019 (Pub. L. No. 116-117, 31 U.S.C. §§ 3352 and 3357), Office of Management\
-  \ and Budget (OMB) Memorandum M-21-19, dated March 5, 2021, OMB Circular A-123 Appendix\
-  \ C (Requirements for Payment Integrity Improvement), and OMB Circular A-136 (section\
-  \ II.4.5), dated May 29, 2026, Payment Integrity Information Act Reporting.\n\n\
-  The Inspector General of the National Archives and Records Administration (NARA)\
-  \ concluded that the agency was compliant with PIIA in its most recent compliance\
+  \ (PIIA) of 2019 (Pub. L. No. 116-117, 31 U.S.C. Secs. 3352 and 3357), Office of\
+  \ Management and Budget (OMB) Memorandum M-21-19, dated March 5, 2021, OMB Circular\
+  \ A-123 Appendix C (Requirements for Payment Integrity Improvement), and OMB Circular\
+  \ A-136 (section II.4.5), dated May 29, 2026, Payment Integrity Information Act\
+  \ Reporting.\n\nThe Inspector General of the National Archives and Records Administration\
+  \ (NARA) concluded that the agency was compliant with PIIA in its most recent compliance\
   \ audit. To maintain payment integrity, NARA reviews all programs and activities\
   \ annually to determine if the statutory threshold for significant improper payments\
   \ is met, conducts risk assessments on a three-year cycle for all programs and activities,\
@@ -228,20 +228,20 @@ detail_Executive_Summary: "NARA complies with the Payment Integrity Information 
   \ annual outlays across six major payment categories (Contract Payments and Invoices,\
   \ Payroll, Purchase Card, Travel Card, Claims and Vouchers, and Grants). All NARA\
   \ programs and payment types were evaluated and determined to be low risk and not\
-  \ susceptible to significant improper payments. All of NARA’s programs are classified\
+  \ susceptible to significant improper payments. All of NARA's programs are classified\
   \ as Phase 1, except for Office of Inspector General, which falls below the statutory\
-  \ threshold.\n\nNARA’s improper payments for the reporting period totaled $2,679,453.12,\
-  \ which equates to less than 1 percent of NARA’s total outlays.\n\nNARA utilizes\
+  \ threshold.\n\nNARA's improper payments for the reporting period totaled $2,679,453.12,\
+  \ which equates to less than 1 percent of NARA's total outlays.\n\nNARA utilizes\
   \ the Do Not Pay (DNP) Working System through our financial shared service provider,\
-  \ the Department of the Treasury’s Bureau of the Fiscal Service (BFS).  BFS’ Vendor\
+  \ the Department of the Treasury's Bureau of the Fiscal Service (BFS).  BFS' Vendor\
   \ Supplier Group (VSG) submits daily files to the Federal Reserve Bank (FRB) to\
-  \ run automated eligibility and compliance checks on all active suppliers in NARA’s\
+  \ run automated eligibility and compliance checks on all active suppliers in NARA's\
   \ financial system against the DNP Working System.  Suppliers matched against DNP\
   \ lists are immediately deactivated and withheld from payment until investigated\
   \ and proven eligible.  Routine DNP screening ensures robust pre-payment internal\
   \ controls; however, DNP usage rarely results in active findings, and corrections\
   \ on identified information are infrequently required. No improper payments were\
-  \ reported as discovered or stopped by DNP for NARA in FY 2026. \n\nGiven NARA’s\
+  \ reported as discovered or stopped by DNP for NARA in FY 2026. \n\nGiven NARA's\
   \ historically low improper payments and low-risk program evaluations, it was determined\
   \ that payment recapture audits are not cost effective for the Agency.  Therefore,\
   \ NARA did not receive any auditor recovery recommendations in FY 2026. NARA continues\
@@ -256,8 +256,9 @@ detail_Recovery_Not_Cost_Effective_Justification: 'NARA previously evaluated the
   of payment recovery audits by analyzing GSA schedule (SIN 520-9) pricing from DC-area
   accounting firms. The evaluation involved comparing the hourly rates for a supervisor,
   a staff accountant/analyst, and a technician/data entry specialist, and dividing
-  NARA’s annual improper payments by each vendor''s hourly cost to calculate the billable
-  hours threshold before audit cost audit costs would exceed yearly improper payments.
+  NARA''s annual improper payments by each vendor''s hourly cost to calculate the
+  billable hours threshold before audit cost audit costs would exceed yearly improper
+  payments.
 
 
   In consideration of the previous analysis and the fact that NARA recovers nearly

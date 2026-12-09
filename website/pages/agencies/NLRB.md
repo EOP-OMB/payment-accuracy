@@ -61,16 +61,16 @@ Payment_Accuracy_Rates: '[]'
 Risks:
   AdditionalInformation: null
   Assessments:
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Commercial Contracts
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Payroll
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   SubstantialChangesMade: null
 Technically_Improper_Amounts: '[]'
 Underpayment_Amounts: '[]'
@@ -87,8 +87,8 @@ Years_Available:
 detail_Additional_IP_Information: The NLRB is required by the PIIA to assess the disbursement
   process and estimate the approximate amount of improper payments every three years.
   The latest NLRB PIIA assessment and review was performed by an independent consultant
-  in FY 2025. The NLRB’s independent review evaluated the procedures in the Agency’s
-  payment and disbursement processes and concluded that the NLRB’s programs were at
+  in FY 2025. The NLRB's independent review evaluated the procedures in the Agency's
+  payment and disbursement processes and concluded that the NLRB's programs were at
   a low risk for improper payments.
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
@@ -103,10 +103,10 @@ detail_Disposition_of_Funds: null
 detail_Executive_Summary: The NLRB is required by the Payment Integrity Information
   Act (PIIA) of 2019, to assess the disbursement process and estimate the approximate
   amount of improper payments every three years. The most recent NLRB PIIA assessment
-  and review was performed by an independent consultant in FY 2025. The NLRB’s independent
-  review evaluated the procedures in the Agency’s payment and disbursement processes
-  and concluded that the NLRB’s programs were at a low risk for improper payments.
-  Thus, improper payments for the NLRB’s programs did not exceed $10.0 million and
+  and review was performed by an independent consultant in FY 2025. The NLRB's independent
+  review evaluated the procedures in the Agency's payment and disbursement processes
+  and concluded that the NLRB's programs were at a low risk for improper payments.
+  Thus, improper payments for the NLRB's programs did not exceed $10.0 million and
   1.5 percent of the program total expenditures or $100.0 million of the total program
   expenditures. The Agency estimated the improper payments rate to be at most 1.5
   percent and the improper payment amount to be no more than $4,236,507. In addition,
@@ -114,8 +114,8 @@ detail_Executive_Summary: The NLRB is required by the Payment Integrity Informat
   exceed the statutory thresholds, further supporting the low-risk designation for
   all NLRB programs. Based on these results, the NLRB programs do not require additional
   Phase 2 testing for the purpose of producing an annual improper payment or unknown
-  payment estimate, and no programs are subject to reporting as “susceptible to significant
-  improper payments” in the FY 2026 submission. Therefore, the NLRB has effective
+  payment estimate, and no programs are subject to reporting as "susceptible to significant
+  improper payments" in the FY 2026 submission. Therefore, the NLRB has effective
   procedures and controls in place for its payment and disbursement processes.
 detail_OIG_Recommendations: null
 detail_Overpayment_Conditions_And_Methods: null

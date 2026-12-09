@@ -48,8 +48,8 @@ Years_Available:
 - 2024
 - 2023
 - 2022
-detail_Additional_IP_Information: 'Given the relatively small size of our agency—with
-  a total FY2026 budget of $107.0 million—and the absence of individual programs with
+detail_Additional_IP_Information: 'Given the relatively small size of our agency-with
+  a total FY2026 budget of $107.0 million-and the absence of individual programs with
   outlays exceeding $10 million, recovery audits are not a cost-effective measure
   for us. Our agency is classified as low risk for improper payments, with such payments
   accounting for only 0.03% ($29,742) of total FY2026 outlays.

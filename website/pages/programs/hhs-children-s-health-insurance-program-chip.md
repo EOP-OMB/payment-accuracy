@@ -13,8 +13,8 @@ Data_By_Year:
     liaisons that are assigned to each state to assist states with identifying and
     overcoming barriers to corrective action implementation) and guidance to develop
     state-specific corrective action plans to reduce improper payments. All states
-    are responsible for implementing, monitoring, and evaluating the corrective action
-    plan’s effectiveness, with assistance and oversight from HHS. When developing
+    are responsible for implementing, monitoring, and evaluating the corrective action
+    plan''s effectiveness, with assistance and oversight from HHS. When developing
     corrective action plans, states focus on the major causes of improper payments."
 
     '
@@ -117,7 +117,7 @@ Data_By_Year:
     Completion_Date: FY2024
     Description_Action_Taken: 'Under the Medicaid Eligibility Quality Control (MEQC)
       Program, states design and conduct pilots to evaluate the processes that determine
-      an individual’s eligibility for Medicaid and CHIP benefits.  The MEQC program
+      an individual''s eligibility for Medicaid and CHIP benefits.  The MEQC program
       also reviews eligibility determinations that are not reviewed under Payment
       Error Rate Measurement (PERM), such as denials and terminations.  States have
       flexibility in designing pilots to focus on vulnerable or error-prone areas
@@ -125,7 +125,7 @@ Data_By_Year:
       determinations in high-risk states based on a risk assessment that reviewed
       states with higher eligibility improper payment rates, eligibility errors based
       on GAO or OIG reports, issues identified by states through the MEQC program,
-      and issues identified through HHS’s various corrective action plan oversight
+      and issues identified through HHS''s various corrective action plan oversight
       processes. Unified Program Integrity Coordinators (UPICs) will also  perform
       numerous functions to detect and prevent fraud, and identify broader vulnerabilities
       to the integrity of Medicaid.
@@ -180,7 +180,7 @@ Data_By_Year:
       period
     Description_Action_Taken: 'Under the Medicaid Eligibility Quality Control (MEQC)
       Program, states design and conduct pilots to evaluate the processes that determine
-      an individual’s eligibility for Medicaid and CHIP benefits.  The MEQC program
+      an individual''s eligibility for Medicaid and CHIP benefits.  The MEQC program
       also reviews eligibility determinations that are not reviewed under Payment
       Error Rate Measurement (PERM), such as denials and terminations.  States have
       flexibility in designing pilots to focus on vulnerable or error-prone areas
@@ -188,7 +188,7 @@ Data_By_Year:
       determinations in high-risk states based on a risk assessment that reviewed
       states with higher eligibility improper payment rates, eligibility errors based
       on GAO or OIG reports, issues identified by states through the MEQC program,
-      and issues identified through HHS’s various corrective action plan oversight
+      and issues identified through HHS''s various corrective action plan oversight
       processes. Unified Program Integrity Coordinators (UPICs) also  perform numerous
       functions to detect and prevent fraud, and identify broader vulnerabilities
       to the integrity of Medicaid.
@@ -212,8 +212,8 @@ Data_By_Year:
     liaisons that are assigned to each state to assist states with identifying and
     overcoming barriers to corrective action implementation) and guidance to develop
     state-specific corrective action plans to reduce improper payments. All states
-    are responsible for implementing, monitoring, and evaluating the corrective action
-    plan’s effectiveness, with assistance and oversight from HHS. When developing
+    are responsible for implementing, monitoring, and evaluating the corrective action
+    plan''s effectiveness, with assistance and oversight from HHS. When developing
     corrective action plans, states focus on the major causes of improper payments.
 
     '
@@ -350,39 +350,35 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Change Process
     Completion_Date: FY2025
-    Description_Action_Taken: 'HHS will continue working with states to implement
-      a robust state-specific Corrective Action Plan process that provides enhanced
-      technical assistance and guidance to states. 
-
-      '
+    Description_Action_Taken: "HHS will continue working with states to implement\
+      \ a robust state-specific Corrective Action Plan process that provides enhanced\
+      \ technical assistance and guidance to states. \n"
     Mitigation_Strategy: app4_1
   - Action_Taken: Planned
     Action_Type: Cross Enterprise Sharing
     Completion_Date: FY2025
-    Description_Action_Taken: 'HHS will continue to share Medicare data to assist
-      states and territories with meeting Medicaid screening and enrollment requirements.
-      To help alleviate state concerns with the cost of completing the Social Security
-      Administration Death Master File (SSA DMF) check as part of provider screening,
-      HHS will work with the SSA to provide states the DMF.  
-
-      '
+    Description_Action_Taken: "HHS will continue to share Medicare data to assist\
+      \ states and territories with meeting Medicaid screening and enrollment requirements.\
+      \ To help alleviate state concerns with the cost of completing the Social Security\
+      \ Administration Death Master File (SSA DMF) check as part of provider screening,\
+      \ HHS will work with the SSA to provide states the DMF.  \n"
     Mitigation_Strategy: app5_1
   - Action_Taken: Planned
     Action_Type: Audit
     Completion_Date: FY2025
     Description_Action_Taken: 'Under the Medicaid Eligibility Quality Control program,
       states design and conduct pilots to evaluate the processes that determine an
-      individual’s eligibility for Medicaid and CHIP benefits.  The Medicaid Eligibility
+      individual''s eligibility for Medicaid and CHIP benefits.  The Medicaid Eligibility
       Quality Control program also reviews eligibility determinations that are not
-      reviewed under Payment Error Rate Measurement, such as denials and terminations.
-       States have flexibility in designing pilots to focus on vulnerable or error-prone
-      areas identified. HHS will also continue conducting audits of beneficiary eligibility
+      reviewed under Payment Error Rate Measurement, such as denials and terminations.  States
+      have flexibility in designing pilots to focus on vulnerable or error-prone areas
+      identified. HHS will also continue conducting audits of beneficiary eligibility
       determinations in high-risk states based on a risk assessment that reviewed
       states with higher eligibility improper payment rates, eligibility errors based
       on GAO or OIG reports, issues identified by states through the Medicaid Eligibility
-      Quality Control program, and issues identified through HHS’s various corrective
+      Quality Control program, and issues identified through HHS''s various corrective
       action plan oversight processes. Unified Program Integrity Coordinators (UPICs)
-      will also  perform numerous functions to detect and prevent fraud, and identify
+      will also  perform numerous functions to detect and prevent fraud, and identify
       broader vulnerabilities to the integrity of Medicaid.
 
       '
@@ -392,8 +388,8 @@ Data_By_Year:
     Completion_Date: FY2024 Q4
     Description_Action_Taken: 'HHS offers training, technical assistance, and support
       to state Medicaid program integrity officials through the Medicaid Integrity
-      Institute.  In FY 2024, HHS continued a robust training program, which included
-      virtual and in-person training opportunities.  FY 2024 offerings included provider
+      Institute.  In FY 2024, HHS continued a robust training program, which included
+      virtual and in-person training opportunities.  FY 2024 offerings included provider
       auditing, certified coding, fraud prevention, and Do Not Pay.
 
       '
@@ -410,7 +406,7 @@ Data_By_Year:
       HHS monitors each state''s progress in implementing these corrective actions
       and provides training to ensure federal policy compliance. For instance, i in
       February 2024, HHS conducted a quarterly training session on successful root
-      cause identification during PERM CAP development.  In July 2024 HHS conducted
+      cause identification during PERM CAP development.  In July 2024 HHS conducted
       a quarterly training on requirements of corrective action regulations.
 
       '
@@ -418,34 +414,32 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Cross Enterprise Sharing
     Completion_Date: FY2024 Q4
-    Description_Action_Taken: 'HHS shares Medicare data to assist states and territories
-      with meeting Medicaid screening and enrollment requirements. To help alleviate
-      state concerns with the cost of completing the Social Security Administration
-      Death Master File (SSA DMF) check as part of provider screening, HHS worked
-      with the SSA to provide states the DMF.  HHS also developed the Transformed
-      Medicaid Statistical Information System (T-MSIS) to facilitate state submission
-      of timely claims data to HHS, expand the MSIS dataset, and allow HHS to review
-      the completeness and quality of state MSIS submissions in real-time. 
-
-      '
+    Description_Action_Taken: "HHS shares Medicare data to assist states and territories\
+      \ with meeting Medicaid screening and enrollment requirements. To help alleviate\
+      \ state concerns with the cost of completing the Social Security Administration\
+      \ Death Master File (SSA DMF) check as part of provider screening, HHS worked\
+      \ with the SSA to provide states the DMF.  HHS also developed the Transformed\
+      \ Medicaid Statistical Information System (T-MSIS) to facilitate state submission\
+      \ of timely claims data to HHS, expand the MSIS dataset, and allow HHS to review\
+      \ the completeness and quality of state MSIS submissions in real-time. \n"
     Mitigation_Strategy: atp5_1
   - Action_Taken: Completed
     Action_Type: Audit
     Completion_Date: FY2024 Q4
     Description_Action_Taken: 'Under the Medicaid Eligibility Quality Control program,
       states design and conduct pilots to evaluate the processes that determine an
-      individual’s eligibility for Medicaid and CHIP benefits.  The Medicaid Eligibility
+      individual''s eligibility for Medicaid and CHIP benefits.  The Medicaid Eligibility
       Quality Control program also reviews eligibility determinations that are not
-      reviewed under Payment Error Rate Measurement, such as denials and terminations.
-       States have flexibility in designing pilots to focus on vulnerable or error-prone
-      areas identified. In FY 2024 HHS continued conducting audits of beneficiary
-      eligibility determinations in high-risk states based on a risk assessment that
-      reviewed states with higher eligibility improper payment rates, eligibility
-      errors based on GAO or OIG reports, issues identified by states through the
-      Medicaid Eligibility Quality Control program, and issues identified through
-      HHS’s various corrective action plan oversight processes. Unified Program Integrity
-      Coordinators (UPICs) also  perform numerous functions to detect and prevent
-      fraud, and identify broader vulnerabilities to the integrity of Medicaid.
+      reviewed under Payment Error Rate Measurement, such as denials and terminations.  States
+      have flexibility in designing pilots to focus on vulnerable or error-prone areas
+      identified. In FY 2024 HHS continued conducting audits of beneficiary eligibility
+      determinations in high-risk states based on a risk assessment that reviewed
+      states with higher eligibility improper payment rates, eligibility errors based
+      on GAO or OIG reports, issues identified by states through the Medicaid Eligibility
+      Quality Control program, and issues identified through HHS''s various corrective
+      action plan oversight processes. Unified Program Integrity Coordinators (UPICs)
+      also  perform numerous functions to detect and prevent fraud, and identify broader
+      vulnerabilities to the integrity of Medicaid.
 
       '
     Mitigation_Strategy: atp6_1
@@ -456,39 +450,36 @@ Data_By_Year:
     infrastructure to reduce Improper Payments and Unknown Payments to the tolerable
     rate.
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy: 'HHS addresses improper payments in Medicaid and CHIP
-    through several corrective actions. To ensure that the corrective actions are
-    adequate, HHS works closely with all states through enhanced technical assistance
-    (including liaisons that are assigned to each state to assist with identifying
-    and overcoming barriers to corrective action implementation) and guidance to develop
-    state-specific corrective action plans to reduce improper payments. All states
-    are responsible for implementing, monitoring, and evaluating the corrective action
-    plan’s effectiveness, with assistance and oversight from HHS. When developing
-    corrective action plans, states focus on major causes of improper payments. 
-
-    '
+  Corrective_Actions_Adequacy: "HHS addresses improper payments in Medicaid and CHIP\
+    \ through several corrective actions. To ensure that the corrective actions are\
+    \ adequate, HHS works closely with all states through enhanced technical assistance\
+    \ (including liaisons that are assigned to each state to assist with identifying\
+    \ and overcoming barriers to corrective action implementation) and guidance to\
+    \ develop state-specific corrective action plans to reduce improper payments.\
+    \ All states are responsible for implementing, monitoring, and evaluating the\
+    \ corrective action plan's effectiveness, with assistance and oversight from HHS.\
+    \ When developing corrective action plans, states focus on major causes of improper\
+    \ payments. \n"
   Corrective_Actions_Association: 'HHS addresses improper payments in Medicaid and
     CHIP through several corrective actions. HHS works closely with all states through
     enhanced technical assistance (including liaisons that are assigned to each state
     to assist with identifying and overcoming barriers to corrective action implementation)
     and guidance to develop state-specific corrective action plans to reduce improper
     payments. All states are responsible for implementing, monitoring, and evaluating
-    the corrective action plan’s effectiveness, with assistance and oversight from
+    the corrective action plan''s effectiveness, with assistance and oversight from
     HHS. When developing corrective action plans, states focus on major causes of
     improper payments.
 
     '
-  Corrective_Actions_Implementation: 'HHS addresses improper payments in Medicaid
-    and CHIP through several corrective actions. HHS works closely with all states
-    through enhanced technical assistance (including liaisons that are assigned to
-    each state to assist with identifying and overcoming barriers to corrective action
-    implementation) and guidance to develop state-specific corrective action plans
-    to reduce improper payments. All states are responsible for implementing, monitoring,
-    and evaluating the corrective action plan’s effectiveness, with assistance and
-    oversight from HHS. When developing corrective action plans, states focus on major
-    causes of improper payments. 
-
-    '
+  Corrective_Actions_Implementation: "HHS addresses improper payments in Medicaid\
+    \ and CHIP through several corrective actions. HHS works closely with all states\
+    \ through enhanced technical assistance (including liaisons that are assigned\
+    \ to each state to assist with identifying and overcoming barriers to corrective\
+    \ action implementation) and guidance to develop state-specific corrective action\
+    \ plans to reduce improper payments. All states are responsible for implementing,\
+    \ monitoring, and evaluating the corrective action plan's effectiveness, with\
+    \ assistance and oversight from HHS. When developing corrective action plans,\
+    \ states focus on major causes of improper payments. \n"
   Corrective_Actions_Proportion: 'Annually, the agency identifies the root causes
     of improper payments and underpayments and develops specific corrective actions
     to address them. This work is reported on through the agency financial report
@@ -499,8 +490,8 @@ Data_By_Year:
     liaisons that are assigned to each state to assist states with identifying and
     overcoming barriers to corrective action implementation) and guidance to develop
     state-specific corrective action plans to reduce improper payments. All states
-    are responsible for implementing, monitoring, and evaluating the corrective action
-    plan’s effectiveness, with assistance and oversight from HHS. When developing
+    are responsible for implementing, monitoring, and evaluating the corrective action
+    plan''s effectiveness, with assistance and oversight from HHS. When developing
     corrective action plans, states focus on the major causes of improper payments.
 
     '
@@ -543,7 +534,7 @@ Data_By_Year:
     assistance and guidance to states. HHS works with states to coordinate state development
     of corrective action plans to address each error and deficiency identified during
     the PERM cycle. After each state submits its corrective action plan, HHS monitors
-    the state’s progress in implementing effective corrective actions. HHS continued
+    the state''s progress in implementing effective corrective actions. HHS continued
     the development of its enhanced corrective action process. HHS also provided training
     opportunities to ensure compliance with federal policies through the Medicaid
     Integrity Institute (MII).
@@ -580,9 +571,9 @@ Data_By_Year:
   Program_Design_or_Structural_Issue: 51.81
   Resources_Requested_For_IP: "To establish and maintain payment integrity internal\
     \ controls in HHS included the following program integrity proposals in its FY\
-    \ 2026 Budget request:\n\n•\tBolster Medicare & Medicaid Affiliations Provision\
+    \ 2026 Budget request:\n\n-\tBolster Medicare & Medicaid Affiliations Provision\
     \ by Targeting Problematic Nursing Home Owners and Decreasing Provider Affiliations\
-    \ Reporting Burden \n•\tStrengthen CMS’s Ability to Protect Beneficiary Access\
+    \ Reporting Burden \n-\tStrengthen CMS's Ability to Protect Beneficiary Access\
     \ to Care and Reduce Medicaid and CHIP Beneficiary Eligibility Errors\n"
   Start_Date: 07/2022
   Technical_IP_Actions_Planned: Training
@@ -661,22 +652,23 @@ Data_By_Year:
     infrastructure to reduce Improper Payments and Unknown Payments to the tolerable
     rate.
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy_Association_Implementation: HHS addresses improper payments
-    in Medicaid and CHIP through several corrective actions. To ensure that the corrective
-    actions are adequate, HHS works closely with all states through enhanced technical
-    assistance (including liaisons that are assigned to each state to assist with
-    identifying and overcoming barriers to corrective action implementation) and guidance
-    to develop state-specific corrective action plans to reduce improper payments.
-    All states are responsible for implementing, monitoring, and evaluating the corrective
-    action plan’s effectiveness, with assistance and oversight from HHS. When developing
-    corrective action plans, states focus on major causes of improper payments. 
+  Corrective_Actions_Adequacy_Association_Implementation: 'HHS addresses improper
+    payments in Medicaid and CHIP through several corrective actions. To ensure that
+    the corrective actions are adequate, HHS works closely with all states through
+    enhanced technical assistance (including liaisons that are assigned to each state
+    to assist with identifying and overcoming barriers to corrective action implementation)
+    and guidance to develop state-specific corrective action plans to reduce improper
+    payments. All states are responsible for implementing, monitoring, and evaluating
+    the corrective action plan''s effectiveness, with assistance and oversight from
+    HHS. When developing corrective action plans, states focus on major causes of
+    improper payments. '
   Corrective_Actions_Appropriateness: 'CMS addresses improper payments in Medicaid
     and CHIP through several corrective actions. CMS works closely with all states
     through enhanced technical assistance (including liaisons that are assigned to
     each state to assist with identifying and overcoming barriers to corrective action
     implementation) and guidance to develop state-specific corrective action plans
     to reduce improper payments. All states are responsible for implementing, monitoring,
-    and evaluating the corrective action plan’s effectiveness, with assistance and
+    and evaluating the corrective action plan''s effectiveness, with assistance and
     oversight from CMS. When developing corrective action plans, states focus on major
     causes of improper payments.
 
@@ -700,9 +692,9 @@ Data_By_Year:
     state-specific corrective action plans to reduce improper payments. The Payment
     Error Rate Measurement (PERM) program  enables states to focus their most intensive
     corrective efforts on the error categories that contribute most significantly
-    to overall improper payment rates. All states are responsible for implementing,
-    monitoring, and evaluating the corrective action plan’s effectiveness, with assistance
-    and oversight from HHS. When developing corrective action plans, states focus
+    to overall improper payment rates. All states are responsible for implementing,
+    monitoring, and evaluating the corrective action plan''s effectiveness, with assistance
+    and oversight from HHS. When developing corrective action plans, states focus
     on the major causes of improper payments.'
   End_Date: 06/2024
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
@@ -739,7 +731,7 @@ Data_By_Year:
     assistance and guidance to states. HHS works with states to coordinate state development
     of corrective action plans to address each error and deficiency identified during
     the PERM cycle. After each state submits its corrective action plan, HHS monitors
-    the state’s progress in implementing effective corrective actions. HHS continued
+    the state''s progress in implementing effective corrective actions. HHS continued
     the development of its enhanced corrective action process. HHS also provided training
     opportunities to ensure compliance with federal policies through the Medicaid
     Integrity Institute (MII).'
@@ -757,7 +749,7 @@ Data_By_Year:
   Program_Design_or_Structural_Issue: 61.2051
   Resources_Requested_For_IP: "To establish and maintain payment integrity internal\
     \ controls in HHS included the following program integrity proposals in its FY\
-    \ 2027 Budget request: \n•\tExpand CMS’s authority to allow UPICs to conduct investigations\
+    \ 2027 Budget request: \n-\tExpand CMS's authority to allow UPICs to conduct investigations\
     \ and audits of providers under CHIP\n"
   Start_Date: 07/2023
   Technical_IP_Actions_Planned: Audit, Change Process, Cross Enterprise Sharing, Training
@@ -816,22 +808,23 @@ Data_By_Year:
     infrastructure to reduce Improper Payments and Unknown Payments to the tolerable
     rate
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy_Association_Implementation: HHS addresses improper payments
-    in Medicaid and CHIP through several corrective actions. To ensure that the corrective
-    actions are adequate, HHS works closely with all states through enhanced technical
-    assistance (including liaisons that are assigned to each state to assist with
-    identifying and overcoming barriers to corrective action implementation) and guidance
-    to develop state-specific corrective action plans to reduce improper payments.
-    All states are responsible for implementing, monitoring, and evaluating the corrective
-    action plan’s effectiveness, with assistance and oversight from HHS. When developing
-    corrective action plans, states focus on major causes of improper payments. 
+  Corrective_Actions_Adequacy_Association_Implementation: 'HHS addresses improper
+    payments in Medicaid and CHIP through several corrective actions. To ensure that
+    the corrective actions are adequate, HHS works closely with all states through
+    enhanced technical assistance (including liaisons that are assigned to each state
+    to assist with identifying and overcoming barriers to corrective action implementation)
+    and guidance to develop state-specific corrective action plans to reduce improper
+    payments. All states are responsible for implementing, monitoring, and evaluating
+    the corrective action plan''s effectiveness, with assistance and oversight from
+    HHS. When developing corrective action plans, states focus on major causes of
+    improper payments. '
   Corrective_Actions_Appropriateness: '"CMS addresses improper payments in Medicaid
     and CHIP through several corrective actions. CMS works closely with all states
     through enhanced technical assistance (including liaisons that are assigned to
     each state to assist with identifying and overcoming barriers to corrective action
     implementation) and guidance to develop state-specific corrective action plans
     to reduce improper payments. All states are responsible for implementing, monitoring,
-    and evaluating the corrective action plan’s effectiveness, with assistance and
+    and evaluating the corrective action plan''s effectiveness, with assistance and
     oversight from CMS. When developing corrective action plans, states focus on major
     causes of improper payments.
 
@@ -864,11 +857,11 @@ Data_By_Year:
     liaisons that are assigned to each state to assist states with identifying and
     overcoming barriers to corrective action implementation) and guidance to develop
     state-specific corrective action plans to reduce improper payments. The Payment
-    Error Rate Measurement (PERM) program  enables states to focus their most intensive
+    Error Rate Measurement (PERM) program  enables states to focus their most intensive
     corrective efforts on the error categories that contribute most significantly
-    to overall improper payment rates. All states are responsible for implementing,
-    monitoring, and evaluating the corrective action plan’s effectiveness, with assistance
-    and oversight from HHS. When developing corrective action plans, states focus
+    to overall improper payment rates. All states are responsible for implementing,
+    monitoring, and evaluating the corrective action plan''s effectiveness, with assistance
+    and oversight from HHS. When developing corrective action plans, states focus
     on the major causes of improper payments."'
   End_Date: 06/2025
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
@@ -905,7 +898,7 @@ Data_By_Year:
     assistance and guidance to states. HHS works with states to coordinate state development
     of corrective action plans to address each error and deficiency identified during
     the PERM cycle. After each state submits its corrective action plan, HHS monitors
-    the state’s progress in implementing effective corrective actions. HHS continued
+    the state''s progress in implementing effective corrective actions. HHS continued
     the development of its enhanced corrective action process. HHS also provided training
     opportunities to ensure compliance with federal policies through the Medicaid
     Integrity Institute (MII).'
@@ -926,7 +919,7 @@ Data_By_Year:
     Budget request:
 
 
-    • Expand CMS Authority for Unified Program Integrity Contractors in CHIP'
+    - Expand CMS Authority for Unified Program Integrity Contractors in CHIP'
   Start_Date: 07/2024
   Technical_IP_Actions_Planned: Audit, Change Process, Cross Enterprise Sharing, Training
   Technical_IP_Actions_Taken: Audit, Change Process, Cross Enterprise Sharing, Training

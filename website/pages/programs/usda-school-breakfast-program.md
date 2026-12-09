@@ -13,7 +13,7 @@ Data_By_Year:
     \ payments due to certification error, which is the primary component of NSLP/SBP\
     \ improper payments.  More specifically, beginning March 2020, School Food Authorities\
     \ had the option to adopt waivers that allowed them to serve free meals to all\
-    \ participants through the NSLP’s Seamless Summer Option (SSO) or the Summer Food\
+    \ participants through the NSLP's Seamless Summer Option (SSO) or the Summer Food\
     \ Service Program (SFSP) without the need for applications. FNS recognized that\
     \ State Agency's and SFAs needed additional support and flexibility to continue\
     \ serving meals to children while maintaining appropriate safety measures and\
@@ -66,7 +66,7 @@ Data_By_Year:
     March 2020 that affect improper payments due to certification error, which is
     the primary component of NSLP/SBP improper payments.  More specifically, beginning
     March 2020, School Food Authorities had the option to adopt waivers that allowed
-    them to serve free meals to all participants through the NSLP’s Seamless Summer
+    them to serve free meals to all participants through the NSLP''s Seamless Summer
     Option (SSO) or the Summer Food Service Program (SFSP) without the need for applications.
     FNS recognized that State Agency''s and SFAs needed additional support and flexibility
     to continue serving meals to children while maintaining appropriate safety measures
@@ -129,23 +129,23 @@ Data_By_Year:
   Resources_Requested_For_IP: "The FNS FY 2022 Budget requested an increase in funding\
     \ for the following program integrity line items to establish and maintain effective\
     \ internal controls to reduce improper payments: \n\nChild Nutrition (CN) Training\
-    \ and Technical Assistance—An increase of $7,284,000 for Training and Technical\
+    \ and Technical Assistance-An increase of $7,284,000 for Training and Technical\
     \ Assistance ($34,214,000 enacted in FY 2021).\nEffective and continual training\
     \ and technical assistance are necessary to help States properly administer the\
     \ Child Nutrition Programs and to ensure States are equipped to identify and prevent\
     \ fraud and abuse. A change of $284,000 reflects increases to state and local\
     \ index trends. An additional $7 million increase is for three current law proposals.\n\
-    \nCN Payment Accuracy—An increase of $229,000 for CN Payment Accuracy ($11,427,000\
-    \ enacted in FY 2021).  This funding supports FNS’ robust Federal oversight, monitoring\
+    \nCN Payment Accuracy-An increase of $229,000 for CN Payment Accuracy ($11,427,000\
+    \ enacted in FY 2021).  This funding supports FNS' robust Federal oversight, monitoring\
     \ and technical assistance, which are essential to the identification, prevention\
     \ and resolution of erroneous payments. The change consists of $229,000 to match\
-    \ state and local index trends\n\nCN Studies—An increase of $308,000 for CN Studies\
+    \ state and local index trends\n\nCN Studies-An increase of $308,000 for CN Studies\
     \ ($15,299,000 enacted in FY 2021).  FNS conducts a variety of studies, evaluations,\
     \ and related activities that respond to the needs of policy makers and managers\
     \ and help ensure that nutrition assistance programs achieve their goals effectively.\
     \ This line supports the critical evaluations needed for the Child Nutrition Programs,\
     \ including the federal staff needed to oversee this vital work. The change consists\
-    \ of $308,000 to match state and local index trends.\n\nCN Administrative Reviews—$10\
+    \ of $308,000 to match state and local index trends.\n\nCN Administrative Reviews-$10\
     \ million was provided for training and technical assistance for State agencies\
     \ responsible for reviewing local school food authorities participating in the\
     \ school meal programs. Local administrative reviews help ensure that school children\
@@ -248,7 +248,7 @@ Data_By_Year:
     Description_Action_Taken: 'The School Breakfast Program (SBP) has taken the following
       Change Process corrective actions:  Community Eligibility Provision (CEP) Proposed
       Rule:  USDA Food and Nutrition Service published a CEP Proposed Rule on March
-      23, 2023. The rule proposes to lower CEP’s minimum identified student percentage
+      23, 2023. The rule proposes to lower CEP''s minimum identified student percentage
       (ISP) from 40% to 25% to increase program reach.'
     Mitigation_Strategy: atp4_1
   Agency_Needs_Satisfied: The School Breakfast Program (SBP) does not have an administrative
@@ -339,24 +339,24 @@ Data_By_Year:
     \ (CNPs) and to ensure States are equipped to identify and prevent fraud and abuse.\
     \ A change of $808,000 is due to pay cost and a change of $974,000 reflects increases\
     \ to state and local index trends. \nAn additional $10 million increase is for\
-    \ three current law proposals:\n• The first current law proposal increases funding\
+    \ three current law proposals:\n- The first current law proposal increases funding\
     \ by $3 million for Child Nutrition Customer Service and Integration. While FNS\
     \ provides tools, training, and resources to help state and local operators deliver\
     \ specific programs, both within and beyond FNS. Because this is a cross-program\
     \ proposal, the costs of this initiative are being shared with the SNAP, Special\
     \ Supplemental Nutrition Program for Women, Infants, and Children (WIC) and Nutrition\
     \ Program Administration (NPA) accounts. The full proposal can be referenced for\
-    \ more detail under the NPA section of this document. \n• The second proposal\
+    \ more detail under the NPA section of this document. \n- The second proposal\
     \ is for $6 million for FNS to restore the ability to provide timely program technical\
     \ support. This proposal addresses ability to better respond to state and local\
-    \ policy and operational issues and questions. Please refer to the “Restore FNS’\
-    \ Ability to Provide Timely Program Technical Support” current law proposal for\
-    \ more details. \n• The third proposal is for $1 million and is for more dedicated\
+    \ policy and operational issues and questions. Please refer to the \"Restore FNS'\
+    \ Ability to Provide Timely Program Technical Support\" current law proposal for\
+    \ more details. \n- The third proposal is for $1 million and is for more dedicated\
     \ grants management and contract resources. Currently FNS manages 700 active CNP\
     \ grants and expects to award another $100 million in new grants to States, tribes,\
     \ schools and districts, non-profit organizations, and agricultural producers\
-    \ in \nFY 2023. The proposal, entitled, “Provide Dedicated Staff for Development,\
-    \ Management and Oversight of Program Specific Grant Programs and Procurements”\
+    \ in \nFY 2023. The proposal, entitled, \"Provide Dedicated Staff for Development,\
+    \ Management and Oversight of Program Specific Grant Programs and Procurements\"\
     \ addresses this need and can be referenced further within this document.    \n\
     \n(15) An increase of $5,706,000 for Child Nutrition (CN) Studies ($15,299,000\
     \ estimated in FY 2022). FNS conducts a variety of studies, evaluations, and related\
@@ -365,10 +365,10 @@ Data_By_Year:
     \ line supports the critical evaluations needed for the CNP, including the federal\
     \ staff needed to oversee this vital work. The change consists of $87,000 for\
     \ pay costs, $619,000 to match state and local index trends, and $5 million for\
-    \ a current law proposal titled, “Feasibility study for a national system for\
-    \ State reviews of CNPs,” to complete a feasibility study for a national system\
+    \ a current law proposal titled, \"Feasibility study for a national system for\
+    \ State reviews of CNPs,\" to complete a feasibility study for a national system\
     \ for State reviews of CNPs. \n\n(16) An increase of $888,000 for CN Payment Accuracy\
-    \ ($11,427,000 estimated in FY 2022). This funding supports FNS’ robust Federal\
+    \ ($11,427,000 estimated in FY 2022). This funding supports FNS' robust Federal\
     \ oversight, monitoring and technical assistance, which are essential to the identification,\
     \ prevention and resolution of erroneous payments. The increase consists of $462,000\
     \ to match state and local index trends and $426,000 due to pay cost.\n"
@@ -538,7 +538,7 @@ Data_By_Year:
 
       Child Nutrition (CN) Integrity Rule
 
-      FNS expects the rule’s provisions to strengthen the administration of CN programs
+      FNS expects the rule''s provisions to strengthen the administration of CN programs
       at all levels, through enhanced oversight and enforcement tools designed to
       help FNS and State administering agencies to reduce program error of all types,
       resulting in more efficient operations and improved compliance with program
@@ -582,11 +582,11 @@ Data_By_Year:
     actions as well as identify areas of opportunity for additional corrective actions
     or other integrity-focused program improvements.
 
-    The Child Nutrition (CN) Integrity Rule’s change allows states to adopt a 5-year
+    The Child Nutrition (CN) Integrity Rule''s change allows states to adopt a 5-year
     administrative review cycle for School Food Authorities (SFAs).  States may elect
     for the longer cycle by first establishing a risk-based criteria to select SFAs
     for targeted follow-up reviews.  This change allows states to direct limited resource
-    where attention is needed most.  Further, the rule’s provisions strengthen the
+    where attention is needed most.  Further, the rule''s provisions strengthen the
     administration of child nutrition programs, at all levels, through enhanced oversight
     and enforcement tools designed to help FNS and State agencies to reduce program
     error of all types, resulting in a more efficient operation and improved compliance
@@ -605,7 +605,7 @@ Data_By_Year:
 
     States administering the NSLP and SBP that are recipients of the non-competitive
     Technology Innovation Grants strengthen their overall information technology (IT)
-    systems.  These actions improve those State agencies’ ability to provide effective
+    systems.  These actions improve those State agencies'' ability to provide effective
     training, monitoring, provide technical assistance, and develop effective corrective
     actions.
 
@@ -628,11 +628,11 @@ Data_By_Year:
     actions as well as identify areas of opportunity for additional corrective actions
     or other integrity-focused program improvements.
 
-    The Child Nutrition (CN) Integrity Rule’s change allows states to adopt a 5-year
+    The Child Nutrition (CN) Integrity Rule''s change allows states to adopt a 5-year
     administrative review cycle for School Food Authorities (SFAs).  States may elect
     for the longer cycle by first establishing a risk-based criteria to select SFAs
     for targeted follow-up reviews.  This change allows states to direct limited resource
-    where attention is needed most.  Further, the rule’s provisions strengthen the
+    where attention is needed most.  Further, the rule''s provisions strengthen the
     administration of child nutrition programs, at all levels, through enhanced oversight
     and enforcement tools designed to help FNS and State agencies to reduce program
     error of all types, resulting in a more efficient operation and improved compliance
@@ -651,7 +651,7 @@ Data_By_Year:
 
     States administering the NSLP and SBP that are recipients of the non-competitive
     Technology Innovation Grants strengthen their overall information technology (IT)
-    systems.  These actions improve those State agencies’ ability to provide effective
+    systems.  These actions improve those State agencies'' ability to provide effective
     training, monitoring, provide technical assistance, and develop effective corrective
     actions.
 
@@ -674,11 +674,11 @@ Data_By_Year:
     actions as well as identify areas of opportunity for additional corrective actions
     or other integrity-focused program improvements.
 
-    The Child Nutrition (CN) Integrity Rule’s change allows states to adopt a 5-year
+    The Child Nutrition (CN) Integrity Rule''s change allows states to adopt a 5-year
     administrative review cycle for School Food Authorities (SFAs).  States may elect
     for the longer cycle by first establishing a risk-based criteria to select SFAs
     for targeted follow-up reviews.  This change allows states to direct limited resource
-    where attention is needed most.  Further, the rule’s provisions strengthen the
+    where attention is needed most.  Further, the rule''s provisions strengthen the
     administration of child nutrition programs, at all levels, through enhanced oversight
     and enforcement tools designed to help FNS and State agencies to reduce program
     error of all types, resulting in a more efficient operation and improved compliance
@@ -697,7 +697,7 @@ Data_By_Year:
 
     States administering the NSLP and SBP that are recipients of the non-competitive
     Technology Innovation Grants strengthen their overall information technology (IT)
-    systems.  These actions improve those State agencies’ ability to provide effective
+    systems.  These actions improve those State agencies'' ability to provide effective
     training, monitoring, provide technical assistance, and develop effective corrective
     actions.
 
@@ -729,7 +729,7 @@ Data_By_Year:
 
     Child Nutrition (CN) Integrity Rule
 
-    FNS expects the rule’s provisions to strengthen the administration of CN programs,
+    FNS expects the rule''s provisions to strengthen the administration of CN programs,
     at all levels, through enhanced oversight and enforcement tools designed to help
     FNS and state administering agencies to reduce program error of all types, resulting
     in more efficient operations and improved compliance with program requirements.
@@ -771,13 +771,13 @@ Data_By_Year:
   Future_Outlook_Reduction_Vs_Estimated: The Food and Nutrition Service (FNS) ages
     the certification and aggregation error point estimates from the most recent integrity
     study, the Access, Participation, Eligibility, and Certification (APEC) study,
-    which was conducted in School Year (SY) 2017-2018.  With the post-COVID return
+    which was conducted in School Year (SY) 2017-2018.  With the post-COVID return
     to regular operations in State agencies (SAs) and School Food Authorities (SFAs)
     administering and operating National School Lunch Program (NSLP) and School Breakfast
     Program (SBP), FNS has the necessary data to age the point estimates produced
-    in the study to report more accurate improper payment estimates for SY2023-2024.
-     Until the next year's data becomes available, FNS also uses the current year's
-    estimate for the projected year.
+    in the study to report more accurate improper payment estimates for SY2023-2024.  Until
+    the next year's data becomes available, FNS also uses the current year's estimate
+    for the projected year.
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
   Hide_Improper_Payment_Estimates_Doughnut_Stats: false
   Hide_Overpayments_Outside_Data_Needed_Does_Not_Exist: true
@@ -834,7 +834,7 @@ Data_By_Year:
     \ Payment Accuracy and Training and Technical Assistance budget lines. The next\
     \ current law proposal is for $10 million and 16 staff to support the 2024 Current\
     \ Law Re-proposal: Increase Training and Technical Assistance, which enhances\
-    \ the Food and Nutrition Service’s ability to provide critical training, technical\
+    \ the Food and Nutrition Service's ability to provide critical training, technical\
     \ assistance, and oversight to ensure program integrity and compliance with Federal\
     \ law and regulations for child nutrition in both national and regional offices.\
     \ The fourth current law proposal for $2 million is to support the 2024 Current\
@@ -850,7 +850,7 @@ Data_By_Year:
     \ for the 2025 Current Law Proposal: Research on the U.S. Territories. The remaining\
     \ increase is due to inflation and 2025 pay cost.\nAn increase of $9,248,000 and\
     \ 28 FTE in CN Payment Accuracy ($12,315,000 and 72 FTE available in 2024).\n\
-    This funding supports FNS’s robust Federal oversight, monitoring, and technical\
+    This funding supports FNS's robust Federal oversight, monitoring, and technical\
     \ assistance, which are essential to the identification, prevention, and resolution\
     \ of erroneous payments. This includes a total of $8.2 million for current law\
     \ proposals: $4 million and 20 staff to support the 2025 Current Law Proposal:\
@@ -1141,7 +1141,7 @@ Data_By_Year:
     reimbursement is submitted from SFAs to SAs. Aggregation error occurs when incorrect
     meal counts are recorded, transmitted, or aggregated at any level (school, SFAs).
     SAs then report aggregated claims data to the Food and Nutrition Service (FNS).
-    Improper payments with a Financial sub root cause can also stem from the SFA’s
+    Improper payments with a Financial sub root cause can also stem from the SFA''s
     lack of access to accurate household income data. Families self-report household
     income on applications that are submitted to local school districts, and districts
     use that information to determine eligibility for free or reduced price meals.
@@ -1194,7 +1194,7 @@ Data_By_Year:
     Reviews (ARs)  of sponsors, FNA-led Management Evaluations (MEs) of SAs, and various
     meal claim validation checks conducted by sponsors, SAs and FNA. FNA, the states,
     and sponsors developed these controls over many years. FNA periodically evaluates
-    and  adjusts its AR and ME processes in response to evolving risk in the programs.
+    and  adjusts its AR and ME processes in response to evolving risk in the programs.
     FNA believes that these controls, a combination of on-site reviews, off-site reviews
     of documentation, and automated edits checks, are the right tools to identify
     program error that leads to improper payments. These are resource-intensive processes.
@@ -1355,14 +1355,14 @@ Data_By_Year:
     and School Breakfast Program (SBP) are errors committed by applicants and school
     districts in the process of certifying children''s eligibility for program benefits.
     Certifying children for eligibility requires collecting and reviewing income information
-    on household applications or confirming children’s eligibility through participation
+    on household applications or confirming children''s eligibility through participation
     in other means-tested programs. In both cases, the root cause of error is the
     failure to access, manage, or submit data or other eligibility information.
 
 
     Household applicants make mistakes in reporting household size and income. In
     addition to household error, school district officials make mistakes in reviewing
-    applications, summing income amounts, and comparing that information to the program’s
+    applications, summing income amounts, and comparing that information to the program''s
     eligibility standards. Household reporting and application processing are, by
     far, the most error prone elements of certification. Nevertheless, there is some
     error associated with the process of certifying children for school meal benefits

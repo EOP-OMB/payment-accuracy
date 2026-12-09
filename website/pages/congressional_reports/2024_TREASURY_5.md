@@ -233,14 +233,14 @@ SurveyData:
     was that BEP''s risk assessments are consistently low risk for improper payments.
     Prior fiscal years found that the improper payment dollar amount for BEP equates
     to .004% of the total disbursements for the program. BEP continues to do pre-payment
-    and post-payment reviews. * Treasury’s Coronavirus Economic Relief for Transportation
+    and post-payment reviews. * Treasury''s Coronavirus Economic Relief for Transportation
     Services (CERTS) program identified one instance of overpayment, and one instance
     of ineligibility, both of which were 100% recaptured, and represented less than
     0.1% of the total program awards. As of August 2022, the CERTS program had completed
     all its awards to recipients and shifted to the recipient monitoring phase of
     the program. Since there was a low prevalence of overpayments and payments to
     ineligible recipients, and a 100% recapture rate, the cost of performing a recapture
-    audit would outweigh any potential benefit. * Treasury’s Coronavirus State and
+    audit would outweigh any potential benefit. * Treasury''s Coronavirus State and
     Local Fiscal Recovery Fund (SLFRF) identified three overpayments, which were 100%
     recaptured, and represented less than 1.0% of the total program awards. In each
     of these three cases, recipients notified Treasury of the overpayments and were
@@ -248,8 +248,8 @@ SurveyData:
     implemented multiple levels of control activities to enhance the frequency and
     quality of payment integrity reviews, the risk of improper payments is low. Therefore,
     the cost of performing a payment recapture audit would outweigh any potential
-    benefit. * Treasury’s Emergency Capital Investment Program (ECIP) consulted, during
-    the application phase, with the primary federal regulators for each applicant
+    benefit. * Treasury''s Emergency Capital Investment Program (ECIP) consulted,
+    during the application phase, with the primary federal regulators for each applicant
     (being a regulated financial institution) to confirm that it was eligible to receive
     funding. The underwriting process was conducted in coordination with teams of
     community development finance and financial institutions and external financial
@@ -258,12 +258,12 @@ SurveyData:
     included multiple layers of review. Since the program has implemented multiple
     levels of review involving multiple outside and independent assessments, the risk
     of improper payments is low and the potential benefit of conducting a separate
-    payment recapture audit is minimal and would be duplicative. * Treasury’s Local
+    payment recapture audit is minimal and would be duplicative. * Treasury''s Local
     Assistance and Tribal Consistency Fund (LATCF) has maintained its own listing
     and database of eligible primary recipients, and therefore, the eligibility risk
     of primary recipients is essentially zero. Since LATCF has multiple levels of
     internal/quality controls to enhance the frequency and quality of the payment
-    integrity review, the risk of improper payments is low. * Treasury’s State Small
+    integrity review, the risk of improper payments is low. * Treasury''s State Small
     Business Credit Initiative (SSBCI) program team relies on a vigorous SSBCI application
     review process and conducts post-approval procedures through SSBCI''s  Compliance
     Program. The application process includes checks to validate identity, confirm
@@ -303,7 +303,7 @@ SurveyData:
     payments being made to state and local law enforcement agencies minimizes improper
     payments, and improper payment review yielded no improper payment issues. Therefore,
     EOAF has determined the additional cost for staff and resources to conduct payment
-    recapture audits would not be cost effective. * The Office of DC Pensions’ (ODCP)
+    recapture audits would not be cost effective. * The Office of DC Pensions'' (ODCP)
     largest payment area is benefits and has a robust multi-tier quality review program
     that includes in-depth annuitant case review as a part of its normal course of
     business. Through ODCP''s quality review program, significant numbers of annuitant

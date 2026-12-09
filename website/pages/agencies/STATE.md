@@ -594,11 +594,11 @@ Risks:
     Program_Name: Diplomatic and Support Programs
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2019'
     MethodologyChanged: 0
     Program_Name: Domestic Purchase Card Payments
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Economic Support Fund
@@ -739,11 +739,11 @@ detail_Compliance_Status: Compliant
 detail_DNP_Discussion: "The Department of State (the Department) uses the Department\
   \ of the Treasury's Do Not Pay (DNP) Working System to prevent and detect improper\
   \ payments before and after disbursement. DNP has reduced improper payments at the\
-  \ Department. \n\nIn FY 2026, Treasury’s Payment Verification replaced the legacy\
+  \ Department. \n\nIn FY 2026, Treasury's Payment Verification replaced the legacy\
   \ Payment Integration that was previously in the Do Not Pay Web Portal. As part\
   \ of the Payment Verification, agencies are no longer required to adjudicate death\
   \ matches in the DNP portal. Instead, the Payments module in the Do Not Pay Web\
-  \ Portal was redesigned with the Treasury’s Bureau of the Fiscal Service (BFS) Payment\
+  \ Portal was redesigned with the Treasury's Bureau of the Fiscal Service (BFS) Payment\
   \ Verification (PV) screening initiative, allowing users to easily interpret and\
   \ view PV screening results. The Department is utilizing this new DNP Web Portal\
   \ for online searches and the legacy system for other screenings. Death Screening\
@@ -803,21 +803,21 @@ detail_Executive_Summary: "For over a decade, laws and regulations governing the
   \ that none of its programs in 2026 were risk-susceptible for making significant\
   \ improper payments at or above OMB threshold levels. \n\nThe OIG determined that\
   \ the Department was compliant in the most recent PIIA annual compliance review.\
-  \ For detailed results from the Department’s 2026 compliance with PIIA, please refer\
-  \ to OMB’s the Payment Accuracy website.  \n\nThe reports listed below are available\
+  \ For detailed results from the Department's 2026 compliance with PIIA, please refer\
+  \ to OMB's the Payment Accuracy website.  \n\nThe reports listed below are available\
   \ for the Department and can be accessed by navigating from the Resources page on\
   \ PaymentAccuracy.gov to the Congressional Reports page and then selecting the relevant\
   \ report from the dropdown list for the Department and fiscal year. \n\nThe Annual\
-  \ Risk Assessment Report required under 31 U.S.C. § 3352(a)(3)(C) \n\nThe Annual\
+  \ Risk Assessment Report required under 31 U.S.C. Sec. 3352(a)(3)(C) \n\nThe Annual\
   \ Report on Actions to Recover Improper Payments Identified in a Recovery Audit\
-  \ required as accompanying materials under 31 U.S.C. § 3352(e) incorporated by reference\
-  \ in the Department AFR"
+  \ required as accompanying materials under 31 U.S.C. Sec. 3352(e) incorporated by\
+  \ reference in the Department AFR"
 detail_OIG_Recommendations: null
 detail_Overpayment_Conditions_And_Methods: "The Department of State's Bureau of the\
   \ Comptroller and Global Financial Services (CGFS) provides financial management\
   \ services to the Department and other agencies. CGFS monitors improper payments\
   \ through a two-tiered review process. First, payment-issuing offices review every\
-  \ payment before disbursement. Second, CGFS’ Office of Governance and Oversight\
+  \ payment before disbursement. Second, CGFS' Office of Governance and Oversight\
   \ (CGFS/GOV) conducts internal post-payment audits, using random and targeted samples\
   \ of domestic, overseas, and employee payments. \n\nDomestic vendor payments make\
   \ up the largest category of Department payments subject to Payment Integrity Information\

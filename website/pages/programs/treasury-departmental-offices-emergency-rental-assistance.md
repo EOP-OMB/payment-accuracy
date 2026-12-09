@@ -107,9 +107,9 @@ Data_By_Year:
   Outlays: 0
   Year: 2025
   detail_IP_Causes: null
-  detail_No_Estimates_Why: The Office of Capital Access’ (OCA) Emergency Rental Assistance
+  detail_No_Estimates_Why: The Office of Capital Access' (OCA) Emergency Rental Assistance
     (ERA) Program was determined to be susceptible to significant improper payments
-    for the fiscal year 2023 Office of Management and Budget’s (OMB) Circular A-123,
+    for the fiscal year 2023 Office of Management and Budget's (OMB) Circular A-123,
     Appendix C assessment period.  However, in August 2022, Treasury determined that
     due to the short-term nature of the COVID-19 pandemic relief programs, quantifying
     the amount and rate of improper payments, assessing the root cause, and developing
@@ -122,7 +122,7 @@ Data_By_Year:
     primary recipients as of 9/30/2025, there is no basis for improper payment estimates
     going forward. OCA is, however, conducting Single Audit reviews, compliance testing
     and data analysis of recipient submitted data, and desk reviews. The results from
-    these activities are reported as part of Treasury’s consolidated overpayments
+    these activities are reported as part of Treasury's consolidated overpayments
     outside of payment recapture audit amounts.
   detail_Overpayments_Due_To_Data_DNE: null
   detail_Overpayments_Due_To_Failure: null
@@ -160,9 +160,9 @@ Data_By_Year:
   Outlays: 0
   Year: 2026
   detail_IP_Causes: null
-  detail_No_Estimates_Why: The Office of Capital Access’ (OCA) Emergency Rental Assistance
+  detail_No_Estimates_Why: The Office of Capital Access' (OCA) Emergency Rental Assistance
     (ERA) Program was determined to be susceptible to significant improper payments
-    for the fiscal year 2023 Office of Management and Budget’s (OMB) Circular A-123,
+    for the fiscal year 2023 Office of Management and Budget's (OMB) Circular A-123,
     Appendix C assessment period.  However, in August 2022, Treasury determined that
     due to the short-term nature of the COVID-19 pandemic relief programs, quantifying
     the amount and rate of improper payments, assessing the root cause, and developing
@@ -175,7 +175,7 @@ Data_By_Year:
     primary recipients as of 9/30/2025, there is no basis for improper payment estimates
     going forward.  OCA is, however, conducting Single Audit reviews, compliance testing
     and data analysis of recipient submitted data, and desk reviews. The results from
-    these activities are reported as part of Treasury’s consolidated overpayments
+    these activities are reported as part of Treasury's consolidated overpayments
     outside of payment recapture audit amounts.
   detail_Overpayments_Due_To_Data_DNE: null
   detail_Overpayments_Due_To_Failure: null

@@ -11,7 +11,7 @@ Data_By_Year:
     \ control weaknesses to ensure they are addressed by its regional offices. \n\n\
     FTA's Office of Program Oversight develops and implements a comprehensive national\
     \ oversight program to ensure that funding recipients remain compliant with the\
-    \ requirements of FTA’s assistance programs. To foster stewardship of federal\
+    \ requirements of FTA's assistance programs. To foster stewardship of federal\
     \ funds, the office institutes oversight performance metrics, analyzes nationwide\
     \ recipient compliance trends, and develops and implements technical assistance\
     \ and training tools and events based on grantee oversight trend analysis."
@@ -54,16 +54,16 @@ Data_By_Year:
   Outlays: 13173.527
   Outlays_Current_Year_Plus_1_Amount: 20386
   Payment_Accuracy_Rate: 98.43169562714678
-  Program_Additional_Information: FTA’s Transit Infrastructure Grants – COVID Relief
+  Program_Additional_Information: FTA's Transit Infrastructure Grants - COVID Relief
     Funds includes funding provided by the Coronavirus Aid, Relief, and Economic Security
     (CARES) Act, Coronavirus Response and Relief Supplemental Appropriations Act of
-    2021 (CRRSAA), and American Rescue Plan Act of 2021 (ARPA) to support the nation’s
+    2021 (CRRSAA), and American Rescue Plan Act of 2021 (ARPA) to support the nation's
     public transportation systems as they respond to the COVID-19 pandemic. The program
     is susceptible to significant improper payments and plans to report a phase 2
     estimate for FY 2023.
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: "The purpose of FTA's Administrative Expenses budget\
-    \ is to provide resources to carry out FTA’s mission to support safe and high-quality\
+    \ is to provide resources to carry out FTA's mission to support safe and high-quality\
     \ public transportation systems that ensure access and mobility to the nation\
     \ and its citizens. These resources support salaries, benefits, travel, rent,\
     \ communications, printing, contracts, supplies, equipment and all other administrative\
@@ -71,8 +71,8 @@ Data_By_Year:
     \ billion in active transit grants annually and achieve its strategic mission.\
     \ \n\nFTA plans to utilize Transit Formula Grants Oversight funding for the development,\
     \ modernization, and enhancement (DME), and operations and maintenance (O&M) of\
-    \ the Transit Award Management System (TrAMS). TrAMS is FTA’s flagship grant-making\
-    \ system, and supports FTA’s grantmaking mission by providing efficient automation,\
+    \ the Transit Award Management System (TrAMS). TrAMS is FTA's flagship grant-making\
+    \ system, and supports FTA's grantmaking mission by providing efficient automation,\
     \ tracking, and visibility functionality in grant-making activities."
   Start_Date: 10/2020
   Technical_IP_Amount: '0'
@@ -137,7 +137,7 @@ Data_By_Year:
 
     FTA''s Office of Program Oversight develops and implements a comprehensive national
     oversight program to ensure that funding recipients remain compliant with the
-    requirements of FTA’s assistance programs. To foster stewardship of federal funds,
+    requirements of FTA''s assistance programs. To foster stewardship of federal funds,
     the office institutes oversight performance metrics, analyzes nationwide recipient
     compliance trends, and develops and implements technical assistance and training
     tools and events based on grantee oversight trend analysis.'
@@ -180,16 +180,16 @@ Data_By_Year:
   Outlays: 24408.3837199
   Outlays_Current_Year_Plus_1_Amount: 11168
   Payment_Accuracy_Rate: 97.92529950933566
-  Program_Additional_Information: FTA’s Transit Infrastructure Grants – COVID Relief
+  Program_Additional_Information: FTA's Transit Infrastructure Grants - COVID Relief
     Funds includes funding provided by the Coronavirus Aid, Relief, and Economic Security
     (CARES) Act, Coronavirus Response and Relief Supplemental Appropriations Act of
-    2021 (CRRSAA), and American Rescue Plan Act of 2021 (ARPA) to support the nation’s
+    2021 (CRRSAA), and American Rescue Plan Act of 2021 (ARPA) to support the nation's
     public transportation systems as they respond to the COVID-19 pandemic. The program
     is susceptible to significant improper payments and plans to report a phase 2
     estimate for FY 2024.
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: "The purpose of FTA's Administrative Expenses budget\
-    \ is to provide resources to carry out FTA’s mission to support safe and high-quality\
+    \ is to provide resources to carry out FTA's mission to support safe and high-quality\
     \ public transportation systems that ensure access and mobility to the nation\
     \ and its citizens. These resources support salaries, benefits, travel, rent,\
     \ communications, printing, contracts, supplies, equipment and all other administrative\
@@ -197,8 +197,8 @@ Data_By_Year:
     \ billion in active transit grants annually and achieve its strategic mission.\
     \ \n\nFTA plans to utilize Transit Formula Grants Oversight funding for the development,\
     \ modernization, and enhancement (DME), and operations and maintenance (O&M) of\
-    \ the Transit Award Management System (TrAMS). TrAMS is FTA’s flagship grant-making\
-    \ system, and supports FTA’s grantmaking mission by providing efficient automation,\
+    \ the Transit Award Management System (TrAMS). TrAMS is FTA's flagship grant-making\
+    \ system, and supports FTA's grantmaking mission by providing efficient automation,\
     \ tracking, and visibility functionality in grant-making activities."
   Start_Date: 10/2021
   Technical_IP_Amount: '0'
@@ -291,7 +291,7 @@ Data_By_Year:
 
     FTA''s Office of Program Oversight develops and implements a comprehensive national
     oversight program to ensure that funding recipients remain compliant with the
-    requirements of FTA’s assistance programs.
+    requirements of FTA''s assistance programs.
 
     To foster stewardship of federal funds, the office institutes oversight performance
     metrics, analyzes nationwide recipient compliance trends, and develops and implements
@@ -322,13 +322,13 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: "DOT’s Deputy Chief Financial Officer (DCFO) is the\
+  IP_Accountability_Description: "DOT's Deputy Chief Financial Officer (DCFO) is the\
     \ senior accountable official responsible for completion of the improper payments\
-    \ related remediation plans. The DCFO’s performance plan contains accountability\
+    \ related remediation plans. The DCFO's performance plan contains accountability\
     \ mechanisms, which include closure of corrective actions associated with improper\
-    \ payment remediation plans.\n\nAt the agency-level, FTA’s Chief Financial Officer\
-    \ oversees FTA’s Office of Budget and Policy which administers the implementation\
-    \ of the Administration’s PIIA requirements. This office develops improper payment\
+    \ payment remediation plans.\n\nAt the agency-level, FTA's Chief Financial Officer\
+    \ oversees FTA's Office of Budget and Policy which administers the implementation\
+    \ of the Administration's PIIA requirements. This office develops improper payment\
     \ reduction targets, implements corrective actions, and coordinates the recapture\
     \ of improper payments identified during PIIA reviews. The Office of Budget and\
     \ Policy works with FTA oversight and regional offices to hold recipients accountable\
@@ -338,12 +338,12 @@ Data_By_Year:
     \ stage, FTA personnel verify that only eligible and allowable activities are\
     \ included in the grant. After grant award and obligation of FTA funds, the recipient\
     \ certifies compliance with applicable Federal requirements annually, compliance\
-    \ with requirements is confirmed via FTA’s oversight processes, and FTA regional\
+    \ with requirements is confirmed via FTA's oversight processes, and FTA regional\
     \ offices track and monitor deficiencies to ensure the recipient implements corrective\
     \ action. \n\nFTA manages several oversight programs covering transit safety,\
     \ its many grant programs, more than 1,000 grantees, and thousands of projects,\
     \ including major capital projects over $1 billion, as well as mid-size and smaller\
-    \ projects. FTA’s Office of Program Oversight develops and implements a comprehensive\
+    \ projects. FTA's Office of Program Oversight develops and implements a comprehensive\
     \ national oversight program to ensure that funding recipients remain compliant\
     \ with the requirements of assistance programs. To foster stewardship of federal\
     \ funds, the office institutes oversight performance metrics, analyzes nationwide\
@@ -364,16 +364,16 @@ Data_By_Year:
   Outlays: 9747.282764
   Outlays_Current_Year_Plus_1_Amount: 4275
   Payment_Accuracy_Rate: 98.44459167061464
-  Program_Additional_Information: FTA’s Transit Infrastructure Grants – COVID Relief
+  Program_Additional_Information: FTA's Transit Infrastructure Grants - COVID Relief
     Funds includes funding provided by the Coronavirus Aid, Relief, and Economic Security
     (CARES) Act, Coronavirus Response and Relief Supplemental Appropriations Act of
-    2021 (CRRSAA), and American Rescue Plan Act of 2021 (ARPA) to support the nation’s
+    2021 (CRRSAA), and American Rescue Plan Act of 2021 (ARPA) to support the nation's
     public transportation systems as they respond to the COVID-19 pandemic. The program
     is susceptible to significant improper payments and plans to report a phase 2
     estimate for FY 2025.
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: 'The purpose of FTA''s Administrative Expenses budget
-    is to provide resources to carry out FTA’s mission to support safe and high-quality
+    is to provide resources to carry out FTA''s mission to support safe and high-quality
     public transportation systems that ensure access and mobility to the nation and
     its citizens. These resources support salaries, benefits, travel, rent, communications,
     printing, contracts, supplies, equipment and all other administrative and operational
@@ -383,8 +383,8 @@ Data_By_Year:
 
     FTA plans to utilize Transit Formula Grants Oversight funding for the development,
     modernization, and enhancement (DME), and operations and maintenance (O&M) of
-    the Transit Award Management System (TrAMS). TrAMS is FTA’s flagship grant-making
-    system, and supports FTA’s grantmaking mission by providing efficient automation,
+    the Transit Award Management System (TrAMS). TrAMS is FTA''s flagship grant-making
+    system, and supports FTA''s grantmaking mission by providing efficient automation,
     tracking, and visibility functionality in grant-making activities.'
   Start_Date: 10/2022
   Technical_IP_Amount: '0.0'
@@ -467,7 +467,7 @@ Data_By_Year:
     and corrective actions to address identified procedures and internal control weaknesses
     to ensure they are addressed by its regional offices. FTA's Office of Program
     Oversight develops and implements a comprehensive national oversight program to
-    ensure that funding recipients remain compliant with the requirements of FTA’s
+    ensure that funding recipients remain compliant with the requirements of FTA's
     assistance programs. To foster stewardship of federal funds, the office institutes
     oversight performance metrics, analyzes nationwide recipient compliance trends,
     and develops and implements technical assistance and training tools and events
@@ -497,13 +497,13 @@ Data_By_Year:
   Hide_Underpayments_Data_Needed_Does_Not_Exist: true
   Hide_Underpayments_Failure_to_Access_Data: true
   Hide_Underpayments_Inability_to_Access_Data: true
-  IP_Accountability_Description: 'DOT’s Deputy Chief Financial Officer (DCFO) is the
-    senior accountable official responsible for completion of the improper payments
-    related remediation plans. The DCFO’s performance plan contains accountability
+  IP_Accountability_Description: 'DOT''s Deputy Chief Financial Officer (DCFO) is
+    the senior accountable official responsible for completion of the improper payments
+    related remediation plans. The DCFO''s performance plan contains accountability
     mechanisms, which include closure of corrective actions associated with improper
-    payment remediation plans. At the agency-level, FTA’s Chief Financial Officer
-    oversees FTA’s Office of Budget and Policy which administers the implementation
-    of the Administration’s PIIA requirements. This office develops improper payment
+    payment remediation plans. At the agency-level, FTA''s Chief Financial Officer
+    oversees FTA''s Office of Budget and Policy which administers the implementation
+    of the Administration''s PIIA requirements. This office develops improper payment
     reduction targets, implements corrective actions, and coordinates the recapture
     of improper payments identified during PIIA reviews. The Office of Budget and
     Policy works with FTA oversight and regional offices to hold recipients accountable
@@ -513,11 +513,11 @@ Data_By_Year:
     verify that only eligible and allowable activities are included in the grant.
     After grant award and obligation of FTA funds, the recipient certifies compliance
     with applicable Federal requirements annually, compliance with requirements is
-    confirmed via FTA’s oversight processes, and FTA regional offices track and monitor
+    confirmed via FTA''s oversight processes, and FTA regional offices track and monitor
     deficiencies to ensure the recipient implements corrective action. FTA manages
     several oversight programs covering transit safety, its many grant programs, more
     than 1,000 grantees, and thousands of projects, including major capital projects
-    over $1 billion, as well as mid-size and smaller projects. FTA’s Office of Program
+    over $1 billion, as well as mid-size and smaller projects. FTA''s Office of Program
     Oversight develops and implements a comprehensive national oversight program to
     ensure that funding recipients remain compliant with the requirements of assistance
     programs. To foster stewardship of federal funds, the office institutes oversight
@@ -535,10 +535,10 @@ Data_By_Year:
   Overpayment_Combined_Mitigations_Planned: Training
   Overpayment_Combined_Mitigations_Taken: Training
   Payment_Accuracy_Rate: 99.84156493034766
-  Program_Additional_Information: FTA’s Transit Infrastructure Grants – COVID Relief
+  Program_Additional_Information: FTA's Transit Infrastructure Grants - COVID Relief
     Funds includes funding provided by the Coronavirus Aid, Relief, and Economic Security
     (CARES) Act, Coronavirus Response and Relief Supplemental Appropriations Act of
-    2021 (CRRSAA), and American Rescue Plan Act of 2021 (ARPA) to support the nation’s
+    2021 (CRRSAA), and American Rescue Plan Act of 2021 (ARPA) to support the nation's
     public transportation systems as they respond to the COVID-19 pandemic. FTA COVID
     Relief Fund disbursements peaked in FY 2022. As these funds are exhausted, the
     risk of improper payments is reduced commensurate with level of remaining fundings.
@@ -547,7 +547,7 @@ Data_By_Year:
     improper payments.
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: The purpose of FTA's Administrative Expenses budget
-    is to provide resources to carry out FTA’s mission to support safe and high-quality
+    is to provide resources to carry out FTA's mission to support safe and high-quality
     public transportation systems that ensure access and mobility to the nation and
     its citizens. These resources support salaries, benefits, travel, rent, communications,
     printing, contracts, supplies, equipment and all other administrative and operational
@@ -555,7 +555,7 @@ Data_By_Year:
     transit grants annually and achieve its strategic mission. FTA plans to utilize
     Transit Formula Grants Oversight funding for the development, modernization, and
     enhancement (DME), and operations and maintenance (O&M) of the Transit Award Management
-    System(TrAMS). TrAMS is FTA’s flagship grant-making system, and supports FTA’s
+    System(TrAMS). TrAMS is FTA's flagship grant-making system, and supports FTA's
     grantmaking mission by providing efficient automation, tracking, and visibility
     functionality in grant-making activities.
   Start_Date: 10/2023

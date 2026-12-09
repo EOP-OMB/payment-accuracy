@@ -130,7 +130,7 @@ Data_By_Year:
     Inability_to_Access_Data: 0.0
 - Agency_Needs_Satisfied: OPM has undergone significant staffing changes in 2025 and
     has adjusted workloads and priorities to maintain mission critical operations.
-    Throughout these adjustments coming into compliance with PIIA’s reporting requirements
+    Throughout these adjustments coming into compliance with PIIA's reporting requirements
     has remained a top priority. As the Experience-Rated Activity began capturing
     statistically valid data, that data and the process through which it has been
     gathered has continually been evaluated and analyzed. This analysis includes attempting
@@ -152,7 +152,7 @@ Data_By_Year:
     \ and unknown payments to develop corrective action plans designed to correct\
     \ the causes of improper and unknown payments and prevent future improper and\
     \ unknown payments. Future reports from Carriers must include updates on prior\
-    \ years’ findings. This is the first year OPM has been able to generate statistically\
+    \ years' findings. This is the first year OPM has been able to generate statistically\
     \ valid data. OPM will monitor future reports from Carriers to evaluate whether\
     \ corrective actions are adequate and are reducing improper and unknown payments.\n\
     \nIn a review of the FY2024 Corrective Action Plans, OPM noted many instances\
@@ -168,10 +168,10 @@ Data_By_Year:
     \ unknown payments to develop corrective action plans (CAPs) designed to correct\
     \ the causes of improper and unknown payments and prevent future improper and\
     \ unknown payments. Carriers are responsible for implementing, monitoring, and\
-    \ evaluating their corrective action plan’s effectiveness, with assistance and\
+    \ evaluating their corrective action plan's effectiveness, with assistance and\
     \ oversight from OPM. Most corrective actions identified by Carriers have already\
     \ been taken, but some have completion dates in the future. \n\nCarriers are required\
-    \ to report on prior years’ findings annually. OPM will monitor future reports\
+    \ to report on prior years' findings annually. OPM will monitor future reports\
     \ from carriers to identify whether the CAPs have been effective in reducing improper\
     \ and unknown payments."
   Corrective_Actions_Proportion: 'Carriers are required to identify the root cause
@@ -262,7 +262,7 @@ Data_By_Year:
     \ action to secure a contractor to provide statistical services to the Experience-Rated\
     \ Activity beginning in November 2025. The costs associated with the contract\
     \ for statistical services are expected to be significantly less than the costs\
-    \ of hiring a statistician as a full-time employee. \n\nOPM’s budget submission\
+    \ of hiring a statistician as a full-time employee. \n\nOPM's budget submission\
     \ did not request specific resources to establish and maintain payment integrity\
     \ for the Experience-Rated Activity. OPM has numerous mechanisms in place to prevent\
     \ and recover improper payments. OPM will use existing personnel and resources\
@@ -342,13 +342,13 @@ Data_By_Year:
     who have identified and reported IPs and UPs to develop corrective action plans
     designed to correct the causes of improper and unknown payments and prevent future
     improper and unknown payments. Future reports from Carriers must include updates
-    on prior years’ findings. This is the second year HI has been able to generate
+    on prior years'' findings. This is the second year HI has been able to generate
     statistically valid data for the Experience-Rated Carriers. HI is working to establish
-    a baseline as well as to evaluate the efficacy of Carriers’ corrective action
+    a baseline as well as to evaluate the efficacy of Carriers'' corrective action
     plans. HI will monitor future reports from Carriers, require Carriers to use standardized
-    corrective action plan formats, and monitor Carriers’ improper payment rates year-over-year
-    to evaluate whether Carriers’ corrective actions are adequate and having the appropriate
-    impact on improper and unknown payments.
+    corrective action plan formats, and monitor Carriers'' improper payment rates
+    year-over-year to evaluate whether Carriers'' corrective actions are adequate
+    and having the appropriate impact on improper and unknown payments.
 
 
     In a review of the FY2025 Corrective Action Plans, HI noted many instances where
@@ -361,7 +361,7 @@ Data_By_Year:
     requires Carriers who have identified and reported IPs and UPs to develop corrective
     action plans (CAPs) designed to correct the causes of improper and unknown payments
     and prevent future improper and unknown payments. Carriers are responsible for
-    implementing, monitoring, and evaluating their corrective action plan’s effectiveness,
+    implementing, monitoring, and evaluating their corrective action plan''s effectiveness,
     with assistance and oversight from OPM. Carriers are required to take transaction-level
     corrective actions to address identified IPs, including reprocessing claims, issuing
     additional payments for underpaid claims, recovering or refunding overpayments,
@@ -376,7 +376,7 @@ Data_By_Year:
 
     Most corrective actions identified by Carriers have already been taken, but some
     have completion dates in the future. Carriers are required to report on prior
-    years’ findings annually. OPM will monitor future reports from carriers to identify
+    years'' findings annually. OPM will monitor future reports from carriers to identify
     whether the CAPs have been effective in reducing improper and unknown payments.'
   Corrective_Actions_Proportion: 'Carriers are required to identify the root cause
     type for all identified improper payments. Corrective action plans also identify
@@ -435,15 +435,15 @@ Data_By_Year:
     and to report on the average time between the discovery of an erroneous payment
     and the initiation of recovery efforts for the erroneous payment. Failure of Carriers
     to act timely to recover erroneous payments will negatively impact their performance
-    assessment scores and may result in charges to the program being disallowed. Carriers’
+    assessment scores and may result in charges to the program being disallowed. Carriers''
     failure to comply with contract requirements and respond to OPM inquiries can
-    also impact Carriers’ performance assessments, which impacts the Carriers’ service
+    also impact Carriers'' performance assessments, which impacts the Carriers'' service
     fees.
 
 
     OPM is working to establish a baseline and is on track to continue the process
     for obtaining statistically valid IP estimates for the Experience-Rated Activity.
-    Since baseline data is not available, OPM’s reduction target for FY2027 has been
+    Since baseline data is not available, OPM''s reduction target for FY2027 has been
     established by determining what the ER Carrier Activity IP and UP rate would have
     been if all carriers had reported the results of sampling and testing. The Contracting
     Office and Payment Integrity Team intend to work with the Carrier to ensure that
@@ -465,7 +465,7 @@ Data_By_Year:
   Overpayment_Combined_Mitigations_Taken: Audit, Change Process, Training
   Payment_Accuracy_Rate: 99.57434535955042
   Program_Design_or_Structural_Issue: 32.152
-  Resources_Requested_For_IP: OPM’s budget submission did not request specific resources
+  Resources_Requested_For_IP: OPM's budget submission did not request specific resources
     to establish and maintain payment integrity for the Experience-Rated Activity.
     OPM has numerous mechanisms in place to prevent and recover improper payments.
     OPM will use existing personnel and resources to analyze the data being collected
@@ -490,11 +490,12 @@ Data_By_Year:
     cause type was Unable to Determine whether Proper or Improper, resulting in UP.
     This root cause type accounted for approximately 42.9% of projected IP and UP.
     This category was impacted directly by one Carrier that was unable to complete
-    sampling and testing, which resulted in 100% of that carrier’s outlays being determined
-    to be unknown payments. The third most common root cause type was Statutory Requirements
-    of Program Were Not Met, which was the cause of approximately 10.6% of the projected
-    IP and UP. The remaining root cause type was Inability to Access Data or Information,
-    which accounted for approximately 0.2% of all projected IP and UP.
+    sampling and testing, which resulted in 100% of that carrier''s outlays being
+    determined to be unknown payments. The third most common root cause type was Statutory
+    Requirements of Program Were Not Met, which was the cause of approximately 10.6%
+    of the projected IP and UP. The remaining root cause type was Inability to Access
+    Data or Information, which accounted for approximately 0.2% of all projected IP
+    and UP.
 
 
     Carriers reported a variety of specific root causes for each of the root cause

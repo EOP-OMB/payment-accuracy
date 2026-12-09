@@ -100,7 +100,7 @@ Data_By_Year:
   Outlays: 389991.67
   Outlays_Current_Year_Plus_1_Amount: 416677.03
   Payment_Accuracy_Rate: 99.98269706632452
-  Program_Additional_Information: The Department’s Commercial Pay Payment Integrity
+  Program_Additional_Information: The Department's Commercial Pay Payment Integrity
     program consists of payments disbursed by Defense Finance and Accounting Service,
     the Army, and the Navy to vendors and contractors for goods and services.  It
     also includes Disaster Relief and Coronavirus response funding payments made by
@@ -126,7 +126,7 @@ Data_By_Year:
     OIG to produce more reliable estimates and sufficient sample sizes by testing
     higher and lower risk payment types accordingly. This new formula and process
     is anticipated to produce estimates that are more reliable and streamline the
-    Department’s efforts to achieve Payment Integrity Information Act (PIIA) Compliance
+    Department's efforts to achieve Payment Integrity Information Act (PIIA) Compliance
     during the FY 2023 Payment Integrity compliance audit. Once the Department has
     DoD OIG confirmed reliable estimates, the Department will be able to establish
     effective and cost beneficial tolerable rates for the Payment Integrity programs.
@@ -150,9 +150,9 @@ Data_By_Year:
     Financial: 0.0
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '16.63'
-    Overpayments_Within_Control_Why: The Department’s Payment Integrity Commercial
+    Overpayments_Within_Control_Why: The Department's Payment Integrity Commercial
       pay program PIIA objectives targets the Commercial Pay vendors who deliver the
-      goods or perform the services to ensure payment accuracy. The Department’s Payment
+      goods or perform the services to ensure payment accuracy. The Department's Payment
       Integrity Commercial contractual payments require a three-way match between
       contract, invoice and goods receipt and acceptance.  Through internal controls
       and prepayment authorizations overpayments are usually prevented.  The Advana
@@ -418,11 +418,11 @@ Data_By_Year:
     Financial: 0.0
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '11.84'
-    Overpayments_Within_Control_Why: 'The Department’s Payment Integrity Commercial
+    Overpayments_Within_Control_Why: 'The Department''s Payment Integrity Commercial
       pay program PIIA objectives targets the Commercial Pay vendors who deliver the
-      goods or perform the services to ensure payment accuracy. The Department’s contractual
-      payments require a three-way match between contract, invoice, and goods receipt
-      and
+      goods or perform the services to ensure payment accuracy. The Department''s
+      contractual payments require a three-way match between contract, invoice, and
+      goods receipt and
 
       acceptance. Through internal controls and prepayment authorizations overpayments
       are usually prevented. The Advana improper payment tool is used as prepayment

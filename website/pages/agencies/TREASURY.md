@@ -4502,31 +4502,31 @@ Risks:
     Program_Name: Departmental Offices - Cybersecurity Enhancement Account
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2021'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Economic Stabilization Direct Loan Financing
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2022'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Economic Stabilization Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2023'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Emergency Capital Investment Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Emergency Rental Assistance
     Slug: treasury-departmental-offices-emergency-rental-assistance
     Susceptible: 'Yes'
-  - Fiscal_Year: '2021'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Exchange Stabilization Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Federal Financing Bank
@@ -4553,21 +4553,21 @@ Risks:
     Program_Name: Departmental Offices - International Affairs Technical Assistance
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Local Assistance and Tribal Consistency Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Office of Terrorism and Financial Intelligence
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Pandemic Relief for Aviation Workers
     Slug: treasury-departmental-offices-pandemic-relief-for-aviation-w-da17ec73
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Salaries and Expenses
@@ -4595,22 +4595,22 @@ Risks:
       Assistance Grant Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Treasury Forfeiture Fund- Equitable Sharing
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices- Air Carrier Worker Support
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices- Coronavirus Relief Fund -Coronavirus State
       and Local Fiscal Recovery Funds
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices- Department-Wide Systems and Capital Investments
@@ -5091,11 +5091,11 @@ Risks:
     Program_Name: Fiscal Service - Federal Payment - DC Water and Sewer
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Fiscal Service - Federal Payment- School Improvement
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Fiscal Service - Federal Reserve Bank Reimbursement Fund
@@ -5283,7 +5283,7 @@ Risks:
     Program_Name: Interest Charge Domestic International Sales Corporations (IC-DISCs)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Additional Child Tax Credit
     Slug: treasury-internal-revenue-service-additional-child-tax-credi-6179b194
@@ -5293,7 +5293,7 @@ Risks:
     Program_Name: Internal Revenue Service - Advanced Manufacturing Investment Credit
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - American Opportunity Tax Credit
     Slug: treasury-internal-revenue-service-american-opportunity-tax-c-f4ab3ebf
@@ -5324,7 +5324,7 @@ Risks:
     Program_Name: Internal Revenue Service - Credit for Previously Owned Clean Vehicles
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Earned Income Tax Credit
     Slug: treasury-internal-revenue-service-earned-income-tax-credit
@@ -5335,16 +5335,16 @@ Risks:
       Electricity Produced
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Energy Security
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2022'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Healthcare Credit Exceeds Liability
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Informant Reimbursement
@@ -5394,7 +5394,7 @@ Risks:
     Program_Name: Internal Revenue Service - Refund Collection - Interest
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Refundable Premium Assistance Tax Credit
     Slug: treasury-internal-revenue-service-refundable-premium-assista-3c3ccaa3
@@ -5519,11 +5519,11 @@ Risks:
     Program_Name: New markets tax credit
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of Financial Stability - Home Affordable Modification Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of Financial Stability - Troubled Asset Relief Program Equity
@@ -5542,12 +5542,12 @@ Risks:
       Bank
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - Contribution to African Development
       Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - Contribution to Clean Technology
@@ -5601,22 +5601,22 @@ Risks:
     Program_Name: Office of International Assistance - Debt Restructuring
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - Global Environment Facility
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2023'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - Global Food Security
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2023'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - International Fund for Agriculture
       Development
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - Treasury International Assistance
@@ -5706,11 +5706,11 @@ Risks:
     Program_Name: Special Inspector General for Pandemic Recovery
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Special Inspector General for Troubled Asset Relief Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Special deduction for teacher expenses
@@ -5809,7 +5809,7 @@ detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: '0.339999999999
 detail_Compliance_Status: Non-Compliant
 detail_DNP_Discussion: "In FY 2026, the Department of the Treasury (Treasury) continued\
   \ implementation of Do Not Pay (DNP) capabilities to support Executive Order 14249,\
-  \ Protecting America’s Bank Account Against Fraud, Waste, and Abuse, the Payment\
+  \ Protecting America's Bank Account Against Fraud, Waste, and Abuse, the Payment\
   \ Integrity Information Act (PIIA), and OMB Memorandum M-25-32, Preventing Improper\
   \ Payments and Protecting Privacy through Do Not Pay. Treasury expanded technical\
   \ connections to enable award eligibility screening within financial and award systems\
@@ -5841,7 +5841,7 @@ detail_DNP_Discussion: "In FY 2026, the Department of the Treasury (Treasury) co
   \ services such as Batch Matching and Continuous Monitoring are still being used\
   \ to compare agency-submitted files against DNP sources, either as a one-time check\
   \ or through ongoing updates. Screening frequency for Continuous Monitoring varies\
-  \ by file—occurring daily, weekly, or monthly as needed—and, as of August 2026,\
+  \ by file-occurring daily, weekly, or monthly as needed-and, as of August 2026,\
   \ Treasury screened a total of 21,564,644 BatchMatch and Continuous Monitoring (ConMon)\
   \ records. \nAdditionally, Treasury leverages Do Not Pay (DNP) services to enhance\
   \ payment verification processes, including the identification of deceased individuals\
@@ -5864,75 +5864,76 @@ detail_Disposition_of_Funds: Treasury follows the rules of disposition of overpa
   also had amounts disposed to the Office of the Inspector General and to the financial
   management improvement program (FMIP).
 detail_Executive_Summary: "Each year, bureaus and offices (hereafter referred to as\
-  \ “components”) are required to conduct PIIA risk assessments on all material programs\
-  \ (i.e., programs with total non-federal disbursement amounts equal to or greater\
-  \ than $10 million) at least once every three years to identify the risk of susceptibility\
-  \ to significant improper payments.  OMB defines susceptibility to significant improper\
-  \ payments as gross annual improper payments exceeding both 1.5 percent and $10\
-  \ million in total program outlays, or $100 million at any rate. Treasury requires\
-  \ an off-cycle improper payment risk assessment for programs that had a significant\
-  \ change in legislation or funding levels.  For off-cycle years, Treasury requires\
-  \ programs to complete a certification that states there have been no major changes\
-  \ to program funding or legislation that could impact the risk of improper payments.\n\
-  \nIn fiscal year (FY) 2026, 35 programs completed an improper payment risk assessment\
-  \ based on prior year non-federal disbursements.  Three Internal Revenue Service\
-  \ (IRS) programs— U.S. Coronavirus Payments , U.S. Coronavirus Refundable Credits\
-  \ , and Child and Dependent Care Tax Credit—were determined to be susceptible to\
-  \ significant improper payments.  These three programs were deemed susceptible to\
-  \ significant improper payments in prior years, however, since they do not report\
-  \ error rates, they remain in the three-year risk assessment rotation schedule.\
-  \  The remaining 32 programs who conducted risk assessments were determined not\
-  \ susceptible to significant improper payments. \n\nTreasury reports error rates\
-  \ as outlined in PIIA and the OMB Appendix C, for four IRS refundable tax credits\
-  \ (RTCs): 1. Earned Income Tax Credit (EITC), 2. American Opportunity Tax Credit\
-  \ (AOTC), 3. Additional Child Tax Credit (ACTC), and 4. Net Premium Tax Credit (net\
-  \ PTC).  The IRS estimates that for FY 2026, 32.2  percent ($22.7 billion) of the\
-  \ total EITC payments of $70.6 billion were improper.  For the AOTC, the IRS estimates\
-  \ that for FY 2026, 33.8 percent ($1.7 billion) of the total payments of $4.9 billion\
-  \ were improper.  For the ACTC, the IRS estimates that for FY 2026, 15.6 percent\
-  \ ($5.4 billion) of the total payments of $34.3 billion were improper.  For net\
-  \ PTC, the IRS estimates that for FY 2026, 33.3 percent ($1.0 billion) of the total\
-  \ payments of $3.0 billion were improper.  The root cause of these overpayments\
-  \ include the inability to authenticate data, primarily because the data does not\
-  \ exist. Authentication is difficult because the IRS relies primarily on self-reported\
-  \ information from taxpayers, and there is a lack of internal or external databases\
-  \ available with information that would help the IRS determine eligibility.  These\
-  \ overpayments also include the inability to authenticate data due to program design\
-  \ limitations.  Barriers caused by program design occur when information needed\
-  \ to confirm payment accuracy is not available at the time the return is processed.\
-  \  The IRS has a robust enforcement program for its refundable tax credits, which\
-  \ consist of examinations and audits, math error notices, and document matching.\
-  \ Further discussion of these RTCs, along with root cause and mitigation strategies,\
-  \ are summarized in the following sections.\n\nIn addition to the four IRS RTC programs,\
-  \ certain COVID-19 pandemic relief programs were determined to be susceptible to\
-  \ significant improper payments.  Because of their short-term nature, we did not\
-  \ report estimates of improper payments for these programs.  However, Treasury continues\
-  \ to conduct risk assessments of these programs in accordance with OMB guidelines.\n\
-  \nOne of Treasury’s COVID-19 pandemic relief programs, the Emergency Rental Assistance\
-  \ Program (ERA), is susceptible to significant improper payments.  At Congress’\
-  \ direction, Treasury created and implemented this program under extraordinary emergency\
-  \ conditions and on an expedited timeframe.  Treasury is actively identifying and\
-  \ attempting to recover those payments deemed to be improper under this program.\n\
-  \nIn addition, three IRS COVID-19 pandemic relief programs—the Child and Dependent\
-  \ Care Tax Credit (CDCTC), U.S. Coronavirus Payments, and U.S. Coronavirus Refundable\
-  \ Credits—are susceptible to significant improper payments.  The American Rescue\
-  \ Plan Act of 2021 temporarily expanded the CDCTC for Tax Year 2021, including making\
-  \ the credit refundable and increasing the amount of eligible expenses and the maximum\
-  \ credit rate.  The IRS emphasized outreach and education to help taxpayers, tax\
-  \ preparers, and filing platforms understand the temporary eligibility requirements\
-  \ and changes to the credit, rather than relying on additional pre-refund audits.\
-  \  Although the temporary provisions have expired, the IRS continues to address\
-  \ Tax Year 2021 claims through its established compliance process.\n\nTreasury’s\
-  \ Office of Inspector General (OIG) concluded that Treasury was non-compliant with\
-  \ two of the 10 PIIA reporting requirements for FY 25.  Specifically, Treasury did\
-  \ not comply with the requirements to report an improper payment rate of less than\
-  \ 10 percent for four the IRS RTC programs mentioned above (EITC, AOTC, ACTC, and\
-  \ net PTC) and did not demonstrate improvements to payment integrity.  The OIG did\
-  \ not provide any recommendations regarding these non-compliant criteria.  Refundable\
-  \ tax credit overclaims are not a result of internal control weaknesses that the\
-  \ IRS can remediate internally but are factors beyond the Agency’s control under\
-  \ current law and existing authority.  Without significant legislative action and\
-  \ restructuring, meeting a target compliance date is a significant challenge."
+  \ \"components\") are required to conduct PIIA risk assessments on all material\
+  \ programs (i.e., programs with total non-federal disbursement amounts equal to\
+  \ or greater than $10 million) at least once every three years to identify the risk\
+  \ of susceptibility to significant improper payments.  OMB defines susceptibility\
+  \ to significant improper payments as gross annual improper payments exceeding both\
+  \ 1.5 percent and $10 million in total program outlays, or $100 million at any rate.\
+  \ Treasury requires an off-cycle improper payment risk assessment for programs that\
+  \ had a significant change in legislation or funding levels.  For off-cycle years,\
+  \ Treasury requires programs to complete a certification that states there have\
+  \ been no major changes to program funding or legislation that could impact the\
+  \ risk of improper payments.\n\nIn fiscal year (FY) 2026, 35 programs completed\
+  \ an improper payment risk assessment based on prior year non-federal disbursements.\
+  \  Three Internal Revenue Service (IRS) programs- U.S. Coronavirus Payments , U.S.\
+  \ Coronavirus Refundable Credits , and Child and Dependent Care Tax Credit-were\
+  \ determined to be susceptible to significant improper payments.  These three programs\
+  \ were deemed susceptible to significant improper payments in prior years, however,\
+  \ since they do not report error rates, they remain in the three-year risk assessment\
+  \ rotation schedule.  The remaining 32 programs who conducted risk assessments were\
+  \ determined not susceptible to significant improper payments. \n\nTreasury reports\
+  \ error rates as outlined in PIIA and the OMB Appendix C, for four IRS refundable\
+  \ tax credits (RTCs): 1. Earned Income Tax Credit (EITC), 2. American Opportunity\
+  \ Tax Credit (AOTC), 3. Additional Child Tax Credit (ACTC), and 4. Net Premium Tax\
+  \ Credit (net PTC).  The IRS estimates that for FY 2026, 32.2  percent ($22.7 billion)\
+  \ of the total EITC payments of $70.6 billion were improper.  For the AOTC, the\
+  \ IRS estimates that for FY 2026, 33.8 percent ($1.7 billion) of the total payments\
+  \ of $4.9 billion were improper.  For the ACTC, the IRS estimates that for FY 2026,\
+  \ 15.6 percent ($5.4 billion) of the total payments of $34.3 billion were improper.\
+  \  For net PTC, the IRS estimates that for FY 2026, 33.3 percent ($1.0 billion)\
+  \ of the total payments of $3.0 billion were improper.  The root cause of these\
+  \ overpayments include the inability to authenticate data, primarily because the\
+  \ data does not exist. Authentication is difficult because the IRS relies primarily\
+  \ on self-reported information from taxpayers, and there is a lack of internal or\
+  \ external databases available with information that would help the IRS determine\
+  \ eligibility.  These overpayments also include the inability to authenticate data\
+  \ due to program design limitations.  Barriers caused by program design occur when\
+  \ information needed to confirm payment accuracy is not available at the time the\
+  \ return is processed.  The IRS has a robust enforcement program for its refundable\
+  \ tax credits, which consist of examinations and audits, math error notices, and\
+  \ document matching. Further discussion of these RTCs, along with root cause and\
+  \ mitigation strategies, are summarized in the following sections.\n\nIn addition\
+  \ to the four IRS RTC programs, certain COVID-19 pandemic relief programs were determined\
+  \ to be susceptible to significant improper payments.  Because of their short-term\
+  \ nature, we did not report estimates of improper payments for these programs. \
+  \ However, Treasury continues to conduct risk assessments of these programs in accordance\
+  \ with OMB guidelines.\n\nOne of Treasury's COVID-19 pandemic relief programs, the\
+  \ Emergency Rental Assistance Program (ERA), is susceptible to significant improper\
+  \ payments.  At Congress' direction, Treasury created and implemented this program\
+  \ under extraordinary emergency conditions and on an expedited timeframe.  Treasury\
+  \ is actively identifying and attempting to recover those payments deemed to be\
+  \ improper under this program.\n\nIn addition, three IRS COVID-19 pandemic relief\
+  \ programs-the Child and Dependent Care Tax Credit (CDCTC), U.S. Coronavirus Payments,\
+  \ and U.S. Coronavirus Refundable Credits-are susceptible to significant improper\
+  \ payments.  The American Rescue Plan Act of 2021 temporarily expanded the CDCTC\
+  \ for Tax Year 2021, including making the credit refundable and increasing the amount\
+  \ of eligible expenses and the maximum credit rate.  The IRS emphasized outreach\
+  \ and education to help taxpayers, tax preparers, and filing platforms understand\
+  \ the temporary eligibility requirements and changes to the credit, rather than\
+  \ relying on additional pre-refund audits.  Although the temporary provisions have\
+  \ expired, the IRS continues to address Tax Year 2021 claims through its established\
+  \ compliance process.\n\nTreasury's Office of Inspector General (OIG) concluded\
+  \ that Treasury was non-compliant with two of the 10 PIIA reporting requirements\
+  \ for FY 25.  Specifically, Treasury did not comply with the requirements to report\
+  \ an improper payment rate of less than 10 percent for four the IRS RTC programs\
+  \ mentioned above (EITC, AOTC, ACTC, and net PTC) and did not demonstrate improvements\
+  \ to payment integrity.  The OIG did not provide any recommendations regarding these\
+  \ non-compliant criteria.  Refundable tax credit overclaims are not a result of\
+  \ internal control weaknesses that the IRS can remediate internally but are factors\
+  \ beyond the Agency's control under current law and existing authority.  Without\
+  \ significant legislative action and restructuring, meeting a target compliance\
+  \ date is a significant challenge."
 detail_OIG_Recommendations: "Treasury was not compliant with PIIA in FY 2025 because\
   \ the IRS did not report improper payment rates below the statutory 10 percent threshold\
   \ for the Earned Income Tax Credit (EITC), Additional Child Tax Credit (ACTC), American\

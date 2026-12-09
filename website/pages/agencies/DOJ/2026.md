@@ -158,7 +158,7 @@ detail_DNP_Discussion: "Our agency actively utilizes the Do Not Pay (DNP) Workin
   \ Office of Foreign Assets Control (OFAC), Death Master File (DMF), Department of\
   \ Defense Death Data (DOD), and Department of State Death Data (DOS). \n\nThrough\
   \ Continuous Monitoring alone, DOJ has flagged 1,236 address codes on vendor records\
-  \ in our financial system as “Do Not Pay,” helping prevent potentially improper\
+  \ in our financial system as \"Do Not Pay,\" helping prevent potentially improper\
   \ payments; separately, DOJ is live with DNP Payment Verification, which includes\
   \ Bank Account Verification and Taxpayer Identification Number (TIN) screening,\
   \ both of which reject payments that fail verification. Collectively, these preventive\

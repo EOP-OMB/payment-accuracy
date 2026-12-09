@@ -87,7 +87,7 @@ Years_Available:
 - 2022
 detail_Additional_IP_Information: 'During FY26, an internal grant-management review
   identified three duplicate Baskerville Donovan, Inc. invoices totaling $33,153.86
-  under the Gulf Consortium''s Wakulla Springshed Water Quality Protection Program—Otter
+  under the Gulf Consortium''s Wakulla Springshed Water Quality Protection Program-Otter
   Creek Wastewater Treatment Facility Construction project. The Florida Department
   of Environmental Protection previously reimbursed the invoices, and they were later
   included in a RESTORE-funded reimbursement request.
@@ -103,7 +103,7 @@ detail_Additional_IP_Information: 'During FY26, an internal grant-management rev
   was waived. The debts appear in Attachment F under post-payment reviews outside
   payment recapture audits, with $139.27 identified and $0 recovered.
 
-  The formal payment recapture audit conducted by the Council’s shared service provider,
+  The formal payment recapture audit conducted by the Council''s shared service provider,
   ARC, reviewed 677 other payments totaling $4,808,495.88. It identified one payroll-related
   improper payment of $316.32, which was established as an account receivable and
   fully collected in FY26. No formal audit balance remained outstanding.
@@ -137,7 +137,7 @@ detail_Executive_Summary: 'During fiscal year 2026, the Gulf Coast Ecosystem Res
 
   Internal grant-management recovery activities identified $33,153.86 in duplicate
   reimbursements associated with the Gulf Consortium''s Wakulla Springshed Water Quality
-  Protection Program—Otter Creek Wastewater Treatment Facility Construction project.
+  Protection Program-Otter Creek Wastewater Treatment Facility Construction project.
   The amount was fully recovered through a $23,585.86 ASAP repayment and a $9,568.00
   offset against a subsequent ASAP drawdown.
 
@@ -147,7 +147,7 @@ detail_Executive_Summary: 'During fiscal year 2026, the Gulf Coast Ecosystem Res
   payment recapture audit and are reported in Attachment F''s separate outside-audit
   table.
 
-  The formal FY26 payment recapture audit, conducted by the Council’s shared service
+  The formal FY26 payment recapture audit, conducted by the Council''s shared service
   provider, ARC, reviewed 677 other payments totaling $4,808,495.88. It identified
   one payroll-related improper payment of $316.32. The Council established the amount
   as an account receivable and collected it in full during FY26. The formal audit
@@ -155,7 +155,7 @@ detail_Executive_Summary: 'During fiscal year 2026, the Gulf Coast Ecosystem Res
 
   '
 detail_OIG_Recommendations: null
-detail_Overpayment_Conditions_And_Methods: 'The Council’s shared service provider,
+detail_Overpayment_Conditions_And_Methods: 'The Council''s shared service provider,
   ARC, conducted the formal payment recapture audit during FY26. ARC reviewed 677
   other payments totaling $4,808,495.88 and identified one improper payment of $316.32.
   The amount was established as an account receivable and fully collected during FY26.

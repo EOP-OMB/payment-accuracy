@@ -11,12 +11,12 @@ Data_By_Year:
   Corrective_Actions_Proportion: 'The program is taking the following steps to ensure
     that managers, programs, and where appropriate, States and local governments are
     held accountable through annual performance appraisal criteria for meeting the
-    program’s improper payment and unknown payment reduction target. Strengthening
+    program''s improper payment and unknown payment reduction target. Strengthening
     program integrity throughout HHS agencies and programs is a top priority of HHS,
     extending to each of our divisions and programs. As evidence of this focus, each
-    accountable official’s performance plan contains strategic goals that are related
+    accountable official''s performance plan contains strategic goals that are related
     to strengthening program integrity, protecting taxpayer resources, and reducing
-    improper payments. The agency’s IP and UP reduction targets and progress towards
+    improper payments. The agency''s IP and UP reduction targets and progress towards
     meeting those goals are reported annually in the AFR. In addition, the agency
     sets annual GPRA goals related to the improper payment rates and reports quarterly
     on specific corrective actions to address improper payment rates through the quarterly
@@ -115,10 +115,10 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2024
     Description_Action_Taken: "CMS will continue to conduct audits of Part D plan\
-      \ sponsors, with a focus on drugs that are at high-risk for improper payments. \
-      \ Each type of audit is different in scope but has the same goal of educating\
+      \ sponsors, with a focus on drugs that are at high-risk for improper payments.\
+      \  Each type of audit is different in scope but has the same goal of educating\
       \ Part D plan sponsors on issues of fraud, waste, and abuse, as well as identifying,\
-      \ reducing, and recovering improper inappropriate payments under Part D.  Additionally,\
+      \ reducing, and recovering improper inappropriate payments under Part D.  Additionally,\
       \ CMS will continue to conduct program integrity audits of Part D plan sponsors\
       \ to reduce improper payments and identify areas of non-compliance with program\
       \ integrity requirements.  \n"
@@ -142,10 +142,10 @@ Data_By_Year:
     Completion_Date: The corrective action was not fully completed this reporting
       period
     Description_Action_Taken: "CMS conducted audits of Part D plan sponsors, with\
-      \ a focus on drugs that are at high-risk for improper payments.  Each type of\
+      \ a focus on drugs that are at high-risk for improper payments.  Each type of\
       \ audit is different in scope but has the same goal of educating Part D plan\
       \ sponsors on issues of fraud, waste, and abuse, as well as identifying, reducing,\
-      \ and recovering inappropriate payments under Part D.  Additionally, CMS conducts\
+      \ and recovering inappropriate payments under Part D.  Additionally, CMS conducts\
       \ program integrity audits of Part D plan sponsors to reduce improper payments\
       \ and identify areas of non-compliance with program integrity requirements.\
       \  \n"
@@ -285,10 +285,10 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2025
     Description_Action_Taken: CMS will continue to conduct audits of Part D plan sponsors,
-      with a focus on drugs that are at high-risk for improper payments.  Each type
+      with a focus on drugs that are at high-risk for improper payments.  Each type
       of audit is different in scope but has the same goal of educating Part D plan
       sponsors on issues of fraud, waste, and abuse, as well as identifying, reducing,
-      and recovering improper inappropriate payments under Part D.  Additionally,
+      and recovering improper inappropriate payments under Part D.  Additionally,
       CMS will continue to conduct program integrity audits of Part D plan sponsors
       to reduce improper payments and identify areas of non-compliance with program
       integrity requirements.
@@ -385,11 +385,11 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: HHS reports the agency’s improper payment targets
+  IP_Accountability_Description: HHS reports the agency's improper payment targets
     annually in the AFR. In addition, HHS sets annual Government Performance and Results
     Act (GPRA) goals tied to reducing the improper payments. HHS managers are held
     accountable for assessing improper payment rates and taking meaningful steps to
-    address the root causes of error. These efforts are reflected in each manager’s
+    address the root causes of error. These efforts are reflected in each manager's
     performance plan, as appropriate. HHS also reports quarterly on the specific actions
     taken to address the improper payment rates through the quarterly scorecard process
     for high-priority programs, providing a level of public oversight over these efforts.
@@ -513,11 +513,11 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: HHS reports the agency’s improper payment targets
+  IP_Accountability_Description: HHS reports the agency's improper payment targets
     annually in the AFR. In addition, HHS sets annual Government Performance and Results
     Act (GPRA) goals tied to reducing the improper payments. HHS managers are held
     accountable for assessing improper payment rates and taking meaningful steps to
-    address the root causes of error. These efforts are reflected in each manager’s
+    address the root causes of error. These efforts are reflected in each manager's
     performance plan, as appropriate. HHS also reports quarterly on the specific actions
     taken to address the improper payment rates through the quarterly scorecard process
     for high-priority programs, providing a level of public oversight over these efforts.
@@ -597,7 +597,7 @@ Data_By_Year:
     with HHS requirements.
   Corrective_Actions_Proportion: HHS will continue to prioritize and implement effective
     corrective actions and mitigation strategies that reduce improper payments and
-    unknown payments agency‐wide as evidenced by its lower error rate of 4%.  The
+    unknown payments agency-wide as evidenced by its lower error rate of 4%.  The
     actions taken and planned to address failure to access data are proportional to
     the improper payment rate and address the root causes of the improper payments.
     For example, HHS audits Part D plan sponsors to address high-risk drugs and educate
@@ -629,11 +629,11 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: HHS reports the agency’s improper payment targets
+  IP_Accountability_Description: HHS reports the agency's improper payment targets
     annually in the AFR. In addition, HHS sets annual Government Performance and Results
     Act (GPRA) goals tied to reducing the improper payments. HHS managers are held
     accountable for assessing improper payment rates and taking meaningful steps to
-    address the root causes of error. These efforts are reflected in each manager’s
+    address the root causes of error. These efforts are reflected in each manager's
     performance plan, as appropriate. HHS also reports quarterly on the specific actions
     taken to address the improper payment rates through the quarterly scorecard process
     for high-priority programs, providing a level of public oversight over these efforts.

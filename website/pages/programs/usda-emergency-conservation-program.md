@@ -5,13 +5,13 @@ Data_By_Year:
 - Agency_Needs_Satisfied: "Farm Service Agency continues to strategically take the\
     \ necessary steps to strengthen internal controls measures, establish uniform\
     \ consistency for compliance processes, and improve accountability. Farm Service\
-    \ Agency’s aim is to not only make these improvements at the program specific\
+    \ Agency's aim is to not only make these improvements at the program specific\
     \ level but to initiate transformation at the overall arching and broader Agency\
     \ level. \n\nFarm Service Agency will require key resources to continue its progression\
     \ towards strengthening internal controls and addressing the inconsistencies with\
     \ certain programs reporting more than the statutory improper payment threshold\
     \ in fiscal year 2022.   \n\nHuman Capital Needs: National and State Office Compliance\
-    \ Resources - To resolve the Agency’s noncompliance issues in a timely manner,\
+    \ Resources - To resolve the Agency's noncompliance issues in a timely manner,\
     \ strengthen program integrity and accountability and maintain an ongoing compliance\
     \ oversight strategy, additional compliance staff will be crucial for Farm Service\
     \ Agency to build a comprehensive and robust compliance program.  \n\nFarm Service\
@@ -21,19 +21,19 @@ Data_By_Year:
     \ year 2019 from Farm Service Agency to the Farm Production and Conservation Business\
     \ Center, Performance, Accountability and Risk Division during the Farm Production\
     \ and Conservation Business Center reorganization.  This transfer caused a hardship\
-    \ on Farm Service Agency’s internal controls program and significant resource\
+    \ on Farm Service Agency's internal controls program and significant resource\
     \ and specialized knowledge gaps are still prevalent today, which is contributing\
-    \ to Farm Service Agency’s capacity to timely and adequately address various compliance\
+    \ to Farm Service Agency's capacity to timely and adequately address various compliance\
     \ issues and requirements.  Farm Service Agency and Performance, Accountability\
     \ and Risk Division are evaluating the current set up to seek improvements as\
     \ it relates to Farm Service Agency program compliance.  In addition, Farm Service\
-    \ Agency’s existing staff continues to be stretched with the responsibilities\
+    \ Agency's existing staff continues to be stretched with the responsibilities\
     \ of training new staff, administering Farm Service Agency programs, performing\
     \ existing County Operations Reviewers duties, and addressing new compliance requirements,\
     \ all as collateral duties. Farm Service Agency and Performance, Accountability\
     \ and Risk Division are developing a new work plan to better address this issue\
     \ and goal by first quarter fiscal year 2023 to define an improved workplan to\
-    \ support compliance review.\n\nInformation Systems’ Needs – Farm Service Agency\
+    \ support compliance review.\n\nInformation Systems' Needs - Farm Service Agency\
     \ is positioning itself to take preventive measures through automated processes\
     \ that are built into business systems to reduce errors.  Automation improves\
     \ productivity and enforces procedural compliance; therefore, Farm Service Agency\
@@ -44,7 +44,7 @@ Data_By_Year:
     \ meet the implementation demands of pandemic, emergency, and disaster programs\
     \ and 2) interface systems to allow data sharing and eliminate manual/duplicative\
     \ entries and processes. \n\nSeveral transactional program systems and software\
-    \ “work arounds” and manual processes still exist that are contributing to the\
+    \ \"work arounds\" and manual processes still exist that are contributing to the\
     \ increase of program improper payments. Funding is needed to resolve current\
     \ deficiencies and build internal controls requirements within these systems.\
     \ \n\nFrom an internal controls oversight perspective, Farm Service Agency has\
@@ -54,11 +54,11 @@ Data_By_Year:
     \ and Tracking System are to improve oversight capabilities to State and National\
     \ program managers, supplement data mining efforts and formally document review\
     \ results for program analysis and enrichment. This effort is ongoing and is planned\
-    \ through fiscal year 2024. \n\nOther Infrastructures Needs - As part of the Agency’s\
+    \ through fiscal year 2024. \n\nOther Infrastructures Needs - As part of the Agency's\
     \ new integrated compliance plan, the design will incorporate further actions\
     \ to address meeting program reduction targets, including but not limited to:\
     \ 1) changing the current sampling methodology to using better sound statistical,\
-    \ survey, and data collection methodologies that elevate past issues of  “oversampling”\
+    \ survey, and data collection methodologies that elevate past issues of  \"oversampling\"\
     \ and inefficient use of resources, while also ensuring the program dollars are\
     \ delivered to all producers who are legally entitled to them; 2) utilizing a\
     \ risk-based approach, where program risks and risk tolerances are identified\
@@ -158,7 +158,7 @@ Data_By_Year:
       \ (Revision 7) was issued, joint training with Farm Service Agency and Natural\
       \ Resource Conservation Service state and county offices to discuss the new\
       \ policies and procedures was held on July 7, 2021. Trainings are posted on\
-      \ the Agency’s Deputy Administrator for Farm Programs internal training website\
+      \ the Agency's Deputy Administrator for Farm Programs internal training website\
       \ and available to all Farm Service Agency employees. \nCommunications were\
       \ made by establishing monthly teleconferences with State Offices with the main\
       \ purpose of focusing on program deficiencies for improving improper payment\
@@ -283,7 +283,7 @@ Data_By_Year:
   End_Date: 09/2022
   Future_Outlook_Has_Baseline: 'Yes'
   Future_Outlook_Reduction_Vs_Estimated: With the implementation of the current corrective
-    actions and the planned corrective actions for the program, it is the agency’s
+    actions and the planned corrective actions for the program, it is the agency's
     anticipation that the projected reduction target will be less than the estimated
     future improper payment rate.
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
@@ -318,14 +318,14 @@ Data_By_Year:
   Overpayment_Mitigations_Taken: Change Process
   Payment_Accuracy_Rate: 59.593228309428646
   Program_Additional_Information: The Conservation Division within Farm Service Agency
-    has historically communicated to field employee’s improper payment percentages
-    and findings which influence the program’s annual proper payment percentage. National
+    has historically communicated to field employee's improper payment percentages
+    and findings which influence the program's annual proper payment percentage. National
     training and monthly calls are provided for field staff covering program policies
     and payment errors. Online training materials such as PowerPoint presentations,
     recorded trainings, worksheets, videos, forms, and specialized third-party crop
     resources are made available for field staff.
   Program_Design_or_Structural_Issue: 13.25
-  Resources_Requested_For_IP: The fiscal year 2024 President’s Budget and the fiscal
+  Resources_Requested_For_IP: The fiscal year 2024 President's Budget and the fiscal
     year 2025 Department Estimates submitted to Office of Management and Budget does
     not include funding levels to support the required software enhancements to increase
     application controls.  Due to budget constraints for the agency approved funding
@@ -416,10 +416,10 @@ Data_By_Year:
       \ Director and District Director review process and producer spot checks to\
       \ Internal Review Documentation and Tracking System, with full implementation\
       \ expected in Fiscal Year2024. Internal Review Documentation and Tracking System\
-      \ will serve as Farm Service Agency’s tool to make certain reviews are timely\
+      \ will serve as Farm Service Agency's tool to make certain reviews are timely\
       \ completed and review results are monitored and evaluated to ensure Emergency\
       \ Conservation Program-Disasters policies are being followed.  Farm Service\
-      \ Agency’s Internal Review Documentation and Tracking System is a centralized,\
+      \ Agency's Internal Review Documentation and Tracking System is a centralized,\
       \ automated internal control tracking system that allows users and management\
       \ at all levels to complete and track program audits and reviews. \n"
     Mitigation_Strategy: app1_1
@@ -471,10 +471,10 @@ Data_By_Year:
       the Emergency Conservation Program County Executive Director and District Director
       review process and producer spot checks to Internal Review Documentation and
       Tracking System, with full implementation expected in Fiscal Year2024. Internal
-      Review Documentation and Tracking System will serve as Farm Service Agency’s
+      Review Documentation and Tracking System will serve as Farm Service Agency''s
       tool to make certain reviews are timely completed and review results are monitored
       and evaluated to ensure Emergency Conservation Program-Disasters policies are
-      being followed.  Farm Service Agency’s Internal Review Documentation and Tracking
+      being followed.  Farm Service Agency''s Internal Review Documentation and Tracking
       System is a centralized, automated internal control tracking system that allows
       users and management at all levels to complete and track program audits and
       reviews.
@@ -559,17 +559,17 @@ Data_By_Year:
       \  The updated form reflects new software function and validations.\n\nAs an\
       \ actionable item, a decision memorandum of new policy has been approved by\
       \ Deputy Administrator for Farm Programs (July 2024) to require employees:\n\
-      \n•\tPrior to Approval:  the CCC-770 be completed by Program Technicians and\
+      \n-\tPrior to Approval:  the CCC-770 be completed by Program Technicians and\
       \ County Executive Directors in its entirety for all Emergency Conservation\
       \ Program-Disasters and Emergency Forest Restoration Program applications. Require\
       \ the District Directors to review and sign the CCC-770 for the first 5 applications\
       \ prior to County Office Committee approval, or 10 applications if the County\
       \ Office has not implemented Emergency Conservation Program-Disasters within\
-      \ the last 2 years. \n\n•\tPrior to Payment:  the CCC-770 be completed by Program\
+      \ the last 2 years. \n\n-\tPrior to Payment:  the CCC-770 be completed by Program\
       \ Technicians and County Executive Directors in its entirety (excluding spot\
       \ check) for all agreements prior to payment. Require the District Directors\
       \ to review and sign the CCC-770 in its entirety (excluding spot check) for\
-      \ the first 5-10 applications prior to payment. \n\n•\tA percentage of paid\
+      \ the first 5-10 applications prior to payment. \n\n-\tA percentage of paid\
       \ Emergency Conservation Program-Disasters agreements to be reviewed by the\
       \ State Office Program Specialist to ensure adherence to policy and proper payments.\
       \  A minimum of 5% of paid agreements will be required for State Office review.\
@@ -579,27 +579,27 @@ Data_By_Year:
       \ to require additional State Office reviews based on the results of 5% review.\
       \  \n\nThese efforts will ensure the maintenance of employee accountability\
       \ at all levels.\n\nThe following are related to the CCC-770 checklist:\n\n\
-      •\tImplementation: This section of the form assists County Offices in the Emergency\
+      -\tImplementation: This section of the form assists County Offices in the Emergency\
       \ Conservation Program-Disasters application processing phase or signup phase,\
       \ ensuring all eligibility requirements are met and the required forms are completed.\
-      \ District Director concurrence is included.\n\n•\tApproval:  This section of\
+      \ District Director concurrence is included.\n\n-\tApproval:  This section of\
       \ the form assists County Offices in the application approval phase ensuring\
       \ all eligibility is completed, required producer signatures are obtained and\
       \ that proper delegations of authority are completed and documented in County\
       \ Office Committee minutes.  This will also ensure that applications and revised\
       \ applications contain all required producer signatures as well as Farm Service\
       \ Agency representative approval signatures before obligating funds for the\
-      \ application.\n\n•\tProcessing Cost Share:  This section of the form assists\
+      \ application.\n\n-\tProcessing Cost Share:  This section of the form assists\
       \ County Offices in the processing cost share phase.  This review ensures all\
       \ required supporting documentation is on file and second party reviews have\
       \ been completed.  This will serve as another level of review ensuring revised\
       \ applications because of practice extents changing and all required producer\
       \ signatures and Farm Service Agency representative signatures are obtained.\n\
-      \n•\tPayments:  This section of the form assists County Offices ensure producers\
+      \n-\tPayments:  This section of the form assists County Offices ensure producers\
       \ meet all eligibility requirements and all producers receiving shares are listed\
-      \ on the FSA-801C’s, before any payments are issued. District Director concurrence\
+      \ on the FSA-801C's, before any payments are issued. District Director concurrence\
       \ is required prior to payment, and concurrence is documented on the form.\n\
-      \n•\tProducer Spot Checks:  This section of the form assists County Offices\
+      \n-\tProducer Spot Checks:  This section of the form assists County Offices\
       \ in the process of producer spot checking Emergency Conservation Program-Disasters\
       \ practices within the lifespan of the practice.\n\n"
     Mitigation_Strategy: atp4_1
@@ -629,13 +629,13 @@ Data_By_Year:
     At this time, it is determined that a minimum of $200,000 will be needed for future
     software enhancements.  The new Emergency Conservation Program-Disasters software
     (released January 2024) will be enhanced as the needs are identified, prioritized
-    and approved for provisioning.  Such enhancements will improve the Agency’s ability
+    and approved for provisioning.  Such enhancements will improve the Agency''s ability
     to monitor program implementation.
 
     '
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy: "As it relates to “statutory requirements not met”,\
-    \ The completion of the CCC-770 ECP-1 or ECP-3 in its entirety for all approvals\
+  Corrective_Actions_Adequacy: "As it relates to \"statutory requirements not met\"\
+    , The completion of the CCC-770 ECP-1 or ECP-3 in its entirety for all approvals\
     \ and payments ensure compliance of all statutory requirements. If the preparers,\
     \ County Executive Directors and District Directors sign the CCC-770s without\
     \ meeting the statutory requirements, then as stated on the CCC-770, it will be\
@@ -651,12 +651,12 @@ Data_By_Year:
     \ plan, sample program records, conduct assessment reviews, monitor reviews, and\
     \ document the results.\n\nThe above corrective actions are adequate to address\
     \ the cause of the improper payments. \n"
-  Corrective_Actions_Association: "As it relates to “statutory requirements not met,\n\
-    \n•\tThe completion of the CCC-770 ECP-1 or ECP-3 in its entirety for every approval\
+  Corrective_Actions_Association: "As it relates to \"statutory requirements not met,\n\
+    \n-\tThe completion of the CCC-770 ECP-1 or ECP-3 in its entirety for every approval\
     \ and every payment ensures compliance of all statutory requirements. If the preparers,\
     \ County Executive Directors and District Directors sign the CCC-770s without\
     \ meeting the statutory requirements, then as stated on the CCC-770, the CCC-770\
-    \ will be used to hold the responsible party accountable.   \n\n•\tUtilizing the\
+    \ will be used to hold the responsible party accountable.   \n\n-\tUtilizing the\
     \ Internal Review Documentation Tracking System for the oversight of the County\
     \ Executive Director and District Director reviews, will give Farm Service Agency\
     \ the ability to plan, sample program records, conduct assessment reviews, monitor\
@@ -673,8 +673,8 @@ Data_By_Year:
     \ then as stated on the CCC-770, the CCC-770 will be used to hold the responsible\
     \ party accountable. \n\nIncorporating Emergency Conservation Program-Disasters\
     \ into Internal Review and Documentation Tracking System will allow Program Managers\
-    \ the ability to:\n•\tconduct and monitor assessment reviews, monitor reviews,\
-    \ and \n•\tdocument the results of the reviews\n•\tevaluate the progress of the\
+    \ the ability to:\n-\tconduct and monitor assessment reviews, monitor reviews,\
+    \ and \n-\tdocument the results of the reviews\n-\tevaluate the progress of the\
     \ corrective actions with timely follow-up and status updates of any corrective\
     \ actions.\n\nThe above corrective actions will be effectively implemented and\
     \ prioritized within the agency to reduce improper payments.\n"
@@ -693,12 +693,12 @@ Data_By_Year:
     \ related to the Fiscal Year 2023 findings and root causes.\n\nInternal Review\
     \ Documentation Tracking System will give Farm Service Agency the ability to plan,\
     \ sample program records, conduct assessment reviews, monitor reviews, and document\
-    \ the results.\n\nThese corrective actions are sufficient to mitigate program’s\
+    \ the results.\n\nThese corrective actions are sufficient to mitigate program's\
     \ improper dollars of $0.47 million related to statutory requirements not met.\n"
   End_Date: 09/2023
   Future_Outlook_Has_Baseline: 'Yes'
   Future_Outlook_Reduction_Vs_Estimated: With the implementation of the current corrective
-    actions and the planned corrective actions for the program, it is the agency’s
+    actions and the planned corrective actions for the program, it is the agency's
     anticipation that the projected reduction target will be less than the estimated
     future improper payment rate.
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
@@ -721,22 +721,22 @@ Data_By_Year:
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "Farm Service Agency incorporated an accountability\
     \ mechanism into the performance plans applicable to supervisory positions, as\
-    \ specified in Notice PM-3076 “Fiscal Year 2024 Performance Plans” (published\
+    \ specified in Notice PM-3076 \"Fiscal Year 2024 Performance Plans\" (published\
     \ October 30, 2023), to ensure adequate internal controls compliance for all programs\
     \ are in place to improve future program delivery and reduce improper payments.\
-    \ The standards require supervisors to:\n\n•\tTimely address any Payment Integrity\
+    \ The standards require supervisors to:\n\n-\tTimely address any Payment Integrity\
     \ Information Act findings and that training is provided to employees to improve\
-    \ future program delivery and reduce improper payments.\n\n•\tEnsure automation\
-    \ specialists are including program integrity in software.\n\n•\tWork collaboratively\
+    \ future program delivery and reduce improper payments.\n\n-\tEnsure automation\
+    \ specialists are including program integrity in software.\n\n-\tWork collaboratively\
     \ to proactively include processes for program integrity and proper audit trail\
-    \ in software.\n\n•\tProactively includes processes for program integrity in procedure,\
+    \ in software.\n\n-\tProactively includes processes for program integrity in procedure,\
     \ provides timely monitoring of program administration, alerts supervisor immediately\
-    \ as issues of potential concern arise.\n\n•\tAlert supervisor immediately as\
+    \ as issues of potential concern arise.\n\n-\tAlert supervisor immediately as\
     \ issues of potential concern arise.\n\nSenior Agency Officials will be accountable\
     \ for the compliance progress for Emergency Conservation Program-Disasters, engaging\
     \ field staff when applicable, and oversight support of the Office of Management\
-    \ and Strategy follow up activities:\n \n·\tJohn J. Berge, Acting Deputy Administrator\
-    \ for Farm Programs (DAFP)\n·\tMarcus Graham, Deputy Administrator for Field Operations\
+    \ and Strategy follow up activities:\n \n-\tJohn J. Berge, Acting Deputy Administrator\
+    \ for Farm Programs (DAFP)\n-\tMarcus Graham, Deputy Administrator for Field Operations\
     \ (DAFO)\n"
   IP_Current_Year_Plus_1_Amount: 60.62
   IP_Unknown_Current_Year_Plus_1_Rate: 0.4041333333
@@ -759,7 +759,7 @@ Data_By_Year:
     \ that a minimum of $200,000 will be needed for future software enhancements.\
     \  The new Emergency Conservation Program-Disasters software (released January\
     \ 2024) will be enhanced as the needs are identified, prioritized and approved\
-    \ for provisioning.  Such enhancements will improve the Agency’s ability to monitor\
+    \ for provisioning.  Such enhancements will improve the Agency's ability to monitor\
     \ program implementation.\n\nDue to Farm Service Agency information technology\
     \ budget constraints, Farm Service Agency will request funding above the information\
     \ technology budget through the Fiscal Year 2025 Commodity Credit Corporation\
@@ -769,7 +769,7 @@ Data_By_Year:
   Technical_IP_Actions_Taken: Automation, Change Process, Predictive Analytics, Training
   Technical_IP_Amount: '0.47'
   Technical_IP_Causes: "The root cause for this category was related to not following\
-    \ statutory requirements. The agency’s internal assessment of Emergency Conservation\
+    \ statutory requirements. The agency's internal assessment of Emergency Conservation\
     \ Program-Disasters identified the leading causes for improper payments to be\
     \ administrative in nature, resulting in processing errors, insufficient documentation,\
     \ and inability to authenticate producer eligibility.  These errors included applications\
@@ -786,9 +786,9 @@ Data_By_Year:
     \ in a state or county/parish.  The levels of experience and quality of training\
     \ for personnel responsible for making program determinations or certifying payments\
     \ is a contributing factor to the non-compliance. \n"
-  Tolerable_Rate_Not_Determined_Reason: The agency’s target rate for Emergency Conservation
+  Tolerable_Rate_Not_Determined_Reason: The agency's target rate for Emergency Conservation
     Program-Disasters is to have an improper payment percentage below 10 percent,
-    however this may not represent the definition of a “tolerable rate”.  All corrective
+    however this may not represent the definition of a "tolerable rate".  All corrective
     actions taken by the agency have been implemented with the goal to be within the
     10 percent threshold.
   Underpayment_Mitigations_Planned: Audit, Automation, Training
@@ -808,10 +808,10 @@ Data_By_Year:
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '43.32'
     Overpayments_Within_Control_Why: "The root cause of these improper payments was\
-      \ failure to access data.  The following describe the findings:\n\n•\tFSA-848A\
+      \ failure to access data.  The following describe the findings:\n\n-\tFSA-848A\
       \ (Cost-Share Agreement) was not signed by the participant before payment was\
-      \ issued. \n•\tFSA-848B (Cost-Share Performance Certification and Payment) was\
-      \ not signed by the participant before \n        payment was issued. \n•\tEvidence\
+      \ issued. \n-\tFSA-848B (Cost-Share Performance Certification and Payment) was\
+      \ not signed by the participant before \n        payment was issued. \n-\tEvidence\
       \ to determine proper cost-share payment was not on file or was inadequate.\
       \ \nThe completion of the CCC-770 ECP-1 or ECP-3 in its entirety for every approval\
       \ and every payment ensures compliance and access to all data needed. If the\
@@ -820,17 +820,17 @@ Data_By_Year:
       \ the CCC-770 will be used to hold the responsible party accountable.  \n\n\
       Farm Service Agency incorporated an accountability mechanism into the performance\
       \ plans applicable to supervisory positions, as specified in Notice PM-3076\
-      \ “Fiscal Year 2024 Performance Plans” (published October 30, 2023), to ensure\
+      \ \"Fiscal Year 2024 Performance Plans\" (published October 30, 2023), to ensure\
       \ adequate internal controls compliance for all programs are in place to improve\
       \ future program delivery and reduce improper payments. The standards require\
-      \ supervisors to:\n\n•\tTimely address any Payment Integrity Information Act\
+      \ supervisors to:\n\n-\tTimely address any Payment Integrity Information Act\
       \ findings and that training is provided to employees to improve future program\
-      \ delivery and reduce improper payments.\n\n•\tEnsure automation specialists\
-      \ are including program integrity in software.\n\n•\tWork collaboratively to\
+      \ delivery and reduce improper payments.\n\n-\tEnsure automation specialists\
+      \ are including program integrity in software.\n\n-\tWork collaboratively to\
       \ proactively include processes for program integrity and proper audit trail\
-      \ in software.\n\n•\tProactively includes processes for program integrity in\
+      \ in software.\n\n-\tProactively includes processes for program integrity in\
       \ procedure, provides timely monitoring of program administration, alerts supervisor\
-      \ immediately as issues of potential concern arise.\n\n•\tAlert supervisor immediately\
+      \ immediately as issues of potential concern arise.\n\n-\tAlert supervisor immediately\
       \ as issues of potential concern arise.\n"
   overpayments_eligibility:
   - Key: cyp2_dit2_1
@@ -867,7 +867,7 @@ Data_By_Year:
     to reduce improper payments and unknown payments to a level below which further
     expenditures to reduce improper payments would cost more than the amount those
     expenditures would save in prevented or recovered improper payments. Due to reductions
-    in FSA’s budget, staffing losses and recent retirements, FSA has found it challenging
+    in FSA's budget, staffing losses and recent retirements, FSA has found it challenging
     to sustain a consistent internal control effort and maintain the capacity required
     to further decrease improper payment risks. These resource constraints limit the
     Agency ability to fully implement and sustain systems and oversight mechanisms
@@ -878,7 +878,7 @@ Data_By_Year:
     \ mining for programmatic anomalies, recommending policy or procedure changes,\
     \ and issuing or implementing other targeted initiatives. This strategic, coordinated\
     \ approach ensures that corrective actions are both effective and aligned with\
-    \ broader compliance and program integrity goals. \nFSA’s comprehensive analysis\
+    \ broader compliance and program integrity goals. \nFSA's comprehensive analysis\
     \ of improper payment finding types enables the development of targeted corrective\
     \ action plans based on cause category, error types, locations, and other key\
     \ variables. From there, corrective action plans are designed to influence or\
@@ -890,7 +890,7 @@ Data_By_Year:
     \ enhancements that will reduce improper payments in future years. These corrective\
     \ actions are effectively implemented and prioritized within the agency to reduce\
     \ improper payments.\n"
-  Corrective_Actions_Appropriateness: "FSA’s corrective actions efforts for the ECP\
+  Corrective_Actions_Appropriateness: "FSA's corrective actions efforts for the ECP\
     \ program focused on addressing these (5) improper payment issues: \n1)\tProgram\
     \ eligibility for supporting documentation of actual cost is not on file or was\
     \ inadequate; ineligible land/crop; environmental documentation was missing or\
@@ -904,14 +904,14 @@ Data_By_Year:
     \ cost; incorrect cost share level; cost of practice or component were calculated\
     \ incorrectly; incorrect component rates; incorrect payment scenario rates; incorrect\
     \ allowable cost of payment scenarios was used in the payment calculation. \n\
-    4)\tConservation compliance – AD-1026 (Highly Erodible Land Conservation and Wetland\
-    \ Conservation) not on file. \n5)\tPayment eligibility – CCC-902 (Farm Operating\
+    4)\tConservation compliance - AD-1026 (Highly Erodible Land Conservation and Wetland\
+    \ Conservation) not on file. \n5)\tPayment eligibility - CCC-902 (Farm Operating\
     \ Plan) was not on file or was inadequate. \n\nTo correct these deficiencies and\
     \ strengthen overall program integrity, FSA implemented a comprehensive set of\
-    \ corrective actions across (4) major areas – Policy, Software Enhancements, Training,\
+    \ corrective actions across (4) major areas - Policy, Software Enhancements, Training,\
     \ and Internal Control Processes. The paragraphs below describe the actions taken\
     \ or planned within each of these categories to mitigate and reduce improper payments\
-    \ and improve program compliance. \nPolicy:\n•\tFSA issued Notice ECP-95: New\
+    \ and improve program compliance. \nPolicy:\n-\tFSA issued Notice ECP-95: New\
     \ Requirements for Using CCC-770 ECP Checklists, in January 2025, which required\
     \ a checklist for:\no\t all submitted agreements through approval\no\t all agreement\
     \ revisions through approval\no\tissuance of a partial payment \no\tissuance of\
@@ -920,16 +920,16 @@ Data_By_Year:
     \ specific requirements are properly reviewed and completed before payment is\
     \ approved. Expanding on the requirement to conduct these quality assurance reviews\
     \ is expected to reduce administrative errors. Results are to be reported annually\
-    \ in January. \n•\tFSA re-issued Notice ECP-98: Supporting Documentation of ECP\
+    \ in January. \n-\tFSA re-issued Notice ECP-98: Supporting Documentation of ECP\
     \ Certification and Performance in September 2025, to strengthen supporting documentation\
     \ for program eligibility and revises the requirement for ECP participants to\
-    \ submit documentation of performance and cost. Actions are ongoing. \n•\tFSA\
+    \ submit documentation of performance and cost. Actions are ongoing. \n-\tFSA\
     \ annually issues an internal directive for field staff that identifies common/program\
     \ specific error findings, the applicable policy references, and instructions\
     \ for resolving errors identified through the National Payment Integrity Review.\
     \ The Agency anticipates releasing a notice for fiscal year 2025 National Payment\
     \ Integrity Review findings, with a planned completion date of January 2026. \n\
-    •\tAdditionally, FSA’s Administrator issued an internal compliance memo to all\
+    -\tAdditionally, FSA's Administrator issued an internal compliance memo to all\
     \ FSA employees on April 18, 2025, which reinforced the importance of program\
     \ integrity, set expectations for staff to proactively address internal and external\
     \ compliance findings and corrective actions and announced planned and reiterated\
@@ -938,46 +938,46 @@ Data_By_Year:
     \ in January 2024 and apply to disasters occurring fiscal year 2024 and forward,\
     \ contain validations to prevent many of the frequent payment integrity findings\
     \ and are active for future ECP applications. The new software enhancements: \
-    \ \n•\tVerify subsidiary flags (AD-1026 Compliance) and business file (CCC-902\
-    \ Farm Operating Plan).\n•\tRequire the FSA-23 (Determining Agricultural Market\
+    \ \n-\tVerify subsidiary flags (AD-1026 Compliance) and business file (CCC-902\
+    \ Farm Operating Plan).\n-\tRequire the FSA-23 (Determining Agricultural Market\
     \ Value and Cost Share Per Acre Worksheet) to be uploaded into the software with\
     \ automated calculations to ensure the total payment for a single event will not\
     \ exceed 50 percent of the agricultural value of the land/or value of animal units\
-    \ after calculated and entered into software; and  \n•\tIncorporate geographic\
+    \ after calculated and entered into software; and  \n-\tIncorporate geographic\
     \ information system (GIS) mapping to more accurately identify areas of damage\
     \ and acreages instead of using paper maps and estimating acres affected by the\
-    \ disaster.  \n•\tAutomate scenarios by location of the damage. Only scenarios\
+    \ disaster.  \n-\tAutomate scenarios by location of the damage. Only scenarios\
     \ available for that state will appear in the software. This change should lower\
-    \ the risk of typos.\n•\tPrevent allowable costs from being entered into the software.\
+    \ the risk of typos.\n-\tPrevent allowable costs from being entered into the software.\
     \ Rather, the completed extent of the practice is entered, and the software calculates\
     \ the flat rate of the allowable cost and the payment automatically, reducing\
     \ potential manual errors. The Internal Review and Documentation Tracking System\
-    \ (IRDTS) will serve as FSA’s tool to make certain reviews are timely completed\
+    \ (IRDTS) will serve as FSA's tool to make certain reviews are timely completed\
     \ and review results are monitored and evaluated to ensure ECP policies are being\
-    \ followed.\nTraining:\n•\tWebinar/virtual training sessions on an as-needed-basis\
+    \ followed.\nTraining:\n-\tWebinar/virtual training sessions on an as-needed-basis\
     \ as well the 3rd Thursday of each month were established and are ongoing, to\
     \ ensure all State Office staff are aware of updated policy requirements and clarifications\
     \ to all requirements. Training topics include not only hot topics, but also topics\
-    \ that target payment integrity deficiencies.\nInternal Control Process:\n•\t\
+    \ that target payment integrity deficiencies.\nInternal Control Process:\n-\t\
     Completed March 2025, FSA published the Payment Integrity Information Act Dashboard\
     \ that includes all high risk tested programs (including ECP) and based on improper\
     \ payment findings from fiscal 2021-2024. This dashboard adds another data source\
     \ for FSA, providing the ability to identify targeted training needs across States\
     \ and County Offices and helps to assess if current root causes are new or perennially\
-    \ repeated. \n•\tIn addition, ECP is planned to be incorporated into the IRDTS\
+    \ repeated. \n-\tIn addition, ECP is planned to be incorporated into the IRDTS\
     \ February 2026, to electronically track County Executive Director (CED) and District\
     \ Director (DD) reviews, and producer spot-check findings and corrective actions\
-    \ captured by the FSA 770 Checklists. \n•\tSpot checks/data mining activities\
+    \ captured by the FSA 770 Checklists. \n-\tSpot checks/data mining activities\
     \ to detect anomalies are being conducted to ensure training is provided at critical\
-    \ times and prior to deadlines. These actions are ongoing. \n•\tFSA has required\
+    \ times and prior to deadlines. These actions are ongoing. \n-\tFSA has required\
     \ all identified high risk programs to have a Program Internal Control Plan (ICP)\
     \ that outlines program risks, their risk levels and a Risk Matrix that identifies\
-    \ internal control actions taken to mitigate risks. ECP’s ICP has been amended,\
+    \ internal control actions taken to mitigate risks. ECP's ICP has been amended,\
     \ and a Risk Matrix has been developed September 2025, to assist in improving\
     \ program integrity. \nAlthough the ECP improper payment rate increased from fiscal\
     \ year 2024, the agency implemented several enhancements that will reduce improper\
     \ payments in future years. \n"
-  Corrective_Actions_Proportion: "FSA’s corrective actions efforts for the ECP program\
+  Corrective_Actions_Proportion: "FSA's corrective actions efforts for the ECP program\
     \ focused on addressing these (5) improper payment issues: \n1)\tProgram eligibility\
     \ for supporting documentation of actual cost is not on file or was inadequate;\
     \ ineligible land/crop; environmental documentation was missing or was inadequate;\
@@ -991,9 +991,9 @@ Data_By_Year:
     \ land; ineligible cost; incorrect cost share level; cost of practice or component\
     \ were calculated incorrectly; incorrect component rates; incorrect payment scenario\
     \ rates; incorrect allowable cost of payment scenarios was used in the payment\
-    \ calculation. (estimated $12.1M)\n4)\tConservation compliance – AD-1026 (Highly\
+    \ calculation. (estimated $12.1M)\n4)\tConservation compliance - AD-1026 (Highly\
     \ Erodible Land Conservation and Wetland Conservation) not on file. (estimated\
-    \ $2.7M)\n5)\tPayment eligibility – CCC-902 (Farm Operating Plan) was not on file\
+    \ $2.7M)\n5)\tPayment eligibility - CCC-902 (Farm Operating Plan) was not on file\
     \ or was inadequate. (estimated $340K)\n\nFSA, in coordination with the Performance,\
     \ Accountability and Risk Division of the Farm Production and Conservation (FPAC)\
     \ Business Center, conducts a comprehensive analysis of improper payment results\
@@ -1003,7 +1003,7 @@ Data_By_Year:
     \ actions proportional to the severity of the associated improper payments all\
     \ while being cognitive of available resources and burdens. These efforts help\
     \ ensure corrective actions are directly linked to specific findings and are carried\
-    \ out with the intent of reducing future improper payments. FSA’s corrective actions\
+    \ out with the intent of reducing future improper payments. FSA's corrective actions\
     \ related to policy, software enhancements, training, staff development and internal\
     \ control process improvements address the causes of improper payments and are\
     \ proportional to the severity of improper payments."
@@ -1031,15 +1031,15 @@ Data_By_Year:
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "In fiscal year 2022, to address program integrity\
     \ and accountability deficiencies, FSA incorporated internal control accountability\
-    \ requirements into annual performance plans beginning with FSA Notice PM – 3051.\
+    \ requirements into annual performance plans beginning with FSA Notice PM - 3051.\
     \ These added criteria require supervisors to establish, document and maintain\
     \ adequate internal controls to support compliant program delivery and reduce\
-    \ improper payments.\nIn FSA Notice PM – 3068, issued in fiscal year 2023, FSA\
+    \ improper payments.\nIn FSA Notice PM - 3068, issued in fiscal year 2023, FSA\
     \ expanded these accountability standards to both supervisory and non-supervisory\
-    \ headquarter positions, modifying the “Mission Results” element to include explicit\
-    \ expectations for internal control compliance, monitoring and corrective action\
-    \ implementation. These performance expectations have been carried forward and\
-    \ are now included in performance plans every fiscal year for all supervisory\
+    \ headquarter positions, modifying the \"Mission Results\" element to include\
+    \ explicit expectations for internal control compliance, monitoring and corrective\
+    \ action implementation. These performance expectations have been carried forward\
+    \ and are now included in performance plans every fiscal year for all supervisory\
     \ and non-supervisory positions.\nAnnual performance plan criteria require personnel,\
     \ especially supervisors, to ensure improper payments are prevented through control\
     \ activities and overpayments are promptly detected, documented, reported and\
@@ -1047,28 +1047,28 @@ Data_By_Year:
     \ ability to make sure staff follow required review procedures, maintain accuracy\
     \ in program certifications and take timely corrective actions when errors or\
     \ deficiencies are identified.\nInternal control accountability applies to:\n\
-    •\tsupervisors at all levels, who must establish and maintain an effective control\
+    -\tsupervisors at all levels, who must establish and maintain an effective control\
     \ environment, conduct oversight and ensure corrective actions are implemented;\n\
-    •\tnon-supervisory program and operational staff, who must follow established\
+    -\tnon-supervisory program and operational staff, who must follow established\
     \ internal control procedures, maintain accurate documentation and support integrity\
-    \ reviews; and \n•\theadquarter program managers, who must implement internal\
+    \ reviews; and \n-\theadquarter program managers, who must implement internal\
     \ control guidance and ensure National policies support proper payment and error\
     \ reduction.\n\nPer FSA Notice PM 3088 supervisors are specifically responsible\
-    \ for:\n•\tensuring internal controls are implemented and functioning as intended;\n\
-    •\tmonitoring compliance with program policy;\n•\tsupporting internal and external\
-    \ audit activities; and \n•\tensuring timely corrective action and resolving deficiencies\
+    \ for:\n-\tensuring internal controls are implemented and functioning as intended;\n\
+    -\tmonitoring compliance with program policy;\n-\tsupporting internal and external\
+    \ audit activities; and \n-\tensuring timely corrective action and resolving deficiencies\
     \ identified through reviews.\n\nSteps taken to hold personnel accountable are:\n\
-    •\tinternal control expectations are embedded in annual performance plans for\
+    -\tinternal control expectations are embedded in annual performance plans for\
     \ supervisors and staff forming part of their formal performance evaluation;\n\
-    •\tquarterly progress performance reviews assess whether personnel are meeting\
-    \ internal control requirements supporting timely course correction; and\n•\t\
+    -\tquarterly progress performance reviews assess whether personnel are meeting\
+    \ internal control requirements supporting timely course correction; and\n-\t\
     supervisors must document actions taken to strengthen controls, address program\
     \ errors and ensure payment accuracy.\n\nActions taken to monitor progress include:\n\
-    •\tFSA conducts monitoring through quarterly performance discussions, internal\
-    \ control reviews and spot checks and quality control findings; \n•\tsupervisors\
+    -\tFSA conducts monitoring through quarterly performance discussions, internal\
+    \ control reviews and spot checks and quality control findings; \n-\tsupervisors\
     \ are required to provide oversight of program internal controls implementation,\
     \ verify staff compliance and report progress of completing corrective actions;\
-    \ and \n•\tnational spot checks and reviews, including external payment integrity\
+    \ and \n-\tnational spot checks and reviews, including external payment integrity\
     \ reviews by FPAC-PAR, serve as validation checkpoints to measure whether the\
     \ control environment is preventing improper payments and correcting deficiencies.\t\
     \n \n"
@@ -1081,12 +1081,12 @@ Data_By_Year:
   Overpayment_Combined_Mitigations_Planned: Change Process
   Overpayment_Combined_Mitigations_Taken: Change Process
   Payment_Accuracy_Rate: 44.50048934728601
-  Program_Additional_Information: "FSA’s Emergency Conservation Program (ECP) provides\
+  Program_Additional_Information: "FSA's Emergency Conservation Program (ECP) provides\
     \ financial and technical assistance to farmers and ranchers to repair and restore\
     \ farmland affected by natural disasters such as floods, hurricanes, wildfires,\
     \ and droughts. The program is crucial in assisting in implementing emergency\
     \ conservation measures to rehabilitate damaged land, restore agricultural production,\
-    \ and prevent further environmental degradation. \nDespite the increase of ECP’s\
+    \ and prevent further environmental degradation. \nDespite the increase of ECP's\
     \ improper payment from fiscal year 2024 to fiscal year 2025, FSA remains fully\
     \ committed to strengthening program integrity and reducing improper payments.\
     \ The corrective actions outlined in the improvement plan - such as enhanced internal\
@@ -1143,10 +1143,10 @@ Data_By_Year:
     internal controls necessary to reduce improper and unknown payments to levels
     where further reductions would cost more to achieve than the amount they would
     save. Recent automation enhancements, such as restricting payment scenario selections,
-    embedding allowable‑cost validations, and strengthening supervisory review layers,
+    embedding allowable-cost validations, and strengthening supervisory review layers,
     provide adequate risk mitigation and align internal controls with the actual root
     causes identified in FY 2026. Human capital capacity has been reinforced through
-    targeted AD‑1026 (Highly Erodible Land Conservation (HELC) and Wetland Conservation
+    targeted AD-1026 (Highly Erodible Land Conservation (HELC) and Wetland Conservation
     (WC) Certification) and compliance training, as well as clearer policy guidance,
     ensuring staff have the knowledge needed to maintain the improved control environment.
     Additionally, ongoing information system improvements have continued refinement
@@ -1163,19 +1163,19 @@ Data_By_Year:
     \ Automation enhancements were prioritized first because they provided the greatest\
     \ immediate risk reduction by removing staff discretion in areas where human error\
     \ frequently occurred. These system changes, such as restricting payment scenarios\
-    \ to authorized fiscal‑year options and embedding allowable cost validations,\
+    \ to authorized fiscal-year options and embedding allowable cost validations,\
     \ ensure consistent nationwide application. Training modules, issued between February\
     \ and September 2026, were developed in parallel to reinforce correct use of these\
-    \ improved tools and ensure staff understood requirements for AD‑1026, CCC‑860,\
+    \ improved tools and ensure staff understood requirements for AD-1026, CCC-860,\
     \ environmental compliance documentation, and certification procedures. Behavioral\
     \ reinforcement measures, such as strengthened layers of CED, DD, and STO reviews,\
     \ were implemented concurrently to enforce oversight during and after the rollout\
-    \ of system changes. \n\nThe agency’s prioritization of corrective actions directly\
-    \ reflects the severity and frequency of root‑cause patterns identified in the\
+    \ of system changes. \n\nThe agency's prioritization of corrective actions directly\
+    \ reflects the severity and frequency of root-cause patterns identified in the\
     \ FY26 review. Automation was prioritized because Failure to Access Data/Information\
     \ and human error represented the majority of improper payments, and eliminating\
     \ manual entry points was the most effective way to prevent recurrence. Training\
-    \ and cross‑enterprise sharing actions were prioritized next because unfamiliarity\
+    \ and cross-enterprise sharing actions were prioritized next because unfamiliarity\
     \ with documentation requirements and inconsistent state-level interpretations\
     \ contributed to several large overpayments. Early results indicate these combined\
     \ actions are effective: improper payment rates have already shown a drastic decline,\
@@ -1198,18 +1198,18 @@ Data_By_Year:
     \ Disadvantaged, Limited Resource, Beginning, and Veteran Farmer or Rancher Certification),\
     \ CCC-902/3 (Farm Operating Plan-Individual/Entity) forms, and environmental compliance\n\
     \nBehavioral/Psych Influence (completed Jan. 2025, and will affect all payments\
-    \ issued from this date).  Behavioral and process‑based controls were strengthened\
-    \ to address oversight issues identified in the root‑cause analysis. \n-Established\
+    \ issued from this date).  Behavioral and process-based controls were strengthened\
+    \ to address oversight issues identified in the root-cause analysis. \n-Established\
     \ checklist requirement prior to each approval and each payment \n-Established\
     \ supervisory checklist review requirements, including mandatory County Executive\
     \ Director (CED), District Director and State Office review layers \n-Checklist\
     \ requirement of documentation and compliance prompts to ensure verification of\
-    \ AD‑1026, CCC‑860, signatures, and environmental compliance forms prior to payment\
+    \ AD-1026, CCC-860, signatures, and environmental compliance forms prior to payment\
     \ approval. \n\nTraining (Throughout FY 2026).  These actions directly mitigated\
     \ confusion arising from misinterpreted state guidance or infrequent ECP use.\
     \ \n-Delivered targeted training to Hurricane states with high workload and unfamiliarity\
     \ with the program (Oct.-Dec. 2025) \n-Delivered targeted training nationwide\
-    \ during monthly calls to State and County employees (Feb. – Sept. 2026) \n-Change\
+    \ during monthly calls to State and County employees (Feb. - Sept. 2026) \n-Change\
     \ Process (completed Apr. 2026) This measure addresses findings of failure to\
     \ access data/information related to overpayment, and environmental compliance\
     \ findings, which were 46 percent of the findings. \n-Simplified the FSA-23 (Determining\
@@ -1225,30 +1225,30 @@ Data_By_Year:
     \ to complete the needs determinations and certifications of completion to standard.\
     \ \n\nStatutory Changes (completed Apr. 2026). These measures address forty-six\
     \ percent of the findings related to environmental compliance. \n-7 CFR Part 1b\
-    \ revisions to regulations to unify USDA’s National Environmental Policy Act procedures,\
+    \ revisions to regulations to unify USDA's National Environmental Policy Act procedures,\
     \ enhance flexibility, inject transparency and accountability with timeline caps,\
     \ and streamline administrative processes through applicant-prepared documentation,\
     \ all while emphasizing consistent, department-wide environmental compliance.\n\
     \nFSA Corrective Actions Planned \nIn FY 2027, FSA will focus on strengthening\
-    \ process controls and behavioral‑based corrective actions to address the root\
+    \ process controls and behavioral-based corrective actions to address the root\
     \ causes of improper payments identified in FY 2026. \nBehavioral/Psych Influence\
     \ (FY 2027 Q2) \n-Updated national guidance will be issued to reinforce required\
     \ supervisory review layers (CED, District Director, and State Office oversight)\
-    \ and ensure consistent verification of documentation such as AD‑1026, CCC‑902,\
-    \ CCC‑860, and environmental compliance forms prior to payment. \n-ER850 certification\
+    \ and ensure consistent verification of documentation such as AD-1026, CCC-902,\
+    \ CCC-860, and environmental compliance forms prior to payment. \n-ER850 certification\
     \ by State Environmental Coordinators (SEC) now includes a certification statement\
     \ as the form will be used correctly in the state. In addition, when an ER850\
     \ is issued, it is recommended that the SEC will conduct training with the counties\
     \ prior to use of the environmental compliance document for ECP applications.\
     \ \n\nTraining (FY 2027 Q1,Q2, Q3, Q4) \n-Training will continue to be a major\
-    \ component of planned corrective actions. FSA will deliver additional scenario‑based\
+    \ component of planned corrective actions. FSA will deliver additional scenario-based\
     \ training focused on the most frequent documentation and eligibility errors,\
     \ including state-specific training for correct use of ER850, timing requirements\
-    \ for loading CCC‑860 into subsidiary files, and proper certification of extent\
+    \ for loading CCC-860 into subsidiary files, and proper certification of extent\
     \ for completed practices.  \n\nChange Process (FY 2027 Q3) \n-Clarify policy\
     \ to state the CC-860 needs to be entered into the system prior to payment, rather\
     \ than simply being on file. \n\nCollectively, these actions taken and planned\
-    \ actions  directly target behavioral, training, and process‑related root causes\
+    \ actions  directly target behavioral, training, and process-related root causes\
     \ and will strengthen internal controls while promoting consistent national delivery\
     \ of ECP."
   Corrective_Actions_Proportion: "The corrective actions taken for FY 2026 are proportional\
@@ -1256,31 +1256,31 @@ Data_By_Year:
     \ estimated $6.36M in overpayments and $0.68M in underpayments attributed primarily\
     \ to Failure to Access Data/Information and human error. The following are actions\
     \ taken/planned by FSA for ECP: \n-Automation enhancements, such as restricting\
-    \ payment scenario options to only authorized fiscal‑year scenarios and adding\
-    \ allowable‑cost validations, directly address high‑dollar root causes by removing\
+    \ payment scenario options to only authorized fiscal-year scenarios and adding\
+    \ allowable-cost validations, directly address high-dollar root causes by removing\
     \ opportunities for the most frequent and costly errors. These system changes\
     \ are proportionate because they target the exact points in the workflow where\
     \ payment miscalculations previously occurred and prevent recurrence regardless\
-    \ of staff turnover or workload.  \n-Expanded training on AD‑1026 (Highly Erodible\
+    \ of staff turnover or workload.  \n-Expanded training on AD-1026 (Highly Erodible\
     \ Land Conservation (HELC) and Wetland Conservation (WC) Certification) requirements,\
     \ environmental compliance documentation, and proper use of system enhancements\
     \ was implemented because training gaps were a significant contributor to improper\
-    \ payments identified in the root‑cause analysis.  \n-Behavioral‑influence actions,\
+    \ payments identified in the root-cause analysis.  \n-Behavioral-influence actions,\
     \ including strengthening County Executive Director (CED), District Director (DD),\
     \ and State Office review layers, were scaled to the seriousness of cases involving\
     \ missing signatures, incomplete eligibility documentation, and certification\
-    \ errors.  Process change efforts, such as improvements to the FSA‑23 (Determining\
+    \ errors.  Process change efforts, such as improvements to the FSA-23 (Determining\
     \ Agricultural Market Value and Cost Share Worksheet) form to determine payment\
-    \ limitation by agricultural value, are proportionate to organizational‑alignment\
+    \ limitation by agricultural value, are proportionate to organizational-alignment\
     \ issues that contributed to missing or misplaced eligibility documentation. These\
-    \ actions are appropriately weighted because such issues led to high‑impact improper\
+    \ actions are appropriately weighted because such issues led to high-impact improper\
     \ payments, particularly in states where documentation had been transferred or\
     \ maintained inconsistently.  \n\nCollectively, the level of corrective action\
     \ corresponds to the size and nature of the root causes, ensuring that the most\
-    \ resource‑intensive strategies were deployed where the monetary exposure was\
+    \ resource-intensive strategies were deployed where the monetary exposure was\
     \ greatest. By directly targeting employee accountability concerns,  information\
     \ access failures, and structural process weaknesses, the corrective actions taken\
-    \ provide coverage proportional to the severity of the improper‑payment rates\
+    \ provide coverage proportional to the severity of the improper-payment rates\
     \ and their underlying drivers."
   End_Date: 09/2025
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
@@ -1311,10 +1311,10 @@ Data_By_Year:
     \ errors will include identifying the state and/or county where the errors are\
     \ occurring and recurring, including identifying the employees responsible for\
     \ the administrative errors and certifying and signing improper payments. Supervisors\
-    \ will be held accountable to document the deficiencies in the employees’ performance\
+    \ will be held accountable to document the deficiencies in the employees' performance\
     \ evaluations.\n-It is imperative that field offices realize the importance of\
     \ course correction on administrative errors and what steps will necessitate course\
-    \ correction to employees who continue to cause administrative errors. FSA’s DAFP\
+    \ correction to employees who continue to cause administrative errors. FSA's DAFP\
     \ must partner with DAFO to support local oversight, improvement, and implement\
     \ accountability measures. A methodology for course correction will be necessary.\
     \ \n-DAFP will utilize the following payment integrity dashboard views: Common\
@@ -1351,7 +1351,7 @@ Data_By_Year:
     \ payment testing results until FY27.\n\n"
   Program_Design_or_Structural_Issue: 12.8
   Resources_Requested_For_IP: The Emergency Conservation Program (ECP) program did
-    not submit a budget request for FY 2026 related to payment‑integrity needs because
+    not submit a budget request for FY 2026 related to payment-integrity needs because
     current internal controls, staffing capacity, and system infrastructure are sufficient
     to maintain improper payment levels within acceptable thresholds. Recent automation
     updates, including payment scenario restrictions and allowable cost validations,
@@ -1380,7 +1380,7 @@ Data_By_Year:
     \ were required. These errors often stemmed from outdated or unclear state guidance\
     \ or lacking familiarity with rarely used processes and documents. \n\nA second\
     \ major contributor was statutory or regulatory requirements not being met, particularly\
-    \ missing or invalid AD‑1026 (Highly Erodible Land Conservation (HELC) and Wetland\
+    \ missing or invalid AD-1026 (Highly Erodible Land Conservation (HELC) and Wetland\
     \ Conservation (WC) Certification) forms, absent or incomplete environmental compliance\
     \ documentation, and required signatures not obtained before approval. Because\
     \ these documents directly impact eligibility, their absence automatically rendered\
@@ -1388,7 +1388,7 @@ Data_By_Year:
     \ states, these errors were compounded by unusual disaster types or infrequent\
     \ ECP usage, leading to gaps in staff understanding of specific compliance triggers.\
     \ \n\nLastly, employee accountability concerns, such as transposed numbers, incorrect\
-    \ acreages, missing certifications, and oversight during high‑workload periods,\
+    \ acreages, missing certifications, and oversight during high-workload periods,\
     \ also played a significant role. Staffing shortages, turnover, or heavy disaster\
     \ workloads were more likely susceptible to administrative mistakes which were\
     \ avoidable. Some errors additionally arose from organizational alignment issues,\

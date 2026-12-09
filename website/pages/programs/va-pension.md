@@ -139,7 +139,7 @@ Data_By_Year:
       and prevents future improper payments. In FY 2023, errors are largely attributable
       to failure to access data/information prior to issuing payment. To address the
       root cause, VA will use the existing match between Social Security Administration
-      income data and VA income data for pension beneficiaries. This enables VA to
+      income data and VA income data for pension beneficiaries. This enables VA to
       identify variances which are indicators of potential overpayments. Claims with
       variances are prioritized and sent to claims processors in batches to resolve
       discrepancies, identify and establish debts for overpayments if applicable,
@@ -157,7 +157,7 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2024
     Description_Action_Taken: Actions planned regarding audit include randomly reviewing
-      claim processors’ work to ensure policies and procedures are properly applied
+      claim processors' work to ensure policies and procedures are properly applied
       in making accurate pension rate decisions to prevent future improper payments.
       In FY 2023, errors are largely attributable to failure to access data/information
       prior to issuing payment. Due to administrative errors, corrective action includes
@@ -199,7 +199,7 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2023 Q3
     Description_Action_Taken: Actions taken regarding audit include randomly reviewing
-      claim processors’ work to ensure policies and procedures are properly applied
+      claim processors' work to ensure policies and procedures are properly applied
       in making accurate pension rate decisions to prevent future improper payments.
       In FY 2023, errors are largely attributable to failure to access data/information
       prior to issuing payment. Due to administrative errors corrective action includes
@@ -214,12 +214,12 @@ Data_By_Year:
     Mitigation_Strategy: atp6_1
   Agency_Needs_Satisfied: 'VA has not determined a tolerable rate due to all requirements
     for establishing a tolerable rate not yet being met. In March 2023, GAO acknowledged
-    VA’s substantial reduction in improper and unknown payments using effective mitigation
+    VA''s substantial reduction in improper and unknown payments using effective mitigation
     strategies and corrective actions (GAO-23-106285, IMPROPER PAYMENTS: Fiscal Year
     2022 Estimates and Opportunities for Improvement). VA continues to prioritize
     implementing appropriate corrective actions and mitigation strategies and has
     adequate funding to implement improvements planned to internal controls, human
-    capital, information systems and other infrastructure, as needed, over VA’s payment
+    capital, information systems and other infrastructure, as needed, over VA''s payment
     processing and procurement systems to continue reducing improper and unknown payments.
     VA will establish a tolerable rate if all applicable requirements are met.'
   Confidence_Level: 95% to <100%
@@ -313,7 +313,7 @@ Data_By_Year:
     Financial: 319.873752
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '362.34'
-    Overpayments_Within_Control_Why: 'VA overpayments are within the agency’s control
+    Overpayments_Within_Control_Why: 'VA overpayments are within the agency''s control
       and occur when the program failed to access the data/information needed to correctly
       process beneficiary awards. These overpayments occurred for multiple reasons;
       however, the two main reasons are: (1) that beneficiaries failed to notify VA
@@ -394,7 +394,7 @@ Data_By_Year:
       with the Social Security Administration to identify variances between Social
       Security Administration income a beneficiary is receiving versus the amounts
       reported by a beneficiary to VA. Differences indicate potential changes in a
-      beneficiary’s income, which could require a change to their pension benefit.
+      beneficiary's income, which could require a change to their pension benefit.
       Validating whether a change is needed and making changes if necessary, prevents
       future improper payments. To address the root cause, VA will use the existing
       match between Social Security Administration income data and VA income data
@@ -424,7 +424,7 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Audit
     Completion_Date: FY2025
-    Description_Action_Taken: Actions planned include randomly reviewing claims processors’
+    Description_Action_Taken: Actions planned include randomly reviewing claims processors'
       work to ensure policies and procedures are properly applied in making accurate
       pension rate decisions to prevent future improper payments. Due to human errors,
       corrective action will include conducting focused reviews to ensure claims processors
@@ -443,7 +443,7 @@ Data_By_Year:
       with the Social Security Administration to identify variances between Social
       Security Administration income a beneficiary is receiving versus the amounts
       reported by a beneficiary to VA. Differences indicate potential changes in a
-      beneficiary’s income, which could require a change to their pension benefit.
+      beneficiary's income, which could require a change to their pension benefit.
       Validating whether a change is needed and making changes if necessary, prevents
       future improper payments. To address the root cause, VA automated the process
       of implementing a match between Social Security Administration income data and
@@ -466,7 +466,7 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Audit
     Completion_Date: FY2024 Q4
-    Description_Action_Taken: Actions taken included randomly reviewing claims processors’
+    Description_Action_Taken: Actions taken included randomly reviewing claims processors'
       work to ensure policies and procedures were properly applied in making accurate
       pension rate decisions to prevent future improper payments. Due to human errors,
       corrective action included conducting focused reviews to ensure claims processors
@@ -480,13 +480,13 @@ Data_By_Year:
     Mitigation_Strategy: atp6_1
   Agency_Needs_Satisfied: 'VA has not determined a tolerable rate due to all requirements
     for establishing a tolerable rate not yet being met. In March 2023, the Government
-    Accountability Office acknowledged VA’s substantial reduction in improper and
+    Accountability Office acknowledged VA''s substantial reduction in improper and
     unknown payments using effective mitigation strategies and corrective actions
     (GAO-23-106285, IMPROPER PAYMENTS: Fiscal Year 2022 Estimates and Opportunities
     for Improvement). VA continues to prioritize implementing appropriate corrective
     actions and mitigation strategies and has adequate funding to implement improvements
     planned to internal controls, human capital, information systems and other infrastructure,
-    as needed, over VA’s payment processing and procurement systems to continue reducing
+    as needed, over VA''s payment processing and procurement systems to continue reducing
     improper and unknown payments. VA is still actively reducing improper and unknown
     payments within its existing budget authority. VA considers the reduction of improper
     and unknown payments a critical part of its financial stewardship efforts.'
@@ -495,13 +495,13 @@ Data_By_Year:
     from 10.86% in FY 2023 to 13.85% in FY 2024 (for a 2.99% increase), the program
     underwent improvements in FY 2024 that will improve its ability to reduce improper
     and unknown payments in the future. This included updating testing procedures
-    to correctly differentiate monetary loss from unknown payments, obtaining more
+    to correctly differentiate monetary loss from unknown payments, obtaining more
     details during payment integrity testing to improve development of effective corrective
     actions, and improving corrective action and mitigation strategies planned for
-    FY 2025. Additionally, the Cost-of-Living Adjustment error category was changed
+    FY 2025. Additionally, the Cost-of-Living Adjustment error category was changed
     to within agency control and recategorized under Social Security Administration
-    Income as the root cause to improve transparency related to VA’s access to SSA
-    income data. This change reduced the Cost-of-Living Adjustment errors to zero
+    Income as the root cause to improve transparency related to VA's access to SSA
+    income data. This change reduced the Cost-of-Living Adjustment errors to zero
     in FY 2024. Dependency, incarceration, and death of beneficiary errors were reduced
     to zero in FY 2024 and focused reviews found no systemic causes for these errors.
     Claims processors were informed of these prior year errors and subsequently adjudicated
@@ -516,7 +516,7 @@ Data_By_Year:
     reported by a beneficiary to VA. Differences indicate potential changes in a beneficiary's
     income, which could require a change to their pension benefit. Validating whether
     a change is needed and making changes if necessary, prevents future improper payments.
-    Actions taken and planned regarding audit include randomly reviewing claims processors’
+    Actions taken and planned regarding audit include randomly reviewing claims processors'
     work to ensure policies and procedures are properly applied in making accurate
     pension rate decisions to prevent future improper payments. Actions planned regarding
     training include training staff to ensure policies and procedures are properly
@@ -541,7 +541,7 @@ Data_By_Year:
     Security Administration as an alternative data source and implemented a quarterly
     Social Security income match. This match enables VA to identify variances between
     Social Security Administration income a beneficiary is receiving versus the amounts
-    reported by a beneficiary to VA. Differences indicate potential changes in a beneficiary’s
+    reported by a beneficiary to VA. Differences indicate potential changes in a beneficiary''s
     income, which could require a change to their pension benefit. Validating whether
     a change is needed and making changes if necessary, prevents future improper payments.
     The Social Security income match occurs quarterly and regulations require a 60-day
@@ -627,18 +627,18 @@ Data_By_Year:
     automation, and training. These actions will help bring the program into compliance
     by reducing errors associated with failure to access data/information and unknown
     payments attributed to being unable to determine whether proper or improper. The
-    Executive Director for Pension and Fiduciary Service’s performance plan includes
+    Executive Director for Pension and Fiduciary Service''s performance plan includes
     performance metrics appropriate to ensure mission is met while still ensuring
     payment integrity.
 
 
     Generally, VA Senior Executives are held accountable via the performance appraisal
-    process as established by VA’s Corporate Senior Executive Management Office. This
-    process includes oversight from VA’s Performance Review Board, which evaluates
-    each executive’s performance appraisal, the executive’s response to the initial
-    summary rating, if any, and the results of any higher-level official’s findings
+    process as established by VA''s Corporate Senior Executive Management Office.
+    This process includes oversight from VA''s Performance Review Board, which evaluates
+    each executive''s performance appraisal, the executive''s response to the initial
+    summary rating, if any, and the results of any higher-level official''s findings
     and recommendations. Performance bonuses and/or salary increases are aligned with
-    each Senior Executive’s overall level of performance.'
+    each Senior Executive''s overall level of performance.'
   IP_Current_Year_Plus_1_Amount: 284.67
   IP_Unknown_Current_Year_Plus_1_Rate: 0.095419108
   IP_Unknown_Target_Rate: 0.0954
@@ -680,7 +680,7 @@ Data_By_Year:
   Unknown_Curent_Year_Plus_1_Amount: 55.21
   Unknown_Documentation_Why: If a benefit payment is identified as a potential overpayment
     due to a beneficiary failing to inform VA of changes that impact the payment rate,
-    VA must provide a 60-day due process period that protects a beneficiary’s rights
+    VA must provide a 60-day due process period that protects a beneficiary's rights
     to provide additional financial documentation which could potentially change or
     even eliminate a match to third party data indicating there was a change in income.
     Until due process is complete, VA cannot make a final determination and the payment
@@ -690,7 +690,7 @@ Data_By_Year:
   Unknown_Due_To_Scenario_Not_Specified_Description: If a benefit payment is identified
     as a potential overpayment due to a beneficiary failing to inform VA of changes
     that impact the payment rate, VA must provide a 60-day due process period that
-    protects a beneficiary’s rights to provide additional financial documentation
+    protects a beneficiary's rights to provide additional financial documentation
     which could potentially change or even eliminate a match to third party data indicating
     there was a change in income. Until due process is complete, VA cannot make a
     final determination and the payment must be classified as unknown. Payments must
@@ -701,7 +701,7 @@ Data_By_Year:
   Unknown_Why: If a benefit payment is identified as a potential overpayment and has
     yet to enter due process or is currently in due process, a determination of whether
     it is proper or improper cannot be made. VA must provide a 60-day due process
-    period that protects a beneficiary’s rights to provide additional financial documentation
+    period that protects a beneficiary's rights to provide additional financial documentation
     which could potentially change or even eliminate a match to third party data indicating
     there was a change in income. Until due process is complete, VA cannot make a
     final determination and the payment must be classified as unknown.
@@ -716,7 +716,7 @@ Data_By_Year:
     Financial: 26.037396
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '381.78'
-    Overpayments_Within_Control_Why: 'VA overpayments are within the agency’s control
+    Overpayments_Within_Control_Why: 'VA overpayments are within the agency''s control
       and occur when the program failed to access the data/information needed to correctly
       process beneficiary awards. These overpayments occurred for multiple reasons;
       however, the two main reasons are: (1) that beneficiaries failed to notify VA
@@ -775,7 +775,7 @@ Data_By_Year:
     actions and mitigation strategies and has adequate funding to implement improvements
 
     planned to internal controls, human capital, information systems, and other infrastructure,
-    as needed, over VA’s payment processing and procurement
+    as needed, over VA''s payment processing and procurement
 
     systems to continue reducing improper and unknown payments. VA is still actively
     reducing improper and unknown payments within its existing budget
@@ -793,7 +793,7 @@ Data_By_Year:
     effectiveness review process allows VA to create or update actions as necessary
     to ensure continued progress in the remediation of improper and unknown payments.
     If areas for improvement are identified, VA conducts a root cause analysis to
-    refine the program’s mitigation strategies to ensure they addressed and reduced
+    refine the program's mitigation strategies to ensure they addressed and reduced
     root causes of error. The decrease in the improper payment and unknown payment
     rate from 13.85% in FY 2024 to 9.99% in FY 2025 and the $164.10 million reduction
     in improper and unknown payments supports the effective implementation and prioritization
@@ -801,7 +801,7 @@ Data_By_Year:
   Corrective_Actions_Appropriateness: To correct the causes of improper and unknown
     payments, VA implemented several corrective actions focused on enhancing data
     accuracy and payment integrity. Actions taken and planned for audit include randomly
-    reviewing claims processors’ work to ensure policies and procedures are properly
+    reviewing claims processors' work to ensure policies and procedures are properly
     applied in making accurate pension rate decisions to prevent future improper payments.
     Specific reviews conducted in FY 2025 include National Quality Reviews of 41 claims
     monthly at 3 processing locations; focused reviews of targeted program areas within
@@ -874,13 +874,13 @@ Data_By_Year:
     compliance determination in FY 2026. In FY 2026, VA executive managers and program
     personnel will be focused on prevention and recovery of
 
-    overpayments as appropriate. VA’s executive managers to include the Executive
+    overpayments as appropriate. VA''s executive managers to include the Executive
     Director, Pension and Fiduciary Service and program personnel will be
 
     held accountable through annual performance criteria contained within their performance
     plans. Performance criteria will be unique to and inclusive of all
 
-    their duties. Depending on each employee’s responsibilities, duties can include
+    their duties. Depending on each employee''s responsibilities, duties can include
     preventing improper and unknown payments through effective internal
 
     controls, recovering overpayments if appropriate, and implementing remediation
@@ -987,14 +987,14 @@ Data_By_Year:
     \ on a set benchmark. The annual effectiveness review process allows VA to create\
     \ or update actions as necessary to ensure continued progress in the remediation\
     \ of improper and unknown payments. If areas for improvement are identified, VA\
-    \ conducts a root cause analysis to refine the program’s mitigation strategies\
+    \ conducts a root cause analysis to refine the program's mitigation strategies\
     \ to ensure they addressed and reduced root causes of error.\n\nVA conducted a\
-    \ corrective action plan effectiveness review of the program’s FY 2024 corrective\
+    \ corrective action plan effectiveness review of the program's FY 2024 corrective\
     \ action plan using FY 2025 test results. The review concluded that the overall\
     \ FY 2024 corrective action plan was partially effective. While the overall projected\
     \ improper and unknown payments decreased from $518.58 million in FY 2024 to $354.48\
     \ million in FY 2025, the program did not meet its intended benchmarks, and administrative\
-    \ errors related to income and medical expenses increased. \n\nThe Pension program’s\
+    \ errors related to income and medical expenses increased. \n\nThe Pension program's\
     \ SSA income match corrective action uses an automated control that compares income\
     \ data received through a Computer Matching Agreement with SSA to income reported\
     \ to VA by beneficiaries, allowing the program to identify variances. When the\
@@ -1029,7 +1029,7 @@ Data_By_Year:
     and focused reviews of targeted problem areas. These reviews assessed errors related
     to SSA income matching, dependency, other income sources, and medical expenses
     by improving the accuracy of income verification and ensuring claims processors
-    adhered to policies and procedures when determining pension rates. From June 6–7,
+    adhered to policies and procedures when determining pension rates. From June 6-7,
     2026, the program conducted a virtual site visit with the St. Paul, Minnesota,
     Pension Management Center that included a review of 60 claims and identified errors
     causing improper payments. Findings were shared with the Pension Management Center
@@ -1042,7 +1042,7 @@ Data_By_Year:
 
     Automation actions taken included conducting automated data matches with SSA to
     identify variances between the income SSA reported and the income beneficiaries
-    reported to VA. Any differences indicated a potential change in a beneficiary’s
+    reported to VA. Any differences indicated a potential change in a beneficiary''s
     income that could require an adjustment to their pension award. Validating these
     variances and making corrections when necessary help prevent future improper payments
     caused by SSA income match errors. Claims with identified variances were prioritized
@@ -1120,7 +1120,7 @@ Data_By_Year:
     \ errors and share with all claims processors to reduce the causes of unknown\
     \ payments.  The corrective actions were designed to address the severity of the\
     \ issue because they focused on the precise procedural gaps responsible for nearly\
-    \ all unknown payment errors and were applied program‑wide to reach the broad\
+    \ all unknown payment errors and were applied program-wide to reach the broad\
     \ population of claims processors. The remaining 1.10% of unknown errors can be\
     \ attributed to unreported SSA income, or $0.48 million. VA implemented corrective\
     \ actions to include the use of audits, training, and automation. \n\nThe program\
@@ -1166,7 +1166,7 @@ Data_By_Year:
     \ position titles or performance metrics for establishing and maintaining internal\
     \ controls or identifying and recovering overpayments. Payment integrity functions\
     \ are dispersed geographically across the continental United States as well as\
-    \ outside the Continental United States and extend well beyond VA’s finance employees.\
+    \ outside the Continental United States and extend well beyond VA's finance employees.\
     \ For example, a Veterans Service Representative is responsible for developing\
     \ claims to support the rating decision process, while also making final entitlement\
     \ decisions and benefit calculations.                                        \
@@ -1181,7 +1181,7 @@ Data_By_Year:
     \ for effectiveness both informally by discussing testing results and corrective\
     \ actions in regularly scheduled meetings with programs executive managers and/or\
     \ staff as well as formal effectiveness reviews in accordance with VA Financial\
-    \ Policy. In July 2026, the Government Accountability Office evaluated VA’s process\
+    \ Policy. In July 2026, the Government Accountability Office evaluated VA's process\
     \ of evaluating effectiveness using established benchmarks and found no deficiencies\
     \ or areas of improvement. These measures ensure that payment integrity remains\
     \ a visible and prioritized responsibility among management and staff throughout\

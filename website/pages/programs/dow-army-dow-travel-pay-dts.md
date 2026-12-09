@@ -25,22 +25,22 @@ Data_By_Year:
     Action_Type: Training
     Completion_Date: FY2024 Q4
     Description_Action_Taken: 'In May 2024, the Army, in a joint effort with the Defense
-      Finance and Accounting Service (DFAS), briefed the Army travel pay program’s
+      Finance and Accounting Service (DFAS), briefed the Army travel pay program''s
       performance during the Annual Army and DFAS Customer Workshop. Furthermore,
-      the Defense Travel Management Office’s (DTMO) Travel Assistance Center (TAC)
+      the Defense Travel Management Office''s (DTMO) Travel Assistance Center (TAC)
       conducted DTS training sessions to the Department on the 2nd & 4th Tuesday of
       every month, two sessions each day.
 
 
       Furthermore, the DFAS sends a DTS error notification email each month to the
-      Army Command’s Lead Defense Travel Administrator (LDTA), the traveler, and the
-      approving official/certifying officers with instructions to correct the error.
-      Travelers, with assistance from the organization’s LDTA, if necessary, have
-      14 business days to correct the error. The Army Command’s LDTA ensures completion
-      of all the monthly DTS error list within their command. The Army discusses the
-      status and completion of the monthly DTS error list every other month with the
-      Army Command’s LDTAs, G-8s, and GS-15 (or military equivalent grade). These
-      more frequent training sessions are new for Review Year 2024.'
+      Army Command''s Lead Defense Travel Administrator (LDTA), the traveler, and
+      the approving official/certifying officers with instructions to correct the
+      error. Travelers, with assistance from the organization''s LDTA, if necessary,
+      have 14 business days to correct the error. The Army Command''s LDTA ensures
+      completion of all the monthly DTS error list within their command. The Army
+      discusses the status and completion of the monthly DTS error list every other
+      month with the Army Command''s LDTAs, G-8s, and GS-15 (or military equivalent
+      grade). These more frequent training sessions are new for Review Year 2024.'
     Mitigation_Strategy: atp3_1
   Agency_Needs_Satisfied: Army travelers did not comply with the requirement stated
     in the Department of Defense Financial Management Regulation (DoD FMR), Volume
@@ -67,8 +67,8 @@ Data_By_Year:
   Corrective_Actions_Association: The Army communicated with the Army commands based
     on the requirement to attend the collaborative sessions and trainings. The Army
     provided the commands with key resources, policies, guidance, and support to meet
-    the Department’s improper payment reduction goals. The Army also mandated the
-    Army Command’s G-8 senior leaders to attend the sessions and render the necessary
+    the Department's improper payment reduction goals. The Army also mandated the
+    Army Command's G-8 senior leaders to attend the sessions and render the necessary
     actions to ensure compliance with PIIA requirements and support for the pillars
     of the Travel Pay program. An emphasis on accountability at the command level
     programs ensure effective implementation and convey the prioritization of corrective
@@ -148,7 +148,7 @@ Data_By_Year:
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: 'The Defense Payment Integrity Senior Accountable
     Officials Steering Committee (the Committee) was created in FY 2018 and it institutionalized
-    a forum of accountability to oversee and guide the Department’s actions required
+    a forum of accountability to oversee and guide the Department''s actions required
     by Appendix C of the Office of Management and Budget (OMB) Circular A-123 to achieve
     full compliance with the Payment Integrity Information Act of 2019 (PIIA). The
     Committee is chaired by the Office of the Under Secretary of Defense (Comptroller)/Deputy
@@ -195,11 +195,11 @@ Data_By_Year:
     support travel expenses claimed (e.g., airfare, rental car, and lodging). The
     receipts were invalid because they did not contain the elements for a valid receipt
     in accordance with the Department of Defense Financial Management Regulation,
-    Volume 9, "Travel Policy" and the Defense Travel Management Office’s DTS Guide
+    Volume 9, "Travel Policy" and the Defense Travel Management Office''s DTS Guide
     3: Vouchers.
 
 
-    Another cause was the Army Command’s travel personnel overlooked the travel policy
+    Another cause was the Army Command''s travel personnel overlooked the travel policy
     stated in Army Regulation 600-8-105, "Military Orders," to ensure that verbal
     order information from the Commanding Officer (VOCO) resided in DTS. This occurred
     when travelers performed urgent TDY missions without first completing their DTS
@@ -215,7 +215,7 @@ Data_By_Year:
     receipt reflected an extra charge without an explanation; a lodging receipt showed
     a miscellaneous expense, but it was not defined. The vendors/providers are responsible
     for written explanation for the charges stated on their receipts for the services
-    performed for the traveler.  Army Command’s travelers, reviewing officials, and
+    performed for the traveler.  Army Command''s travelers, reviewing officials, and
     approving officials/certifying officers must also be more attentive on ensuring
     receipts provided meet the definition a valid receipt. Otherwise, the temporary
     duty (TDY) vouchers would result in unknown payments.
@@ -238,7 +238,7 @@ Data_By_Year:
     but it was itemized; a taxi receipt reflected an extra charge without an explanation;
     a lodging receipt showed a miscellaneous expense, but it was not defined. The
     vendors/providers are responsible for written explanation for the charges stated
-    on their receipts for the services performed for the traveler.  Army Command’s
+    on their receipts for the services performed for the traveler.  Army Command''s
     travelers, reviewing officials, and approving officials/certifying officers must
     also be more attentive on ensuring receipts provided meet the definition a valid
     receipt. Otherwise, the temporary duty (TDY) vouchers would result in unknown
@@ -257,23 +257,23 @@ Data_By_Year:
   Unknown_Mitigations_Planned: Training
   Unknown_Mitigations_Taken: Training
   Unknown_Payments_Rate: 1.685190679416665
-  Unknown_Why: "The root cause for unknown payments were the travelers’ Defense Travel\
+  Unknown_Why: "The root cause for unknown payments were the travelers' Defense Travel\
     \ System (DTS) claims did not contain the corroborating key supporting documentation\
     \ (KSD). Without the travel claim KSDs, the validity of the payment can not be\
     \ determined. Examples of unattached travel KSDs include the deployment orders,\
     \ orders to perform TDY missions at other location(s), statement or certificate\
     \ for non-availability (SNA/CNA) or DD Form 1351-5, for lodging/meals; lodging\
-    \ receipt with another traveler’s name; lodging receipts were not provided; and\
+    \ receipt with another traveler's name; lodging receipts were not provided; and\
     \ a furnished memorandum instead of the actual deployment order. At the time of\
     \ the voucher review, the accuracy of these TDY claims could not be verified as\
     \ proper payments. \n\nFor unknown payments, the Defense Finance and Accounting\
-    \ Service (DFAS) sends a DTS error notification email each month to the Army Command’s\
+    \ Service (DFAS) sends a DTS error notification email each month to the Army Command's\
     \ Lead Defense Travel Administrator (LDTA), the traveler, and the approving official/certifying\
     \ officers with instructions to correct the error. Travelers, with assistance\
-    \ from the organization’s LDTA, if necessary, have 14 business days to correct\
-    \ the error. The Army Command’s LDTA ensures completion of all the monthly DTS\
+    \ from the organization's LDTA, if necessary, have 14 business days to correct\
+    \ the error. The Army Command's LDTA ensures completion of all the monthly DTS\
     \ error list within their command. The Army discusses the status and completion\
-    \ of the monthly DTS error list every other month with the Army Command’s LDTAs,\
+    \ of the monthly DTS error list every other month with the Army Command's LDTAs,\
     \ G-8s, and GS-15 (or military equivalent grade). These more frequent training\
     \ sessions were new for Review Year 2024."
   Year: 2024
@@ -298,12 +298,12 @@ Data_By_Year:
       \ mileage reimbursements in Defense Travel System (DTS) vouchers and the approving\
       \ officials/certifying officers approving these reimbursements. The Army (USAFMCOM)\
       \ provides training, guidance and assistance on the policies outlined in the\
-      \ Joint Travel Regulation and other references to the Army Command’s Lead Defense\
+      \ Joint Travel Regulation and other references to the Army Command's Lead Defense\
       \ Travel Administrators, GS-15s, and G-8s every other month. This is a new collaborative\
       \ session concept for Review Year 2024. \n\nIn May 2024, the Army, in a joint\
       \ effort with the Defense Finance and Accounting Service (DFAS), briefed the\
-      \ Army travel pay program’s performance during the Annual Army and DFAS Customer\
-      \ Workshop. Furthermore, the Defense Travel Management Office’s (DTMO) Travel\
+      \ Army travel pay program's performance during the Annual Army and DFAS Customer\
+      \ Workshop. Furthermore, the Defense Travel Management Office's (DTMO) Travel\
       \ Assistance Center (TAC) conducted DTS training sessions to the Department\
       \ on the 2nd & 4th Tuesday of every month, two sessions each day."
   overpayments_eligibility:
@@ -356,7 +356,7 @@ Data_By_Year:
     unknown payments in review year 2026. The implementation of the CAER program,
     involving the Army Audit Agency, and publishing a DTS PIIA SOP should significantly
     improve improper payments and unknown payments. Furthermore, constant communications
-    with the Army commands’ senior and subordinate leaders with reciprocal and accurate
+    with the Army commands'' senior and subordinate leaders with reciprocal and accurate
     actions should lead to improved performances. Whether these measures will sufficiently
     reduce improper payments to a level where further expenditures would exceed the
     savings is yet to be determined, but these steps represent a concerted effort
@@ -368,7 +368,7 @@ Data_By_Year:
   Corrective_Actions_Adequacy_Association_Implementation: 'The Department is actively
     implementing and prioritizing corrective actions to address improper payments
     and unknown payments, focusing on command involvement and process improvements
-    within the Travel Pay Army – DTS program. The strategy emphasizes the critical
+    within the Travel Pay Army - DTS program. The strategy emphasizes the critical
     role of commanders across various Army commands (ACOMs, ASCCs, Field Army Units,
     DRUs, ARNG, and USAR) in ensuring the success of their respective DTS payment
     integrity program. By requiring subordinate commanders to brief them on PIIA programs
@@ -385,7 +385,7 @@ Data_By_Year:
     these problems, the Army is conducting Command Audit Execution Reviews (CAER),
     Army Audit Agency (AAA) audits, DTS PIIA Focus Sessions, and Teams Synergy (TS)
     sessions. These initiatives aim to identify challenges, provide guidance, and
-    share solutions related to the Travel Pay Army – DTS program. The publication
+    share solutions related to the Travel Pay Army - DTS program. The publication
     of a DTS PIIA Program Standing Operating Procedure (SOP) further solidifies roles
     and responsibilities, promoting consistency and strengthening processes across
     the Army.
@@ -420,7 +420,7 @@ Data_By_Year:
 
     The Army''s multi-pronged approach includes several key initiatives designed to
     enhance oversight, improve training, and strengthen internal controls related
-    to the Travel Pay Army – DTS program. One key initiative is the Command Audit
+    to the Travel Pay Army - DTS program. One key initiative is the Command Audit
     Execution Review (CAER) Program, where select Army commands brief the Assistant
     Secretary of the Army (Financial Management & Comptroller) on the DTS payment
     integrity program, highlighting challenges and concerns to obtain guidance. The
@@ -463,7 +463,7 @@ Data_By_Year:
     '
   Corrective_Actions_Proportion: 'The Department is implementing a comprehensive Corrective
     Action Plan (CAP) to address improper payments and unknown payments within the
-    Travel Pay Army – DTS program. The planned and completed actions are proportional
+    Travel Pay Army - DTS program. The planned and completed actions are proportional
     to the severity of the identified root causes, particularly the high incidence
     of missing or conflicting information in DTS vouchers, missing VOCO information,
     and invalid or missing receipts for airfare and lodging. The plan emphasizes direct
@@ -475,7 +475,7 @@ Data_By_Year:
     by focusing on improving processes, enhancing training, and increasing accountability.
     The plan emphasizes the importance of direct involvement and influence from Army
     command leadership (ACOM, ASCC, Field Army Unit and DRUs, to include the ARNG
-    and USAR commands) in the Travel Pay Army – DTS program. Command emphasis, perpetual
+    and USAR commands) in the Travel Pay Army - DTS program. Command emphasis, perpetual
     collaboration, training and participation in the initiatives, and internal controls
     reviews or staff assistance visits with timely appropriate actions, if warranted,
     are vital to meeting the congressional mandates. Several key initiatives are in
@@ -527,11 +527,11 @@ Data_By_Year:
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "Pursuant to the January 20, 2025, Presidential Memorandum\
-    \ entitled “Restoring Accountability for Career Senior Executives” and consistent\
-    \ with the President’s direction U.S. Office of Personnel Management (OPM) established\
+    \ entitled \"Restoring Accountability for Career Senior Executives\" and consistent\
+    \ with the President's direction U.S. Office of Personnel Management (OPM) established\
     \ new Senior Executive Service (SES) performance plans that all agencies must\
-    \ adopt beginning with the FY 2026 performance cycle. The “Faithful Administration\
-    \ of the Law and the President’s Policies” critical performance element has the\
+    \ adopt beginning with the FY 2026 performance cycle. The \"Faithful Administration\
+    \ of the Law and the President's Policies\" critical performance element has the\
     \ highest weighted rating.  Part of implementing these new directives that DoW\
     \ mandates additional performance requirements specific to Financial Improvement\
     \ and Audit Remediation (FIAR) standards. \n\nSES members within the Secretary\
@@ -540,8 +540,8 @@ Data_By_Year:
     \ priorities in their Achieving Organizational Goals critical elements. These\
     \ requirements articulate specific, measurable, attainable, relevant and time-based\
     \ performance measures that will support each organizational performance goal.\
-    \ As an example “Supports the annual financial statement audit by accelerating\
-    \ the path to an unmodified audit opinion.” SES members with a direct role must\
+    \ As an example \"Supports the annual financial statement audit by accelerating\
+    \ the path to an unmodified audit opinion.\" SES members with a direct role must\
     \ comply with the policies and regulations, implement internal control procedures,\
     \ document transactions, submit auditor-requested materials timely, remediate\
     \ high risk/priority material weaknesses, develop/update audit roadmaps and drive\
@@ -560,7 +560,7 @@ Data_By_Year:
     \ direction and oversight, the Department of War Payment Integrity Senior Accountable\
     \ Officials Steering Committee (the Committee) was established in FY 2018. This\
     \ Committee, institutionalizes a forum of accountability designed to oversee and\
-    \ guide the Department’s actions required by Appendix C of OMB Circular A-123,\
+    \ guide the Department's actions required by Appendix C of OMB Circular A-123,\
     \ aiming for full compliance with the PIIA. The Committee is chaired by the Office\
     \ of the Under Secretary of War (Comptroller)/Deputy Chief Financial Officer and\
     \ co-chaired by the Defense Finance and Accounting Service, Deputy Director of\
@@ -604,7 +604,7 @@ Data_By_Year:
   Unknown_Payments_Rate: 4.9664456024001264
   Year: 2025
   detail_IP_Causes: 'The causes of improper payments and unknown payments within the
-    Department of the Travel Pay Army – DTS program stem from a confluence of factors
+    Department of the Travel Pay Army - DTS program stem from a confluence of factors
     related to command oversight, individual accountability, and adherence to established
     procedures. A primary issue is the insufficient engagement of commanders across
     Army Commands (ACOM), Army Service Component Commands (ASCC), Field Army Units,
@@ -636,7 +636,7 @@ Data_By_Year:
     incomplete information regarding the authority to travel on TDY without an order
     (VOCOs), and the absence of valid receipts. This failure to adhere to established
     procedures and ensure proper documentation directly contributed to the prevalence
-    of improper payments and unknown payments within the Travel Pay Army – DTS program.
+    of improper payments and unknown payments within the Travel Pay Army - DTS program.
     The root cause for most errors could be tracked back to Human Error/Training Issues.
 
     '
@@ -682,15 +682,15 @@ Data_By_Year:
 
     '
   Confidence_Level: 90% to <95%
-  Corrective_Actions_Adequacy_Association_Implementation: 'The Army’s corrective actions
-    are effectively implemented and prioritized by focusing intensive resources where
-    the risk and dollar amounts are highest. Prioritization is achieved through a
-    dual-track strategy: one track targets the more than $116 million in direct monetary
-    losses, while the other addresses the over $120 million in "unknown" payments.
-    For the monetary losses, actions are prioritized by dollar impact, starting with
-    a deep-dive root cause analysis of the top error categories like meals and lodging,
-    with a report due by November 30, 2026. For unknown payments, the focus is on
-    high-risk commands identified via audits and directed sampling. Implementation
+  Corrective_Actions_Adequacy_Association_Implementation: 'The Army''s corrective
+    actions are effectively implemented and prioritized by focusing intensive resources
+    where the risk and dollar amounts are highest. Prioritization is achieved through
+    a dual-track strategy: one track targets the more than $116 million in direct
+    monetary losses, while the other addresses the over $120 million in "unknown"
+    payments. For the monetary losses, actions are prioritized by dollar impact, starting
+    with a deep-dive root cause analysis of the top error categories like meals and
+    lodging, with a report due by November 30, 2026. For unknown payments, the focus
+    is on high-risk commands identified via audits and directed sampling. Implementation
     is driven through the formal Risk Management and Internal Control (RMIC) program,
     using their eGRC tool as the authoritative system of record for tracking testing
     and remediation. This creates a centralized, auditable trail of accountability,
@@ -781,7 +781,7 @@ Data_By_Year:
     solution. Instead, it applies targeted, high-impact enforcement and analysis directly
     against the two primary root causes - process breakdowns leading to unknown payments
     and failed validation leading to monetary loss. By dedicating focused, high-level
-    attention to each of these $100+ million problems, the Army’s planned actions
+    attention to each of these $100+ million problems, the Army''s planned actions
     are commensurate with the severity of the financial and compliance risks they
     are designed to mitigate.
 
@@ -815,7 +815,7 @@ Data_By_Year:
     risk. This means that if a command fails its mandatory internal control testing
     for voucher verification, it will trigger a formal Significant Deficiency or Material
     Weakness. Command leadership must then report this deficiency quarterly to HQDA
-    and, most importantly, address it in their annual Statement of Assurance—a key
+    and, most importantly, address it in their annual Statement of Assurance-a key
     component of their performance evaluation. This ensures executive managers are
     directly accountable for the internal control failures within their organizations.
 
@@ -835,8 +835,8 @@ Data_By_Year:
     Beginning in FY 2026, all agencies must adopt the new Senior Executive Service
     (SES) performance plans established by the U.S. Office of Personnel Management
     pursuant to the January 20, 2025, Presidential Memorandum, Restoring Accountability
-    for Career Senior Executives. The highest-weighted element, “Faithful Administration
-    of the Law and the President’s Policies,” reinforces executive accountability
+    for Career Senior Executives. The highest-weighted element, "Faithful Administration
+    of the Law and the President''s Policies," reinforces executive accountability
     for achieving Department of War (DoW) priorities.
 
 

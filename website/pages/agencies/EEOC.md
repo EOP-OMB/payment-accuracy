@@ -184,20 +184,20 @@ detail_DNP_Discussion: The EEOC is cross-serviced by the Department of Interior 
   a joint responsibility between the EEOC and IBC. Prior to making a new contract
   award, the EEOC checks the System for Award Management (SAM) and the Excluded Parties
   List System (EPLS) for a match. If there is no match, the EEOC submits a new vendor
-  request to IBC. The IBC Vendor Maintenance Team verifies the EEOC’s entire new employee
-  and non-federal vendor requests against the Department of Treasury’s DNP database
+  request to IBC. The IBC Vendor Maintenance Team verifies the EEOC's entire new employee
+  and non-federal vendor requests against the Department of Treasury's DNP database
   using the DNP portal on-line search capability. If the IBC Vendor Maintenance Team
   finds a positive match, the EEOC is notified. The EEOC reviews the match, determines
-  if the payment is proper, and reports the result.  IBC’s Oracle Federal Financial
-  (OFF) solution utilizes Treasury’s “Online Search” and “Continuous Monitoring”.
+  if the payment is proper, and reports the result.  IBC's Oracle Federal Financial
+  (OFF) solution utilizes Treasury's "Online Search" and "Continuous Monitoring".
   These services help identify suppliers that may need to be inactivated in OFF and
-  support the prevention of improper payments based on this data.  IBC’s Vendor Management
+  support the prevention of improper payments based on this data.  IBC's Vendor Management
   process has been enhanced to proactively end-date the suppliers matched through
-  the Do Not Pay Screening rules. As a result of this enhancement, we have not encountered
-  any records with “Potential Returns” in production for our agency. All Non-Federal
-  and Employee suppliers are interfaced to Treasury’s DNP portal once every week.
+  the Do Not Pay Screening rules. As a result of this enhancement, we have not encountered
+  any records with "Potential Returns" in production for our agency. All Non-Federal
+  and Employee suppliers are interfaced to Treasury's DNP portal once every week.
   In FY26, 9,558 payments or $52,942,068.26, were reviewed and no improper payments
-  were identified. The IBC team also continues to monitor for any “Potential Returns”
+  were identified. The IBC team also continues to monitor for any "Potential Returns"
   identified through Bank Account Validations and has implemented processes to notify
   the appropriate agency points of contact so the underlying issues can be resolved
   and prevented from recurring in production.
@@ -237,7 +237,7 @@ detail_Recovery_Not_Cost_Effective_Justification: The OMB guidance addresses imp
   payment recapture audits, for programs and activities that expend $1 million or
   more annually, provided it is cost-effective to do so. In accordance with the OMB
   guidance, the EEOC reviewed its programs and activities and determined that none
-  of the agency’s programs or activities was susceptible to making significant improper
+  of the agency's programs or activities was susceptible to making significant improper
   payments and that the implementation of a payment recapture audit would not be cost-effective.
 detail_Risks_Substantial_Changes_Made: null
 layout: agency-specific

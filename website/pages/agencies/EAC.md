@@ -140,7 +140,7 @@ detail_Overpayment_Conditions_And_Methods: EAC conducts post-payment reviews rat
   and resolution of OIG and Single Audit findings. These activities identified $0
   in improper payments in FY 2026; therefore, no related conditions or corrective
   actions were identified. When recovery is required, EAC uses formal debt collection
-  letters and authorized payment offsets. Funds restored to a recipient’s grant account
+  letters and authorized payment offsets. Funds restored to a recipient's grant account
   are distinguished from repayments to the Federal Government and reported according
   to the approved disposition.
 detail_PIIA_Incentives: null

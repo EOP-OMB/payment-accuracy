@@ -11,7 +11,7 @@ Data_By_Year:
     \ payments resulting from the applicant misreporting their income on the FAFSA.\
     \ \n\nFSA must also continue to rely on controls established by external entities\
     \ that receive funds and make payments on behalf of FSA for programs including\
-    \ Pell Grants. These entities are outside of FSA’s operational control. FSA will\
+    \ Pell Grants. These entities are outside of FSA's operational control. FSA will\
     \ continue to leverage data from program reviews and Single Audit Act compliance\
     \ audits to identify and address root causes of IPs and UPs made by external entities."
   Confidence_Level: 95% to <100%
@@ -33,16 +33,16 @@ Data_By_Year:
   Future_Outlook_Reduction_Vs_Estimated: "The FY 2022 Reduction Target for the Pell\
     \ Grant program is 2.24% which is equal to the estimated future IP rate. In establishing\
     \ realistic Reduction Target for FY 2022, FSA considered existing program characteristics\
-    \ and whether achieving the established target was something outside of the agency’s\
+    \ and whether achieving the established target was something outside of the agency's\
     \ control. FSA determined that it has internal controls, human capital, information\
     \ systems, and other infrastructure to reduce improper payments that are within\
-    \ FSA’s control. A key long-term corrective action to mitigate the primary root\
+    \ FSA's control. A key long-term corrective action to mitigate the primary root\
     \ cause of misreported income which is within FSA's control is the implementation\
     \ of the authorities provided in the FUTURE Act. Once fully implemented, this\
     \ corrective action should result in a reduction target below the tolerable rate.\
     \ \n\nFSA must also continue to rely on controls established by external entities\
     \ that receive funds and make payments on behalf of FSA for programs including\
-    \ the Pell Grant program. Those entities are outside of FSA’s operational control.\
+    \ the Pell Grant program. Those entities are outside of FSA's operational control.\
     \ FSA will continue to leverage data from program reviews and Single Audit Act\
     \ compliance audits to identify and address root causes of improper payments made\
     \ by external entities."
@@ -131,7 +131,7 @@ Data_By_Year:
     Overpayments_Within_Control_Why: FSA has determined that some but not all Pell
       Grant overpayments are outside of agency control. Pell Grant overpayments related
       to misreported income, which is measured using the Pell FAFSA/IRS Statistical
-      Study are within FSA’s control. FSA is working to implement the authorities
+      Study are within FSA's control. FSA is working to implement the authorities
       provided in the FUTURE Act to obtain federal tax information data directly from
       the IRS. Obtaining this data will prevent improper payments resulting from the
       applicant misreporting their income on the FAFSA. Pell Grant overpayments due
@@ -223,16 +223,16 @@ Data_By_Year:
     Description_Action_Taken: FSA will continue to work with Treasury to implement
       the authorities provided in the FUTURE Act that will allow FSA to obtain income
       data directly from the IRS. The cross-enterprise sharing of data will improve
-      verification of applicants’ and borrowers’ income data.
+      verification of applicants' and borrowers' income data.
     Mitigation_Strategy: app5_1
   - Action_Taken: Planned
     Action_Type: Audit
     Completion_Date: FY2024
     Description_Action_Taken: FSA will also continue to review the annual Single Audit
       Act compliance audits of schools performed by independent auditors to evaluate
-      schools’ administration of FSA programs. For deficiencies identified by the
+      schools' administration of FSA programs. For deficiencies identified by the
       auditors, schools are required to develop corrective action plans. FSA will
-      continue to review and evaluate the effectiveness of schools’ corrective actions
+      continue to review and evaluate the effectiveness of schools' corrective actions
       and mitigation efforts for noted exceptions. When an improper payment is detected
       and deemed collectable, FSA will establish an account receivable and pursue
       collection.
@@ -320,16 +320,16 @@ Data_By_Year:
     Description_Action_Taken: FSA continues to work with Treasury to implement the
       authorities provided in the FUTURE Act that will allow FSA to obtain income
       data directly from the IRS. The cross-enterprise sharing of data will improve
-      verification of applicants’ and borrowers’ income data.
+      verification of applicants' and borrowers' income data.
     Mitigation_Strategy: atp5_1
   - Action_Taken: Completed
     Action_Type: Audit
     Completion_Date: FY2023 Q4
     Description_Action_Taken: FSA reviews the annual Single Audit Act compliance audits
-      of schools performed by independent auditors to evaluate schools’ administration
+      of schools performed by independent auditors to evaluate schools' administration
       of FSA programs. For deficiencies identified by the auditors, schools are required
       to develop corrective action plans. FSA reviews and evaluates the effectiveness
-      of schools’ corrective actions and mitigation efforts for noted exceptions.
+      of schools' corrective actions and mitigation efforts for noted exceptions.
       When an improper payment is detected and deemed collectable, FSA establishes
       an account receivable and pursues collection.
     Mitigation_Strategy: atp6_1
@@ -365,7 +365,7 @@ Data_By_Year:
 
     FSA must also continue to rely on controls established by external entities that
     receive funds and make payments on behalf of FSA for programs including Pell Grants.
-    These entities are outside of FSA’s operational control. FSA will continue to
+    These entities are outside of FSA''s operational control. FSA will continue to
     leverage data from program reviews and Single Audit Act compliance audits to identify
     and address root causes of IPs and UPs made by external entities.'
   Confidence_Level: 95% to <100%
@@ -394,7 +394,7 @@ Data_By_Year:
     existing program characteristics and whether achieving the established target
     was within or outside of the agency''s control. FSA determined that it has internal
     controls, human capital, information systems, and other infrastructure to reduce
-    improper payments that are within FSA’s control. A key long-term corrective action
+    improper payments that are within FSA''s control. A key long-term corrective action
     to mitigate the primary root cause of misreported income which is within FSA''s
     control is the implementation of the authorities provided in the FUTURE Act. Once
     fully implemented in FY 2025, this corrective action should result in a reduction
@@ -403,7 +403,7 @@ Data_By_Year:
 
     FSA must also continue to rely on controls established by external entities that
     receive funds and make payments on behalf of FSA for programs including the Pell
-    Grant program. Those entities are outside of FSA’s operational control. FSA will
+    Grant program. Those entities are outside of FSA''s operational control. FSA will
     continue to leverage data from program reviews and Single Audit Act compliance
     audits to identify and address root causes of improper payments made by external
     entities.'
@@ -454,7 +454,7 @@ Data_By_Year:
     they are entitled to receive.'
   Program_Design_or_Structural_Issue: 166.48
   Resources_Requested_For_IP: The Budget provides $2.7 billion for Student Aid Administration,
-    including to the Department of Education’s Office of Federal Student Aid (FSA),
+    including to the Department of Education's Office of Federal Student Aid (FSA),
     a $620 million increase over the fiscal year 2023 enacted level. This additional
     funding is essential to support students and student loan borrowers. The increase
     would allow FSA to continue to operate the student aid programs, implement critical
@@ -538,7 +538,7 @@ Data_By_Year:
     Overpayments_Within_Control_Why: FSA has determined that some but not all Pell
       Grant overpayments are within agency control. Pell Grant overpayments related
       to misreported income, which is measured using the Pell FAFSA/IRS Statistical
-      Study are within FSA’s control. FSA is working to implement the authorities
+      Study are within FSA's control. FSA is working to implement the authorities
       provided in the FUTURE Act to obtain federal tax information data directly from
       the IRS. Obtaining this data will prevent improper payments resulting from the
       applicant misreporting their income on the FAFSA. Pell Grant overpayments due
@@ -652,16 +652,16 @@ Data_By_Year:
     Description_Action_Taken: FSA will continue to work with Treasury to implement
       the authorities provided in the FUTURE Act that will allow FSA to obtain income
       data directly from the IRS. The cross-enterprise sharing of data will continue
-      to improve verification of applicants’ and borrowers’ income data.
+      to improve verification of applicants' and borrowers' income data.
     Mitigation_Strategy: app5_1
   - Action_Taken: Planned
     Action_Type: Audit
     Completion_Date: FY2025
     Description_Action_Taken: 'FSA will also continue to review the annual Single
       Audit Act compliance audits of schools performed by independent auditors to
-      evaluate schools’ administration of FSA programs. For deficiencies identified
+      evaluate schools'' administration of FSA programs. For deficiencies identified
       by the auditors, schools are required to develop corrective action plans. FSA
-      will continue to review and evaluate the effectiveness of schools’ corrective
+      will continue to review and evaluate the effectiveness of schools'' corrective
       actions and mitigation efforts for noted exceptions. When an improper payment
       is detected and deemed collectable, FSA will establish an account receivable
       and pursue collection.
@@ -774,10 +774,10 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2024 Q4
     Description_Action_Taken: 'FSA reviews the annual Single Audit Act compliance
-      audits of schools performed by independent auditors to evaluate schools’ administration
+      audits of schools performed by independent auditors to evaluate schools'' administration
       of FSA programs. For deficiencies identified by the auditors, schools are required
       to develop corrective action plans. FSA reviews and evaluates the effectiveness
-      of schools’ corrective actions and mitigation efforts for noted exceptions.
+      of schools'' corrective actions and mitigation efforts for noted exceptions.
       When an improper payment is detected and deemed collectable, FSA establishes
       an account receivable and pursues collection.
 
@@ -806,8 +806,8 @@ Data_By_Year:
       provided in the FUTURE Act and FAFSA Simplification Act to streamline and strengthen
       the collection of data used to determine eligibility for student financial assistance.
       Specifically, FSA implemented the FAFSA Processing System (FPS) and Federal
-      Tax Information (FTI) systems to automatically provide a student and families’
-      federal tax information to FSA for the 2024–25 FAFSA form. This significantly
+      Tax Information (FTI) systems to automatically provide a student and families''
+      federal tax information to FSA for the 2024-25 FAFSA form. This significantly
       improves data authentication by enabling FSA to automatically receive certain
       FTI from the IRS through a direct-data exchange with applicant approval.
 
@@ -825,7 +825,7 @@ Data_By_Year:
 
     FSA must also continue to rely on controls established by external entities that
     receive funds and make payments on behalf of FSA for programs including Pell Grants.
-    These entities are outside of FSA’s operational control. FSA will continue to
+    These entities are outside of FSA''s operational control. FSA will continue to
     leverage data from program reviews and Single Audit Act compliance audits to identify
     and address root causes of IPs and UPs made by external entities.
 
@@ -861,10 +861,10 @@ Data_By_Year:
     \ provided in the FUTURE Act to obtain federal tax information data directly from\
     \ the IRS, which is expected to significantly reduce misreported income on the\
     \ FAFSA. In FY 2024, FSA implemented the FAFSA Processing System (FPS) and Federal\
-    \ Tax Information (FTI) systems to automatically provide a student and families’\
-    \ federal tax information to FSA for the 2024–25 FAFSA form. In FY 2025, FSA will\
+    \ Tax Information (FTI) systems to automatically provide a student and families'\
+    \ federal tax information to FSA for the 2024-25 FAFSA form. In FY 2025, FSA will\
     \ continue to implement the FUTURE Act FAFSA solution for students and families\
-    \ with individual taxpayer identification numbers (ITINs) during the 2026–27 FAFSA\
+    \ with individual taxpayer identification numbers (ITINs) during the 2026-27 FAFSA\
     \ cycle.\n \nFSA has and will continue to publish and deliver various free trainings,\
     \ guidance, and resources for school financial aid administrators to target the\
     \ root causes of improper payments at the schools. For example, FSA has and will\
@@ -930,7 +930,7 @@ Data_By_Year:
     FSA considered existing program characteristics and whether achieving the established
     target was within or outside of the agency''s control. FSA determined that it
     has internal controls, human capital, information systems, and other infrastructure
-    to reduce improper payments that are within FSA’s control. A key long-term corrective
+    to reduce improper payments that are within FSA''s control. A key long-term corrective
     action to mitigate the primary root cause of misreported income which is within
     FSA''s control is the implementation of the authorities provided in the FUTURE
     Act. Once fully implemented in FY 2025, this corrective action should result in
@@ -939,7 +939,7 @@ Data_By_Year:
 
     FSA must also continue to rely on controls established by external entities that
     receive funds and make payments on behalf of FSA for programs including the Pell
-    Grant program. Those entities are outside of FSA’s operational control. FSA will
+    Grant program. Those entities are outside of FSA''s operational control. FSA will
     continue to leverage data from program reviews and Single Audit Act compliance
     audits to identify and address root causes of improper payments made by external
     entities.
@@ -970,10 +970,10 @@ Data_By_Year:
     \ to help prevent, detect, and recover improper payments, and ensure compliance\
     \ by all participating parties. This includes routinely conducting program reviews\
     \ to confirm that schools meet requirements for institutional eligibility, financial\
-    \ responsibility, and administrative capability. Program reviews evaluate schools’\
+    \ responsibility, and administrative capability. Program reviews evaluate schools'\
     \ compliance with federal requirements, assess monetary liabilities for errors\
     \ in performance which are calculated based on program review findings, and identify\
-    \ actions schools must take to make whole the Higher Education Act’s Title IV\
+    \ actions schools must take to make whole the Higher Education Act's Title IV\
     \ programs or recipients for any funds that were improperly managed and prevent\
     \ the same problems from recurring. FSA also uses Single Audit Act compliance\
     \ audits as a key source of identifying risks and potential improper payments\
@@ -1012,7 +1012,7 @@ Data_By_Year:
     '
   Program_Design_or_Structural_Issue: 131.14
   Resources_Requested_For_IP: The most recent budget provides $2.7 billion for Student
-    Aid Administration, including to the Department of Education’s Office of Federal
+    Aid Administration, including to the Department of Education's Office of Federal
     Student Aid (FSA), a $625 million increase over the fiscal year 2024 annualized
     continuing resolution level. This additional funding is essential to support students
     and student loan borrowers. The increase would allow FSA to continue to operate
@@ -1097,12 +1097,12 @@ Data_By_Year:
     Overpayments_Within_Control_Why: 'FSA has determined that some but not all Pell
       Grant overpayments are within agency control. Pell Grant overpayments related
       to misreported income, which are measured using the Pell FAFSA/IRS Statistical
-      Study are within FSA’s control. In FY24, FSA implemented the authorities and
+      Study are within FSA''s control. In FY24, FSA implemented the authorities and
       provisions provided in the FUTURE Act and FAFSA Simplification Act to streamline
       and strengthen the collection of data used to determine eligibility for student
       financial assistance. Specifically, FSA implemented the FAFSA Processing System
       (FPS) and Federal Tax Information (FTI) systems to automatically provide a student
-      and families’ federal tax information to FSA for the 2024–25 FAFSA form. Pell
+      and families'' federal tax information to FSA for the 2024-25 FAFSA form. Pell
       Grant overpayments due to other reasons are outside of FSA''s control.
 
       '
@@ -1151,7 +1151,7 @@ Data_By_Year:
     needed to continue to maintain IP and UP estimates within the tolerable rate band.
     FSA must also continue to rely on controls established by external entities that
     receive funds and make payments on behalf of FSA for programs including Pell Grants.
-    These entities are outside of FSA’s operational control. FSA will continue to
+    These entities are outside of FSA's operational control. FSA will continue to
     leverage data from program reviews and Single Audit Act compliance audits to identify
     and address root causes of IPs and UPs made by external entities.
   Confidence_Level: 95% to <100%
@@ -1166,10 +1166,10 @@ Data_By_Year:
     systems, automates the transfer of accurate income data for students and families
     directly from the IRS, significantly reducing the likelihood of misreported information
     on the FAFSA form. The expansion of these solutions to include individuals with
-    taxpayer identification numbers further strengthens the agency’s efforts to minimize
-    errors and unknown payments. This is a prime example of how FSA’s corrective actions
-    are prioritized for payment integrity and how FSA implements continuous improvement
-    to address emerging risks and populations.
+    taxpayer identification numbers further strengthens the agency''s efforts to minimize
+    errors and unknown payments. This is a prime example of how FSA''s corrective
+    actions are prioritized for payment integrity and how FSA implements continuous
+    improvement to address emerging risks and populations.
 
 
     The adequacy of these corrective actions is reinforced by the agency''s comprehensive
@@ -1183,11 +1183,11 @@ Data_By_Year:
     actions are not only well-implemented but also effective in reducing both improper
     and unknown payments. Timely resolution of audit findings and cross-enterprise
     sharing of best practices further contribute to sustained improvement in payment
-    integrity, indicating that the agency’s actions are both adequate and successful
+    integrity, indicating that the agency''s actions are both adequate and successful
     in reducing payment errors.'
   Corrective_Actions_Appropriateness: "FSA undertook a broad range of corrective actions\
     \ throughout FY 2025 to target the root causes of improper and unknown payments.\
-    \ A cornerstone of FSA’s corrective actions was the continued implementation of\
+    \ A cornerstone of FSA's corrective actions was the continued implementation of\
     \ the FUTURE Act, in partnership with the Treasury, which enabled secure cross-enterprise\
     \ sharing of federal tax information directly from the IRS. Actions continued\
     \ to occur through FY 2025 Q4 and dramatically improved the verification of income\
@@ -1212,7 +1212,7 @@ Data_By_Year:
     \ guidance for school financial aid administrators, helping institutions stay\
     \ current on verification requirements and compliance issues. This information\
     \ was published in the FSA Handbook and made available to the public. \n\nAudit\
-    \ and oversight functions formed the final layer of FSA’s approach. Throughout\
+    \ and oversight functions formed the final layer of FSA's approach. Throughout\
     \ FY 2025, FSA performed program reviews of selected schools and monitored annual\
     \ Single Audit Act compliance audits conducted by independent auditors. Schools\
     \ with identified deficiencies were required to develop corrective action plans,\
@@ -1271,10 +1271,10 @@ Data_By_Year:
     detect, and recover improper payments, and ensure compliance by all participating
     parties. This includes routinely conducting program reviews to confirm that schools
     meet requirements for institutional eligibility, financial responsibility, and
-    administrative capability. Program reviews evaluate schools’ compliance with federal
-    requirements, assess monetary liabilities for errors in performance which are
-    calculated based on program review findings, and identify actions schools must
-    take to make whole the Higher Education Act’s Title IV programs or recipients
+    administrative capability. Program reviews evaluate schools'' compliance with
+    federal requirements, assess monetary liabilities for errors in performance which
+    are calculated based on program review findings, and identify actions schools
+    must take to make whole the Higher Education Act''s Title IV programs or recipients
     for any funds that were improperly managed and prevent the same problems from
     recurring. FSA also uses Single Audit Act compliance audits as a key source of
     identifying risks and potential improper payments made by schools. FSA has worked
@@ -1342,7 +1342,7 @@ Data_By_Year:
     \ Plan (S&EMP), which leverages data from compliance audits. By analyzing these\
     \ data sources, FSA is able to pinpoint specific root causes that contribute to\
     \ improper payments and unknown payments within its programs.\n\nFor fiscal year\
-    \ (FY) 2025, FSA’s fieldwork revealed that the most impactful root causes of improper\
+    \ (FY) 2025, FSA's fieldwork revealed that the most impactful root causes of improper\
     \ and unknown payments stemmed from several distinct areas. First, payments were\
     \ linked to ineligible institutions, programs, or locations, indicating that funds\
     \ were disbursed in violation of Title IV eligibility criteria. Second, documentation\
@@ -1386,7 +1386,7 @@ Data_By_Year:
     needed to continue to maintain improper payment (IP) and unknown payment (UP)
     estimates within the tolerable rate band. FSA must also continue to rely on controls
     established by external entities that receive funds and make payments on behalf
-    of FSA for programs including Pell Grants. These entities are outside of FSA’s
+    of FSA for programs including Pell Grants. These entities are outside of FSA's
     operational control. FSA will continue to leverage data from program reviews and
     Single Audit Act compliance audits to identify and address root causes of IPs
     and UPs made by external entities.
@@ -1402,8 +1402,8 @@ Data_By_Year:
     \ and families directly from the IRS, significantly reducing the likelihood of\
     \ misreported information on the Free Application for Federal Student Aid (FAFSA)\
     \ form. The expansion of these solutions to include individuals with taxpayer\
-    \ identification numbers further strengthens the agency’s efforts to minimize\
-    \ errors and unknown payments. This is a prime example of how FSA’s corrective\
+    \ identification numbers further strengthens the agency's efforts to minimize\
+    \ errors and unknown payments. This is a prime example of how FSA's corrective\
     \ actions are prioritized for payment integrity and how FSA implements continuous\
     \ improvement to address emerging risks and populations.\n \nThe adequacy of these\
     \ corrective actions is reinforced by the agency's comprehensive support and oversight\
@@ -1417,11 +1417,11 @@ Data_By_Year:
     \ actions are not only well-implemented but also effective in reducing both improper\
     \ and unknown payments. Timely resolution of audit findings and cross-enterprise\
     \ sharing of best practices further contribute to sustained improvement in payment\
-    \ integrity, indicating that the agency’s actions are both adequate and successful\
+    \ integrity, indicating that the agency's actions are both adequate and successful\
     \ in reducing payment errors."
   Corrective_Actions_Appropriateness: "FSA undertook a broad range of corrective actions\
     \ throughout FY 2026 to target the root causes of improper and unknown payments.\
-    \ A cornerstone of FSA’s corrective actions was the continued implementation of\
+    \ A cornerstone of FSA's corrective actions was the continued implementation of\
     \ the Fostering Undergraduate by Unlocking Resources for Education (FUTURE) Act\
     \ Direct Data Exchange (FA-DDX), in partnership with the Treasury, which enabled\
     \ secure cross-enterprise sharing of federal tax information (FTI) directly from\
@@ -1445,7 +1445,7 @@ Data_By_Year:
     \ and updated guidance for school financial aid administrators, helping institutions\
     \ stay current on verification requirements and compliance issues. This information\
     \ was published in the FSA Handbook and made available to the public.\n \nAudit\
-    \ and oversight functions formed the final layer of FSA’s approach. Throughout\
+    \ and oversight functions formed the final layer of FSA's approach. Throughout\
     \ FY 2026, FSA performed program reviews of selected schools and monitored annual\
     \ Single Audit Act compliance audits conducted by independent auditors. Schools\
     \ with identified deficiencies were required to develop corrective action plans,\
@@ -1504,10 +1504,10 @@ Data_By_Year:
     \ and recover improper payments, and confirm compliance by all participating parties.\
     \ This includes conducting program reviews to confirm that schools meet requirements\
     \ for institutional eligibility, financial responsibility, and administrative\
-    \ capability. Program reviews evaluate schools’ compliance with federal requirements,\
+    \ capability. Program reviews evaluate schools' compliance with federal requirements,\
     \ assess monetary liabilities for errors in performance which are calculated based\
     \ on program review findings, and identify actions schools must take to make whole\
-    \ the Higher Education Act’s Title IV programs or recipients for any funds that\
+    \ the Higher Education Act's Title IV programs or recipients for any funds that\
     \ were improperly managed and prevent the same problems from recurring. FSA also\
     \ uses Single Audit Act compliance audits as a key source of identifying risks\
     \ and potential improper payments made by schools. FSA has worked with fund recipients\
@@ -1576,7 +1576,7 @@ Data_By_Year:
     \ through the Sampling and Estimation Methodology Plan (S&EMP), which leverages\
     \ data from compliance audits. By analyzing these data sources, FSA is able to\
     \ pinpoint specific root causes that contribute to improper payments and unknown\
-    \ payments within its programs.\n \nFor FY 2026, FSA’s fieldwork revealed that\
+    \ payments within its programs.\n \nFor FY 2026, FSA's fieldwork revealed that\
     \ the most impactful root causes of improper and unknown payments stemmed from\
     \ several distinct areas. First, documentation deficiencies played a critical\
     \ role, particularly instances where required notifications, such as informing\

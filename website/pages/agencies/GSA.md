@@ -695,11 +695,11 @@ Risks:
     Program_Name: Acquisition Workforce Training
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2018'
     MethodologyChanged: 0
     Program_Name: Allowances, Pensions, And Office Staff
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: American Rescue Plan
@@ -835,11 +835,11 @@ Risks:
     Program_Name: Operating Expenses (Direct)
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2021'
     MethodologyChanged: 0
     Program_Name: Operating Expenses (Reimbursable)
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Pre-Election Transition
@@ -885,11 +885,11 @@ Risks:
     Program_Name: Repairs and Alterations
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Sale of Federal Surplus Personal Property
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Space Management
@@ -957,9 +957,9 @@ detail_DNP_Discussion: 'GSA uses the Do Not Pay System prior to payment disburse
   Do Not Pay system when submitted, and returns matches with indicators of risk. Most
   matches for salary payments are timing related due to recently deceased employees
   who did not have their HR action processed before the payroll cycle was disbursed.
-  In addition, GSA’s financial management system vendors are submitted to the Do Not
-  Pay portal each month. Any matches are researched to verify that the vendor has
-  been marked "Debarred" or "Inactive" to prevent future payments. These processes
+  In addition, GSA''s financial management system vendors are submitted to the Do
+  Not Pay portal each month. Any matches are researched to verify that the vendor
+  has been marked "Debarred" or "Inactive" to prevent future payments. These processes
   along with others reduce the risk of improper payments for over $27 billion dollars
   of GSA payments in FY 2026. In FY 2026, twelve payments for $78,000 were returned
   by Do Not Pay.
@@ -967,7 +967,7 @@ detail_DNP_Discussion: 'GSA uses the Do Not Pay System prior to payment disburse
 
 
   In FY 2025 and FY 2026, GSA completed new Do Not Pay onboarding requirements as
-  outlined in Executive Order (EO) 14249 (Protecting America’s Bank Account Against
+  outlined in Executive Order (EO) 14249 (Protecting America''s Bank Account Against
   Fraud, Waste, and Abuse) and Office of Management and Budget (OMB) Memorandum M-25-32.
   GSA documented programs and payment types, updated data access agreements and system
   of records notices (SORNs) for Privacy Act-related data, completed an analysis of
@@ -979,7 +979,7 @@ detail_DNP_Discussion: 'GSA uses the Do Not Pay System prior to payment disburse
 detail_DNP_Frequency_Identify: Weekly
 detail_DNP_Reduced: 'Yes'
 detail_DNP_Used: 'Yes'
-detail_Disposition_of_Funds: GSA’s recovery audit contractor receives contingency-based
+detail_Disposition_of_Funds: GSA's recovery audit contractor receives contingency-based
   fees from the overpayments recovered.  The remaining recoveries are returned to
   the original account - (i.e. Rental of Space program).
 detail_Executive_Summary: "The Payment Integrity Information Act of 2019 (PIIA) and\
@@ -992,9 +992,9 @@ detail_Executive_Summary: "The Payment Integrity Information Act of 2019 (PIIA) 
   \ methods: \n* monitors all GSA DATA Act programs\n* performs ongoing risk assessments,\
   \ conducts internal control reviews, completes assurance statements\n* researches\
   \ incidents of reported improper payments\n* monitors claims activities\n* conducts\
-  \ ongoing recovery audit activities \n* uses Treasury’s Do Not Pay system to reduce\
+  \ ongoing recovery audit activities \n* uses Treasury's Do Not Pay system to reduce\
   \ the risk of improper payments to ineligible recipients\n* complies with new onboarding\
-  \ requirements as outlined in Executive Order (EO) 14249, Protecting America’s Bank\
+  \ requirements as outlined in Executive Order (EO) 14249, Protecting America's Bank\
   \ Account Against Fraud, Waste, and Abuse and Office of Management and Budget (OMB)\
   \ Memorandum M-25-32.\n\nNone of GSA's programs are classified as high-risk or high-priority\
   \ for improper payment reporting, and those with outlays over $10 million per year\
@@ -1012,17 +1012,17 @@ detail_Executive_Summary: "The Payment Integrity Information Act of 2019 (PIIA) 
   \ significantly reducing  overpayments from this program.\n"
 detail_OIG_Recommendations: null
 detail_Overpayment_Conditions_And_Methods: "Recovery Audit and Recovery Method\n\n\
-  GSA's Recovery Audit contractor reviews GSA’s Rental of Space program. GSA utilizes\
+  GSA's Recovery Audit contractor reviews GSA's Rental of Space program. GSA utilizes\
   \ this program to lease privately-owned buildings to meet federal agency space needs.\
   \ The recovery auditor develops a detailed, monthly rental payment schedule from\
   \ lease contracts and other lease documentation. This payment schedule is compared\
   \ to actual payments by month from the lease commencement date to the most recent\
   \ payment. If discrepancies are discovered, they are quantified and identified as\
   \ to the nature and origin. A review of real estate tax adjustments is also done\
-  \ for each lease. Tax adjustments are reviewed for accuracy on the part of the Lessor’s\
-  \ submission of tax bills.\n\n\nConditions and Resolutions for GSA’s Rental of Space\
+  \ for each lease. Tax adjustments are reviewed for accuracy on the part of the Lessor's\
+  \ submission of tax bills.\n\n\nConditions and Resolutions for GSA's Rental of Space\
   \ Program\n\nCondition 1: The payment of real estate taxes in most leases is designed\
-  \ to be a passthrough from the landlord’s real estate tax bill.  The landlord pays\
+  \ to be a passthrough from the landlord's real estate tax bill.  The landlord pays\
   \ the taxing authority and GSA pays the landlord for its share based on percentage\
   \ occupancy of the building. The real estate payment is incorporated into the GSA\
   \ annual rent payment. If the actual taxes are more than the amount paid through\

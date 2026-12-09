@@ -20,7 +20,7 @@ Data_By_Year:
       via eLearning, virtual classrooms, and instructor led training.
 
 
-      Additionally, the UI Integrity Center’s IDH team actively works with states
+      Additionally, the UI Integrity Center''s IDH team actively works with states
       to implement the datasets available through the IDH for the prevention and detection
       of improper payments and fraud in the UI program. The IDH team conducts bi-weekly
       IDH update calls with states and provides direct technical assistance and peer-to-peer
@@ -45,21 +45,21 @@ Data_By_Year:
       \ UI fraud issues and antifraud measures that target high risk areas. The open\
       \ dialog between ETA and DOL-OIG also provides opportunities to streamline communication\
       \ with states and coordinate fraud prevention and overpayment recovery efforts.\
-      \ In FY 2023 ETA’s collaboration with DOL-OIG included the following:\n\n•\t\
+      \ In FY 2023 ETA's collaboration with DOL-OIG included the following:\n\n-\t\
       Discussions with DOL-OIG regarding civil prosecutions and exploring possibilities\
       \ of using a self-disclosure program for UI fraud. As a result, ETA:\no\tBegan\
       \ development of a Standard Operating Procedure (SOP) for federal law enforcement\
       \ regarding processing recovered UI funds paid out on fraudulent claims through\
       \ civil prosecution under the False Claims Act.\no\tIncluded information about\
       \ and promotion of a fraud self-disclosure program as a recommended overpayment\
-      \ recovery activity in UIPL No. 11-23.\n•\tOn January 31, 2023, the UI Integrity\
+      \ recovery activity in UIPL No. 11-23.\n-\tOn January 31, 2023, the UI Integrity\
       \ Center released the DOL-OIG Integrity Data Hub (IDH) Interface to production.\
       \ The DOL-OIG IDH Interface allows approved OIG Investigators to easily request\
       \ and receive a report of IDH results sent to states, which identifies UI claims\
-      \ reasonably believed to be potential fraud.\n•\tOn March 13, 2023, ETA hosted\
+      \ reasonably believed to be potential fraud.\n-\tOn March 13, 2023, ETA hosted\
       \ a national call with states and DOL-OIG to share techniques DOL-OIG uses to\
       \ prepare UI data for analysis to identify trends indicating potential fraud\
-      \ and to provide states with information on money mule operations.\n•\tShared\
+      \ and to provide states with information on money mule operations.\n-\tShared\
       \ DOL-OIG curated news articles each month with ETA Regional Offices to ensure\
       \ Regional Offices and states remain aware of the ongoing UI fraud arrests,\
       \ actions, and prosecution efforts of federal, state, and local law enforcement.\
@@ -76,13 +76,13 @@ Data_By_Year:
       \ and benefits.\n\nIn working with states, the UI Integrity Center develops\
       \ and disseminates tools and products to highlight best practices and provides\
       \ operational recommendations to improve UI program performance and reduce improper\
-      \ payments. The UI Integrity Center’s Knowledge Exchange Library (Library) is\
+      \ payments. The UI Integrity Center's Knowledge Exchange Library (Library) is\
       \ an online, searchable, knowledge-sharing platform that includes a repository\
       \ of all UI Integrity Center resources including, model state operational processes,\
       \ promising state practices, and recommendations to strengthen UI program integrity.\
       \ In FY 2023, the UI Integrity Center continued to add UI integrity-related\
       \ resource documents to the Library, bringing total available UI integrity-related\
-      \ resources to over 2,800.\n\nThe Library’s COVID-19 special collection, dedicated\
+      \ resources to over 2,800.\n\nThe Library's COVID-19 special collection, dedicated\
       \ to the pandemic and the UI system emergency response, includes over 400 resources.\n"
     Mitigation_Strategy: atp5_1
   Agency_Needs_Satisfied: The PUA program is a temporary program. It was created to
@@ -98,7 +98,7 @@ Data_By_Year:
     training and instructions on using tools like the Integrity Data Hub and various
     crossmatches, as well as individual technical assistance from regional offices,
     states were able to improve identity verification activity. This improvement directly
-    impacts a state’s ability to ensure the social security numbers used in the UI
+    impacts a state''s ability to ensure the social security numbers used in the UI
     claims process by UI applicants, in fact belong to these applicants. In doing
     so, states are able to reduce improper and unknown payments.
 
@@ -140,7 +140,7 @@ Data_By_Year:
   Overpayment_Mitigations_Taken: Cross Enterprise Sharing, Training
   Payment_Accuracy_Rate: 64.06758483478905
   Program_Additional_Information: The PUA program was unlike any program previously
-    administered by state UI agencies – the program had unique eligibility requirements
+    administered by state UI agencies - the program had unique eligibility requirements
     and served a population of workers not previously covered by unemployment compensation
     programs.  States had to stand up the operations of this new and unique program
     immediately. Many states lacked the basic IT infrastructure to implement PUA with
@@ -149,7 +149,7 @@ Data_By_Year:
     in modern systems, some states were using IT systems that had been obsolete for
     decades.  In addition, the program, by statutory design relied heavily on claimant
     self-attestation to key eligibility requirements for the first 10 months of the
-    program’s 18 months existence.  This exposed the program to significant fraud
+    program's 18 months existence.  This exposed the program to significant fraud
     activity.  As a result, DOL made major investments in enhancing the fraud detection
     functionality of the UI Integrity Data Hub and has resulted in significant increases
     in states participating and using the Integrity Data Hub and other integrity-related

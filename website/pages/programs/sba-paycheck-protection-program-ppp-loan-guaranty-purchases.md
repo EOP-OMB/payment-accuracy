@@ -110,18 +110,18 @@ Data_By_Year:
   Unknown_Mitigations_Taken: Training
   Unknown_Payments_Rate: 47.626543583165216
   Unknown_Why: In response to the FY 2023 PIIA Compliance Audit conducted by OIG,
-    the SBA separated PPP into three payment integrity reporting categories – PPP
+    the SBA separated PPP into three payment integrity reporting categories - PPP
     Approvals, PPP Forgiveness, and PPP Purchases, and subsequently initiated the
     improper payments review process shortly after. SBA generated the loan sample
     and requested supporting documentation from lenders. In many instances, PPP loans
-    guaranty purchase requests were submitted via SBA’s PPP platform and, although
+    guaranty purchase requests were submitted via SBA's PPP platform and, although
     the lenders were required to retain supporting documentation, they were not required
     to submit that documentation to SBA.  SBA requested documentation from lenders
     for those guaranty purchases that were a part of the sample, with the added instruction
     to submit the documentation as soon as possible. As a result of the compressed
     time between documentation requests and reporting improper payment rates, many
     lenders were unable to provide complete documentation. Those PPP loans with documentation
-    requests outstanding were categorized as “Unknown” payments since SBA did not
+    requests outstanding were categorized as "Unknown" payments since SBA did not
     have sufficient supporting documentation to make a determination as to whether
     the guaranty purchase payments were proper or improper.
   Year: 2023
@@ -140,7 +140,7 @@ Data_By_Year:
       \ of the PPP loan guaranty. Lenders may request that SBA purchase the guaranty\
       \ of a PPP loan in the event of a default or other qualifying event. \n\nA lender\
       \ must have made certain certifications about the loan and supporting information.\
-      \ SBA reviews the lenders’ requests for guaranty purchase and charge-off in\
+      \ SBA reviews the lenders' requests for guaranty purchase and charge-off in\
       \ accordance with PPP Loan Program Requirements. The SBA will honor its guaranty\
       \ and purchase 100 percent of the outstanding balance of the loan provided that\
       \ the lender has complied with all PPP Loan Program Requirements. SBA reviewed\
@@ -201,8 +201,8 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy: Effective corrective actions address the root cause
     of the overpayments.  The predominate reasons for improper payments in PPP Loan
-    Guaranty Purchases were (1) lender’s failure to verify that the borrower was in
-    business on February 20, 2020; lender’s failure to verify average monthly payroll;
+    Guaranty Purchases were (1) lender's failure to verify that the borrower was in
+    business on February 20, 2020; lender's failure to verify average monthly payroll;
     and, unacceptable or missing identification of the borrower.  To recover the SBA
     will use processes similar to the process used for its 7(a) guaranty purchase
     portfolio, which begin with demanding repayment from the lender.
@@ -212,8 +212,8 @@ Data_By_Year:
     portfolio, which begin with demanding repayment from the lender.
   Corrective_Actions_Implementation: Effective corrective actions address the root
     cause of the overpayments.  The predominate reasons for improper payments in PPP
-    Loan Guaranty Purchases were (1) lender’s failure to verify that the borrower
-    was in business on February 20, 2020; lender’s failure to verify average monthly
+    Loan Guaranty Purchases were (1) lender's failure to verify that the borrower
+    was in business on February 20, 2020; lender's failure to verify average monthly
     payroll; and, unacceptable or missing identification of the borrower.  To recover
     the SBA will use processes similar to the process used for its 7(a) guaranty purchase
     portfolio, which begin with demanding repayment from the lender.
@@ -269,7 +269,7 @@ Data_By_Year:
     \ Program (PPP) loans to provide economic relief to small businesses and incentivize\
     \ small businesses to keep their workers on the payroll because of the COVID-19\
     \ pandemic. The SBA separated PPP into three payment integrity reporting categories\
-    \ – PPP Approvals, PPP Forgiveness, and PPP Purchases.  PPP ended in May 2021.\
+    \ - PPP Approvals, PPP Forgiveness, and PPP Purchases.  PPP ended in May 2021.\
     \  Although no new PPP funds are being disbursed, borrowers may still request\
     \ forgiveness for a PPP loan and lenders may request guaranty purchase of a PPP\
     \ loan.  SBA is reporting under PIIA on these aspects of the program.\nIf a PPP\
@@ -277,11 +277,11 @@ Data_By_Year:
     \ guaranty. Lenders may request that the SBA purchase the guaranty of a PPP loan\
     \ in the event of a default or other qualifying event.  A lender must have made\
     \ certain certifications about the loan and supporting information. The SBA reviews\
-    \ the lender’s request for guaranty purchase and charge-off in accordance with\
+    \ the lender's request for guaranty purchase and charge-off in accordance with\
     \ PPP Loan Program Requirements. The SBA will honor its guaranty and will purchase\
     \ 100 percent of the outstanding balance of the loan provided that the lender\
     \ has complied with all PPP Loan Program Requirements.\n\nPPP Loan Guaranty Purchase\
-    \ requests were submitted via SBA’s PPP platform and, although the lenders were\
+    \ requests were submitted via SBA's PPP platform and, although the lenders were\
     \ required to retain supporting documentation, they were not required to submit\
     \ that documentation to the SBA. The SBA requested documentation from lenders\
     \ for those guaranty purchases that were a part of the sample.  PPP guaranty purchase\
@@ -373,13 +373,13 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: 'Corrective actions for
     PPP guaranty purchases are implemented and prioritized based on the predominant
-    reason for the Improper Payment, ensuring that the agency’s efforts directly address
-    the underlying cause. These actions focus on strengthening payment reviews and
-    eligibility checks to prevent the recurrence of errors related to payroll verification
-    and borrower business eligibility. When an improper guaranty payment is identified,
-    SBA initiates recovery by demanding repayment from the lender and requiring any
-    outstanding or clarifying documentation needed to substantiate the original eligibility
-    determination.
+    reason for the Improper Payment, ensuring that the agency''s efforts directly
+    address the underlying cause. These actions focus on strengthening payment reviews
+    and eligibility checks to prevent the recurrence of errors related to payroll
+    verification and borrower business eligibility. When an improper guaranty payment
+    is identified, SBA initiates recovery by demanding repayment from the lender and
+    requiring any outstanding or clarifying documentation needed to substantiate the
+    original eligibility determination.
 
 
     The agency provides feedback to the lender and applicable SBA employees regarding
@@ -391,7 +391,7 @@ Data_By_Year:
     Payments and Unknown Payments within the PPP guaranty purchase program.'
   Corrective_Actions_Appropriateness: Because improper payments in the PPP Guaranty
     Purchase Program originate from lender underwriting deficiencies at loan origination,
-    the agency’s prevention strategy focuses on post-purchase oversight, deterrence,
+    the agency's prevention strategy focuses on post-purchase oversight, deterrence,
     and corrective action rather than pre-payment controls. Through post-purchase
     quality control and audit reviews, the agency identifies underwriting failures
     related to borrower eligibility and payroll verification and holds lenders accountable
@@ -476,7 +476,7 @@ Data_By_Year:
     Purchase Program was lender failure to meet underwriting requirements at loan
     origination. Specifically, improper payments occurred when lenders did not adequately
     verify that the borrower was in operation on or around February 15, 2020, or did
-    not sufficiently validate the dollar amount of the borrower’s average monthly
+    not sufficiently validate the dollar amount of the borrower's average monthly
     payroll for the preceding calendar year. These underwriting deficiencies resulted
     in guaranty purchases being made on loans that did not fully meet statutory and
     program eligibility requirements.
@@ -522,13 +522,13 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: 'Corrective actions for
     PPP guaranty purchases are implemented and prioritized based on the predominant
-    reason for the Improper Payment, ensuring that the agency’s efforts directly address
-    the underlying cause. These actions focus on strengthening payment reviews and
-    eligibility checks to prevent the recurrence of errors related to payroll verification
-    and borrower business eligibility. When an improper guaranty payment is identified,
-    SBA initiates recovery by demanding repayment from the lender and requiring any
-    outstanding or clarifying documentation needed to substantiate the original eligibility
-    determination.
+    reason for the Improper Payment, ensuring that the agency''s efforts directly
+    address the underlying cause. These actions focus on strengthening payment reviews
+    and eligibility checks to prevent the recurrence of errors related to payroll
+    verification and borrower business eligibility. When an improper guaranty payment
+    is identified, SBA initiates recovery by demanding repayment from the lender and
+    requiring any outstanding or clarifying documentation needed to substantiate the
+    original eligibility determination.
 
 
     The agency provides feedback to the lender and applicable SBA employees regarding
@@ -540,7 +540,7 @@ Data_By_Year:
     Payments and Unknown Payments within the PPP guaranty purchase program.'
   Corrective_Actions_Appropriateness: Because improper payments in the PPP Guaranty
     Purchase Program originate from lender underwriting deficiencies at loan origination,
-    the agency’s prevention strategy focuses on post-purchase oversight, deterrence,
+    the agency's prevention strategy focuses on post-purchase oversight, deterrence,
     and corrective action rather than pre-payment controls. Through post-purchase
     quality control and audit reviews, the agency identifies underwriting failures
     related to borrower eligibility and payroll verification and holds lenders accountable
@@ -622,7 +622,7 @@ Data_By_Year:
     origination. Specifically, improper payments occurred when lenders did not adequately
     verify the identity of the borrower, that the borrower was in operation on or
     around February 15, 2020, or did not sufficiently validate the dollar amount of
-    the borrower’s average monthly payroll for the preceding calendar year. These
+    the borrower's average monthly payroll for the preceding calendar year. These
     underwriting deficiencies resulted in guaranty purchases being made on loans that
     did not fully meet statutory and program eligibility requirements.
   detail_No_Estimates_Why: null

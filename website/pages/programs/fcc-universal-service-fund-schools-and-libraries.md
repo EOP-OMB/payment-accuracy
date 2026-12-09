@@ -68,7 +68,7 @@ Data_By_Year:
       stem from invoicing errors.  The Schools and Libraries Program has taken a strategic,
       multi-pronged approach to reducing the risk around invoicing errors through
       realizing enhancements, applying risk-based strategies to procedure reviews
-      and processes improvements. USAC’s Schools and Libraries Invoicing team leveraged
+      and processes improvements. USAC's Schools and Libraries Invoicing team leveraged
       open data sets and coding capabilities to improve the efficiency of validations.
   overpayments_outside:
     Address_Location: 0.0
@@ -100,10 +100,10 @@ Data_By_Year:
     Completion_Date: FY2024
     Description_Action_Taken: The Schools and Libraries program team will continue
       to enhance its outreach approach, providing customized and specific directions
-      to program participants based on the participants’ Payment Quality Assurance
+      to program participants based on the participants' Payment Quality Assurance
       (PQA) exceptions. Outreach includes updates to the website training materials,
       and conducting webinar(s) focused on and communicating best practices based
-      on the observations made during the prior year’s PQA reviews. USAC provides
+      on the observations made during the prior year's PQA reviews. USAC provides
       annual training and implemented an Online Training Library to provide program
       participants with additional tools that they can access at their convenience.
     Mitigation_Strategy: app3_1
@@ -112,10 +112,10 @@ Data_By_Year:
     Completion_Date: FY2024
     Description_Action_Taken: The Schools and Libraries program team will continue
       to enhance its outreach approach, providing customized and specific directions
-      to program participants based on the participants’ Payment Quality Assurance
+      to program participants based on the participants' Payment Quality Assurance
       (PQA) exceptions. Outreach includes updates to the website training materials,
       and conducting webinar(s) focused on and communicating best practices based
-      on the observations made during the prior year’s PQA reviews. USAC provides
+      on the observations made during the prior year's PQA reviews. USAC provides
       annual training and implemented an Online Training Library to provide program
       participants with additional tools that they can access at their convenience.
     Mitigation_Strategy: app5_1
@@ -123,7 +123,7 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2024
     Description_Action_Taken: USAC will continue to hold monthly meetings between
-      USAC’s Audit and Assurance Division (AAD) and USAC leadership to discuss findings
+      USAC's Audit and Assurance Division (AAD) and USAC leadership to discuss findings
       identified by AAD. During these meetings, corrective actions are discussed to
       prevent similar audit findings from re-occurring in the future.
     Mitigation_Strategy: app6_1
@@ -132,10 +132,10 @@ Data_By_Year:
     Completion_Date: FY2023 Q1
     Description_Action_Taken: The Schools and Libraries program team has continued
       to enhance its outreach approach, providing customized and specific directions
-      to program participants based on the participants’ Payment Quality Assurance
+      to program participants based on the participants' Payment Quality Assurance
       (PQA) exceptions. Outreach includes updates to the website training materials,
       and conducting webinar(s) focused on and communicating best practices based
-      on the observations made during the prior year’s PQA reviews. USAC provides
+      on the observations made during the prior year's PQA reviews. USAC provides
       annual training and implemented an Online Training Library to provide Schools
       and Libraries program participants with additional tools that they can access
       at their convenience to better understand the rules and requirements for participating
@@ -147,7 +147,7 @@ Data_By_Year:
     Completion_Date: FY2023 Q1
     Description_Action_Taken: Through USAC's Risk Management Council meetings, the
       different Universal Service Fund (USF) program teams discussed strategic initiatives
-      and risks that may impact USAC’s goals. The Risk Management Council meetings
+      and risks that may impact USAC's goals. The Risk Management Council meetings
       will continue to provide an opportunity to analyze and respond to identified
       changes and related risks to maintain an effective internal control system as
       well as effective enterprise systems management.
@@ -155,7 +155,7 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Audit
     Completion_Date: FY2023 Q1
-    Description_Action_Taken: Monthly meetings are held between USAC’s Audit and Assurance
+    Description_Action_Taken: Monthly meetings are held between USAC's Audit and Assurance
       Division (AAD) and USAC leadership to discuss audit findings identified by AAD.
       During these meetings, corrective actions are discussed to prevent similar audit
       findings from re-occurring in the future.
@@ -164,7 +164,7 @@ Data_By_Year:
     human capital, information systems, and other infrastructure it requires to reduce
     improper payments to the target levels.
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Proportion: "The top two causes for this year’s Improper Payments\
+  Corrective_Actions_Proportion: "The top two causes for this year's Improper Payments\
     \ are related to competitive bidding and invoicing error issues . As corrective\
     \ actions, the Schools and Libraries team is using data analytics to identify\
     \ potential competitive bidding issues, including potential conflicts of interest,\
@@ -180,9 +180,9 @@ Data_By_Year:
     \ to EPC, which is expected to help with identifying invoicing issues before disbursements\
     \ are issued.  The transition will occur between November 3 and 7, 2023. \n\n\
     The current improper payment rate of 1.59% is the lowest rate in the past eight\
-    \ years. From FY 2016 through FY 2022, the Schools and Libraries program’s improper\
+    \ years. From FY 2016 through FY 2022, the Schools and Libraries program's improper\
     \ payment rate fluctuated from 2.97% to 6.33%. When considering the overpayments\
-    \ within agency control, the Schools and Libraries program’s improper payment\
+    \ within agency control, the Schools and Libraries program's improper payment\
     \ rate is under the 1.5% threshold.\n"
   End_Date: 12/2022
   Future_Outlook_Has_Baseline: 'Yes'
@@ -217,7 +217,7 @@ Data_By_Year:
   Is_Tolerable_Why: The Schools and Libraries Program has reached its tolerable rate
     for improper payments because it has taken steps to address the root cause of
     any improper payments, which has successfully reduced the improper payment rate
-    within the agency’s control to the threshold of 1.5%.
+    within the agency's control to the threshold of 1.5%.
   Margin_of_Error: '1.06'
   Non_Monetary_Loss_Amount: '0'
   Outlays: 2065.61
@@ -244,11 +244,11 @@ Data_By_Year:
     Financial: 15.767
     Inability_to_Access_Data: 15.767
     Overpayments_Within_Control_Amount: '15.767'
-    Overpayments_Within_Control_Why: The majority of overpayments within the agency’s
+    Overpayments_Within_Control_Why: The majority of overpayments within the agency's
       control stem from invoicing errors. The Schools and Libraries Program has taken
       a strategic, multi-pronged approach to reducing the risk around invoicing errors
       through realizing enhancements, and applying risk-based strategies to invoice
-      procedure reviews and processes improvements. USAC’s Schools and Libraries Invoicing
+      procedure reviews and processes improvements. USAC's Schools and Libraries Invoicing
       team is also leveraging open data sets and coding capabilities to improve the
       efficiency of invoicing-related validations.  In addition, the Schools and Libraries
       program team is also transitioning the invoicing process from the SL Legacy
@@ -298,10 +298,10 @@ Data_By_Year:
     Completion_Date: FY2025
     Description_Action_Taken: The Schools and Libraries program team will continue
       to enhance its outreach approach, providing customized and specific directions
-      to program participants based on the participants’ Payment Quality Assurance
+      to program participants based on the participants' Payment Quality Assurance
       (PQA) exceptions. Outreach includes updates to the website training materials,
       and conducting webinar(s) focused on and communicating best practices based
-      on the observations made during the prior year’s PQA reviews. USAC provides
+      on the observations made during the prior year's PQA reviews. USAC provides
       annual training and has implemented an Online Training Library to provide program
       participants with additional tools that they can access at their convenience.
     Mitigation_Strategy: app3_1
@@ -310,7 +310,7 @@ Data_By_Year:
     Completion_Date: FY2025
     Description_Action_Taken: Through USAC's Risk Management Council meetings, the
       different Universal Service Fund (USF) program teams discussed strategic initiatives
-      and risks that may impact USAC’s goals. The Risk Management Council meetings
+      and risks that may impact USAC's goals. The Risk Management Council meetings
       will continue to provide an opportunity to analyze and respond to identified
       changes and related risks to maintain an effective internal control system as
       well as effective enterprise systems management.
@@ -319,7 +319,7 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2025
     Description_Action_Taken: USAC will continue to hold monthly meetings between
-      USAC’s Audit and Assurance Division (AAD) and USAC leadership to discuss findings
+      USAC's Audit and Assurance Division (AAD) and USAC leadership to discuss findings
       identified by AAD. During these meetings, corrective actions are discussed to
       prevent similar audit findings from re-occurring in the future.
     Mitigation_Strategy: app6_1
@@ -337,10 +337,10 @@ Data_By_Year:
     Completion_Date: FY2024 Q1
     Description_Action_Taken: The Schools and Libraries program team has continued
       to enhance its outreach approach, providing customized and specific directions
-      to program participants based on the participants’ Payment Quality Assurance
+      to program participants based on the participants' Payment Quality Assurance
       (PQA) exceptions. Outreach includes updates to the website training materials,
       and conducting webinar(s) focused on and communicating best practices based
-      on the observations made during the prior year’s PQA reviews. USAC provides
+      on the observations made during the prior year's PQA reviews. USAC provides
       annual training and implemented an Online Training Library to provide Schools
       and Libraries program participants with additional tools that they can access
       at their convenience to better understand the rules and requirements for participating
@@ -360,7 +360,7 @@ Data_By_Year:
     Completion_Date: FY2024 Q1
     Description_Action_Taken: Through USAC's Risk Management Council meetings, the
       different Universal Service Fund (USF) program teams discussed strategic initiatives
-      and risks that may impact USAC’s goals. The Risk Management Council meetings
+      and risks that may impact USAC's goals. The Risk Management Council meetings
       will continue to provide an opportunity to analyze and respond to identified
       changes and related risks to maintain an effective internal control system as
       well as effective enterprise systems management.
@@ -369,7 +369,7 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2024 Q4
     Description_Action_Taken: USAC will continue to hold monthly meetings between
-      USAC’s Audit and Assurance Division (AAD) and USAC leadership to discuss findings
+      USAC's Audit and Assurance Division (AAD) and USAC leadership to discuss findings
       identified by AAD. During these meetings, corrective actions are discussed to
       prevent similar audit findings from re-occurring in the future.
     Mitigation_Strategy: atp6_1
@@ -380,20 +380,20 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy: The most impactful corrective actions are focused on
     comparing the invoiced amount against the payment amount prior to disbursement.
-    The “Pre-Payment Review” is considered adequate, as it properly addresses invoicing
+    The "Pre-Payment Review" is considered adequate, as it properly addresses invoicing
     compliance-related issues. The review process is set up as a proactive approach
     to mitigate future potential improper payments related to invoicing errors.
   Corrective_Actions_Association: USAC, in conjunction with the FCC, has implemented
     an Improper Payment Analysis process. Through this process, USAC management performs
     an analysis of its improper payments to understand the root cause and to identify
     corrective actions to mitigate the issues. In collaboration with USAC management,
-    USAC’s Fraud Risk Group has developed a process to evaluate common root causes
+    USAC's Fraud Risk Group has developed a process to evaluate common root causes
     of improper payments in an effort to identify the true root cause to determine
     if additional corrective action is needed.
   Corrective_Actions_Implementation: During the Risk Management Council Meeting, management
     will continue to review the improper payments and prioritize the largest monetary
     impact findings accordingly. During the meetings, management has an opportunity
-    to discuss effective improper payment mitigation strategies. USAC’s Fraud Risk
+    to discuss effective improper payment mitigation strategies. USAC's Fraud Risk
     Group has developed a process to evaluate common root causes of improper payments
     in an effort to identify the true root cause to determine if additional corrective
     action is needed. This process has enabled USAC management to institutionalize
@@ -439,11 +439,11 @@ Data_By_Year:
   Hide_Underpayments_Data_Needed_Does_Not_Exist: true
   Hide_Underpayments_Failure_to_Access_Data: true
   Hide_Underpayments_Inability_to_Access_Data: true
-  IP_Accountability_Description: 'USAC’s payment recapture audits are known as Beneficiary
+  IP_Accountability_Description: 'USAC''s payment recapture audits are known as Beneficiary
     and Contributor Audit Program (BCAP) audits. BCAP audits are designed to identify
     overpayments that must be recovered, assess compliance with FCC rules, and deter
-    waste, fraud, and abuse. USAC’s improper payment testing program is known as the
-    Payment
+    waste, fraud, and abuse. USAC''s improper payment testing program is known as
+    the Payment
 
     Quality Assurance (PQA) program. Through PQA, USAC utilizes a statistical sampling
     methodology to estimate the annual amount of improper payments in the USF-HC,
@@ -491,7 +491,7 @@ Data_By_Year:
     Inability_to_Access_Data: 20.5
     Overpayments_Within_Control_Amount: '20.5'
     Overpayments_Within_Control_Why: Invoicing Error and Internal Connections/Not
-      Installed is the major cause of overpayments within agency control.  USAC’s
+      Installed is the major cause of overpayments within agency control.  USAC's
       Schools and Libraries Invoicing team is leveraging open data sets and coding
       capabilities to improve the efficiency of invoicing-related validations. In
       addition, the Schools and Libraries program team transitioned the invoicing

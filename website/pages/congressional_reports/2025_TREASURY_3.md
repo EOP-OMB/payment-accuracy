@@ -6,9 +6,9 @@ Page_Name: 2025_TREASURY_3
 ProgramSurveyData:
 - Answers:
   - Agency: TREASURY
-    Answer: The Office of Capital Access’ (OCA) Emergency Rental Assistance (ERA)
+    Answer: The Office of Capital Access' (OCA) Emergency Rental Assistance (ERA)
       Program was determined to be susceptible to significant improper payments for
-      the fiscal year 2023 Office of Management and Budget’s (OMB) Circular A-123,
+      the fiscal year 2023 Office of Management and Budget's (OMB) Circular A-123,
       Appendix C assessment period.  However, in August 2022, Treasury determined
       that due to the short-term nature of the COVID-19 pandemic relief programs,
       quantifying the amount and rate of improper payments, assessing the root cause,
@@ -22,7 +22,7 @@ ProgramSurveyData:
       basis for improper payment estimates going forward. OCA is, however, conducting
       Single Audit reviews, compliance testing and data analysis of recipient submitted
       data, and desk reviews. The results from these activities are reported as part
-      of Treasury’s consolidated overpayments outside of payment recapture audit amounts.
+      of Treasury's consolidated overpayments outside of payment recapture audit amounts.
     Heading: ''
     Key: rac3
     SortOrder: 0
@@ -494,7 +494,7 @@ ProgramSurveyData:
   - Agency: TREASURY
     Answer: The Internal Revenue Service US Coronavirus Payments was determined to
       be susceptible to significant improper payments for the fiscal year 2021 Office
-      of Management and Budget’s (OMB) Circular A-123, Appendix C assessment period.
+      of Management and Budget's (OMB) Circular A-123, Appendix C assessment period.
       In August 2022 Treasury determined that due to the short-term nature of the
       COVID-19 pandemic relief programs, quantifying the amount and rate of improper
       payments, assessing the root cause, and developing corrective action plans to
@@ -514,7 +514,7 @@ ProgramSurveyData:
   - Agency: TREASURY
     Answer: The Internal Revenue Service (IRS) US Coronavirus Refundable Credits was
       determined to be susceptible to significant improper payments for the fiscal
-      year (FY) 2021 Office of Management and Budget’s (OMB) Circular A-123, Appendix
+      year (FY) 2021 Office of Management and Budget's (OMB) Circular A-123, Appendix
       C assessment period. In August 2022 Treasury determined that due to the short-term
       nature of the COVID-19 pandemic relief programs, quantifying the amount and
       rate of improper payments, assessing the root cause, and developing corrective

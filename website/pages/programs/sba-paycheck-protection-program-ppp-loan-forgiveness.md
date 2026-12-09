@@ -101,11 +101,11 @@ Data_By_Year:
   Unknown_Mitigations_Taken: Training
   Unknown_Payments_Rate: 38.551947174482194
   Unknown_Why: In response to the FY 2023 PIIA Compliance Audit conducted by OIG,
-    the SBA separated PPP into three payment integrity reporting categories – PPP
+    the SBA separated PPP into three payment integrity reporting categories - PPP
     Approvals, PPP Forgiveness, and PPP Purchases, and subsequently initiated the
     improper payments review process shortly after. SBA generated the loan sample
     and requested supporting documentation from lenders. In many instances, PPP loans
-    forgiveness requests were submitted via SBA’s forgiveness platform and, although
+    forgiveness requests were submitted via SBA's forgiveness platform and, although
     the lenders and borrowers were required to retain supporting documentation, they
     were not required to submit that documentation to SBA. For several of the PPP
     loans reviewed as part of the forgiveness sample, lenders had to request documents
@@ -113,7 +113,7 @@ Data_By_Year:
     As a result of the compressed time between documentation requests and reporting
     improper payment rates, many borrowers and lenders were unable to provide complete
     documentation. Those PPP loans with documentation requests outstanding were categorized
-    as “Unknown” payments since SBA did not have sufficient supporting documentation
+    as "Unknown" payments since SBA did not have sufficient supporting documentation
     to make a determination as to whether the forgiveness payment was proper or improper.
   Year: 2023
   detail_Reduction_Target: '1.84'
@@ -259,7 +259,7 @@ Data_By_Year:
     Program (PPP) loans to provide economic relief to small businesses and incentivize
     small businesses to keep their workers on the payroll because of the COVID-19
     pandemic. The SBA separated PPP into three payment integrity reporting categories
-    – PPP Approvals, PPP Forgiveness, and PPP Purchases.  PPP ended in May 2021.  Although
+    - PPP Approvals, PPP Forgiveness, and PPP Purchases.  PPP ended in May 2021.  Although
     no new PPP funds are being disbursed, borrowers may still request forgiveness
     for a PPP loan and lenders may request guaranty purchase of a PPP loan.  SBA is
     reporting under PIIA on these aspects of the program.
@@ -274,7 +274,7 @@ Data_By_Year:
     to their PPP lender.
 
 
-    PPP loan forgiveness requests were submitted via SBA’s forgiveness platform and,
+    PPP loan forgiveness requests were submitted via SBA''s forgiveness platform and,
     although the lenders and borrowers were required to retain supporting documentation,
     they were not required to submit that documentation to the SBA.  In FY2024, SBA
     requested supporting documentation from lenders in order to review to propriety
@@ -303,7 +303,7 @@ Data_By_Year:
   Unknown_Payments_Rate: 4.064290913806628
   Unknown_Why: Unknown payments in FY2024 were  the result of borrowers or lenders
     which did not provide requested documentation. Those PPP loans with documentation
-    requests outstanding were categorized as “Unknown” payments since the SBA did
+    requests outstanding were categorized as "Unknown" payments since the SBA did
     not have sufficient supporting documentation to make a determination as to whether
     the forgiveness payment was proper or improper.
   Year: 2024
@@ -320,7 +320,7 @@ Data_By_Year:
     Overpayments_Within_Control_Why: "PPP Loan Forgiveness payments are reviewed after\
       \ the SBA has paid forgiveness to the borrower.   SBA reviewed borrower and\
       \ lender documentation  to determine whether the borrower was eligible, whether\
-      \ the loan was free of “hold” codes, and whether required documentation was\
+      \ the loan was free of \"hold\" codes, and whether required documentation was\
       \ completed and accurate.  SBA also reviewed forgiveness payments to determine\
       \ whether the loan amount was documented and calculated correctly.\n\nThe predominate\
       \ reasons for improper payments in PPP Loan Forgiveness were missing or incomplete\
@@ -362,8 +362,8 @@ Data_By_Year:
     current resource levels to support workforce capacity and operational activities
     necessary to sustain payment integrity during PPP Forgiveness testing, recoupment,
     and closeout, including post-forgiveness reviews, improper payment identification,
-    and recovery efforts. Existing controls—such as risk-based reviews, eligibility
-    validations prior to payment, and post-payment quality assurance—resulted in the
+    and recovery efforts. Existing controls-such as risk-based reviews, eligibility
+    validations prior to payment, and post-payment quality assurance-resulted in the
     identification and recapture of improper payments reviewed, and further expansion
     of review activities beyond statistically valid sampling would exceed the marginal
     benefit of additional prevented or recovered payments. Accordingly, the agency
@@ -374,13 +374,13 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: 'Corrective actions for
     PPP Forgiveness requests are implemented and prioritized based on the predominant
-    reason for the Improper Payment, ensuring that the agency’s efforts directly address
-    the underlying cause. These actions focus on strengthening payment reviews and
-    eligibility checks to prevent the recurrence of errors related to payroll verification
-    and borrower business eligibility. When an improper guaranty payment is identified,
-    SBA initiates recovery by demanding repayment from the lender and requiring any
-    outstanding or clarifying documentation needed to substantiate the original eligibility
-    determination.
+    reason for the Improper Payment, ensuring that the agency''s efforts directly
+    address the underlying cause. These actions focus on strengthening payment reviews
+    and eligibility checks to prevent the recurrence of errors related to payroll
+    verification and borrower business eligibility. When an improper guaranty payment
+    is identified, SBA initiates recovery by demanding repayment from the lender and
+    requiring any outstanding or clarifying documentation needed to substantiate the
+    original eligibility determination.
 
 
     The agency provides feedback to the lender and applicable SBA employees regarding
@@ -483,18 +483,18 @@ Data_By_Year:
   detail_IP_Causes: "PPP Loan Forgiveness payments are reviewed after the SBA has\
     \ paid forgiveness to the borrower. SBA reviewed borrower and lender documentation\
     \ to determine whether the borrower was eligible, whether the loan was free of\
-    \ “hold” codes, and whether required documentation was completed and accurate.\
+    \ \"hold\" codes, and whether required documentation was completed and accurate.\
     \ SBA also reviewed forgiveness payments to determine whether the loan amount\
     \ was documented and calculated correctly.\n\nThe predominate reasons for improper\
     \ payments in PPP Loan Forgiveness were missing or incomplete documentation, and\
     \ borrower and lender errors in calculation at loan origination. \n\nUnknown payments\
     \ in FY2025 were the result of borrowers or lenders which did not provide requested\
     \ documentation substantiating the amount forgiven. Those PPP loans with documentation\
-    \ requests outstanding were categorized as “Unknown” payments since the SBA did\
-    \ not have sufficient supporting documentation to make a determination as to whether\
-    \ the forgiveness payment was proper or improper.\n\nBorrowers failed to provide\
-    \ documentation supporting eligible payroll, or documentation supporting the amount\
-    \ of the loan forgiveness requested."
+    \ requests outstanding were categorized as \"Unknown\" payments since the SBA\
+    \ did not have sufficient supporting documentation to make a determination as\
+    \ to whether the forgiveness payment was proper or improper.\n\nBorrowers failed\
+    \ to provide documentation supporting eligible payroll, or documentation supporting\
+    \ the amount of the loan forgiveness requested."
   detail_No_Estimates_Why: null
   detail_Overpayments_Due_To_Data_DNE: '0.0'
   detail_Overpayments_Due_To_Failure: '57.064'
@@ -523,8 +523,8 @@ Data_By_Year:
     current resource levels to support workforce capacity and operational activities
     necessary to sustain payment integrity during PPP Forgiveness testing, recoupment,
     and closeout, including post-forgiveness reviews, improper payment identification,
-    and recovery efforts. Existing controls—such as risk-based reviews, eligibility
-    validations prior to payment, and post-payment quality assurance—resulted in the
+    and recovery efforts. Existing controls-such as risk-based reviews, eligibility
+    validations prior to payment, and post-payment quality assurance-resulted in the
     identification and recapture of improper payments reviewed, and further expansion
     of review activities beyond statistically valid sampling would exceed the marginal
     benefit of additional prevented or recovered payments. Accordingly, the agency
@@ -533,13 +533,13 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: 'Corrective actions for
     PPP Forgiveness requests are implemented and prioritized based on the predominant
-    reason for the Improper Payment, ensuring that the agency’s efforts directly address
-    the underlying cause. These actions focus on strengthening payment reviews and
-    eligibility checks to prevent the recurrence of errors related to payroll verification
-    and borrower business eligibility. When an improper guaranty payment is identified,
-    SBA initiates recovery by demanding repayment from the lender and requiring any
-    outstanding or clarifying documentation needed to substantiate the original eligibility
-    determination.
+    reason for the Improper Payment, ensuring that the agency''s efforts directly
+    address the underlying cause. These actions focus on strengthening payment reviews
+    and eligibility checks to prevent the recurrence of errors related to payroll
+    verification and borrower business eligibility. When an improper guaranty payment
+    is identified, SBA initiates recovery by demanding repayment from the lender and
+    requiring any outstanding or clarifying documentation needed to substantiate the
+    original eligibility determination.
 
 
     The agency provides feedback to the lender and applicable SBA employees regarding
@@ -631,7 +631,7 @@ Data_By_Year:
   Year: 2026
   detail_IP_Causes: 'PPP Loan Forgiveness payments are reviewed after the SBA has
     paid forgiveness to the lender. SBA reviewed borrower and lender documentation
-    to determine whether the borrower was eligible, whether the loan was free of “hold”
+    to determine whether the borrower was eligible, whether the loan was free of "hold"
     codes, and whether required documentation was completed and accurate.  SBA also
     reviewed forgiveness payments to determine whether the loan amount was documented
     and calculated correctly.

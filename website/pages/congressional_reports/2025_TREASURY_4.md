@@ -12,9 +12,9 @@ ProgramSurveyData:
     Sufficiency: null
   Answers:
   - Agency: TREASURY
-    Answer: The Office of Capital Access’ (OCA) Emergency Rental Assistance (ERA)
+    Answer: The Office of Capital Access' (OCA) Emergency Rental Assistance (ERA)
       Program was determined to be susceptible to significant improper payments for
-      the fiscal year 2023 Office of Management and Budget’s (OMB) Circular A-123,
+      the fiscal year 2023 Office of Management and Budget's (OMB) Circular A-123,
       Appendix C assessment period.  However, in August 2022, Treasury determined
       that due to the short-term nature of the COVID-19 pandemic relief programs,
       quantifying the amount and rate of improper payments, assessing the root cause,
@@ -28,7 +28,7 @@ ProgramSurveyData:
       basis for improper payment estimates going forward. OCA is, however, conducting
       Single Audit reviews, compliance testing and data analysis of recipient submitted
       data, and desk reviews. The results from these activities are reported as part
-      of Treasury’s consolidated overpayments outside of payment recapture audit amounts.
+      of Treasury's consolidated overpayments outside of payment recapture audit amounts.
     Heading: ''
     Key: rac3
     SortOrder: 0
@@ -59,7 +59,7 @@ ProgramSurveyData:
     Description: "The IRS has undertaken several targeted corrective actions across\
       \ its refundable tax credit (RTC) programs to address and reduce improper and\
       \ unknown payments. These actions, all scheduled for completion by Q4 of FY\
-      \ 2026, reflect the agency’s cross-functional collaboration and data-driven\
+      \ 2026, reflect the agency's cross-functional collaboration and data-driven\
       \ process improvement strategy.\n\nFor ACTC, the IRS conducted its annual Dependent\
       \ Database (DDb) meeting with stakeholders from Taxpayer Services (TS), Small\
       \ Business & Self-Employed (SBSE), and IT divisions. These meetings were designed\
@@ -83,7 +83,7 @@ ProgramSurveyData:
       unknown payments. However, its ability to further reduce these payments is constrained
       by statutory limitations, such as the narrow scope of math error authority and
       the absence of regulatory oversight over unenrolled paid return preparers. These
-      constraints limit the agency’s capacity to prevent errors before refunds are
+      constraints limit the agency''s capacity to prevent errors before refunds are
       issued, despite having the human capital and information systems in place to
       act more proactively.
 
@@ -100,7 +100,7 @@ ProgramSurveyData:
       data integration, and enhancing system uniformity to better support audit selections
       and taxpayer data validation. These modernization efforts are designed to standardize
       data across the enterprise, strengthen analytics and reporting, and accelerate
-      the delivery of digital services, which will ultimately improve the agency’s
+      the delivery of digital services, which will ultimately improve the agency''s
       ability to prevent and detect improper and unknown payments.
 
 
@@ -116,13 +116,13 @@ ProgramSurveyData:
       are administered within the tax system and do not operate like traditional payment
       programs with upfront eligibility determinations. The fundamental root cause
       of RTC improper and unknown payments is the statutory lack of a required pre-approval
-      process, coupled with the IRS’s limited authority to deny claims outright prior
+      process, coupled with the IRS''s limited authority to deny claims outright prior
       to refund issuance. As a result, the IRS must largely rely on taxpayer self-certification
       of eligibility at the time of filing, which increases the risk of error.
 
 
       The IRS has identified several contributing factors to improper payments: (a)
-      the inability to verify eligibility criteria at the time of filing—particularly
+      the inability to verify eligibility criteria at the time of filing-particularly
       those involving complex relationship and residency tests; (b) the misreporting
       of income, especially self-employment income or earnings not reported by third
       parties; and (c) the lack of taxpayer understanding, particularly among first-time
@@ -135,16 +135,16 @@ ProgramSurveyData:
       data-informed corrective action plan. This includes annual optimization of compliance
       filters through the Dependent Database (DDb) meetings, which involve cross-functional
       IRS teams to refine audit selection algorithms based on evolving taxpayer behavior.
-      Additionally, cross-agency data sharing efforts—such as collaborations with
-      HHS, SSA, and CMS—help the IRS verify key eligibility data outside its traditional
+      Additionally, cross-agency data sharing efforts-such as collaborations with
+      HHS, SSA, and CMS-help the IRS verify key eligibility data outside its traditional
       systems. These initiatives directly target the root causes by improving the
-      IRS’s ability to validate claims without requiring pre-payment denials.
+      IRS''s ability to validate claims without requiring pre-payment denials.
 
 
       Recognizing that education is a critical tool in preventing errors, the IRS
       also invests in extensive taxpayer and tax professional outreach. These combined
-      efforts—including systemic filter recalibration, interagency data matching,
-      and taxpayer education—reflect a comprehensive and proportional approach to
+      efforts-including systemic filter recalibration, interagency data matching,
+      and taxpayer education-reflect a comprehensive and proportional approach to
       the severity of the improper payment risks inherent in RTC administration.'
   Answers:
   - Agency: TREASURY
@@ -329,7 +329,7 @@ ProgramSurveyData:
     Description: 'The IRS has undertaken several targeted corrective actions across
       its refundable tax credit programs to address and reduce improper and unknown
       payments. These actions, all scheduled for completion by Q4 of FY 2026, reflect
-      the agency’s cross-functional collaboration and data-driven process improvement
+      the agency''s cross-functional collaboration and data-driven process improvement
       strategy.
 
 
@@ -349,13 +349,13 @@ ProgramSurveyData:
       to improve taxpayer and preparer understanding of RTC eligibility rules, thereby
       addressing root causes of improper payments due to preparer error or misunderstanding.
       All actions outlined were completed or are planned for completion in Q4 FY 2026,
-      consistent with IRS’s commitment to continuous improvement.'
+      consistent with IRS''s commitment to continuous improvement.'
     Needs1: 'The IRS has built a strong foundation of internal controls, data-driven
       compliance filters, and targeted outreach strategies to address improper and
       unknown payments. However, its ability to further reduce these payments is constrained
       by statutory limitations, such as the narrow scope of math error authority and
       the absence of regulatory oversight over unenrolled paid return preparers. These
-      constraints limit the agency’s capacity to prevent errors before refunds are
+      constraints limit the agency''s capacity to prevent errors before refunds are
       issued, despite having the human capital and information systems in place to
       act more proactively.
 
@@ -372,7 +372,7 @@ ProgramSurveyData:
       data integration, and enhancing system uniformity to better support audit selections
       and taxpayer data validation. These modernization efforts are designed to standardize
       data across the enterprise, strengthen analytics and reporting, and accelerate
-      the delivery of digital services, which will ultimately improve the agency’s
+      the delivery of digital services, which will ultimately improve the agency''s
       ability to prevent and detect improper and unknown payments.
 
 
@@ -388,12 +388,12 @@ ProgramSurveyData:
       \ are administered within the tax system and do not operate like traditional\
       \ payment programs with upfront eligibility determinations. The fundamental\
       \ root cause of RTC improper and unknown payments is the statutory lack of a\
-      \ required pre-approval process, coupled with the IRS’s limited authority to\
+      \ required pre-approval process, coupled with the IRS's limited authority to\
       \ deny claims outright prior to refund issuance. As a result, the IRS must largely\
       \ rely on taxpayer self-certification of eligibility at the time of filing,\
       \ which increases the risk of error.\n\nThe IRS has identified several contributing\
       \ factors to improper payments: (a) the inability to verify eligibility criteria\
-      \ at the time of filing—particularly those involving complex relationship and\
+      \ at the time of filing-particularly those involving complex relationship and\
       \ residency tests; (b) the misreporting of income, especially self-employment\
       \ income or earnings not reported by third parties; and (c) the lack of taxpayer\
       \ understanding, particularly among first-time claimants unfamiliar with the\
@@ -405,8 +405,8 @@ ProgramSurveyData:
       \ cross-functional IRS teams to refine audit selection algorithms based on evolving\
       \ taxpayer behavior. \n\nRecognizing that education is a critical tool in preventing\
       \ errors, the IRS also invests in extensive taxpayer and tax professional outreach.\
-      \ These combined efforts—including systemic filter recalibration, interagency\
-      \ data matching, and taxpayer education—reflect a comprehensive and proportional\
+      \ These combined efforts-including systemic filter recalibration, interagency\
+      \ data matching, and taxpayer education-reflect a comprehensive and proportional\
       \ approach to the severity of the improper payment risks inherent in RTC administration."
   Answers:
   - Agency: TREASURY
@@ -862,7 +862,7 @@ ProgramSurveyData:
     Description: 'The IRS has undertaken several targeted corrective actions across
       its refundable tax credit programs to address and reduce improper and unknown
       payments. These actions, all scheduled for completion by Q4 of FY 2026, reflect
-      the agency’s cross-functional collaboration and data-driven process improvement
+      the agency''s cross-functional collaboration and data-driven process improvement
       strategy.
 
 
@@ -889,13 +889,13 @@ ProgramSurveyData:
       to improve taxpayer and preparer understanding of RTC eligibility rules, thereby
       addressing root causes of improper payments due to preparer error or misunderstanding.
       All actions outlined were completed or are planned for completion in Q4 FY 2026,
-      consistent with IRS’s commitment to continuous improvement.'
+      consistent with IRS''s commitment to continuous improvement.'
     Needs1: 'The IRS has built a strong foundation of internal controls, data-driven
       compliance filters, and targeted outreach strategies to address improper and
       unknown payments. However, its ability to further reduce these payments is constrained
       by statutory limitations, such as the narrow scope of math error authority and
       the absence of regulatory oversight over unenrolled paid return preparers. These
-      constraints limit the agency’s capacity to prevent errors before refunds are
+      constraints limit the agency''s capacity to prevent errors before refunds are
       issued, despite having the human capital and information systems in place to
       act more proactively.
 
@@ -912,7 +912,7 @@ ProgramSurveyData:
       data integration, and enhancing system uniformity to better support audit selections
       and taxpayer data validation. These modernization efforts are designed to standardize
       data across the enterprise, strengthen analytics and reporting, and accelerate
-      the delivery of digital services, which will ultimately improve the agency’s
+      the delivery of digital services, which will ultimately improve the agency''s
       ability to prevent and detect improper and unknown payments.
 
 
@@ -928,13 +928,13 @@ ProgramSurveyData:
       are administered within the tax system and do not operate like traditional payment
       programs with upfront eligibility determinations. The fundamental root cause
       of RTC improper and unknown payments is the statutory lack of a required pre-approval
-      process, coupled with the IRS’s limited authority to deny claims outright prior
+      process, coupled with the IRS''s limited authority to deny claims outright prior
       to refund issuance. As a result, the IRS must largely rely on taxpayer self-certification
       of eligibility at the time of filing, which increases the risk of error.
 
 
       The IRS has identified several contributing factors to improper payments: (a)
-      the inability to verify eligibility criteria at the time of filing—particularly
+      the inability to verify eligibility criteria at the time of filing-particularly
       those involving complex relationship and residency tests; (b) the misreporting
       of income, especially self-employment income or earnings not reported by third
       parties; and (c) the lack of taxpayer understanding, particularly among first-time
@@ -947,16 +947,16 @@ ProgramSurveyData:
       data-informed corrective action plan. This includes annual optimization of compliance
       filters through the Dependent Database (DDb) meetings, which involve cross-functional
       IRS teams to refine audit selection algorithms based on evolving taxpayer behavior.
-      Additionally, cross-agency data sharing efforts—such as collaborations with
-      HHS, CMS—help the IRS verify key eligibility data outside its traditional systems.
-      These initiatives directly target the root causes by improving the IRS’s ability
+      Additionally, cross-agency data sharing efforts-such as collaborations with
+      HHS, CMS-help the IRS verify key eligibility data outside its traditional systems.
+      These initiatives directly target the root causes by improving the IRS''s ability
       to validate claims without requiring pre-payment denials.
 
 
       Recognizing that education is a critical tool in preventing errors, the IRS
       also invests in extensive taxpayer and tax professional outreach. These combined
-      efforts—including systemic filter recalibration, interagency data matching,
-      and taxpayer education—reflect a comprehensive and proportional approach to
+      efforts-including systemic filter recalibration, interagency data matching,
+      and taxpayer education-reflect a comprehensive and proportional approach to
       the severity of the improper payment risks inherent in RTC administration.'
   Answers:
   - Agency: TREASURY
@@ -1128,7 +1128,7 @@ ProgramSurveyData:
   - Agency: TREASURY
     Answer: The Internal Revenue Service US Coronavirus Payments was determined to
       be susceptible to significant improper payments for the fiscal year 2021 Office
-      of Management and Budget’s (OMB) Circular A-123, Appendix C assessment period.
+      of Management and Budget's (OMB) Circular A-123, Appendix C assessment period.
       In August 2022 Treasury determined that due to the short-term nature of the
       COVID-19 pandemic relief programs, quantifying the amount and rate of improper
       payments, assessing the root cause, and developing corrective action plans to
@@ -1154,7 +1154,7 @@ ProgramSurveyData:
   - Agency: TREASURY
     Answer: The Internal Revenue Service (IRS) US Coronavirus Refundable Credits was
       determined to be susceptible to significant improper payments for the fiscal
-      year (FY) 2021 Office of Management and Budget’s (OMB) Circular A-123, Appendix
+      year (FY) 2021 Office of Management and Budget's (OMB) Circular A-123, Appendix
       C assessment period. In August 2022 Treasury determined that due to the short-term
       nature of the COVID-19 pandemic relief programs, quantifying the amount and
       rate of improper payments, assessing the root cause, and developing corrective

@@ -467,7 +467,7 @@ PIIA2019_Compliant_Programs:
   Compliant_6: true
   Compliant_Overall: true
   Hide_Compliance_Section: true
-  Name: Mine Health and Safety and Safety Counseling and Technical Assistance
+  Name: Mine Health and Safety Counseling and Technical Assistance
 - Compliant_1A: true
   Compliant_1B: true
   Compliant_2A: true
@@ -934,12 +934,12 @@ Risks:
       Worker Grants / WIA National Emergency Grants
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Employment & Training Administration - Work Opportunity Tax Credit
       Program (WOTC)
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2019'
     MethodologyChanged: 0
     Program_Name: Employment & Training Administration - Workforce Data Quality Initiative
@@ -960,11 +960,11 @@ Risks:
     Program_Name: International Labor Affairs Bureau
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2022'
     MethodologyChanged: 0
-    Program_Name: Mine Health and Safety and Safety Counseling and Technical Assistance
+    Program_Name: Mine Health and Safety Counseling and Technical Assistance
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Mine Safety and Health Administration
@@ -1028,18 +1028,18 @@ Risks:
     Program_Name: Office of Workers' Compensation - Coal Mine Workers' Compensation
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Office of Workers' Compensation - Energy Employees Occupational
       Illness Compensation
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2025'
+    Susceptible: 'Yes'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Office of Workers' Compensation - Federal Employees' Compensation
       Act
     Slug: dol-office-of-workers-compensation-federal-employees-compens-3801803f
-    Susceptible: 'Yes'
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Office of Workers' Compensation - Longshore and Harbor Workers Compensation
@@ -1159,8 +1159,8 @@ detail_Executive_Summary: "DOL places the highest priority on payment integrity 
   \ are reported on PaymentAccuracy.gov. Programs found to have either IP >1.5% of\
   \ total annual outlays and >$10M, or >$100M annually are \"susceptible\" and required\
   \ to provide annual reporting. In FY26 DOL continued to find two programs to be\
-  \ \"susceptible\".\n•\tFederal-State Unemployment Insurance (UI) program, and\n\
-  •\tOffice of Workers' Compensation (OWCP) - Federal Employees' Compensation Act\
+  \ \"susceptible\".\n-\tFederal-State Unemployment Insurance (UI) program, and\n\
+  -\tOffice of Workers' Compensation (OWCP) - Federal Employees' Compensation Act\
   \ (FECA) program.\nDOL did not determine any additional programs to be \"susceptible\
   \ to significant IP\" in FY26. Both of these programs provide IP estimates based\
   \ on a program year (PY) basis, July 1 - June 30. For FY26, the FECA program's IP\
@@ -1224,12 +1224,12 @@ detail_Overpayment_Conditions_And_Methods: "ETA is committed to holding states a
   \ the same priority as fraud prevention and detection activities. States identify\
   \ and establish overpayments for recovery using methods such as cross-matching and\
   \ data analytics. Federal law requires that states use certain recovery methods\
-  \ to collect benefit overpayments, including: \n•\tBenefit Offsets (Title II, Subtitle\
+  \ to collect benefit overpayments, including: \n-\tBenefit Offsets (Title II, Subtitle\
   \ A of the Middle-Class Tax Relief and Job Creation Act of 2012, UIPL No. 05-13,\
-  \ and Section 5 of UIPL No. 13- 20, Change 2); \n•\tTreasury Offset Program (TOP)\
+  \ and Section 5 of UIPL No. 13- 20, Change 2); \n-\tTreasury Offset Program (TOP)\
   \ for applicable covered debt (Bipartisan Budget Act of 2013, UIPL Nos. 02-19, 12-14,\
-  \ and 04-20);\n•\tCross Program Offset Recovery Agreement (CPORA) (UIPL No. 05-13);\
-  \ and\n•\tInterstate Reciprocal Offset Recovery Arrangement (IRORA) (UIPL No. 05-13).\
+  \ and 04-20);\n-\tCross Program Offset Recovery Agreement (CPORA) (UIPL No. 05-13);\
+  \ and\n-\tInterstate Reciprocal Offset Recovery Arrangement (IRORA) (UIPL No. 05-13).\
   \ \nETA also strongly recommends states use additional overpayment recovery activities,\
   \ where allowed by state law, to improve recovery outcomes. Additional overpayment\
   \ recovery actions, could include, but are not limited to, voluntary payment plans,\
@@ -1262,10 +1262,10 @@ detail_Recovery_Not_Cost_Effective_Justification: "Prior to FY13, OCFO contracte
   \ effective. This determination has been reconfirmed annually by all DOL programs\
   \ identified for payment integrity reporting purposes, including in FY26, excepting\
   \ the Employment & Training Administration unemployment compensation (UC) programs\
-  \ & activities which provides specific reporting.\n\nETA’s Benefit Accuracy Measurement\
+  \ & activities which provides specific reporting.\n\nETA's Benefit Accuracy Measurement\
   \ (BAM) program is limited in reporting estimates for IPs and root causes for only\
-  \ the:\n•\tFederal-State UI Program,\n•\tUnemployment Compensation for Federal Employees\
-  \ (UCFE), and\n•\tUnemployment Compensation for Ex-Servicemembers (UCX).\n\nHowever,\
+  \ the:\n-\tFederal-State UI Program,\n-\tUnemployment Compensation for Federal Employees\
+  \ (UCFE), and\n-\tUnemployment Compensation for Ex-Servicemembers (UCX).\n\nHowever,\
   \ ETA requires states to report on overpayment detection and recovery activities,\
   \ including information on actual amounts (not estimates) of UI overpayments established\
   \ and recovered, which are more expansive than what is covered by the BAM program.\n\

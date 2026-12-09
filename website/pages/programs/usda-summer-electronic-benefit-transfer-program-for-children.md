@@ -48,13 +48,13 @@ Data_By_Year:
     of its SEBT improper payment rate calculations.
 
 
-    - Guidance: 1) USDA released a policy memo, “Promoting Integrity in the Summer
-    EBT Program,” for SEBT agencies. The memo highlights the SEBT agencies’ specific
+    - Guidance: 1) USDA released a policy memo, "Promoting Integrity in the Summer
+    EBT Program," for SEBT agencies. The memo highlights the SEBT agencies'' specific
     responsibilities to ensure the quality of eligibility lists and data systems,
     prevent dual participation, investigate suspected program violations, and pursue
     claims for erroneous payments. The memo also includes a list of integrity strategies
     for SEBT agencies. 2) USDA amended its template for SEBT agency Plans for Operations
-    and Management (POMs) for 2026. POMs must now describe the agencies’ internal
+    and Management (POMs) for 2026. POMs must now describe the agencies'' internal
     integrity controls and address how program operations and interagency coordination
     work together holistically to achieve integrity across the Program.
 
@@ -74,7 +74,7 @@ Data_By_Year:
     improper payments.
 
 
-    - Guidance: USDA policy memo, “Promoting Integrity in the Summer EBT Program”
+    - Guidance: USDA policy memo, "Promoting Integrity in the Summer EBT Program"
     outlines specific responsibilities of SEBT agencies that target root causes of
     improper payments. The memo also offers specific strategies to strengthen specific
     controls that target known integrity risk areas. These include controls that rely
@@ -83,7 +83,7 @@ Data_By_Year:
     integrity controls in the design of SEBT plans.
 
 
-    - Technical Assistance: USDA’s individualized technical assistance helped SEBT
+    - Technical Assistance: USDA''s individualized technical assistance helped SEBT
     agencies correct weaknesses identified in their 2025 implementation, strengthening
     eligibility, data quality, and issuance processes to reduce the likelihood of
     errors.

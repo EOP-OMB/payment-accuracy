@@ -6645,16 +6645,16 @@ Payment_Accuracy_Rates: '[97.78785114411266, 91.87254893393646, 90.8897529008691
 Risks:
   AdditionalInformation: null
   Assessments:
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: 1890 Institution Capacity Building Grants
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: 1994 Institutions Research Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 4-H Military Extension Educator Program
@@ -6685,11 +6685,11 @@ Risks:
     Program_Name: Agricultural Market and Economic Research
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Acer Access Development Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Bison Production and Marketing
@@ -6722,34 +6722,34 @@ Risks:
       Food Promotion Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Federal-State Marketing Improvement
       Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Inspection Grading and Standardization
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Local Food Purchase Agreements
       with States, Tribes, and Local Governments
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Local Food for Schools Cooperative
       Agreement Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Local Meat Capacity Grants
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Market News
@@ -6760,86 +6760,86 @@ Risks:
     Program_Name: Agricultural Marketing Service (AMS) - Market Protection and Promotion
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Marketing Agreements ad Orders
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2024'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Meat and Poultry Inspection
       Readiness Grants - Supplemental Funding
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Micro-Grants for Food Security
       Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Organic Market Development
       Grant (OMDG) Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'Agricultural Marketing Service (AMS) - Pandemic Relief Activities:
       Farm and Food Worker Relief Grant Program'
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'Agricultural Marketing Service (AMS) - Pandemic Relief Activities:
       Meat and Poultry Processing Capacity - Technical Assistance Grants'
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Perishable Agricultural Commodities
       Act
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Regional Food Business Centers
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Regional Food System Partnerships
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Resilient Food System Infrastructure
       Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Sheep Production and Marketing
       Grant Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Specialty Crop Block Grant
       Program - Farm Bill
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Transportation Services
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) - Wholesale Farmers and Alternative
       Market Development
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Agricultural Marketing Service (AMS) Commodity Purchase Program
@@ -6855,12 +6855,12 @@ Risks:
     Program_Name: Agricultural Research Basic and Applied Research
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Research Service (ARS) Hurricane Harvey - Buildings
       and Facilities
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agricultural Statistics Report
@@ -6877,11 +6877,11 @@ Risks:
       and Collaborations
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Agriculture Business Innovation Center at HBCU
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agriculture Conservation Experienced Services
@@ -6897,11 +6897,11 @@ Risks:
     Program_Name: Agriculture Research Service (ARS) Buildings and Facilities
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Agriculture Risk Coverage Program
     Slug: usda-agriculture-risk-coverage-program
-    Susceptible: null
+    Susceptible: 'Yes'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agriculture Risk Management Education Partnerships Competitive Grants
@@ -6913,11 +6913,11 @@ Risks:
     Program_Name: Agriculture Wool Apparel Manufacturers Trust Fund
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Agriculture and Food Research Initiative
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Agriculture in the K-12 Classroom
@@ -6960,12 +6960,12 @@ Risks:
     Program_Name: Animal Health and Disease Research
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2019'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Animal and Plant Health Inspection Service (APHIS) Buildings and
       Facilities
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Animal and Plant Health Inspection Service (APHIS) Trust Funds
@@ -6996,11 +6996,11 @@ Risks:
     Program_Name: Assistive Technology Program for Farmers with Disabilities
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Beginning Farmer and Rancher Development Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Bill Emerson National Hunger Fellows and Mickey Leland International
@@ -7074,11 +7074,11 @@ Risks:
     Program_Name: Borlaug Executive Leadership Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Business and Industry Guaranteed Loans
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: CNMI Nutrition Assistance
@@ -7114,7 +7114,7 @@ Risks:
     Program_Name: Child Nutrition-Technology Innovation Grant
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Child and Adult Care Food Program
     Slug: usda-child-and-adult-care-food-program
@@ -7176,7 +7176,7 @@ Risks:
     Program_Name: Commodity Credit Corporation (CCC) Hazardous Waste Activities
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Commodity Credit Corporation (CCC) Livestock Forage Disaster Program
     Slug: usda-commodity-credit-corporation-ccc-livestock-forage-disas-ee97674e
@@ -7233,16 +7233,16 @@ Risks:
       Initiative Grants; Community Facilities Direct Loans
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Community Facilities Loans and Grants
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Community Food Projects
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Community Foods Project
@@ -7329,11 +7329,11 @@ Risks:
     Program_Name: Cooperative Forestry Assistance
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Cooperative Forestry Research
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Coronavirus Food Assistance Program (CFAP) Training Grants
@@ -7359,11 +7359,11 @@ Risks:
     Program_Name: Cotton and Wool Apparel Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Crop Protection and Pest Management Competitive Grants Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2019'
     MethodologyChanged: 0
     Program_Name: Dairy Indemnity Program
@@ -7384,11 +7384,11 @@ Risks:
     Program_Name: Delta Health Care Services Grant Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Denali Commission Grants and Loans
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Department Administration (DA) Agriculture Buildings and Facilities
@@ -7431,17 +7431,17 @@ Risks:
       Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Emergency Citrus Disease Research and Extension Program
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Emergency Community Water Assistance Grants
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Emergency Conservation Program
     Slug: usda-emergency-conservation-program
@@ -7534,11 +7534,11 @@ Risks:
     Program_Name: Equipment Grants Program (EGP)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Expanded Food and Nutrition Education Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Export Guarantee Program
@@ -7549,12 +7549,12 @@ Risks:
     Program_Name: Extension Collaborative on Immunization Teaching & Engagement
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Extension Services at 1890 Colleges and Tuskegee University, West
       Virginia State College, and Central State University
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FS-02 National Forest System
@@ -7600,26 +7600,26 @@ Risks:
     Program_Name: FS-11 Working Capital Fund
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FS-12 Management of National Forest Lands for Subsistence Uses
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2025'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FS-13 Range Betterment Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FS-14 Operations
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Facility Improvements at 1890 Facilities (Sec. 1447)
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Faculty Exchange Program
@@ -7846,7 +7846,7 @@ Risks:
       Grants
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Federal Crop Insurance Corporation (FCIC)
     Slug: usda-federal-crop-insurance-corporation-fcic
@@ -7908,11 +7908,11 @@ Risks:
     Program_Name: Food Safety and Inspection Service (FSIS) Salaries and Expenses
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Food Supply Chain Guaranteed Loan Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Food and Agricultural Education Information System
@@ -7954,11 +7954,11 @@ Risks:
     Program_Name: Foreign Agriculture Service (FAS) Salaries and Expenses
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Foreign Market Development Cooperator Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Forest Health Protection
@@ -7984,11 +7984,11 @@ Risks:
     Program_Name: Forest and Grassland Collaboratives
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Forestry Research
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Fresh Fruit and Vegetable Program
@@ -8016,21 +8016,21 @@ Risks:
     Program_Name: Grants for Agricultural Research, Special Research Grants
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Great American Outdoors Act Deferred Maintenance Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Grey Towers Cooperative Authorities
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Gus Schumacher Nutrition Incentive Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Hazardous Waste Management
@@ -8076,11 +8076,11 @@ Risks:
     Program_Name: Higher Education National Needs Graduate Fellowship Grants
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Hispanic Serving Institutions Education Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Human Health and Soil Health Study
@@ -8101,11 +8101,11 @@ Risks:
     Program_Name: Inflation Reduction Act - Forest Legacy Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Inflation Reduction Act - National Forest System
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Inflation Reduction Act Hazardous Fuels Transportation Assistance
@@ -8180,11 +8180,11 @@ Risks:
     Program_Name: Institute of Rural Partnerships (GP 778)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Integrated Programs
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Intermediary Relending Program
@@ -8275,11 +8275,11 @@ Risks:
     Program_Name: Military Teen Adventure Camps
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Minor Crop Pest Management
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Minority-Serving Institutions Partnership
@@ -8322,12 +8322,12 @@ Risks:
     Program_Name: National Forest Foundation
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: National Parks and Public Land Legacy Restoration Fund
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: National School Lunch Program
     Slug: usda-national-school-lunch-program
@@ -8401,7 +8401,7 @@ Risks:
     Program_Name: New Beginning for Tribal Students
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Noninsured Crop Disaster Assistance Program
     Slug: usda-noninsured-crop-disaster-assistance-program
@@ -8412,11 +8412,11 @@ Risks:
       Fellowship
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Nutrition Assistance Program - American Samoa
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Nutrition Assistance for Puerto Rico
@@ -8477,11 +8477,11 @@ Risks:
     Program_Name: Open Data Standards
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Organic Agriculture Research and Extension Initiative
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Outreach and Assistance for Socially Disadvantaged and Veteran Farmers
@@ -8503,12 +8503,12 @@ Risks:
     Program_Name: Pandemic Livestock Indemnity Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Part 1774 Special Evaluation Assistance for Rural Communities and
       Households (SEARCH)
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Participant Research Innovation Laboratory for Enhancing WIC Services
@@ -8524,16 +8524,16 @@ Risks:
     Program_Name: Partnerships for Climate- Smart Commodities
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Payments to 1890 Land-Grant Colleges and Tuskegee University
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Payments to Agricultural Experiment Stations Under the Hatch Act
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Pima Agriculture Cotton Trust Fund
@@ -8544,11 +8544,11 @@ Risks:
     Program_Name: Plant Materials for Conservation
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Plant Pest and Disease Management
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Powering Affordable Reliable Technology Energy Program
@@ -8614,21 +8614,21 @@ Risks:
     Program_Name: Renewable Resources Extension Act
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Research Facilities Act Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Research Innovation and Development Grants in Economic (RIDGE)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Research Joint Venture and Cost Reimbursable Agreements
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Research, Education, and Economics (REE) Salaries and Expenses
@@ -8650,11 +8650,11 @@ Risks:
     Program_Name: Risk Management Education Partnerships
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Rural Broadband Access Loans
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Rural Business Development Grants
@@ -8665,11 +8665,11 @@ Risks:
     Program_Name: Rural Business Investment Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2019'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Rural Community Development Initiative
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Rural Cooperative Development Grants
@@ -8685,11 +8685,11 @@ Risks:
     Program_Name: Rural Development (RD) Salaries and Expenses
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Rural Development (RD) Salaries and Expenses (9002 BBMP)
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Rural Development Cooperative Agreement Program
@@ -8797,12 +8797,12 @@ Risks:
     Program_Name: SNAP-Ed Toolkit
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Scholarships for Students at 1890 Institutions
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: School Breakfast Program
     Slug: usda-school-breakfast-program
@@ -8859,11 +8859,11 @@ Risks:
       Technology Transfer (STTR) Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Smith-Lever Extension Funding
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Snow Survey and Water Supply Forecasting
@@ -8899,11 +8899,11 @@ Risks:
     Program_Name: Southwest Forest Health and Wildfire Prevention
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Special Milk Program for Children
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Special Research Grants Program Aquaculture Research
@@ -8915,11 +8915,11 @@ Risks:
       — National Workforce Strategy Development
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Specialty Crop Research Initiative
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Spot Market Hog Pandemic Program (SMHPP)
@@ -8971,16 +8971,16 @@ Risks:
     Program_Name: Sugar Storage Facility Loans
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Summer Electronic Benefit Transfer Program for Children
     Slug: usda-summer-electronic-benefit-transfer-program-for-children
     Susceptible: 'Yes'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Summer Food Service Program for Children
     Slug: usda-summer-food-service-program-for-children
-    Susceptible: null
+    Susceptible: 'Yes'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Sun Grant Program
@@ -8991,7 +8991,7 @@ Risks:
     Program_Name: Supplemental Disaster Relief Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Supplemental Nutrition Assistance Program
     Slug: usda-supplemental-nutrition-assistance-program
@@ -9013,16 +9013,16 @@ Risks:
     Program_Name: Supplemental and Alternative Crops
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Sustainable Agriculture Research and Education
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2024'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: TEFAP CCC Eligible Recipient Funds
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Team Nutrition Grants
@@ -9033,11 +9033,11 @@ Risks:
     Program_Name: Technical Agricultural Assistance
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Technical Assistance for Specialty Crops Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Technical Assistance to Cooperatives
@@ -9114,11 +9114,11 @@ Risks:
     Program_Name: Value-Added Producer Grants
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Very Low to Moderate Income Housing Loans and Loan Guarantees
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Very Low-Income Housing Repair Loans and Grants
@@ -9139,11 +9139,11 @@ Risks:
     Program_Name: Voluntary Public Access and Habitat Incentive Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: WIC Farmers' Market Nutrition Program (FMNP)
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: WIC Grants to States (WGS)
@@ -9171,11 +9171,11 @@ Risks:
       for Colonias and Tribal Lands
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Water and Waste Technical Assistance and Training Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Water-Saving Commodities Grant
@@ -9201,11 +9201,11 @@ Risks:
     Program_Name: Wetland Mitigation Banking Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Wildfire Crisis Strategy Landscapes
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2021'
     MethodologyChanged: 0
     Program_Name: Wildfires and Hurricanes Indemnity Program
@@ -9271,19 +9271,19 @@ detail_DNP_Discussion: "In accordance with OMB Circular A-123, Appendix C and re
   \ the Department's broader payment integrity framework by reducing the likelihood\
   \ of improper payments and providing authoritative data to inform program-level\
   \ decision making.\n\nUSDA applies multiple DNP tools as part of its integrated\
-  \ control environment:\n\n•\tDNP Portal: Used for identity and eligibility screening\
+  \ control environment:\n\n-\tDNP Portal: Used for identity and eligibility screening\
   \ to meet statutory pre-payment verification requirements. The Department also expanded\
   \ its active DNP user base from 4,205 (FY2025) to 4,950 during fiscal year 2026\
-  \ across multiple agencies.\n\n•\tTreasury Payment Verification (TPV): USDA increased\
+  \ across multiple agencies.\n\n-\tTreasury Payment Verification (TPV): USDA increased\
   \ its reliance on automated system to system screening in FY 2026. TPV screened\
   \ 34.9 million payments totaling $113.29 billion and returned 178 records valued\
   \ at $597,453. Returned records indicate potential concerns only and require program-level\
-  \ analysis prior to any improper payment determination. \n\n•\tOther DNP sources\
+  \ analysis prior to any improper payment determination. \n\n-\tOther DNP sources\
   \ used by USDA include Death Master File, Department of State-Death Data, Electronic\
   \ Verification of Vital Events Fact of Death, Credit Alert System, Treasury Offset\
   \ Program Debt Check, SAM Exclusion Records, USAspending, and Numident. These services\
   \ are used frequently. USDA is compiling and monitoring the number and amount of\
-  \ payments reviewed, prevented and recovered for future reporting.\n\n•\tA-123 Documentation\
+  \ payments reviewed, prevented and recovered for future reporting.\n\n-\tA-123 Documentation\
   \ and Internal Review: USDA continues to review operational evidence and A-123 documentation\
   \ to identify validated instances where DNP-supported controls contributed to preventing\
   \ or recovering improper payments, supporting both PIIA reporting and annual assurance\
@@ -9291,7 +9291,7 @@ detail_DNP_Discussion: "In accordance with OMB Circular A-123, Appendix C and re
   \ by increasing the use of automated controls and improving the accessibility of\
   \ DNP tools across agencies. Portal activity, while reduced in volume, became more\
   \ targeted; matched amounts declined substantially. TPV screening expanded dramatically,\
-  \ adding a robust automated layer that improved USDA’s ability to detect potential\
+  \ adding a robust automated layer that improved USDA's ability to detect potential\
   \ eligibility issues before disbursement.\n\nThese efforts directly support PIIA\
   \ reporting requirements for identifying root causes, demonstrating risk mitigation\
   \ activities, and documenting corrective actions.\n\nUSDA will continue to:\n* Expand\
@@ -9304,11 +9304,11 @@ detail_DNP_Discussion: "In accordance with OMB Circular A-123, Appendix C and re
   \ will enroll additional programs for the upcoming fiscal year and explore other\
   \ options to improve our current services and data search eligibility with Do Not\
   \ Pay.\n\n\nAnnually, the Department gathers, analyzes, and submits data to OMB\
-  \ to be presented on www.paymentaccuracy.gov: \n\n• Annual Risk Assessment Report;\n\
-  • Agency Annual High-Priority Program Report;\n• Annual Improper Payment Estimation\
-  \ Report; \n• Annual Report on Actions to Reduce Improper Payments; \n• Annual Report\
-  \ on Actions to Recover Improper Payments Identified in a Recovery Audit;\n• Agency\
-  \ Compliance Plan; and\n• Agency Noncompliance Report\n\n"
+  \ to be presented on www.paymentaccuracy.gov: \n\n- Annual Risk Assessment Report;\n\
+  - Agency Annual High-Priority Program Report;\n- Annual Improper Payment Estimation\
+  \ Report; \n- Annual Report on Actions to Reduce Improper Payments; \n- Annual Report\
+  \ on Actions to Recover Improper Payments Identified in a Recovery Audit;\n- Agency\
+  \ Compliance Plan; and\n- Agency Noncompliance Report\n\n"
 detail_DNP_Frequency_Identify: My agency did not identify any incorrect information
 detail_DNP_Reduced: 'Yes'
 detail_DNP_Used: 'Yes'
@@ -9323,7 +9323,7 @@ detail_Executive_Summary: "The U.S. Department of Agriculture (USDA) administers
   \ USDA agencies used data matching, automated validations, targeted program reviews,\
   \ state and county office oversight, case and payment reviews, technical assistance,\
   \ training, and updates to policies, forms, and information systems to prevent and\
-  \ reduce improper and unknown payments.  According to OIG’s report on USDA’s compliance\
+  \ reduce improper and unknown payments.  According to OIG's report on USDA's compliance\
   \ with improper-payment requirements for FY 2025, USDA was not compliant with PIIA\
   \ and was noncompliant with three of the six applicable requirements. The FY 2025\
   \ OIG review found that five USDA Phase 2 programs did not meet PIIA requirements\
@@ -9349,10 +9349,10 @@ detail_Executive_Summary: "The U.S. Department of Agriculture (USDA) administers
   \ reporting period, the National School Lunch Program (NSLP) reported estimated\
   \ improper payments (IPs) of $1,262.34 million, representing an IP rate of 6.49\
   \ percent, while the School Breakfast Program (SBP) reported estimated IPs of $446.72\
-  \ million, representing an IP rate of 6.78 percent. NSLP’s prior-period estimate\
+  \ million, representing an IP rate of 6.78 percent. NSLP's prior-period estimate\
   \ was $1,389.60 million, or 6.98 percent, so its estimated improper payment amount\
   \ decreased by approximately $127.26 million and its rate decreased by 0.49 percentage\
-  \ points, indicating improved payment integrity results. SBP’s prior period estimate\
+  \ points, indicating improved payment integrity results. SBP's prior period estimate\
   \ was $428.20 million, or 7.24 percent, so its estimated IP amount increased by\
   \ approximately $18.52 million, while its rate decreased by 0.46 percentage points.\
   \ For both programs, the primary causes of improper payments were certification\
@@ -9377,13 +9377,13 @@ detail_Executive_Summary: "The U.S. Department of Agriculture (USDA) administers
   \ meals recorded at the point of service and meals served. USDA updated its area\
   \ eligibility error rate for at-risk centers and its tiering error rate for family\
   \ day care homes with new sponsor-level data provided by the states. This periodic\
-  \ refinement of USDA’s error rate is responsible for the small change in the program’s\
-  \ overall IP rate. During the reporting period, CACFP’s mitigation strategy expanded\
+  \ refinement of USDA's error rate is responsible for the small change in the program's\
+  \ overall IP rate. During the reporting period, CACFP's mitigation strategy expanded\
   \ its emphasis on site-level data analysis, targeted technical assistance, improved\
   \ area-eligibility tools, and technology modernization to address identified causes\
   \ of IPs. \n\nSummer Electronic Benefit Transfer Program for Children (Summer-EBT)\
   \ reported its first estimate: $175.51 million and a 5.66 percent rate. No prior-period\
-  \ comparison is available. IPs primarily result from errors in determining children’s\
+  \ comparison is available. IPs primarily result from errors in determining children's\
   \ eligibility, including errors in NSLP certification, direct certification by NSLP\
   \ agencies and streamlined certification by Summer-EBT agencies through means-tested\
   \ programs, and the processing of dedicated Summer-EBT applications. To mitigate\
@@ -9615,7 +9615,7 @@ detail_OIG_Recommendations: "For FY 2025, the USDA Office of Inspector General (
   \ development of new or updated program guidance and possible long-term rulemaking\
   \ that focuses on root causes of error and possible automated validation checks.\
   \ \n\n\n"
-detail_Overpayment_Conditions_And_Methods: 'Overpayments are identified through RMA’s
+detail_Overpayment_Conditions_And_Methods: 'Overpayments are identified through RMA''s
   Compliance Activities and Results System (CARS) in accordance with Standard Reinsurance
   Agreement requirements. RMA utilizes the results of a variety of audits and reviews
   to compile data, conduct complex survey analytics, identify root causes, and determine
@@ -9646,14 +9646,14 @@ detail_Overpayment_Conditions_And_Methods: 'Overpayments are identified through 
   is set up to collect the funds. It must be noted that not all findings are errors.  The
   agency requests claim funds back if it is determined that adequate documentation
   was not provided.  Often, if the finding is minimal, the lender determines they
-  don’t want to expend the effort to find the receipt(s) and pays the receivable.   Most
+  don''t want to expend the effort to find the receipt(s) and pays the receivable.   Most
   lender errors are caught when the SCB reviews the claim prior to the actual payment.
   The PQR process identifies a low percentage of improper payments due to human error.  As
   discussed previously, claims may have been paid properly but documentation may be
   missing.  Occasionally the servicer is unable to provide origination documentation
   because they did not obtain it during the servicing transfer.  As part of the audit,
   the lender is required to send it and must return the claim payment if the agency
-  doesn’t have sufficient documentation on file to confirm the borrower qualified
+  doesn''t have sufficient documentation on file to confirm the borrower qualified
   for the loan.'
 detail_PIIA_Incentives: Performance agreements related to this topic have been developed
   for the accountable official(s) within FNA and FSA. FSA incorporated accountability
@@ -9661,8 +9661,8 @@ detail_PIIA_Incentives: Performance agreements related to this topic have been d
   FSA leadership will collaborate to hold employees accountable for repetitive errors
   affecting the improper payment error rate. This includes evaluation of the source
   of the errors (i.e., the state and county) and identifying employees responsible.
-  Supervisors will be held accountable to document the deficiencies in the employees’
-  performance evaluations. FSA’s efforts to improve improper error rates includes
+  Supervisors will be held accountable to document the deficiencies in the employees'
+  performance evaluations. FSA's efforts to improve improper error rates includes
   accountability measures in performance management, ensuring business process improvements
   such as new software development and enhancements include appropriate internal controls
   for pre- and post-payment checks; and monitoring payment integrity utilizing a payment

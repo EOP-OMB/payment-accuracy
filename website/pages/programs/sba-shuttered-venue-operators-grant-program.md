@@ -206,16 +206,16 @@ Data_By_Year:
   Unknown_Payments_Rate: 29.04965009458781
   Year: 2025
   detail_IP_Causes: 'The predominant root cause identified for the Shuttered Venue
-    Operators Grant (SVOG) program is Statutory Requirements of Program Were Not Met. 
-    The disbursements categorized under this root cause pertain to instances where
-    the Principal Business Activity did not align with the established statutory guidelines. 
-    Furthermore, the completion of closeout requirements was not executed in accordance
-    with statutory provisions. The second root cause identified relates to the Failure
-    to Access Data/Information.  Disbursements within this category resulted from
-    the SBA''s inability to obtain critical documentation when assessing eligibility,
-    as well as accessing essential documents required for calculating revenue and/or
-    grant award amounts.   The root causes of the “Unknown Payment” were identified
-    as: (1) A lack or insufficiency of eligibility documentation to determine whether
+    Operators Grant (SVOG) program is Statutory Requirements of Program Were Not Met.  The
+    disbursements categorized under this root cause pertain to instances where the
+    Principal Business Activity did not align with the established statutory guidelines.  Furthermore,
+    the completion of closeout requirements was not executed in accordance with statutory
+    provisions. The second root cause identified relates to the Failure to Access
+    Data/Information.  Disbursements within this category resulted from the SBA''s
+    inability to obtain critical documentation when assessing eligibility, as well
+    as accessing essential documents required for calculating revenue and/or grant
+    award amounts.   The root causes of the "Unknown Payment" were identified as:
+    (1) A lack or insufficiency of eligibility documentation to determine whether
     the payment was proper or improper, (2) The program did not complete the required
     cost compliance monitoring, which would have identified if the payment was utilized
     according to statutory requirements. (3) The closeout requirement for the grant

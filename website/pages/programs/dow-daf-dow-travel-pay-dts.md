@@ -56,7 +56,7 @@ Data_By_Year:
       Service (FAMS) system and without completion of mandatory training. The bot
       compares the list of individuals with approving official permissions in DTS
       with the list of appointed and trained DTS DAOs in FAMS, and automatically removes
-      the individuals’ permissions who are not properly appointed as a DAO or have
+      the individuals' permissions who are not properly appointed as a DAO or have
       not fulfilled all required training as indicated in FAMS.
     Mitigation_Strategy: atp1_1
   - Action_Taken: Completed
@@ -66,9 +66,9 @@ Data_By_Year:
       by the Department of the Air Force (DAF) include the release of metrics by command
       and unit to call out those with a high rate of improper payments.  The most
       notable behavioral/psych influence corrective action is the notification to
-      an approving official’s command team when they have been identified of approving
+      an approving official's command team when they have been identified of approving
       three or more improper payments and are required to attend remedial training.  Further
-      is the notification to an approving official’s command team when they have failed
+      is the notification to an approving official's command team when they have failed
       to attend the required remedial training and are being removed for non-compliance
       and failure to meet the requirements of a DAF approving official.
     Mitigation_Strategy: atp2_1
@@ -224,7 +224,7 @@ Data_By_Year:
     \ officials not properly appointed in FAMS or not in compliance with mandatory\
     \ training requirements have their access terminated and their command is notified.\
     \  This is the most severe action we can take at this time, and believe it is\
-    \ appropriate and necessary to reduce the DAF’s improper payments in DTS. \n"
+    \ appropriate and necessary to reduce the DAF's improper payments in DTS. \n"
   End_Date: 06/2024
   Future_Outlook_Has_Baseline: 'Yes'
   Future_Outlook_Reduction_Vs_Estimated: The reduction target is below the estimated
@@ -253,7 +253,7 @@ Data_By_Year:
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: The Department of Defense Payment Integrity Senior
     Accountable Officials Steering Committee (the Committee) was created in FY 2018,
-    and it institutionalized a forum of accountability to oversee and guide the Department’s
+    and it institutionalized a forum of accountability to oversee and guide the Department's
     actions required by Appendix C of the OMB Circular Number A-123 to achieve full
     compliance with the Payment Integrity Information Act of 2019 (PIIA). The Committee
     is chaired by the Office of the Under Secretary of Defense (Comptroller)/Deputy
@@ -321,8 +321,8 @@ Data_By_Year:
   Unknown_Documentation_Why: The primary cause for Department of the Air Force's Defense
     Travel System (DTS) unknown payments were payments awaiting corrective action
     by travelers and/or approving officials.  For example, proper hotel, airline,
-    or rental car receipts were not attached, and were awaiting the traveler’s action
-    to provide proper receipts in DTS or awaiting the approving official’s action
+    or rental car receipts were not attached, and were awaiting the traveler's action
+    to provide proper receipts in DTS or awaiting the approving official's action
     to approve the amended voucher in DTS.  At the point identified in the review,
     there was not enough evidence to determine if the payment was a proper or improper,
     as the final documentation needed to be provided was missing.  An example of missing
@@ -337,8 +337,8 @@ Data_By_Year:
     of the Air Force's Defense Travel System (DTS) unknown payments were payments
     awaiting corrective action by travelers and/or approving officials.  For example,
     proper hotel, airline, or rental car receipts were not attached, and were awaiting
-    the traveler’s action to provide proper receipts in DTS or awaiting the approving
-    official’s action to approve the amended voucher in DTS.  At the point identified
+    the traveler's action to provide proper receipts in DTS or awaiting the approving
+    official's action to approve the amended voucher in DTS.  At the point identified
     in the review, there was not enough evidence to determine if the payment was a
     proper or improper, as the final documentation needed to be provided was missing.  An
     example of missing documentation required to determine if a payment is proper
@@ -354,8 +354,8 @@ Data_By_Year:
   Unknown_Why: "The primary cause for Department of the Air Force's Defense Travel\
     \ System (DTS) unknown payments were payments awaiting corrective action by travelers\
     \ and/or approving officials.  For example, proper hotel, airline, or rental car\
-    \ receipts were not attached, and were awaiting the traveler’s action to provide\
-    \ proper receipts in DTS or awaiting the approving official’s action to approve\
+    \ receipts were not attached, and were awaiting the traveler's action to provide\
+    \ proper receipts in DTS or awaiting the approving official's action to approve\
     \ the amended voucher in DTS.  At the point identified in the review, there was\
     \ not enough evidence to determine if the payment was a monetary loss to government\
     \ or is technically improper, as the final documentation needed to be provided.\
@@ -378,10 +378,10 @@ Data_By_Year:
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '53.27'
     Overpayments_Within_Control_Why: Overpayments associated with the Department of
-      the Air Force (DAF) Defense Travel System (DTS) vouchers are within the DAF’s
+      the Air Force (DAF) Defense Travel System (DTS) vouchers are within the DAF's
       overall control and responsibility.   The DAF is ultimately responsible for
       the accuracy of its payments to include DTS travel vouchers.  There were several
-      contributing factors identified. The DAF’s current construct does not allow
+      contributing factors identified. The DAF's current construct does not allow
       for a centralized approach to DTS authorization and voucher management for Temporary
       Duty (TDY) members.  The agency has adopted a decentralized approach to allow
       each unit to handle their own travel needs.  Unfortunately, we have discovered
@@ -424,7 +424,7 @@ Data_By_Year:
       \ owned property, or was \r\nphysically present in a specific location"
     Value: '9.680000'
 - Agency_Needs_Satisfied: The Department of War (DoW) asserts that the Travel Pay
-    Department of Air Force – DTS program possesses the requisite internal controls
+    Department of Air Force - DTS program possesses the requisite internal controls
     and human capital necessary to effectively mitigate improper and unknown payments
     to a level where further reduction expenditures would exceed the value of prevented
     or recovered improper payments. However, the Department currently lacks the necessary
@@ -594,11 +594,11 @@ Data_By_Year:
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "Pursuant to the January 20, 2025, Presidential Memorandum\
-    \ entitled “Restoring Accountability for Career Senior Executives” and consistent\
-    \ with the President’s direction U.S. Office of Personnel Management (OPM) established\
+    \ entitled \"Restoring Accountability for Career Senior Executives\" and consistent\
+    \ with the President's direction U.S. Office of Personnel Management (OPM) established\
     \ new Senior Executive Service (SES) performance plans that all agencies must\
-    \ adopt beginning with the FY 2026 performance cycle. The “Faithful Administration\
-    \ of the Law and the President’s Policies” critical performance element has the\
+    \ adopt beginning with the FY 2026 performance cycle. The \"Faithful Administration\
+    \ of the Law and the President's Policies\" critical performance element has the\
     \ highest weighted rating.  Part of implementing these new directives that DoW\
     \ mandates additional performance requirements specific to Financial Improvement\
     \ and Audit Remediation (FIAR) standards. \n\nSES members within the Secretary\
@@ -607,8 +607,8 @@ Data_By_Year:
     \ priorities in their Achieving Organizational Goals critical elements. These\
     \ requirements articulate specific, measurable, attainable, relevant and time-based\
     \ performance measures that will support each organizational performance goal.\
-    \ As an example “Supports the annual financial statement audit by accelerating\
-    \ the path to an unmodified audit opinion.” SES members with a direct role must\
+    \ As an example \"Supports the annual financial statement audit by accelerating\
+    \ the path to an unmodified audit opinion.\" SES members with a direct role must\
     \ comply with the policies and regulations, implement internal control procedures,\
     \ document transactions, submit auditor-requested materials timely, remediate\
     \ high risk/priority material weaknesses, develop/update audit roadmaps and drive\
@@ -627,7 +627,7 @@ Data_By_Year:
     \ direction and oversight, the Department of War Payment Integrity Senior Accountable\
     \ Officials Steering Committee (the Committee) was established in FY 2018. This\
     \ Committee, institutionalizes a forum of accountability designed to oversee and\
-    \ guide the Department’s actions required by Appendix C of OMB Circular A-123,\
+    \ guide the Department's actions required by Appendix C of OMB Circular A-123,\
     \ aiming for full compliance with the PIIA. The Committee is chaired by the Office\
     \ of the Under Secretary of War (Comptroller)/Deputy Chief Financial Officer and\
     \ co-chaired by the Defense Finance and Accounting Service, Deputy Director of\
@@ -852,7 +852,7 @@ Data_By_Year:
     new Senior Executive Service (SES) performance plans established by the U.S. Office
     of Personnel Management pursuant to the January 20, 2025, Presidential Memorandum,
     Restoring Accountability for Career Senior Executives. The highest-weighted element,
-    “Faithful Administration of the Law and the President’s Policies,” reinforces
+    "Faithful Administration of the Law and the President''s Policies," reinforces
     executive accountability for achieving Department of War (DoW) priorities.
 
 

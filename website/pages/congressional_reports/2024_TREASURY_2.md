@@ -28,7 +28,7 @@ ProgramSurveyData:
       (DDb) meeting helps to mitigate the refundable tax credits (RTCs) improper payment
       primary root causes (1) data/information needed does not exist at the point
       of return filing and (2) inability to access data/information at the time the
-      return is filed. Due to the taxpayer’s misrepresentation or misunderstanding
+      return is filed. Due to the taxpayer's misrepresentation or misunderstanding
       of key points of eligibility requirements, especially for self-employment or
       other income not reported to the IRS by third-parties, and reliance on taxpayer
       self-certification, errors (both unintentional and intentional) can occur. Improved

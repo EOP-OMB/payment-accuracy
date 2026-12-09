@@ -19,7 +19,7 @@ Data_By_Year:
     target of 1.00 percent for the 7(a) loan guaranty approvals program. This FY 2023
     reduction target is the same as the FY 2022 improper payment rate estimate.  The
     root cause of improper payments in the 7(a) loan guaranty approvals program stems
-    from shortfalls in the lenders’ loan authentication process, which are outside
+    from shortfalls in the lenders' loan authentication process, which are outside
     of the SBA control.  As such, keeping the reduction target rate in-line with the
     current improper payment rate estimate offers a conservative and realistic target
     for the SBA.
@@ -128,11 +128,11 @@ Data_By_Year:
     \ Loan Guaranty Approval program centers. Specific corrective actions are determined\
     \ based upon the primary reason for the error with the purpose of both remedying\
     \ the error and preventing recurrence. Plans for improvement include the following:\n\
-    \n•\tCollaborating with the oversight office to inform the office of specific\
+    \n-\tCollaborating with the oversight office to inform the office of specific\
     \ lender deficiencies for further monitoring and potential incorporation into\
-    \ Risk Based Reviews; \n•\tCollaborating with the policy office to inform the\
+    \ Risk Based Reviews; \n-\tCollaborating with the policy office to inform the\
     \ office of deficiencies identified for potential incorporation into policy, regulatory,\
-    \ or standard operating procedure rewrite or update; and,\n•\tExternal training\
+    \ or standard operating procedure rewrite or update; and,\n-\tExternal training\
     \ for lenders on policy requirements governing eligibility, and appropriate loan\
     \ structure.\nSBA anticipates that training and internal collaboration will continue\
     \ to be effective.\n\n"
@@ -273,17 +273,17 @@ Data_By_Year:
     \ Loan Guaranty Approval program centers. Specific corrective actions are determined\
     \ based upon the primary reason for the error, with the purpose of both remedying\n\
     the error and preventing recurrence. \n\nPlans for improvement include the following:\n\
-    • Collaborating with the Office of Credit Risk Management (OCRM) to inform the\
+    - Collaborating with the Office of Credit Risk Management (OCRM) to inform the\
     \ office of specific lender deficiencies for further monitoring and potential\
-    \ incorporation into Risk Based Reviews;\n• Collaborating with the Office of Financial\
+    \ incorporation into Risk Based Reviews;\n- Collaborating with the Office of Financial\
     \ Assistance (OFA) to inform the office of deficiencies identified for potential\
     \ incorporation into policy, regulatory, or standard operating procedure rewrite\
-    \ or update; and\n• External training for lenders on policy requirements governing\
+    \ or update; and\n- External training for lenders on policy requirements governing\
     \ eligibility and appropriate loan structure."
   Corrective_Actions_Association: "Improper payments in the 7(a) Loan Guaranty Approval\
-    \ program were caused by lenders’ failure to verify all components of loan eligibility\
+    \ program were caused by lenders' failure to verify all components of loan eligibility\
     \ (program integrity issues, lender preference issues, or the subject business\
-    \ is not eligible), lenders’ failure to provide loan documentation, and data entry\
+    \ is not eligible), lenders' failure to provide loan documentation, and data entry\
     \ errors. \n\nExternal training is provided to address these lender-related issues."
   Corrective_Actions_Implementation: Corrective actions for specific loans are tracked
     at the loan level through a centralized database. The Quality Control Specialist
@@ -338,14 +338,14 @@ Data_By_Year:
   Insufficient_Documentation_to_Determine: 0.0
   Is_Lowest_IP_And_Unknown_Rate: 'Yes'
   Is_Tolerable_Why: Management established this tolerable rate range mindful of the
-    extent to which applying further payment controls would undercut the program’s
+    extent to which applying further payment controls would undercut the program's
     mission or resource management.
   Margin_of_Error: '2.71'
   Non_Monetary_Loss_Amount: '1103.348154'
   Outlays: 20294.40342639
   Outlays_Current_Year_Plus_1_Amount: 21678.27
   Payment_Accuracy_Rate: 94.56328855390126
-  Program_Additional_Information: "The 7(a) Loan program is the SBA’s most common\
+  Program_Additional_Information: "The 7(a) Loan program is the SBA's most common\
     \ loan program. The 7(a) Loan program provides small businesses with short- and\
     \ long-term working capital, capital to refinance current business debt, and capital\
     \ for specific business expenditures. Key eligibility factors are based on what\
@@ -415,7 +415,7 @@ Data_By_Year:
 
     '
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy_Association_Implementation: The agency’s corrective
+  Corrective_Actions_Adequacy_Association_Implementation: The agency's corrective
     action plan focuses on ensuring that deficiencies leading to Improper Payments
     and Unknown Payments are identified, corrected, and prevented. The SOP governing
     7(a) Loan Approvals was recently implemented and has updated and published all
@@ -424,11 +424,11 @@ Data_By_Year:
     targeted training planned based on the findings identified through PIIA reviews.
     OFPO provides feedback to lenders and employees, obtains additional documentation
     from lenders when necessary, and will recapture funds when improper payments are
-    confirmed. Significant lender-level deficiencies—based on severity or recurring
-    patterns—are shared with the Office of Credit Risk Management (OCRM) for consideration
+    confirmed. Significant lender-level deficiencies-based on severity or recurring
+    patterns-are shared with the Office of Credit Risk Management (OCRM) for consideration
     in its risk-based review process and with the Office of Financial Assistance (OFA)
     to support policy refinement. These corrective actions together ensure that the
-    agency’s response is proportional to the underlying root causes and supports measurable
+    agency's response is proportional to the underlying root causes and supports measurable
     reductions in Improper Payments and Unknown Payments.
   Corrective_Actions_Appropriateness: 'The Small Business Administration has implemented
     and continues to execute corrective actions focused on strengthening lender compliance,
@@ -472,7 +472,7 @@ Data_By_Year:
     process deficiency.'
   Corrective_Actions_Proportion: It is important to note that all deficiencies resulting
     in an improper payment are considered Technical Improper Payments. There are no
-    Unknown, Over, or Under Payments within the loan approvals programs. The agency’s
+    Unknown, Over, or Under Payments within the loan approvals programs. The agency's
     corrective actions are designed to address the causes of Improper Payments and
     Unknown Payments in proportion to the severity and frequency of the associated
     root causes. The Office of Financial Program Operations (OFPO) shares targeted
@@ -547,7 +547,7 @@ Data_By_Year:
   Technical_IP_Amount: '1632.514'
   Unknown_Payments_Rate: 0
   Year: 2025
-  detail_IP_Causes: 'Improper payments identified in the Small Business Administration’s
+  detail_IP_Causes: 'Improper payments identified in the Small Business Administration''s
     7(a) Loan Guaranty Approval Program primarily resulted from lender noncompliance
     with statutory, regulatory, and policy requirements governing eligibility, loan
     structure, and documentation. The majority of improper payments occurred in loans
@@ -611,7 +611,7 @@ Data_By_Year:
     The agency will continue to monitor program risk and adjust controls as necessary
     to ensure that payment integrity efforts remain proportional and effective.
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy_Association_Implementation: The agency’s corrective
+  Corrective_Actions_Adequacy_Association_Implementation: The agency's corrective
     action plan focuses on ensuring that deficiencies leading to Improper Payments
     and Unknown Payments are identified, corrected, and prevented. The SOP governing
     7(a) Loan Approvals was updated and published, including all related job aids
@@ -623,7 +623,7 @@ Data_By_Year:
     patterns, are shared with the Office of Credit Risk Management (OCRM) for consideration
     in its risk-based review process and with the Office of Financial Assistance (OFA)
     to support policy refinement. These corrective actions together ensure that the
-    agency’s response is proportional to the underlying root causes and supports measurable
+    agency's response is proportional to the underlying root causes and supports measurable
     reductions in Improper Payments and Unknown Payments.
   Corrective_Actions_Appropriateness: 'The Small Business Administration has implemented
     and continues to execute corrective actions focused on strengthening lender compliance,
@@ -734,8 +734,8 @@ Data_By_Year:
     disburse 7(a) loans. Lenders with delegated authority were responsible for all
     but one of the identified improper payments for 7(a) Loan Guaranty Approvals in
     FY 2026. Improper payments in the 7(a) Loan Guaranty Approval Program were caused
-    by lenders’ failure to verify all components of loan eligibility (program integrity
-    issues or project structure issues), lenders’ failure to provide loan documentation,
+    by lenders' failure to verify all components of loan eligibility (program integrity
+    issues or project structure issues), lenders' failure to provide loan documentation,
     and data entry errors. Because the improper payments for these 7(a) approvals
     are technically improper, the root cause is identified as Statutory Requirements
     of Program Were Not Met.

@@ -33,15 +33,15 @@ Data_By_Year:
   Improper_Payments_Rate: 0
   Insufficient_Documentation_to_Determine: 0.0
   Outlays: 0
-  Program_Additional_Information: "Rental Assistance Story\n•\tPayment Integrity requires\
+  Program_Additional_Information: "Rental Assistance Story\n-\tPayment Integrity requires\
     \ comprehensive testing of the full payment life cycle.  (i.e., HUD, recipient,\
-    \ & tenant levels) \n             •\tCompliance is dependent on being able to\
+    \ & tenant levels) \n             -\tCompliance is dependent on being able to\
     \ access, collect, and store data \n             from internal and external sources\
-    \ that is covered by privacy requirements\n             •\tSpecifically, supporting\
+    \ that is covered by privacy requirements\n             -\tSpecifically, supporting\
     \ documentation necessary to complete testing of \n             the full payment\
     \ life cycle for the rental assistance program includes \n             Personally\
     \ Identifiable Information (PII) and Protected Health Information \n         \
-    \   (PHI)\n•\tHUD is developing an IT solution to electronically collect, store,\
+    \   (PHI)\n-\tHUD is developing an IT solution to electronically collect, store,\
     \ disseminate, review, analyze, and safeguard payment evidence from internal and\
     \ external sources that contains PII and PHI."
   Program_Design_or_Structural_Issue: 0.0
@@ -176,11 +176,11 @@ Data_By_Year:
     and planned improvements to establish effective controls within the Tenant Based
     Rental Assistance (TBRA) program. The goal is to prevent and detect improper payments,
     as outlined in the Public and Indian Housing IT modernization plan. Currently,
-    HUD’s Office of Public and Indian Housing (PIH) Office of Field Operations (OFO)
+    HUD''s Office of Public and Indian Housing (PIH) Office of Field Operations (OFO)
     uses the Compliance Monitoring Review (CMR) tool and the Enterprise Income Verification
     (EIV) system to verify and validate information, such as accurate payment standards,
     income eligibility, eligibility determination, in PHA tenant files for accuracy.  Public
-    housing agenciey’s (PHAs) subject to reviews are selected at random and performed
+    housing agenciey''s (PHAs) subject to reviews are selected at random and performed
     both on site and in the virtual environment.  HUD evaluated existing reports for
     estimating improper payment rates but found they did not meet the stringent requirements
     set by the Payment Integrity Information Act (PIIA). Additionally, these reports
@@ -194,12 +194,12 @@ Data_By_Year:
     testing methods for sub-populations within the TBRA portfolio. By exploring other
     approaches for testing, such as subdividing the TBRA PHA populations, HUD will
     be able to support some level of testing along with modernization efforts and
-    tailor the testing approach. HUD’s modernization plans will benefit from efforts
+    tailor the testing approach. HUD''s modernization plans will benefit from efforts
     to test the full payment life cycle for both payee and eligibility tiers through
     the following initiatives:
 
 
-    •The Enterprise Voucher Management System (eVMS) is set to significantly improve
+    -The Enterprise Voucher Management System (eVMS) is set to significantly improve
     the administration of the Housing Choice Voucher (HCV) program. It will modernize
     how HUD records monthly HCV performance and automate cash management transactions
     as well as financial reporting. eVMS will enhance the accuracy and timeliness
@@ -211,11 +211,11 @@ Data_By_Year:
     and track administrative fees across all voucher programs, simplifying decision-making
     for PHAs regarding voucher issuance and other program needs by providing daily
     online views of PHA funding balances. Overall, eVMS will automate cash management
-    payments and reconciliations, streamline reporting for HUD’s financials, and generate
-    data to test elements within payee and eligibility tiers.
+    payments and reconciliations, streamline reporting for HUD''s financials, and
+    generate data to test elements within payee and eligibility tiers.
 
 
-    •HUD is also advancing one key project, a beta version of the Enhanced EIV tool,
+    -HUD is also advancing one key project, a beta version of the Enhanced EIV tool,
     which uses business intelligence and predictive analytics to identify income trends
     and changes. The system improvements will strengthen preventative controls at
     the time of initial applications and renewals, with a focus on eligibility. The
@@ -291,7 +291,7 @@ Data_By_Year:
   Confidence_Level: There is no confidence level associated with the estimate
   Corrective_Actions_Adequacy_Association_Implementation: "Optimizing the use of its\
     \ resources to effectively prioritize and implement corrective actions reflects\
-    \ a critical part of HUD’s payment integrity progress. In fiscal year (FY) 2025\
+    \ a critical part of HUD's payment integrity progress. In fiscal year (FY) 2025\
     \ HUD introduced innovative methods and advanced analytics to evaluate tenant\
     \ and recipient records. This approach allowed HUD to analyze millions of payment\
     \ records from FY 2024, rather than relying on traditional sampling of just a\
@@ -344,7 +344,7 @@ Data_By_Year:
     entities. HUD also reestablished its Computer Matching Agreement with the Department
     of the Treasury as of May 1, 2025, and is working to enable near-real-time eligibility
     verification through the Treasury Do Not Pay verification portal. HUD already
-    realized the benefits of Treasury’s Do Not Pay databases, referencing the databases
+    realized the benefits of Treasury's Do Not Pay databases, referencing the databases
     to flag over $69 million in payments made on behalf of deceased tenants in FY
     2024 under the TBRA program. Further, PIH is actively investigating the approximately
     $1.5 billion of unknown payments to take corrective action and prevent further
@@ -379,7 +379,7 @@ Data_By_Year:
     expired or soon to be expired, prior to processing payments, HUD aims to further
     reduce the risk of payments being made to ineligible entities. Additionally, performing
     near-real-time eligibility verification through the Treasury Do Not Pay verification
-    portal will enhance HUD’s ability to reduce fraud and prevent improper payments.
+    portal will enhance HUD's ability to reduce fraud and prevent improper payments.
     With Project Voucher and research efforts, HUD is paving the way for a more accountable
     and transparent rental assistance system. Further, Strike Force investigations
     will aim to reveal opportunities for greater accountability across PHAs. Ultimately,
@@ -393,12 +393,12 @@ Data_By_Year:
     \ pre-award verifications to improve SAM.gov registration status, ensuring that\
     \ funds were not paid to ineligible entities. Additionally, performing near-real-time\
     \ eligibility verification through the Treasury Do Not Pay verification portal\
-    \ will enhance HUD’s ability to reduce fraud and prevent improper payments. For\
+    \ will enhance HUD's ability to reduce fraud and prevent improper payments. For\
     \ example, the insights gained from Do Not Pay have enabled HUD to investigate\
     \ $69 million of unknown payments made on behalf of deceased tenants. The Office\
     \ of the Chief Financial Officer (OCFO) established the Strike Force to enhance\
     \ efforts in eliminating fraud, corruption, and immigration violations within\
-    \ Public Housing Agencies (PHAs) as mandated by new regulations. The agency’s\
+    \ Public Housing Agencies (PHAs) as mandated by new regulations. The agency's\
     \ Project Voucher transformation effort also aims to bring greater visibility\
     \ and traceability in rental assistance payments. \n\nOverall, greater collaboration\
     \ and visibility into payment and tenant data enables HUD to comprehensively identify\
@@ -431,7 +431,7 @@ Data_By_Year:
   Hide_Underpayments_Data_Needed_Does_Not_Exist: true
   Hide_Underpayments_Failure_to_Access_Data: true
   Hide_Underpayments_Inability_to_Access_Data: true
-  IP_Accountability_Description: "In HUD’s Audit Management Systems (AMS), Headquarters’\
+  IP_Accountability_Description: "In HUD's Audit Management Systems (AMS), Headquarters'\
     \ Primary Organization Heads (HPOHs) assign Program Office Management Points of\
     \ Contact and Audit Liaison Officers to manage Single Audit Act (SAA) responsibilities.\
     \ Assigned Program staff are responsible for developing and submitting management\
@@ -444,7 +444,7 @@ Data_By_Year:
     \ which govern how federal award recipients are evaluated by independent auditors.\
     \ The submission, monitoring, and tracking of findings resulting from these audit\
     \ reports are under the direct authority and responsibility of each applicable\
-    \ HPOH and are tracked in HUD's audit tracking system's SAA module. HUD’s Departmental\
+    \ HPOH and are tracked in HUD's audit tracking system's SAA module. HUD's Departmental\
     \ Single Audit Act policy requires all program offices to use the SAA module for\
     \ documenting and tracking Single Audit reviews. SAA audits can involve more than\
     \ one program, agency, or State and local governments, etc. Entities receiving\
@@ -462,7 +462,7 @@ Data_By_Year:
   Payment_Accuracy_Rate: 95.64097448085329
   Program_Additional_Information: "In fiscal year (FY) 2025, HUD made significant\
     \ strides in enhancing the integrity of rental assistance. The disbursement of\
-    \ funding structure of HUD’s payment process, combined with complex eligibility\
+    \ funding structure of HUD's payment process, combined with complex eligibility\
     \ and program requirements, increases the risk of payment errors that may not\
     \ be adequately assessed through a limited sample size. To address this, the Office\
     \ of the Chief Financial Officer (OCFO) introduced innovative methods and advanced\
@@ -507,7 +507,7 @@ Data_By_Year:
   detail_IP_Causes: "In fiscal year (FY) 2025, HUD analyzed the full population of\
     \ payments made in FY 2024 on behalf of 2.7 million households under its Tenant-Based\
     \ Rental Assistance (TBRA) high risk program. This analysis revealed approximately\
-    \ $1.5 billion in unknown payments. \n\nThis year, HUD’s approach to using existing\
+    \ $1.5 billion in unknown payments. \n\nThis year, HUD's approach to using existing\
     \ available data provided a comprehensive evaluation of certain aspects of TBRA\
     \ payments and tenant and recipient records. For example, HUD flagged payments\
     \ made to entities with an inactive SAM.gov registration at the time of payment.\
@@ -524,7 +524,7 @@ Data_By_Year:
     \ technology, or access to the evidence necessary to verify whether these entities\
     \ were properly enforcing the intricate rules governing rental assistance. Additionally,\
     \ some HUD regulations added to the complexity and weaknesses in the program design.\
-    \ \n\nUltimately, this work yielded HUD’s first ever  unknown payment estimate\
+    \ \n\nUltimately, this work yielded HUD's first ever  unknown payment estimate\
     \ that incorporated innovative analytical procedures over the payment population\n\
     \n"
   detail_No_Estimates_Why: null
@@ -578,11 +578,11 @@ Data_By_Year:
       \ payments:\nIncome data (e.g., from W-2 and 1099)\n1099 reporting from the\
       \ Department of the Treasury, including legal entity name and Taxpayer Identification\
       \ Number (TIN) for 1099 reporting \nSocial Security Number (SSN) verification,\
-      \ including the issue date and the individualâ\x80\x99s name, from the Social\
-      \ Security Administration to each tenant\nSupplemental Nutrition Assistance\
-      \ Program (SNAP) benefits and other relevant data from the Department of Agriculture\
-      \ (USDA)\nTemporary Assistance for Needy Families (TANF) and Tribal TANF benefits\
-      \ and other relevant data from the Department of Health and Human Services (HHS)\n\
+      \ including the issue date and the individual's name, from the Social Security\
+      \ Administration to each tenant\nSupplemental Nutrition Assistance Program (SNAP)\
+      \ benefits and other relevant data from the Department of Agriculture (USDA)\n\
+      Temporary Assistance for Needy Families (TANF) and Tribal TANF benefits and\
+      \ other relevant data from the Department of Health and Human Services (HHS)\n\
       Child Support payments and benefits data from HHS\nVeteran benefits information\
       \ from the Department of Veterans Affairs (VA)\nDebts due to the federal government\
       \ from the Department of the Treasury \nSpending patterns of tenants\nImmigration\

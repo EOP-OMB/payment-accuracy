@@ -127,8 +127,8 @@ Data_By_Year:
     Beginning in FY 2026, all agencies must adopt the new Senior Executive Service
     (SES) performance plans established by the U.S. Office of Personnel Management
     pursuant to the January 20, 2025, Presidential Memorandum, Restoring Accountability
-    for Career Senior Executives. The highest-weighted element, “Faithful Administration
-    of the Law and the President’s Policies,” reinforces executive accountability
+    for Career Senior Executives. The highest-weighted element, "Faithful Administration
+    of the Law and the President''s Policies," reinforces executive accountability
     for achieving Department of War (DoW) priorities.
 
 
@@ -168,7 +168,7 @@ Data_By_Year:
     Training
   Payment_Accuracy_Rate: 98.47204354280059
   Program_Design_or_Structural_Issue: 0.8
-  Resources_Requested_For_IP: 'The Military Retirement – Annuitant Pay program maintains
+  Resources_Requested_For_IP: 'The Military Retirement - Annuitant Pay program maintains
     the operational infrastructure, rigorous internal controls, and proactive data
     validation mechanisms required to consistently reduce improper payments and sustain
     long-term payment integrity. Current budgetary allocations fully support all planned

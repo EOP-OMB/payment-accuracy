@@ -79,7 +79,7 @@ SurveyData:
     Program Management (RCPM) on the refundable credits program. The RICS and RCPM
     Directors and managers have performance plan commitments that address enhancements
     emphasizing tax return accuracy and reducing improper payments. Proactive actions
-    are being taken to improve the audit response rates and taxpayer’s filing behavior
+    are being taken to improve the audit response rates and taxpayer's filing behavior
     for refundable credits to decrease the audit selection volume. The IRS performance
     plans have a balanced approach which include outreach and compliance. The IRS
     looks to find ways to enhance the taxpayer experience and improve the knowledge
