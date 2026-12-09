@@ -6,7 +6,7 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Training
     Completion_Date: FY2025
-    Description_Action_Taken: "•\tAmeriCorps had previously established a Payment\
+    Description_Action_Taken: "-\tAmeriCorps had previously established a Payment\
       \ Integrity Corrective Action Plan working group. This group will be revived\
       \ in FY 2025 analyzing the latest payment integrity results and determining\
       \ the best actions to reduce rates. Additionally, AmeriCorps has developed an\
@@ -16,7 +16,7 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Training
     Completion_Date: FY2024 Q4
-    Description_Action_Taken: "•\tAmeriCorps had previously established a Payment\
+    Description_Action_Taken: "-\tAmeriCorps had previously established a Payment\
       \ Integrity Corrective Action Plan working group to address improper payment\
       \ rates. This group identified the root cause drivers behind the improper and\
       \ unknown payments. Based on this information, the group has created resources\
@@ -28,15 +28,15 @@ Data_By_Year:
     Mitigation_Strategy: atp3_1
   Agency_Needs_Satisfied: As part of its strategic plan, AmeriCorps is prioritizing
     effective stewardship of federal resources. This goal includes the objective of
-    reducing the agency’s improper payments via five-pronged approach. Via the strategic
-    plan that agency is committing resources – human capital, internal controls, and
+    reducing the agency's improper payments via five-pronged approach. Via the strategic
+    plan that agency is committing resources - human capital, internal controls, and
     information systems, to reduce improper payments.
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy: It is essential that grantees have access to training
     and resources that provide information on financial grants management. Having
     effective and readily available resources to guide grantees in program implementation
     promotes effective stewardship of federal funds and reduce non-compliance.  The
-    created resources build upon the agency’s currently available tools and focus
+    created resources build upon the agency's currently available tools and focus
     specifically on areas of non-compliance.
   Corrective_Actions_Association: "The internal control training will target root\
     \ causes in both unknown and overpayment categories to address adequate record\
@@ -44,15 +44,15 @@ Data_By_Year:
     \ \n\nRegarding the provision of training as a corrective action, AmeriCorps will\
     \ reestablish the Payment Integrity Corrective Action Plan working group to identify\
     \ corrective actions the agency could take to address its improper payment rate.\
-    \ Utilizing improper and unknown payments information from AmeriCorps’ annual\
+    \ Utilizing improper and unknown payments information from AmeriCorps' annual\
     \ Payment Integrity Assessment, the working group will identify the root cause\
     \ drivers behind the improper and unknown payments. Based on this information,\
     \ the group will implement additional action steps aimed at reducing these areas\
     \ of non-compliance. The training and resources focus on the identified improper\
     \ payment root cause drivers. \n"
-  Corrective_Actions_Implementation: "•\tAs part of its strategic plan, AmeriCorps\
+  Corrective_Actions_Implementation: "-\tAs part of its strategic plan, AmeriCorps\
     \ is prioritizing effective stewardship of federal resources. This goal includes\
-    \ the objective of reducing the agency’s improper payments via an agency-wide\
+    \ the objective of reducing the agency's improper payments via an agency-wide\
     \ corrective action plan. The prior establishment of the working group represents\
     \ a coordinated effort by the agency to develop and implement corrective actions\
     \ aimed at reducing improper payments. The agency performs root cause analysis\
@@ -64,7 +64,7 @@ Data_By_Year:
     \ reported in ASN and FGP are made that the grantee level. The improper payments\
     \ in ASN and FGP are not made at the agency level and largely do not represent\
     \ monetary loss to the government. The majority are unknown payments for which\
-    \ the agency’s grantees are unable to provide sufficient support documentation\
+    \ the agency's grantees are unable to provide sufficient support documentation\
     \ to determine if the payment was proper or improper. Since the agency does not\
     \ have direct control over the payments, it has implemented updated trainings\
     \ to ensure the grantees have the requisite knowledge to appropriately support\
@@ -163,7 +163,7 @@ Data_By_Year:
   Unknown_Mitigations_Taken: Training
   Unknown_Payments_Rate: 3.1511616969240897
   Unknown_Why: "For disbursements related to grantee-managed members: Grantees are\
-    \ required by statute to certify when a member’s service is complete and that\
+    \ required by statute to certify when a member's service is complete and that\
     \ they are eligible to receive an education award. AmeriCorps must rely upon this\
     \ certification to disburse education awards from the NST. Post payment reviews\
     \ of full member files may result in the discovery of incomplete or non-complaint\

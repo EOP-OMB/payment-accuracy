@@ -94,7 +94,7 @@ detail_Executive_Summary: NCUA's improper payments risk assessments have consist
   sound oversight and improve controls over disbursements, NCUA executes an improper
   payments continuous monitoring program over payroll, vendor, travel, and purchase
   card payments. In April 2026, the NCUA Office of Inspector General published their
-  report on NCUA’s compliance with reporting requirements for improper payments. The
+  report on NCUA's compliance with reporting requirements for improper payments. The
   report concluded that we are in compliance, and there were no recommendations.
 detail_OIG_Recommendations: null
 detail_Overpayment_Conditions_And_Methods: null

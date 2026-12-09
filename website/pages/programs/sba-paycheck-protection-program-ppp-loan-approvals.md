@@ -7,7 +7,7 @@ Data_By_Year:
     payments and unknown payments to the tolerable rate.
   Confidence_Level: 95% to <100%
   Corrective_Actions_Proportion: Overpayments are the result of the borrower receiving
-    a PPP loan in an amount that (1) exceeds the borrower’s eligibility, (2) that
+    a PPP loan in an amount that (1) exceeds the borrower's eligibility, (2) that
     cannot supported through documentation, or (3) that was not used for purposes
     permitted by statute or guidance.  In its review of the loan, if SBA determines
     that the loan is not eligible for forgiveness (in whole or in part), the borrower
@@ -64,7 +64,7 @@ Data_By_Year:
     \ federal debt within the last 7 years; whether the borrower had been convicted\
     \ of a felony involving fraud, bribery, or embezzlement; whether the borrower\
     \ was incarcerated; and, whether the borrower was a U.S. citizen) and reviewed\
-    \ documentation to determine whether the borrower’s business was in operation.\
+    \ documentation to determine whether the borrower's business was in operation.\
     \  Borrowers that were not eligible based on these eligibility criteria were denied\
     \ forgiveness.  The full amount of the loan disbursed for these forgiveness denials\
     \ was determined to be improper.  \n\nSBA also reviewed documentation to determine\
@@ -88,7 +88,7 @@ Data_By_Year:
   Unknown_Curent_Year_Plus_1_Amount: 0
   Unknown_Payments_Rate: 2.4077948310411457
   Unknown_Why: For instances in which the SBA was unable to determine whether a payment
-    was proper or improper, the SBA categorized these payments as “Unknown”.  SBA
+    was proper or improper, the SBA categorized these payments as "Unknown".  SBA
     classified the loan amount as an "Unknown payment, if SBA were waiting for information
     or documentation from a borrower or lender in order to make a determination about
     borrower eligibility or loan eligibility amount.

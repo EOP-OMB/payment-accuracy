@@ -22,7 +22,7 @@ Data_By_Year:
     of its efforts to comply with PIIA. Messaging to grantees will include establishing
 
     expectations by providing grantees with background on PIIA, the anticipated timeline,
-    the importance of being attentive and responsive to the payment integrity team’s
+    the importance of being attentive and responsive to the payment integrity team''s
     communications and requests, and the type of documentation requested under the
     Fiscal Year 2023 methodology to substantiate sampled payments.'
   End_Date: 09/2021
@@ -112,7 +112,7 @@ Data_By_Year:
     internal controls, human capital, information systems and other infrastructure
     to maintain a low improper payment and unknown payment rate.
   Confidence_Level: 90% to <95%
-  Corrective_Actions_Proportion: Response not applicable because the IDEA program’s
+  Corrective_Actions_Proportion: Response not applicable because the IDEA program's
     IP and UP estimate is below the statutory threshold.
   End_Date: 09/2022
   Future_Outlook_Has_Baseline: 'Yes'
@@ -152,7 +152,7 @@ Data_By_Year:
   Outlays_Current_Year_Plus_1_Amount: 13991.26
   Payment_Accuracy_Rate: 99.99998993290092
   Program_Additional_Information: 'Unknown Payments (UPs) were the primary driver
-    of this program’s high estimated Improper Payment (IP) and Unknown Payment (UP)
+    of this program''s high estimated Improper Payment (IP) and Unknown Payment (UP)
     rate reported in FY22. The UPs identified in FY22 were the result of lack of documentation
     due to the delayed start of the study.
 
@@ -166,7 +166,7 @@ Data_By_Year:
     time for State Education Agencies (SEAs) to obtain and provide supporting documentation
     from Local Education
 
-    Agencies (LEAs) for the program’s payments.
+    Agencies (LEAs) for the program''s payments.
 
 
     2. The Department also provided SEAs with targeted technical assistance and training.

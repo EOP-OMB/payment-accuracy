@@ -3,7 +3,7 @@ Agency: DOW
 Agency_Name: Department of War
 Data_By_Year:
 - Agency_Needs_Satisfied: The Department of War (DoW) asserts that the DoD Travel
-    Pay ODO – DTS program possesses the requisite internal controls, human capital,
+    Pay ODO - DTS program possesses the requisite internal controls, human capital,
     information systems, and infrastructure necessary to effectively mitigate improper
     and unknown payments to a level where further reduction expenditures would exceed
     the value of prevented or recovered improper payments, aligning with the Payment
@@ -17,11 +17,11 @@ Data_By_Year:
     the DoW is actively exploring the integration of Artificial Intelligence (AI)
     into payment review processes and committed to continuously strengthening existing
     internal controls, demonstrating a proactive approach to ensuring payment integrity
-    within the DoD Travel Pay ODO – DTS.
+    within the DoD Travel Pay ODO - DTS.
   Confidence_Level: 90% to <95%
   Corrective_Actions_Adequacy_Association_Implementation: "Corrective actions within\
     \ DoW components are being implemented and prioritized to directly address the\
-    \ root causes of improper and unknown payments in the DoD Travel Pay ODO – DTS\
+    \ root causes of improper and unknown payments in the DoD Travel Pay ODO - DTS\
     \ program, demonstrating a concerted effort to improve payment integrity. DHA,\
     \ for example, prioritizes establishing a single repository for travel policy\
     \ and guidance, recognizing that multiple sources of policy contribute significantly\
@@ -51,7 +51,7 @@ Data_By_Year:
     \ measures based on observed results. \n"
   Corrective_Actions_Appropriateness: 'The Department is undertaking a series of corrective
     actions to address the root causes of improper and unknown payments within its
-    DoD Travel Pay ODO – DTS program. These actions are multifaceted and target policy/guidance
+    DoD Travel Pay ODO - DTS program. These actions are multifaceted and target policy/guidance
     issues, process/procedural deficiencies, human error/training gaps, and data-related
     problems. The overall aim is to strengthen internal controls, improve compliance
     with travel regulations, and ultimately reduce the rate of improper payments.
@@ -88,7 +88,7 @@ Data_By_Year:
     (TAC) outreach program with bi-monthly outreach calls starting in January 2026,
     to educate DTS users. DISA is working with the White House Communications Agency
     (WHCA) training academy to retrain DTS Action Officers, highlighting the Secretary
-    of Defense’s priority of financial accountability. They also plan internal audits
+    of Defense''s priority of financial accountability. They also plan internal audits
     after each trip and briefing WHCA leadership with the goal of identifying and
     correcting infractions. To combat data issues, DHA will standardize the PAD memo
     to include a program coordinator or doctor as authorizer and the date of evacuation.
@@ -97,7 +97,7 @@ Data_By_Year:
     with training completed in August 2025. These combined efforts across the DoW
     aim to correct the causes of improper payments and prevent future occurrences,
     with a projected timeline for achieving full PIIA compliance by FY 2027 for the
-    DoD Travel Pay ODO – DTS program.
+    DoD Travel Pay ODO - DTS program.
 
     '
   Corrective_Actions_Proportion: 'The DoW''s Corrective Action Plans (CAPs) demonstrate
@@ -161,11 +161,11 @@ Data_By_Year:
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: 'Pursuant to the January 20, 2025, Presidential Memorandum
-    entitled “Restoring Accountability for Career Senior Executives” and consistent
-    with the President’s direction U.S. Office of Personnel Management (OPM) established
+    entitled "Restoring Accountability for Career Senior Executives" and consistent
+    with the President''s direction U.S. Office of Personnel Management (OPM) established
     new Senior Executive Service (SES) performance plans that all agencies must adopt
-    beginning with the FY 2026 performance cycle. The “Faithful Administration of
-    the Law and the President’s Policies” critical performance element has the highest
+    beginning with the FY 2026 performance cycle. The "Faithful Administration of
+    the Law and the President''s Policies" critical performance element has the highest
     weighted rating.  Part of implementing these new directives that DoW mandates
     additional performance requirements specific to Financial Improvement and Audit
     Remediation (FIAR) standards.
@@ -176,8 +176,8 @@ Data_By_Year:
     or more of the annual audit priorities in their Achieving Organizational Goals
     critical elements. These requirements articulate specific, measurable, attainable,
     relevant and time-based performance measures that will support each organizational
-    performance goal. As an example “Supports the annual financial statement audit
-    by accelerating the path to an unmodified audit opinion.” SES members with a direct
+    performance goal. As an example "Supports the annual financial statement audit
+    by accelerating the path to an unmodified audit opinion." SES members with a direct
     role must comply with the policies and regulations, implement internal control
     procedures, document transactions, submit auditor-requested materials timely,
     remediate high risk/priority material weaknesses, develop/update audit roadmaps
@@ -198,7 +198,7 @@ Data_By_Year:
     Furthermore, to provide high-level strategic direction and oversight, the Department
     of War Payment Integrity Senior Accountable Officials Steering Committee (the
     Committee) was established in FY 2018. This Committee, institutionalizes a forum
-    of accountability designed to oversee and guide the Department’s actions required
+    of accountability designed to oversee and guide the Department''s actions required
     by Appendix C of OMB Circular A-123, aiming for full compliance with the PIIA.
     The Committee is chaired by the Office of the Under Secretary of War (Comptroller)/Deputy
     Chief Financial Officer and co-chaired by the Defense Finance and Accounting Service,
@@ -246,13 +246,13 @@ Data_By_Year:
   Unknown_Payments_Rate: 3.6048192771084335
   Year: 2025
   detail_IP_Causes: 'Several recurring causes contribute to improper and unknown payments
-    within the DoD Travel Pay ODO – DTS program. These can be categorized as policy/guidance
+    within the DoD Travel Pay ODO - DTS program. These can be categorized as policy/guidance
     issues, process/procedural deficiencies, human error/training gaps, and data-related
     problems.
 
 
     A significant root cause across multiple DoW components involves policy and guidance
-    deficiencies. The Defense Health Agency – Military Treatment Facilities (DHA-MTF),
+    deficiencies. The Defense Health Agency - Military Treatment Facilities (DHA-MTF),
     for example, identified multiple sources of policy as a key issue, with different
     travel sections maintaining separate repositories for policy and guidance. This
     lack of a unified and easily accessible policy framework can lead to inconsistent
@@ -294,7 +294,7 @@ Data_By_Year:
 
 
     Overall, these findings demonstrate that improper and unknown payments in the
-    DoD Travel Pay ODO – DTS program are multifaceted and stem from systemic issues
+    DoD Travel Pay ODO - DTS program are multifaceted and stem from systemic issues
     within the DTS process, including policy inconsistencies, procedural deficiencies,
     human error, and data inaccuracies.
 
@@ -340,7 +340,7 @@ Data_By_Year:
     and DIA is strengthening workflow controls through role-based responsibilities,
     mandatory training, pre-approval checklists, and a shared dispute-tracking dashboard.
     These measures rely primarily on existing DoW capabilities rather than a costly
-    enterprise system redesign. Accordingly, ODO’s approach is designed to reduce
+    enterprise system redesign. Accordingly, ODO''s approach is designed to reduce
     improper and unknown payments below the 10% statutory threshold while balancing
     the cost of additional controls against the expected value of prevented or recovered
     payments.
@@ -444,9 +444,9 @@ Data_By_Year:
 
     '
   Corrective_Actions_Proportion: 'The planned and completed corrective actions are
-    proportionate to the ODO portfolio’s estimated $35.1 million in improper and unknown
-    payments and the 9.61% error rate. The corrective action plans directly address
-    the principal root causes: insufficient supporting documentation, inconsistent
+    proportionate to the ODO portfolio''s estimated $35.1 million in improper and
+    unknown payments and the 9.61% error rate. The corrective action plans directly
+    address the principal root causes: insufficient supporting documentation, inconsistent
     policy application, process noncompliance, inadequate training, data-integrity
     issues, and insufficient review by approving officials. At the enterprise level,
     DFAS implemented a centralized reporting dashboard and monthly Customer Update
@@ -454,10 +454,10 @@ Data_By_Year:
     error trends, and target corrective actions to the highest-risk areas.
 
 
-    DISA’s actions are scaled to address recurring approval and procedural deficiencies
+    DISA''s actions are scaled to address recurring approval and procedural deficiencies
     through targeted monitoring, executive-level notification of discrepancies, and
     mandatory quarterly training for Approving Officials and Organizational Defense
-    Travel Administrators. DHA’s actions are appropriately focused on its significant
+    Travel Administrators. DHA''s actions are appropriately focused on its significant
     unknown-payment risk associated with missing travel records, by standardizing
     Verbal Orders of the Commanding Officer documentation, centralizing policy and
     distance memorandums, and conducting weekly coordination with DFAS audit teams.
@@ -465,7 +465,7 @@ Data_By_Year:
     and have already contributed to a reduction in unknown disbursements.
 
 
-    DIA’s phased corrective action plan addresses its elevated unknown-payment rate
+    DIA''s phased corrective action plan addresses its elevated unknown-payment rate
     through clearer roles and responsibilities, mandatory pre-submission checklists,
     enhanced validation tools, quarterly compliance audits, and recurring training.
     DIA plans to complete implementation of embedded DTS workflow controls and standardized
@@ -504,7 +504,7 @@ Data_By_Year:
     dashboard, annual validation of points of contact and system access, and monthly
     Customer Update forums to identify error trends, track corrective actions, and
     monitor overpayment recovery efforts. DISA reinforces executive accountability
-    through its annual “Tone at the Top” memorandum, Assessable Unit Manager oversight,
+    through its annual "Tone at the Top" memorandum, Assessable Unit Manager oversight,
     Senior Assessment Team reviews, and escalation of recurring or high-volume discrepancies
     to senior leadership for corrective action and follow-up testing. DHA incorporates
     payment-integrity responsibilities into annual performance appraisal criteria
@@ -525,8 +525,8 @@ Data_By_Year:
     Beginning in FY 2026, all agencies must adopt the new Senior Executive Service
     (SES) performance plans established by the U.S. Office of Personnel Management
     pursuant to the January 20, 2025, Presidential Memorandum, Restoring Accountability
-    for Career Senior Executives. The highest-weighted element, “Faithful Administration
-    of the Law and the President’s Policies,” reinforces executive accountability
+    for Career Senior Executives. The highest-weighted element, "Faithful Administration
+    of the Law and the President''s Policies," reinforces executive accountability
     for achieving Department of War (DoW) priorities.
 
 
@@ -638,7 +638,7 @@ Data_By_Year:
     The largest category of errors, accounting for $16.2 million, was Unknown Payments
     (UP), where missing or conflicting information made it impossible to determine
     payment validity. Key drivers included foundational data contradictions on vouchers,
-    such as a traveler’s duty station and temporary duty location being listed as
+    such as a traveler''s duty station and temporary duty location being listed as
     the same city and missing Invitational Travel Authorizations (ITAs) for non-medical
     attendants. Technically Improper Payments constituted the next largest category,
     with $10.6 million in errors. These were largely due to process non-compliance

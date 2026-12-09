@@ -331,7 +331,7 @@ Data_By_Year:
   Insufficient_Documentation_to_Determine: 0.0
   Is_Lowest_IP_And_Unknown_Rate: 'Yes'
   Is_Tolerable_Why: Management established this tolerable rate range mindful of the
-    extent to which applying further payment controls would undercut the program’s
+    extent to which applying further payment controls would undercut the program's
     mission or resource management.
   Margin_of_Error: '1.7'
   Non_Monetary_Loss_Amount: '17.94462671'
@@ -432,7 +432,7 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: Corrective actions for the
     Disaster Loan Assistance Program are implemented and prioritized based on the
-    predominant reason for the Improper Payment, ensuring that the agency’s efforts
+    predominant reason for the Improper Payment, ensuring that the agency's efforts
     directly address the underlying cause. These actions focus on strengthening reviews
     and eligibility checks to prevent the recurrence of errors related to duplication
     of benefits, statutory violations, improper calculation of economic injury eligibility,
@@ -595,7 +595,7 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: Corrective actions for the
     Disaster Assistance Loan Program are implemented and prioritized based on the
-    predominant reason for the Improper Payment, ensuring that the agency’s efforts
+    predominant reason for the Improper Payment, ensuring that the agency's efforts
     directly address the underlying cause. These actions focus on strengthening reviews
     and eligibility checks to prevent the recurrence of errors related to duplication
     of benefits, statutory violations, improper calculation of economic injury eligibility,

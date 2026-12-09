@@ -7557,11 +7557,11 @@ Payment_Accuracy_Rates: '[]'
 Risks:
   AdditionalInformation: null
   Assessments:
-  - Fiscal_Year: '2019'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 8(g) State Coastal Zone
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 9/11 Memorial Act Grant Program
@@ -7572,11 +7572,11 @@ Risks:
     Program_Name: Abandoned Hardrock Mine Reclamation (AHMR/AML) Grants
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Abandoned Mine Land Reclamation (AMLR)
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Abandoned Mine Reclamation Fund, Office of Surface Mining Reclamation
@@ -7593,11 +7593,11 @@ Risks:
     Program_Name: Adaptive Science
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Administrative Cost Grants for Indian Schools
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: African Elephant Conservation Fund
@@ -7613,16 +7613,16 @@ Risks:
     Program_Name: Agricultural Water Use Efficiency Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Agriculture on Indian Lands
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Aid To Tribal Governments
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Alaska Coastal Marine Institute
@@ -7638,12 +7638,12 @@ Risks:
     Program_Name: Alaska Native Science and Engineering, Bureau of Ocean Energy Management
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Alaska Native Science and Engineering, Bureau of Safety and Environmental
       Enforcement
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Alaska Native Science and Engineering, Bureau of Safety and Environmental
@@ -7675,11 +7675,11 @@ Risks:
     Program_Name: American Battlefield Protection
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: American Samoa Operations
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Applied Science Grants
@@ -7690,11 +7690,11 @@ Risks:
     Program_Name: Aquatic Ecosystem Restoration Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Aquatics Resources Management
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Arizona Water Settlement Act of 2004
@@ -7705,21 +7705,21 @@ Risks:
     Program_Name: Asian Elephant Conservation Fund
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Assistance to State Water Resources Research Institutes
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Assistance to Territories, Insular Affairs, Interior
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Assistance to Tribally Controlled Community Colleges and Universities
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Attorney Fees Indian Rights
@@ -7730,16 +7730,16 @@ Risks:
     Program_Name: BIA Wildland Urban Interface Community Fire Assistance
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: BLM Fuels Management and Community Fire Assistance Program Activities
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Battlefield Land Acquisition Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Bay-Delta Restoration Program
@@ -7761,11 +7761,11 @@ Risks:
     Program_Name: Boston African-American National Historic Site
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Bureau of Indian Affairs Facilities Operations and Maintenance
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Bureau of Ocean Energy Management (BOEM) Environmental Studies (ES)
@@ -7782,26 +7782,26 @@ Risks:
       Interior
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: COMPACTS OF FREE ASSOCIATION
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: California Bay-Delta Restoration, Bureau of Reclamation, Interior
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: California Refuge Account
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: California Water Security and Environmental Enhancement
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Candidate Species Conservation
@@ -7885,11 +7885,11 @@ Risks:
     Program_Name: Central Utah Project Completion Account, Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Central Valley Improvement Act, Title XXXIV
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Central Valley Project Conservation
@@ -7905,12 +7905,12 @@ Risks:
     Program_Name: Central Valley Project Restoration Fund, Bureau of Reclamation
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Central Valley, Trinity River Division, Trinity River Fish and Wildlife
       Management
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Challenge Cost Share
@@ -7921,12 +7921,12 @@ Risks:
     Program_Name: Chesapeake Bay Gateways Network
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Child Care Entitlement to States, Administration for Children and
       Families, Health and Human Services
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Children and Families Services Programs, Administration for Children
@@ -7938,31 +7938,31 @@ Risks:
     Program_Name: Claims and Treaty Obligations, Bureau of Indian Affairs (Indefinite)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Clean Vessel Act
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Coastal
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Coastal Impact Assistance, Fish and Wildlife Service, Interior
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Coastal Wetlands Planning, Protection and Restoration
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2022'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Colorado River Basin Act of 1968
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Colorado River Dam Fund, Boulder Canyon Project, Bureau of Reclamation
@@ -7988,27 +7988,27 @@ Risks:
     Program_Name: Community Partnership Enhancement, U.S. Fish and Wildlife Service
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Compact of Free Association, Insular Affairs, Interior
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Concessioner Improvement Accounts, National Park Service
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Consolidated Tribal Government
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Construction, Bureau of Indian Affairs and Bureau of Indian Education,
       Interior, Bureau of Indian Affairs
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Construction, Bureau of Indian Affairs and Bureau of Indian Education,
@@ -8030,18 +8030,18 @@ Risks:
     Program_Name: Construction, United States Fish and Wildlife Service
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Construction, United States Fish and Wildlife Service, Endangered
       Species Recovery Implementation
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Contract Support Costs, Bureau of Indian Affairs and Bureau of Indian
       Education, Interior
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Contributed Funds, Geological Survey, Interior
@@ -8068,18 +8068,18 @@ Risks:
       Fish and Wildlife Service
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Cooperative Endangered Species Conservation Fund, United States
       Fish and Wildlife Service, FPI
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Cooperative Endangered Species Conservation Fund, from Land and
       Water Conservation Fund, U.S. Fish and Wildlife Service
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Cooperative Inspection Agreements with States and Tribes
@@ -8095,17 +8095,17 @@ Risks:
     Program_Name: Cooperative Management of Ebey's Landing National Historical Reserve.
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Cooperative Research Units
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Cooperative Research and Training Programs – Resources of the National
       Park System
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Cooperative Watershed Management
@@ -8131,11 +8131,11 @@ Risks:
     Program_Name: Cultural Resources Management, BUREAU OF RECLAMATION
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Cultural Resources Management, NATIONAL PARK SERVICE
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Cultural and Paleontological Resources Management
@@ -8185,12 +8185,12 @@ Risks:
       of Indian Affairs
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Operations, Office of the Secretary, Interior, Bureau
       of Land Management
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Operations, Office of the Secretary, Interior, Bureau
@@ -8221,12 +8221,12 @@ Risks:
       OF SURFACE MINING, RECLAMATION AND ENFORCEMENT
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Operations, Office of the Secretary, Interior, US Fish
       and Wildlife Service
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Operations, Office of the Secretary, Interior, US Geological
@@ -8263,31 +8263,31 @@ Risks:
     Program_Name: Dry-Redwater Rural Water Project Feasibility Study
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Earth Mapping Resources Initiative
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Earthquake Hazards Program Assistance
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Eastern Nevada Conservation, Recreation and Development
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Eastern New Mexico Rural Water System
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Economic, Social, and Political Development of the Territories
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Education Construction, Bureau of Indian Affairs and Bureau of Indian
@@ -8365,24 +8365,24 @@ Risks:
       Interior, Bureau of Indian Affairs
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Energy Community Revitalization Program, Department-Wide Programs,
       Interior, Bureau of Land Management
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Energy Community Revitalization Program, Department-Wide Programs,
       Interior, Bureau of Safety and Environmental Enforcement
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Energy Community Revitalization Program, Department-Wide Programs,
       Interior, Departmental Offices
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Energy Community Revitalization Program, Department-Wide Programs,
@@ -8431,11 +8431,11 @@ Risks:
     Program_Name: Experienced Services Program, Bureau of Ocean Energy Management
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Experienced Services Program, Bureau of Reclamation
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Experienced Services Program, Fish and Wildlife Service
@@ -8472,23 +8472,23 @@ Risks:
     Program_Name: Federal Land Disposal Account, Bureau of Land Management
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Federal Oil and Gas Royalty Management State and Tribal Coordination
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Trust Programs, Bureau of Trust Funds Administration, Interior,
       Bureau of Indian Affairs
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Federal Trust Programs, Bureau of Trust Funds Administration, Interior,
       Departmental Offices
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Federal-Aid Highways (Liquidation of Contract Authorization), Federal
@@ -8536,21 +8536,21 @@ Risks:
     Program_Name: Fire Protection Cooperative Agreement
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Fish and Aquatic Conservation - Aquatic Invasive Species
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Fish and Wildlife Coordination Act
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Fish and Wildlife Coordination and Assistance
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Flood Control Act Lands
@@ -8566,21 +8566,21 @@ Risks:
     Program_Name: Forest and Woodlands Resource Management
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Forestry on Indian Lands
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Fort Peck Reservation Rural Water System
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Garrison Diversion Unit
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Garrison Diversion Unit, Aging Infrastructure Account, Bureau of
@@ -8648,11 +8648,11 @@ Risks:
     Program_Name: Great Lakes Fish and Wildlife Restoration Act
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Great Lakes Restoration
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Great Lakes Sea Lamprey Control
@@ -8669,38 +8669,38 @@ Risks:
       Affairs, Interior
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Guaranteed Loan Financing Account, Bureau of Indian Affairs, Interior
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Helium Fund, Bureau of Land Management
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Heritage Partnership
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Highlands Conservation
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Highway Infrastructure Programs, Federal Highway Administration,
       Transportation, Bureau of Indian Affairs, Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Highway Infrastructure Programs, Federal Highway Administration,
       Transportation, National Park Service, Interior
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Historic Preservation Fund Grants-In-Aid
@@ -8711,16 +8711,16 @@ Risks:
     Program_Name: Historic Preservation Fund Grants-in-Aid for Competitive Grants
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Historic Preservation Fund, National Park Service
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2025'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Historic Preservation Fund, National Park Service, Interior
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Hurricane Sandy Disaster Relief Activities-FWS
@@ -8731,11 +8731,11 @@ Risks:
     Program_Name: Implementation of the Taos Pueblo Indian water rights settlement
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Improvement and Repair of Indian Detention Facilities
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Adult Education
@@ -8746,16 +8746,16 @@ Risks:
     Program_Name: Indian Arts and Crafts Fund, Departmental Management
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Child Welfare Act Title II Grants
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Child and Family Education
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Community Fire Protection
@@ -8766,21 +8766,21 @@ Risks:
     Program_Name: Indian Direct Loan Program Account, Bureau of Indian Affairs, Interior
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Economic Development
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Education Assistance to Schools
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Education Facilities, Operations, and Maintenance
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Indian Education Higher Education Grant
@@ -8796,12 +8796,12 @@ Risks:
     Program_Name: Indian Graduate Student Scholarships
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Guaranteed Loan Program Account, Bureau of Indian Affairs
       and Bureau of Indian Education, Interior
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Housing Assistance
@@ -8812,37 +8812,37 @@ Risks:
     Program_Name: Indian Job Placement United Sioux Tribes Development Corporation
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2019'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Land Consolidation, Bureau of Indian Affairs, Interior
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2025'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Land and Water Claim Settlements and Miscellaneous Payments
       to Indians, Bureau of Indian Affairs and Bureau of Indian Education, Interior
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: null
+    Susceptible: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Law Enforcement
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Post Secondary Schools
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Rights Protection
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian School Equalization
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Schools Student Transportation
@@ -8854,21 +8854,21 @@ Risks:
       Agreements
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Self-Determination Contract Support
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Social Services Welfare Assistance
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Tribal Water Resources Development, Management, and Protection
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Interior Franchise Fund, Departmental Management
@@ -8960,11 +8960,11 @@ Risks:
     Program_Name: Latin America and Caribbean Regional
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Lewis and Clark Rural Water System
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Lincoln County Land Act, Bureau of Land Management
@@ -8975,12 +8975,12 @@ Risks:
     Program_Name: Litigation Support for Indian Rights
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Low Income Home Energy Assistance, Administration for Children and
       Families, Health and Human Services
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Lower Colorado River Basin Development Fund, Bureau of Reclamation
@@ -8996,22 +8996,22 @@ Risks:
     Program_Name: Lower Rio Grande Valley Water Resources Conservation and Improvement
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Lower Snake River Compensation Plan
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Management Initiatives
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Management of Lands and Resources, Bureau of Land Management, Bureau
       of Land Management
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Management of Lands and Resources, Bureau of Land Management, US
@@ -9050,11 +9050,11 @@ Risks:
       Service
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Migratory Bird Joint Ventures
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Migratory Bird Monitoring, Assessment and Conservation
@@ -9081,17 +9081,17 @@ Risks:
     Program_Name: Mississippi National River and Recreation Area State and Local Assistance
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Mni Wiconi Rural Water Supply Project
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Multinational Species Conservation Fund, United States Fish and
       Wildlife Service
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Multistate Conservation Grant
@@ -9102,11 +9102,11 @@ Risks:
     Program_Name: Multiyear Drought Mitigation in Other Reclamation River Basins Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Musselshell-Judith Rural Water System
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: NFWF-USFWS Conservation Partnership
@@ -9127,11 +9127,11 @@ Risks:
     Program_Name: National Center for Preservation Technology and Training
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National Cooperative Geologic Mapping
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: National Fire Plan-Wildland Urban Interface Community Fire Assistance,
@@ -9149,11 +9149,11 @@ Risks:
     Program_Name: National Fish Habitat Partnership
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National Fish Passage
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: National Forest Acquired Lands
@@ -9209,23 +9209,23 @@ Risks:
     Program_Name: National Park Service Centennial Challenge
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National Park Service Conservation, Protection, Outreach, and Education
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: National Parks and Public Land Legacy Restoration Fund, Department-Wide
       Programs, Bureau of Indian Affairs, Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: National Parks and Public Land Legacy Restoration Fund, Department-Wide
       Programs, Bureau of Land Management, Interior
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: National Parks and Public Land Legacy Restoration Fund, Department-Wide
@@ -9280,22 +9280,22 @@ Risks:
       Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National Wildlife Refuge System Enhancements
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: National Wildlife Refuge System Enhancements, Energy Community Revitalization
       Program, Department-Wide Programs, Interior
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National and Regional Climate Adaptation Science Centers
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Native American Business Development Institute
@@ -9357,11 +9357,11 @@ Risks:
       Assessment and Restoration, Interior, US Geological Survey
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Natural Resource Damage Assessment and Restoration
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Natural Resource Damage Assessment and Restoration Fund, Office
@@ -9398,11 +9398,11 @@ Risks:
       of the Secretary, US Geological Survey
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Natural Resource Stewardship
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Navajo Utah Settlement Trust Fund, Bureau of Indian Affairs, Interior
@@ -9450,17 +9450,17 @@ Risks:
     Program_Name: Non-Sale Disposals of Mineral Material
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: North American Wetlands Conservation Fund
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: North American Wetlands Conservation Fund, United States Fish and
       Wildlife Service
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Not For Profit
@@ -9558,12 +9558,12 @@ Risks:
       Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Operation of Indian Programs, Bureau of Indian Affairs and Bureau
       of Indian Education, Interior, Bureau of Indian Affairs
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Operation of Indian Programs, Bureau of Indian Affairs and Bureau
@@ -9580,32 +9580,32 @@ Risks:
     Program_Name: Oregon and California Grant Lands, Bureau of Land Management
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Outdoor Recreation Acquisition, Development and Planning
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Outdoor Schools in National Parks
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Outer Continental Shelf Revenues, LWCF Share from Certain Leases,
       National Park Service
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Owyhee Land Acquisition Account, Bureau of Land Management, Interior
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Pacific Northwest and Hawaiian Islands Arts
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Park Buildings Lease and Maintenance Fund, National Park Service
@@ -9616,40 +9616,40 @@ Risks:
     Program_Name: Park Concessions Franchise Fees, National Park Service
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Partners for Fish and Wildlife
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Payment for Tax Losses on Land Acquired for Grand Teton National
       Park, National Park Service
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Payment to States for the Child Care and Development Block Grant,
       Administration for Children and Families, Health and Human Services
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Payment to the United States Territories, Fiscal Assistance, Insular
       Affairs, Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Payments for Tribal Leases, Bureau of Indian Affairs, Interior
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2025'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Payments in Lieu of Coal Fee Receipts, Office of Surface Mining
       Reclamation and Enforcement
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Payments in Lieu of Taxes, Departmental Management, Interior
@@ -9677,12 +9677,12 @@ Risks:
     Program_Name: Payments to Local Units, Klamath Reclamation Area, Bureau of Reclamation
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Payments to State and County from Clark County, Nevada Land Sales,
       Bureau of Land Management
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Payments to States (Proceeds of Sales), Bureau of Land Management
@@ -9712,12 +9712,12 @@ Risks:
       Acquired Military Lands, Office of Natural Resources Revenue, Interior
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Permit Processing Fund, Bureau of Land Management, Bureau of Land
       Management
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Permit Processing Fund, Bureau of Land Management, US Fish and Wildlife
@@ -9782,21 +9782,21 @@ Risks:
     Program_Name: Range Improvements, Bureau of Land Management
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Rangeland Resource Management
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Real Estate Programs Indian Lands
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Reclamation States Emergency Drought Relief
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Reclamation Trust Funds, Bureau of Reclamation
@@ -9849,33 +9849,33 @@ Risks:
       and Enforcement
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Regulation of Surface Coal Mining and Surface Effects of Underground
       Coal Mining
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Rehabilitation Services, Education
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Rehabilitation, Reconstruction, or Replacement of Carey Act Dams
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Rehabilitation, Reconstruction, or Replacement of Carey Act Dams,
       Aging Infrastructure Account, Bureau of Reclamation, Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Replacement and Repair of Indian Schools
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Replacement and Repair of Indian Schools, National Parks and Public
@@ -9902,16 +9902,16 @@ Risks:
     Program_Name: Rivers, Trails and Conservation Assistance
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Road Maintenance Indian Roads
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Rocky Boy's/North Central Montana Regional Water System
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Route 66 Corridor Preservation
@@ -9928,11 +9928,11 @@ Risks:
       Energy and Mineral Activities
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Safety of Dams on Indian Lands
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Salaries and Expenses, Advisory Council on Historic Preservation
@@ -9983,11 +9983,11 @@ Risks:
     Program_Name: San Joaquin River Restoration Fund, Bureau of Reclamation, Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Save America's Treasures
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: School Improvement Programs, Education
@@ -10019,11 +10019,11 @@ Risks:
     Program_Name: Service Charges, Deposits and Forfeitures, Bureau of Land Management
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Services to Indian Children, Elderly and Families
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Silver Saddle Endowment Account, Bureau of Land Management, Interior
@@ -10055,12 +10055,12 @@ Risks:
       Bureau of Reclamation
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Southern Nevada Public Land Management, Bureau of Land Management,
       FPI
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Southern Nevada Public Land Management, Bureau of Land Management,
@@ -10078,17 +10078,17 @@ Risks:
     Program_Name: Southwest Border Resource Protection Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Sport Fish Restoration
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Sport Fish Restoration Account, United States Fish and Wildlife
       Service
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Sportfishing and Boating Safety Act
@@ -10099,7 +10099,7 @@ Risks:
     Program_Name: State Select
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: State Wildlife Grants
     Slug: null
@@ -10133,11 +10133,11 @@ Risks:
       and Wildlife Service
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: State and Tribal Wildlife Grants, U.S. Fish and Wildlife Service
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Stewardship Contracting Product Sales, Bureau of Land Management
@@ -10179,12 +10179,12 @@ Risks:
     Program_Name: Taos Settlement Fund, Bureau of Reclamation, Interior
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Temporary Assistance for Needy Families, Administration for Children
       and Families, Health and Human Services
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Threatened and Endangered Species
@@ -10200,11 +10200,11 @@ Risks:
     Program_Name: Title II Projects on Federal Lands, Bureau of Land Management
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Title II, Colorado River Basin Salinity Control
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Tiwahe Demonstration Project-Social Services
@@ -10220,37 +10220,37 @@ Risks:
     Program_Name: Tiwahe Housing
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Training and Employment Services, Employment and Training Administration,
       Labor
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Transportation Systems Fund, National Park Service
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Tribal Climate Resilience
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Tribal Courts
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Tribal Education Departments
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Tribal Electrification Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Tribal Energy Development Capacity Grants
@@ -10266,11 +10266,11 @@ Risks:
     Program_Name: Tribal Great Lakes Restoration Initiative
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Tribal Self-Governance
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Tribal Self-Governance, Children and Families Services Programs,
@@ -10298,17 +10298,17 @@ Risks:
     Program_Name: Truckee-Carson Basins Research and Data Collection
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Trust Land Consolidation Fund, Bureau of Trust Funds Administration,
       Interior
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: null
+    Susceptible: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: U.S. Geological Survey Research and Data Collection
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: USGS Cooperative Landslide Hazard Mapping and Assessment Program
@@ -10324,11 +10324,11 @@ Risks:
     Program_Name: Upper Colorado River Basin Fund, Bureau of Reclamation
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Upper Colorado and San Juan River Basins Endangered Fish Recovery
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Upper Klamath Basin Water Supply Alignment
@@ -10387,21 +10387,21 @@ Risks:
     Program_Name: Water Desalination Research and Development
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Water Recycling and Desalination Construction Programs
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Water Resources Development Act
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Water Resources on Indian Lands
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Water Storage Enhancement
@@ -10417,11 +10417,11 @@ Risks:
     Program_Name: Water and Related Resources, Bureau of Reclamation, Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: WaterSMART (Sustain and Manage America’s Resources for Tomorrow)
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: WaterSMART Drought Response Program
@@ -10438,11 +10438,11 @@ Risks:
       of Indian Affairs
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: White Mountain Apache Tribe Rural Water System
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: White Pine County Special Account, Bureau of Land Management
@@ -10463,18 +10463,18 @@ Risks:
     Program_Name: Wildland Fire Management, Department-Wide Programs, Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Wildland Fire Management, Department-Wide Programs, Interior, Bureau
       of Indian Affairs
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Wildland Fire Management, Department-Wide Programs, Interior, Bureau
       of Land Management, Interior
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Wildland Fire Management, Department-Wide Programs, Interior, National
@@ -10487,26 +10487,26 @@ Risks:
       Fish and Wildlife Service, Interior
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Wildlife Resource Management
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Wildlife Restoration and Basic Hunter Education and Safety
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Working Capital Fund, Bureau of Land Management
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Working Capital Fund, Bureau of Reclamation
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Working Capital Fund, Departmental Management
@@ -10517,11 +10517,11 @@ Risks:
     Program_Name: Working Capital Fund, Geological Survey
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Yakima River Basin Water Enhancement (YRBWE)
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Yakima River Basin Water Enhancement Phase III (Yakima Basin Integrated
@@ -10533,21 +10533,21 @@ Risks:
     Program_Name: Youth Conservation
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Youth Conservation Opportunities on Public Lands
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Youth Engagement, Education, and Employment
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Youth and Veteran Organizations Conservation Activities
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Yukon River Salmon Research and Management Assistance
@@ -10575,7 +10575,7 @@ detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
 detail_DNP_Discussion: "Do Not Pay is a governmentwide tool within the U.S. Department\
-  \ of the Treasury’s (Treasury) Bureau of the Fiscal Service for federal agencies\
+  \ of the Treasury's (Treasury) Bureau of the Fiscal Service for federal agencies\
   \ to check data sources to verify a recipient's identity, eligibility, and bank\
   \ account information before a payment is made.\n\nDOI has worked closely with Treasury\
   \ throughout Fiscal Year (FY) 2026 to leverage DNP to prevent improper payments,\
@@ -10584,7 +10584,7 @@ detail_DNP_Discussion: "Do Not Pay is a governmentwide tool within the U.S. Depa
   \ on all payment files at the time they are submitted to Treasury. Treasury began\
   \ returning payments matched to deceased individuals on May 27, 2026, and payments\
   \ with missing or invalid Tax Identification Numbers (TINs) and/or invalid bank\
-  \ account information on September 30, 2026. According to Treasury’s DNP Portal,\
+  \ account information on September 30, 2026. According to Treasury's DNP Portal,\
   \ DOI screened an estimated 10.5 million payments totaling $40 billion during FY\
   \ 2026. Treasury's records show that this includes an estimated 9 million payments\
   \ totaling almost $19 billion made by the Interior Business Center Human Resource\
@@ -10599,15 +10599,15 @@ detail_DNP_Discussion: "Do Not Pay is a governmentwide tool within the U.S. Depa
   \ Monitoring, DOI estimates that it prevented over $8M from being disbursed improperly.\n\
   \nDOI has established an Application Programming Interface (API) connection to DNP\
   \ to utilize when performing pre-award and pre-payment verification. To establish\
-  \ the connection DOI has completed the following tasks in FY 2026:\n•\tDeveloped\
+  \ the connection DOI has completed the following tasks in FY 2026:\n-\tDeveloped\
   \ the DOI Program Access List with over 500 agency programs to determine which programs\
   \ must use DNP, what access is needed for each program to comply with OMB M-25-32,\
   \ Preventing Improper Payments and Protecting Privacy Through Do Not Pay, and which\
   \ matching programs (if any) are eligible for the matching agreement waiver under\
-  \ 5 U.S.C. § 552a(o), Matching Agreements, pursuant to OMB M-25-32\n•\tReviewed\
-  \ and updated applicable System of Records Notices on the Federal Register.\n•\t\
-  Signed data sharing agreement governing the terms and conditions for DOI’s access\
-  \ to DNP.\n•\tMaintained department-wide communication to emphasize the importance\
+  \ 5 U.S.C. Sec. 552a(o), Matching Agreements, pursuant to OMB M-25-32\n-\tReviewed\
+  \ and updated applicable System of Records Notices on the Federal Register.\n-\t\
+  Signed data sharing agreement governing the terms and conditions for DOI's access\
+  \ to DNP.\n-\tMaintained department-wide communication to emphasize the importance\
   \ of using DNP through the payment cycle."
 detail_DNP_Frequency_Identify: My agency did not identify any incorrect information
 detail_DNP_Reduced: 'Yes'
@@ -10625,9 +10625,9 @@ detail_Executive_Summary: 'On March 2, 2020, the Payment Integrity Information A
 
 
   To further strengthen efforts to prevent improper payments and fraud, Executive
-  Order (EO) 14247, Modernizing Payments to and From America’s Bank Account and EO
-  14249, Protecting America’s Bank Account Against Fraud, Waste, and Abuse, were signed
-  by the President on March 25, 2025. EO 14249 aims to strengthen government‑wide
+  Order (EO) 14247, Modernizing Payments to and From America''s Bank Account and EO
+  14249, Protecting America''s Bank Account Against Fraud, Waste, and Abuse, were
+  signed by the President on March 25, 2025. EO 14249 aims to strengthen government-wide
   payment screening, financial system management, and interagency data sharing. EO
   14247 directs federal agencies to transition to electronic payments and collections,
   phasing out most paper checks by September 30, 2025, to enhance security of Federal
@@ -10657,7 +10657,7 @@ detail_Executive_Summary: 'On March 2, 2020, the Payment Integrity Information A
   with PIIA.
 
 
-  As part of the government‑wide Do Not Pay (DNP) onboarding initiative led by the
+  As part of the government-wide Do Not Pay (DNP) onboarding initiative led by the
   Department of the Treasury in FY 2026, DOI developed a Program Access List (PAL)
   that identifies more than 500 programs using Federal Program Identifiers (FPIs)
   and FAST Book IDs. This effort significantly reshaped the set of PIIA programs that
@@ -10666,16 +10666,16 @@ detail_Executive_Summary: 'On March 2, 2020, the Payment Integrity Information A
   in alignment with the PAL.
 
 
-  In FY 2026, DOI completed an off‑cycle risk assessment of 16 programs identified
+  In FY 2026, DOI completed an off-cycle risk assessment of 16 programs identified
   in the FAST Book, representing approximately $4.44 billion in payments during the
   assessment period. None of the assessed programs were identified as high risk for
   significant improper payments, and no programs were selected for Appendix C Phase
   2 Testing during the fiscal year. To support reporting based on the PAL, in compliance
   with OMB reporting requirements, DOI aligned the risk assessment outcomes with the
   PAL program structure, resulting in reporting across 21 programs. Additional information
-  regarding DOI’s PIIA and Appendix C payment integrity reporting and compliance activities—including
-  Phase 1 Risk Assessments and prior‑year Phase 2 Testing results—is available on
-  PaymentAccuracy.gov.'
+  regarding DOI''s PIIA and Appendix C payment integrity reporting and compliance
+  activities-including Phase 1 Risk Assessments and prior-year Phase 2 Testing results-is
+  available on PaymentAccuracy.gov.'
 detail_OIG_Recommendations: null
 detail_Overpayment_Conditions_And_Methods: null
 detail_PIIA_Incentives: null

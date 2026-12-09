@@ -5,13 +5,13 @@ Data_By_Year:
 - Agency_Needs_Satisfied: "Farm Service Agency continues to strategically take the\
     \ necessary steps to strengthen internal controls measures, establish uniform\
     \ consistency for compliance processes, and improve accountability. Farm Service\
-    \ Agency’s aim is to not only make these improvements at the program specific\
+    \ Agency's aim is to not only make these improvements at the program specific\
     \ level but to initiate transformation at the overall arching and broader Agency\
     \ level. \n\nFarm Service Agency will require key resources to continue its progression\
     \ towards strengthening internal controls and addressing the inconsistencies with\
     \ certain programs reporting more than the statutory improper payment threshold\
     \ in fiscal year 2022.   \n\nHuman Capital Needs: National and State Office Compliance\
-    \ Resources - To resolve the Agency’s noncompliance issues in a timely manner,\
+    \ Resources - To resolve the Agency's noncompliance issues in a timely manner,\
     \ strengthen program integrity and accountability and maintain an ongoing compliance\
     \ oversight strategy, additional compliance staff will be crucial for Farm Service\
     \ Agency to build a comprehensive and robust compliance program.  \n\nFarm Service\
@@ -21,19 +21,19 @@ Data_By_Year:
     \ year 2019 from Farm Service Agency to the Farm Production and Conservation Business\
     \ Center, Performance, Accountability and Risk Division during the Farm Production\
     \ and Conservation Business Center reorganization.  This transfer caused a hardship\
-    \ on Farm Service Agency’s internal controls program and significant resource\
+    \ on Farm Service Agency's internal controls program and significant resource\
     \ and specialized knowledge gaps are still prevalent today, which is contributing\
-    \ to Farm Service Agency’s capacity to timely and adequately address various compliance\
+    \ to Farm Service Agency's capacity to timely and adequately address various compliance\
     \ issues and requirements.  Farm Service Agency and Performance, Accountability\
     \ and Risk Division are evaluating the current set up to seek improvements as\
     \ it relates to Farm Service Agency program compliance.  In addition, Farm Service\
-    \ Agency’s existing staff continues to be stretched with the responsibilities\
+    \ Agency's existing staff continues to be stretched with the responsibilities\
     \ of training new staff, administering Farm Service Agency programs, performing\
     \ existing County Operations Reviewers duties, and addressing new compliance requirements,\
     \ all as collateral duties. Farm Service Agency and Performance, Accountability\
     \ and Risk Division are developing a new work plan to better address this issue\
     \ and goal by first quarter fiscal year 2023 to define an improved workplan to\
-    \ support compliance review.\n\nInformation Systems’ Needs – Farm Service Agency\
+    \ support compliance review.\n\nInformation Systems' Needs - Farm Service Agency\
     \ is positioning itself to take preventive measures through automated processes\
     \ that are built into business systems to reduce errors.  Automation improves\
     \ productivity and enforces procedural compliance; therefore, Farm Service Agency\
@@ -44,7 +44,7 @@ Data_By_Year:
     \ meet the implementation demands of pandemic, emergency, and disaster programs\
     \ and 2) interface systems to allow data sharing and eliminate manual/duplicative\
     \ entries and processes. \n\nSeveral transactional program systems and software\
-    \ “work arounds” and manual processes still exist that are contributing to the\
+    \ \"work arounds\" and manual processes still exist that are contributing to the\
     \ increase of program improper payments. Funding is needed to resolve current\
     \ deficiencies and build internal controls requirements within these systems.\
     \ \n\nFrom an internal controls oversight perspective, Farm Service Agency has\
@@ -54,11 +54,11 @@ Data_By_Year:
     \ and Tracking System are to improve oversight capabilities to State and National\
     \ program managers, supplement data mining efforts and formally document review\
     \ results for program analysis and enrichment. This effort is ongoing and is planned\
-    \ through fiscal year 2024. \n\nOther Infrastructures Needs - As part of the Agency’s\
+    \ through fiscal year 2024. \n\nOther Infrastructures Needs - As part of the Agency's\
     \ new integrated compliance plan, the design will incorporate further actions\
     \ to address meeting program reduction targets, including but not limited to:\
     \ 1) changing the current sampling methodology to using better sound statistical,\
-    \ survey, and data collection methodologies that elevate past issues of  “oversampling”\
+    \ survey, and data collection methodologies that elevate past issues of  \"oversampling\"\
     \ and inefficient use of resources, while also ensuring the program dollars are\
     \ delivered to all producers who are legally entitled to them; 2) utilizing a\
     \ risk-based approach, where program risks and risk tolerances are identified\
@@ -105,7 +105,7 @@ Data_By_Year:
     (without the need to provide documentation) and obtain assistance.  Producer ineligibility
     is caught during an Agency spot check, after assistance has been rendered and
     payment has been made, which can result in an improper payment. With the use of
-    self-certification as part of the program’s sign-up process, producers can unintentionally
+    self-certification as part of the program's sign-up process, producers can unintentionally
     misinterpret program eligibility requirements and obtain access to federal funding
     they are ineligible to receive; thereby impeding reduction of improper payments.
   End_Date: 09/2021
@@ -192,7 +192,7 @@ Data_By_Year:
     Completion_Date: FY2024
     Description_Action_Taken: The root cause of improper payments was failure to access
       data/information. Values entered in the system were not correct based on the
-      producer’s certification, or County Committee adjustment.  The Farm Service
+      producer's certification, or County Committee adjustment.  The Farm Service
       Agency will conduct Coronavirus Food Assistance Program II spot checks to ensure
       manual entries are correctly entered in the application software. A full analysis
       of the results of Coronavirus Food Assistance Program II spot checks will be
@@ -236,7 +236,7 @@ Data_By_Year:
   End_Date: 09/2022
   Future_Outlook_Has_Baseline: 'Yes'
   Future_Outlook_Reduction_Vs_Estimated: With the implementation of the current corrective
-    actions and the planned corrective actions for the program, it is the agency’s
+    actions and the planned corrective actions for the program, it is the agency's
     anticipation that the projected reduction target will be less than the estimated
     future improper payment rate.
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
@@ -274,14 +274,14 @@ Data_By_Year:
   Overpayment_Mitigations_Taken: Training
   Payment_Accuracy_Rate: 93.34606046003003
   Program_Additional_Information: 'The agency has historically communicated to field
-    employees: improper payment percentages and findings which influence the program’s
+    employees: improper payment percentages and findings which influence the program''s
     annual proper payment percentage. National training and monthly calls are provided
     for field staff covering program policies and payment errors. Online training
     materials such as PowerPoint presentations, recorded trainings, worksheets, videos,
     forms, and specialized third-party crop resources are made available for field
     staff.'
   Program_Design_or_Structural_Issue: 35.62
-  Resources_Requested_For_IP: The fiscal year 2024 President’s Budget and the fiscal
+  Resources_Requested_For_IP: The fiscal year 2024 President's Budget and the fiscal
     year 2025 Department Estimates submitted to Office and Managment and Budget does
     not include funding levels to support the required software enhancements to increase
     application controls.  Due to budget constraints for the agency approved funding
@@ -322,9 +322,9 @@ Data_By_Year:
     Overpayments_Within_Control_Amount: '0.28'
     Overpayments_Within_Control_Why: The Farm Service Agency administers all of its
       programs within the agency. Coronavirus Food Assistance Program overpayments
-      within the agency’s control are the result of Failure to access data/information.  The
+      within the agency's control are the result of Failure to access data/information.  The
       overpayments are due to the values entered in the system were not correct based
-      on the producer’s certification, or County Committee adjustment.  The overpayments
+      on the producer's certification, or County Committee adjustment.  The overpayments
       are considered to be within the agency's control because Farm Service Agency
       will conduct Coronavirus Food Assistance Program 2 spot checks to ensure manual
       entries are correctly entered in the application software.  In addition to the
@@ -359,11 +359,11 @@ Data_By_Year:
     Action_Type: Change Process
     Completion_Date: FY2025
     Description_Action_Taken: 'The root cause of these improper payments was failure
-      to access data. The Farm Service Agency’s Internal Review Documentation and
+      to access data. The Farm Service Agency''s Internal Review Documentation and
       Tracking System officially records the results of internal program reviews.
       The Program Manager is able to review and analyze the data collected during
       a review and develop report findings. During meetings held with the State Executive
-      Directors and State Office staff, Farm Service Agency’s Deputy Administrator
+      Directors and State Office staff, Farm Service Agency''s Deputy Administrator
       for Farm Programs will communicate compliance updates.
 
       The updates can include the following:
@@ -384,7 +384,7 @@ Data_By_Year:
     Completion_Date: FY2024 Q4
     Description_Action_Taken: The root cause of these improper payments was failure
       to access data. This program has ended but the following corrective actions
-      are currently part of Farm Service Agency’s Internal Control roadmap to improve
+      are currently part of Farm Service Agency's Internal Control roadmap to improve
       program processes.  1. Currently in development, an improper payment trend analysis
       tool that has Fiscal Year 2019-2023 improper payment data.  The tool will identify
       staff, county offices and states with continued improper payment findings.  The
@@ -425,12 +425,12 @@ Data_By_Year:
     and implemented. To assist in strengthening and mitigating potential risks, Farm
     Service Agency will review policies to determine where adjustments are needed
     to improve controls over payment accuracy. These corrective actions are sufficient
-    to mitigate Coronavirus Food Assistance Program’s improper dollars of $7.52 million
+    to mitigate Coronavirus Food Assistance Program's improper dollars of $7.52 million
     related to statutory requirements not met.
   End_Date: 09/2023
   Future_Outlook_Has_Baseline: 'Yes'
   Future_Outlook_Reduction_Vs_Estimated: With the implementation of the current corrective
-    actions and the planned corrective actions for the program, it is the agency’s
+    actions and the planned corrective actions for the program, it is the agency's
     anticipation that the projected reduction target will be less than the estimated
     future improper payment rate.
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
@@ -490,9 +490,9 @@ Data_By_Year:
     to having eligibility documents on file such as CCC-902 and AD-1026. The regulation
     7 CFR Part 9 requires applications be submitted by the deadline and to have proper
     eligibility documentation in place before issuance of payments.
-  Tolerable_Rate_Not_Determined_Reason: The agency’s target rate for Coronavirus Food
+  Tolerable_Rate_Not_Determined_Reason: The agency's target rate for Coronavirus Food
     Assistance Program is to have an improper payment percentage below 10 percent,
-    however this may not represent the definition of a “tolerable rate”.  All corrective
+    however this may not represent the definition of a "tolerable rate".  All corrective
     actions taken by the agency have been implemented with the goal to be within the
     10 percent threshold.
   Unknown_Curent_Year_Plus_1_Amount: 0

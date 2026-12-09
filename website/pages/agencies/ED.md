@@ -1881,7 +1881,7 @@ Risks:
     Program_Name: Federal Family Education Loan (FFEL)
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Federal Pell Grant Program
     Slug: ed-federal-pell-grant-program
@@ -2365,11 +2365,11 @@ detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
 detail_DNP_Discussion: "During FY 2026, the Department strengthened its use of the\
-  \ Department of the Treasury’s Do Not Pay (DNP) services as part of its broader\
+  \ Department of the Treasury's Do Not Pay (DNP) services as part of its broader\
   \ payment integrity and fraud risk management activities. The Department executed\
   \ an agreement with Treasury to support expanded DNP services and continued monthly\
   \ reviews of applicable DNP data sources to identify potential payment eligibility\
-  \ issues requiring further review. \n\nThe Department also implemented Treasury’s\
+  \ issues requiring further review. \n\nThe Department also implemented Treasury's\
   \ Type B Taxpayer Identification Number (TIN) testing, with testing beginning June\
   \ 29, 2026, and the return of testing results scheduled to begin September 30, 2026.\
   \ As part of implementation, the Department assessed affected payment processes,\
@@ -2381,7 +2381,7 @@ detail_DNP_Discussion: "During FY 2026, the Department strengthened its use of t
   \ In FY 2026, DNP screened 1.15M payments and effective August 1, 2026, Education\
   \ began cancelling invoices that conclusively matched with DNP. 1,018 invoices were\
   \ cancelled through the end of September as a result of screening activities. \n\
-  \nThese efforts strengthen the Department’s ability to identify potential payment\
+  \nThese efforts strengthen the Department's ability to identify potential payment\
   \ eligibility concerns, investigate identified matches, and take appropriate action\
   \ based on the results of DNP screening and other payment integrity controls."
 detail_DNP_Frequency_Identify: My agency did not identify any incorrect information
@@ -2394,7 +2394,7 @@ detail_Executive_Summary: "The Department of Education maintains a comprehensive
   \ of 2019 (PIIA) and OMB Circular A-123, Appendix C. During FY 2026, the Department\
   \ assessed payment integrity risks across its programs, estimated IP and UP rates\
   \ for two Phase 2 programs, implemented corrective actions addressing identified\
-  \ root causes, strengthened the use of Treasury’s Do Not Pay services, and continued\
+  \ root causes, strengthened the use of Treasury's Do Not Pay services, and continued\
   \ recovery and oversight activities. The FY 2026 risk assessments did not identify\
   \ any additional programs requiring statistically valid IP and UP estimates. Additionally,\
   \ the Department was found to be compliant with applicable payment integrity requirements\
@@ -2467,7 +2467,7 @@ detail_Recovery_Not_Cost_Effective_Justification: The Department has determined 
   whether they are due to improper payments. When an improper payment is detected
   and deemed collectible, the Department establishes an account receivable and pursues
   collection. Recoveries are also made through grant program, payroll, and other offsets.
-  Recipients of Department funds can appeal management’s decisions regarding funds
+  Recipients of Department funds can appeal management's decisions regarding funds
   to be returned to the Department, or they may go bankrupt before the Department
   can collect, thereby delaying or decreasing the amounts the Department is able to
   collect. Additionally, the Department has discretion to decide not to collect improper

@@ -183,12 +183,12 @@ Data_By_Year:
     Mitigation_Strategy: atp4_1
   Agency_Needs_Satisfied: 'VA has not determined a tolerable rate due to all requirements
     for establishing a tolerable rate not yet being met. In March 2023, GAO acknowledged
-    VA’s substantial reduction in improper and unknown payments using effective mitigation
+    VA''s substantial reduction in improper and unknown payments using effective mitigation
     strategies and corrective actions (GAO-23-106285, IMPROPER PAYMENTS: Fiscal Year
     2022 Estimates and Opportunities for Improvement). VA continues to prioritize
     implementing appropriate corrective actions and mitigation strategies and has
     adequate funding to implement improvements planned to internal controls, human
-    capital, information systems and other infrastructure, as needed, over VA’s payment
+    capital, information systems and other infrastructure, as needed, over VA''s payment
     processing and procurement systems to continue reducing improper and unknown payments.
     VA will establish a tolerable rate if all applicable requirements are met.'
   Confidence_Level: 95% to <100%
@@ -484,7 +484,7 @@ Data_By_Year:
     Due to the program successfully reporting an error rate under 1.5% and improper
     payments under $100 million in FY 2024, an effectiveness review will not be performed
     in FY 2025. Management will continue its responsibilities for internal control
-    outlined in the Government Accountability Office’s Green Book.'
+    outlined in the Government Accountability Office''s Green Book.'
   End_Date: 09/2023
   Future_Outlook_Has_Baseline: 'Yes'
   Future_Outlook_Reduction_Vs_Estimated: VA did not set a reduction target for FY
@@ -517,11 +517,11 @@ Data_By_Year:
     and unknown payment rate is below statutory thresholds, the program will not be
     required to set or meet applicable reduction targets. However, in FY 2025, VA
     executive managers and program personnel will continue responsibilities for internal
-    control outlined in the Government Accountability Office’s Green Book. VA’s executive
+    control outlined in the Government Accountability Office's Green Book. VA's executive
     managers to include the Executive Director of Acquisition and program personnel
     will be held accountable through annual performance criteria contained within
     their performance plans. Performance criteria will be unique to and inclusive
-    of all their duties. Depending on each employees’ responsibilities, duties can
+    of all their duties. Depending on each employees' responsibilities, duties can
     include preventing improper and unknown payments through effective internal controls,
     recovering overpayments if appropriate, and implementing remediation efforts for
     known causes of improper and unknown payments. State and local governments are

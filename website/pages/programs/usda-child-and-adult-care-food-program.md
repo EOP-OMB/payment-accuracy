@@ -284,7 +284,7 @@ Data_By_Year:
     system of internal controls that include State Agency (SA)-led reviews of sponsors,
     FNA-led Management Evaluations (MEs) of SAs, and various meal claim validation
     checks administered by sponsors, SAs and FNA. FNA, the States, and sponsors developed
-    these controls over many years. FNA periodically evaluates and  adjusts its ME
+    these controls over many years. FNA periodically evaluates and  adjusts its ME
     process in response to evolving risk in the programs. FNA believes that these
     controls, a combination of on-site reviews, off-site reviews of documentation,
     and automated edits checks, are the right tools to identify program error that
@@ -318,7 +318,7 @@ Data_By_Year:
     \ site visits and review of meal claims records. USDA visited sites in 10 states\
     \ and reviewed records with disaggregated data to look for patterns in meal claims\
     \ that point to possible error in program administration by site operators, and/or\
-    \ inadequate oversight by the sites’ sponsoring organizations. \n- Area Eligibility\
+    \ inadequate oversight by the sites' sponsoring organizations. \n- Area Eligibility\
     \ and Tiering Determinations Study: USDA undertook a study to measure error in\
     \ Area Eligibility and Tiering determinations. These measures are used to estimate\
     \ certification error rates from incorrect tiering determinations for Family Day\
@@ -419,7 +419,7 @@ Data_By_Year:
     \ reflect current conditions. \n\nThe Food and Nutrition Administration (FNA)\
     \ conducted several studies over several years to identify a reliable method for\
     \ measuring CACFP Family Day Care Home (FDCH) meal counting error.  To date, this\
-    \ effort has not generated a cost-effective solution to the agency’s improper\
+    \ effort has not generated a cost-effective solution to the agency's improper\
     \ payment reporting challenge. FNA is reporting an interim estimate of FDCH meal\
     \ counting error for Fiscal Year (FY) 2026 reporting, informed by the findings\
     \ and limitations of past research. In the recent Family Day Care Homes Meal Claims\

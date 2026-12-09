@@ -10,7 +10,7 @@ Data_By_Year:
     anticipated that the improper payment rate could be affected as states work to
     meet the new requirements.  ACF anticipated reestablishing the baseline and setting
     a reduction target in FY 2022, however, limitations and restrictions due to COVID-19
-    impacted states’ abilities to complete planned actions as states were
+    impacted states'' abilities to complete planned actions as states were
 
     granted needed flexibility. In addition, the error rate may continue to fluctuate
     as a result of time-limited policies associated with supplemental COVID funding.
@@ -74,7 +74,7 @@ Data_By_Year:
     suit the needs of children and families within that state.   States tailor their
     review of errors to reflect the policies and procedures unique to their state
     and therefore, states have varying requirements for establishing and verifying
-    a client’s eligibility.  For this reason, there is not a common lexicon for root
+    a client's eligibility.  For this reason, there is not a common lexicon for root
     cause data/eligibility themes across states and current CCDF program regulations
     do not require states to collect and report the root cause of errors in pre-determined
     categories.   The data used to calculate and report improper and unknown payments
@@ -96,7 +96,7 @@ Data_By_Year:
     to create and adopt new policies and procedures, requiring states to implement
     large-scale changes to their child care programs. The Administration for Children
     and Families anticipated reestablishing the baseline and setting a reduction target
-    in FY 2022, however, limitations and restrictions due to COVID-19 impacted states’
+    in FY 2022, however, limitations and restrictions due to COVID-19 impacted states'
     abilities to complete planned actions as states were granted needed flexibility.  In
     addition, the error rate may continue to fluctuate as a result of time-limited
     policies associated with supplemental COVID funding. These factors will continue
@@ -160,7 +160,7 @@ Data_By_Year:
       Grant Act of 2014 requirements; delivered technical assistance to states updating
       or developing IT systems that will improve practices and reduce errors; and
       conducted joint case reviews with all reporting states, which included state
-      and federal staff.  HHS also funded the Office of Child Care’s National Center
+      and federal staff.  HHS also funded the Office of Child Care's National Center
       on Subsidy Innovation and Accountability to provide technical assistance to
       states and territories on program integrity and accountability, including targeting
       technical assistance to states to support reauthorization requirements.
@@ -171,7 +171,7 @@ Data_By_Year:
     changes to their child care programs and HHS anticipated that the improper payment
     rate could be affected as states work to meet the new requirements.  HHS anticipated
     reestablishing the baseline and setting a reduction target in FY 2023, however,
-    limitations and restrictions due to COVID-19 impacted states’ abilities to complete
+    limitations and restrictions due to COVID-19 impacted states' abilities to complete
     planned actions as states were granted needed flexibility.  The effects of COVID-19
     will continue to impact the improper payment rate in the FY 2023 measurement and
     beyond, making it challenging to determine a target rate.  For these reasons,
@@ -195,7 +195,7 @@ Data_By_Year:
     unique to the state. Using this data, HHS will continue to provide targeted technical
     assistance to address the specific causes of errors for the state.  Further, the
     requirement for states with improper payment rates exceeding 10 percent to submit
-    a formal Corrective Action Plan, and HHS’s process of working closely with states
+    a formal Corrective Action Plan, and HHS's process of working closely with states
     under a formal corrective action plan or needing assistance to address root causes
     of errors will continue to be a priority for the Agency.
   End_Date: 09/2022
@@ -234,11 +234,11 @@ Data_By_Year:
     and policies that best suit the needs of children and families within that state.
     States tailor their review of errors to reflect the policies and procedures unique
     to their state and therefore, states have varying requirements for establishing
-    and verifying a client’s eligibility. For this reason, there is not a common lexicon
-    for root cause data/eligibility themes across states and current Child Care and
-    Development Fund program regulations do not require states to collect and report
-    the root cause of errors in pre-determined categories. The data used to calculate
-    and
+    and verifying a client''s eligibility. For this reason, there is not a common
+    lexicon for root cause data/eligibility themes across states and current Child
+    Care and Development Fund program regulations do not require states to collect
+    and report the root cause of errors in pre-determined categories. The data used
+    to calculate and
 
     report improper and unknown payments data is collected by the states and aggregated
     at the federal level, and states are not required to report dollar amounts associated
@@ -259,7 +259,7 @@ Data_By_Year:
     large-scale changes to their child care programs and HHS anticipated that the
     improper payment rate could be affected as states work to meet the new requirements.  HHS
     anticipated reestablishing the baseline and setting a reduction target in FY 2023,
-    however, limitations and restrictions due to COVID-19 impacted states’ abilities
+    however, limitations and restrictions due to COVID-19 impacted states' abilities
     to complete planned actions as states were granted needed flexibility.  The effects
     of COVID-19 will continue to impact the improper payment rate in the FY 2023 measurement
     and beyond, making it challenging to establish a baseline and determine a tolerable
@@ -274,7 +274,7 @@ Data_By_Year:
     2014, states have maximum flexibility in developing the Child Care and Development
     Fund  programs and policies that best suit the needs of children and families
     within that state.  Further, states have flexibility within federal guidelines
-    over key policy levers—including subsidy payment rates, co-payment amounts contributed
+    over key policy levers-including subsidy payment rates, co-payment amounts contributed
     by the family, income thresholds for determining eligibility, and quality improvement
     investments.  Since the state did not have sufficient documentation in accordance
     with the state's specific requirements, we were unable to conclude if the payment
@@ -358,7 +358,7 @@ Data_By_Year:
       Grant Act of 2014 requirements; delivered technical assistance to states updating
       or developing IT systems that will improve practices and reduce errors; and
       conducted joint case reviews with all reporting states, which included state
-      and federal staff. HHS also funded the Office of Child Care’s National Center
+      and federal staff. HHS also funded the Office of Child Care's National Center
       on Subsidy Innovation and Accountability to provide technical assistance to
       states and territories on program integrity and accountability, including targeting
       technical assistance to states to support reauthorization requirements.
@@ -449,7 +449,7 @@ Data_By_Year:
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: HHS evaluates its processes and controls each year
     in accordance with the requirements of the Office of Management and Budget Circular
-    A-123, Management’s Responsibility for Enterprise Risk Management and Internal
+    A-123, Management's Responsibility for Enterprise Risk Management and Internal
     Controls, which includes Appendix C, Requirements for Payment Integrity Improvement.
     As part of this annual assessment, HHS requires its offices to complete an Internal
     Control and Risk Management Certification that is signed by a senior member of
@@ -463,7 +463,7 @@ Data_By_Year:
     Administrative Requirements, Cost Principles, and Audit Requirements for Federal
     Awards, that was in effect during FY 2023, required Single Audits for nonfederal
     entities that expend $750,000 or more in federal awards during the nonfederal
-    entity’s fiscal year. With the Office of Management and Budget's April 2024 released
+    entity's fiscal year. With the Office of Management and Budget's April 2024 released
     revisions to the Uniform Guidance, the threshold increases to $1,000,000 effective
     October 01, 2024.  In addition to the improper payment error rate calculation
     activities, overpayments are identified and recovered through Single Audits and
@@ -494,7 +494,7 @@ Data_By_Year:
     \ and policies that best suit the needs of children and families within that state.\
     \ States tailor their review of errors to reflect the policies and procedures\
     \ unique to their state and therefore, states have varying requirements for establishing\
-    \ and verifying a client’s eligibility. \nFor this reason, there is not a common\
+    \ and verifying a client's eligibility. \nFor this reason, there is not a common\
     \ lexicon for root cause data/eligibility themes across states and current Child\
     \ Care and Development Fund program regulations do not require states to collect\
     \ and report the root cause of errors  in pre-determined categories. The data\
@@ -568,8 +568,8 @@ Data_By_Year:
     actions. The agency leverages dedicated federal administrative funds to support
     a skilled workforce, maintain and modernize IT and data systems, and strengthen
     program oversight and accountability functions. Additionally, HHS invests in comprehensive
-    training and technical assistance for Child Care and Development Fund (CCDF) recipients—funded
-    at up to one-half of one percent of the program’s appropriation—to improve state
+    training and technical assistance for Child Care and Development Fund (CCDF) recipients-funded
+    at up to one-half of one percent of the program's appropriation-to improve state
     and territory capacity to implement effective prevention, detection, and reporting
     practices. These combined resources and supports ensure that HHS can monitor program
     integrity efficiently and cost-effectively, maintaining improper payments at a
@@ -577,12 +577,12 @@ Data_By_Year:
   Confidence_Level: 90% to <95%
   Corrective_Actions_Adequacy_Association_Implementation: "HHS implements and prioritizes\
     \ corrective actions for the Child Care and Development Fund (CCDF) program through\
-    \ a structured, root-cause–driven approach that ensures interventions directly\
+    \ a structured, root-cause-driven approach that ensures interventions directly\
     \ address the underlying sources of Improper Payments and Unknown Payments. Each\
     \ reporting state is required to identify specific causes of errors based on its\
     \ own policies and administrative processes, allowing HHS to tailor corrective\
-    \ actions to the state’s needs. These corrective actions are further strengthened\
-    \ by federal–state collaboration, including ongoing oversight and technical assistance\
+    \ actions to the state's needs. These corrective actions are further strengthened\
+    \ by federal-state collaboration, including ongoing oversight and technical assistance\
     \ activities and joint case reviews, which provide opportunities for real-time\
     \ feedback, and clarification of policy questions. \n\nCorrective actions are\
     \ also prioritized based on risk, particularly for states with improper payment\
@@ -590,8 +590,8 @@ Data_By_Year:
     \ a formal Corrective Action Plan, triggering heightened federal oversight and\
     \ targeted technical assistance from HHS. This prioritization model ensures resources\
     \ are directed to areas where noncompliance or systemic weaknesses pose the greatest\
-    \ risk. The adequacy of these corrective actions is reflected in the CCDF program’s\
-    \ consistently low improper payment rate and HHS’s ability to sustain performance\
+    \ risk. The adequacy of these corrective actions is reflected in the CCDF program's\
+    \ consistently low improper payment rate and HHS's ability to sustain performance\
     \ below statutory limits."
   Corrective_Actions_Appropriateness: "HHS has planned and implemented a series of\
     \ corrective actions to address the root causes of improper payments and unknown\
@@ -620,16 +620,16 @@ Data_By_Year:
     \ accountability and program integrity, HHS conducted joint case reviews with\
     \ reporting states during FY 2025, bringing together both state and federal partners\
     \ to identify process weaknesses and ensure consistent interpretation of eligibility\
-    \ requirements. Additionally, HHS funded the Office of Child Care’s National Center\
+    \ requirements. Additionally, HHS funded the Office of Child Care's National Center\
     \ on Subsidy Innovation and Accountability, which continues to provide focused\
     \ TA to states and territories on program integrity. This federal support is ongoing\
     \ and is expected to continue through FY 2026, ensuring that states have continuous\
     \ access to expertise and resources to prevent future improper and unknown payments."
-  Corrective_Actions_Proportion: HHS’s planned actions for the Child Care and Development
+  Corrective_Actions_Proportion: HHS's planned actions for the Child Care and Development
     Fund program are adequate because the agency receives detailed information from
     each reporting state on the root causes of errors and the corresponding corrective
-    actions taken under state-specific policies. Using this information, HHS has provided—and
-    will continue to provide—targeted technical assistance tailored to the identified
+    actions taken under state-specific policies. Using this information, HHS has provided-and
+    will continue to provide-targeted technical assistance tailored to the identified
     causes of errors in each state. Historically, training and targeted technical
     assistance have been the primary strategies for reducing improper and unknown
     payments in the program. The program has consistently maintained an error rate
@@ -660,14 +660,14 @@ Data_By_Year:
     executive managers, program officials, and, where appropriate, state and local
     governments are held accountable for meeting improper payment reduction goals.
     Each year, HHS conducts a comprehensive assessment of internal controls in accordance
-    with OMB Circular A-123, Management’s Responsibility for Enterprise Risk Management
+    with OMB Circular A-123, Management''s Responsibility for Enterprise Risk Management
     and Internal Controls, including Appendix C, which specifically addresses payment
     integrity improvement. As part of this process, senior officials in each HHS office
     must complete and sign an Internal Control and Risk Management Certification,
     affirming their responsibility for maintaining effective controls that prevent,
     detect, and reduce improper payments. Operating Divisions also submit annual assurance
     statements, which require leadership to evaluate and attest to the adequacy of
-    internal controls over operations, financial reporting, and compliance—including
+    internal controls over operations, financial reporting, and compliance-including
     controls related to payment accuracy.
 
 
@@ -703,7 +703,7 @@ Data_By_Year:
     \ flexibility to design programs and policies that best suit the needs of children\
     \ and families in their states. States tailor their review of errors to reflect\
     \ the policies and procedures unique to their state and therefore, states have\
-    \ varying requirements for establishing and verifying a client’s eligibility.\
+    \ varying requirements for establishing and verifying a client's eligibility.\
     \ \n\nFor this reason, there is not a common lexicon for root cause data/eligibility\
     \ themes across states and current CCDF program regulations do not require states\
     \ to collect and report the root cause of errors in pre-determined categories.\
@@ -715,7 +715,7 @@ Data_By_Year:
     \ errors are consolidated into one control cause category for this aggregate reporting\
     \ at the federal level. Although this approach limits the level of detail available\
     \ in nationwide reporting, it preserves state flexibility and supports targeted\
-    \ corrective actions that reflect each state’s program design."
+    \ corrective actions that reflect each state's program design."
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: The most recent budget submissions request will maintain
     current resources to support  payment integrity efforts within CCDF. Funding is
@@ -735,9 +735,9 @@ Data_By_Year:
     \ payments in the FY 2025 Child Care and Development Fund (CCDF) program were\
     \ missing or insufficient documentation in case records and administrative errors\
     \ in applying eligibility policies. CCDF did not have any unknown payments in\
-    \ FY 2025.  \n\nIn some sampled cases, required eligibility verification materials—such\
+    \ FY 2025.  \n\nIn some sampled cases, required eligibility verification materials-such\
     \ as income documentation, employment or education verification, and provider\
-    \ authorization records—were either incomplete, outdated, or not retained in the\
+    \ authorization records-were either incomplete, outdated, or not retained in the\
     \ file. When case records lacked the documentation needed to confirm eligibility,\
     \ payments could not be validated during the review process, resulting in improper\
     \ or unknown payments. \n\nAdministrative errors in applying eligibility policies\
@@ -773,8 +773,8 @@ Data_By_Year:
     funds to support a skilled workforce, maintain and modernize IT and data systems,
     and strengthen program oversight and accountability functions. Additionally, HHS
     invests in comprehensive training and technical assistance for Child Care and
-    Development Fund (CCDF) recipients—funded at up to one-half of one percent of
-    the program’s appropriation—to improve state and territory capacity to implement
+    Development Fund (CCDF) recipients-funded at up to one-half of one percent of
+    the program's appropriation-to improve state and territory capacity to implement
     effective prevention, detection, and reporting practices. These combined resources
     and newly requested supports will ensure that HHS can monitor program integrity
     efficiently and cost-effectively, maintaining improper payments at a tolerable
@@ -813,7 +813,7 @@ Data_By_Year:
     \ payments reporting methodology to require more frequent error rate reporting,\
     \ which is intended to improve the timeliness of improper payment information\
     \ and support earlier corrective action. CCDF has consistently maintained an improper\
-    \ payment rate well below the 10 percent threshold, indicating that HHS’s corrective\
+    \ payment rate well below the 10 percent threshold, indicating that HHS's corrective\
     \ action approach is helping reduce and prevent improper payments while supporting\
     \ continued program integrity improvement."
   Corrective_Actions_Appropriateness: "HHS planned and implemented a series of corrective\
@@ -862,7 +862,7 @@ Data_By_Year:
     \ HHS will also consider opportunities to streamline reporting processes, clarify\
     \ requirements, and reduce unnecessary state burden while maintaining strong oversight\
     \ and accountability."
-  Corrective_Actions_Proportion: "HHS’s planned and completed corrective actions for\
+  Corrective_Actions_Proportion: "HHS's planned and completed corrective actions for\
     \ the Child Care and Development Fund (CCDF) program are appropriately scaled\
     \ to address the causes, amount, and rate of improper payments and unknown payments.\
     \ CCDF did not have any unknown payments in FY 2026; therefore, the corrective\
@@ -912,14 +912,14 @@ Data_By_Year:
     executive managers, program officials, and, where appropriate, state and local
     governments are held accountable for meeting improper payment reduction goals.
     Each year, HHS conducts a comprehensive assessment of internal controls in accordance
-    with OMB Circular A-123, Management’s Responsibility for Enterprise Risk Management
+    with OMB Circular A-123, Management's Responsibility for Enterprise Risk Management
     and Internal Controls, including Appendix C, which specifically addresses payment
     integrity improvement. As part of this process, senior officials in each HHS office
     must complete and sign an Internal Control and Risk Management Certification,
     affirming their responsibility for maintaining effective controls that prevent,
     detect, and reduce improper payments. Operating Divisions also submit annual assurance
     statements, which require leadership to evaluate and attest to the adequacy of
-    internal controls over operations, financial reporting, and compliance—including
+    internal controls over operations, financial reporting, and compliance-including
     controls related to payment accuracy. Beyond federal leadership accountability,
     HHS ensures that states, local governments, tribes, and nonprofit organizations
     receiving federal funds meet accountability standards through the Single Audit
@@ -952,7 +952,7 @@ Data_By_Year:
     flexibility to design programs and policies that best suit the needs of children
     and families in their states. States tailor their review of errors to reflect
     the policies and procedures unique to their state and therefore, states have varying
-    requirements for establishing and verifying a client’s eligibility. For this reason,
+    requirements for establishing and verifying a client's eligibility. For this reason,
     there is not a common lexicon for root cause data/eligibility themes across states.
     The data used to calculate and report improper payments data is collected by the
     states and aggregated at the federal level, and states are not required to report
@@ -962,7 +962,7 @@ Data_By_Year:
     into one control cause category for this aggregate reporting at the federal level.
     Although this approach limits the level of detail available in nationwide reporting,
     it preserves state flexibility and supports targeted corrective actions that reflect
-    each state’s program design.
+    each state's program design.
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: The most recent budget submissions request will increase
     current resources to support program integrity efforts including fraud detection
@@ -984,8 +984,8 @@ Data_By_Year:
     insufficient documentation in case records and administrative errors in applying
     eligibility policies. CCDF did not have any unknown payments in FY 2026; therefore,
     the root causes described below apply to improper payments only. In some sampled
-    cases, required eligibility verification materials—such as income documentation,
-    employment or education verification, and client applications—were either absent,
+    cases, required eligibility verification materials-such as income documentation,
+    employment or education verification, and client applications-were either absent,
     incomplete, outdated, or not retained in the file. When case records lacked the
     documentation needed to confirm eligibility, payments could not be validated during
     the review process, resulting in improper payments. Administrative errors in applying

@@ -20,7 +20,7 @@ Data_By_Year:
   Confidence_Level: 90% to <95%
   Corrective_Actions_Proportion: 'The IRS runs various automated checks of certain
     data on a tax return before payment of a refund but is otherwise limited in its
-    ability to question and correct the taxpayer’s claim. The IRS must deploy a variety
+    ability to question and correct the taxpayer''s claim. The IRS must deploy a variety
     of costly enforcement tools, including audits, to verify the information on the
     tax return and then prevent
 
@@ -32,7 +32,7 @@ Data_By_Year:
     disproportionate number of audits (RTC claimants are audited at almost three times
     the rate of other taxpayers.) Since lower-income taxpayers make up a significant
     portion of taxpayers claiming RTCs, auditing these taxpayers can lead to a negative
-    perception of IRS’s treatment of taxpayers. This runs counter to the IRS’s mission
+    perception of IRS''s treatment of taxpayers. This runs counter to the IRS''s mission
     of fairness to all taxpayers.
 
 
@@ -109,8 +109,8 @@ Data_By_Year:
     returns, including by establishing mandatory minimum competency standards.
 
 
-    (2) Expand and increase penalties for return preparation and e-filing – The proposal
-    would increase and expand the IRS’s authority to address noncompliance or inappropriate
+    (2) Expand and increase penalties for return preparation and e-filing - The proposal
+    would increase and expand the IRS''s authority to address noncompliance or inappropriate
     behavior by paid tax return preparers and e-file providers. First, it would increase
     the penalty amounts that apply to paid tax return preparers for willful, reckless
     or unreasonable understatements, as well as for forms of noncompliance that do
@@ -118,11 +118,12 @@ Data_By_Year:
     penalties for the appropriation of Preparer Tax Identification Numbers (PTINs)
     and Electronic Filing Identification Numbers (EFINs) and for failing to disclose
     the use of a paid tax return preparer. Third, the proposal would increase the
-    limitations period during which the penalty for a failure to furnish the preparer’s
+    limitations period during which the penalty for a failure to furnish the preparer''s
     identifying number may be assessed from three years to six years. Fourth, the
-    proposal would clarify the Secretary’s authority to regulate the conduct and suitability
-    of persons who participate in the authorized e-file program, including setting
-    standards and imposing sanctions to protect the integrity of the e-file program.'
+    proposal would clarify the Secretary''s authority to regulate the conduct and
+    suitability of persons who participate in the authorized e-file program, including
+    setting standards and imposing sanctions to protect the integrity of the e-file
+    program.'
   Start_Date: 01/2019
   Technical_IP_Amount: '0'
   Tolerable_Rate_Not_Determined_Reason: Treasury and IRS analyses have consistently
@@ -597,7 +598,7 @@ Data_By_Year:
     \ the years aimed at providing more effective tools for managing RTCs.  For the\
     \ FY 2025 budget submission, the Administration included the following proposals\
     \ in its Budget submission: \n\nA. Expand and increase Penalties for Return Preparation\
-    \ and E-filing - The proposal would increase and expand the IRS’s authority to\
+    \ and E-filing - The proposal would increase and expand the IRS's authority to\
     \ address noncompliance or inappropriate behavior by paid tax return preparers\
     \ and e-file providers.  First, it would increase the penalty amounts that apply\
     \ to paid tax return preparers for willful, reckless or unreasonable understatements,\
@@ -606,8 +607,8 @@ Data_By_Year:
     \ of Preparer Tax Identification Numbers (PTINs) and Electronic Filing Identification\
     \ Numbers (EFINs) and for failing to disclose the use of a paid tax return preparer.\
     \  Third, the proposal would increase the limitations period during which the\
-    \ penalty for a failure to furnish the preparer’s identifying number may be assessed\
-    \ from three years to six years.  Fourth, the proposal would clarify the Secretary’s\
+    \ penalty for a failure to furnish the preparer's identifying number may be assessed\
+    \ from three years to six years.  Fourth, the proposal would clarify the Secretary's\
     \ authority to regulate the conduct and suitability of persons who participate\
     \ in the authorized e-file program, including setting standards and imposing sanctions\
     \ to protect the integrity of the e-file program.  \n\nB. Increase Oversight of\
@@ -1066,7 +1067,7 @@ Data_By_Year:
     audit selections and taxpayer data validation. These modernization efforts are
     designed to standardize data across the enterprise, strengthen analytics and reporting,
     and accelerate the delivery of digital services, which will ultimately improve
-    the agency’s ability to prevent and detect improper and unknown payments.
+    the agency''s ability to prevent and detect improper and unknown payments.
 
 
     A key initiative is the continued expansion of the Enterprise Case Management
@@ -1074,7 +1075,7 @@ Data_By_Year:
     15,000 staff would be using ECM to reduce time and cost associated with critical
     compliance functions. Furthermore, during the 2025 filing season, the IRS used
     new identity theft filters that successfully identified and prevented issuance
-    of approximately $1 billion in fraudulent refunds across more than 84,000 tax
+    of approximately $1 billion in fraudulent refunds across more than 84,000 tax
     returns. These resource allocations reflect a strategic, data-driven approach
     to improving payment integrity while maximizing return on investment.'
   Start_Date: 01/2024

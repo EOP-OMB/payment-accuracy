@@ -103,10 +103,10 @@ Data_By_Year:
     \ the period April 1, 2022, through March 31, 2023. The combined samples included\
     \ aggregate outlays of $461,969,300 and an absolute value of improper payments\
     \ of $71,708 within the samples. \n\nBecause the improper and unknown payments\
-    \ were calculated from FY2022 and FY2023 rates and estimates, the program’s rates\
+    \ were calculated from FY2022 and FY2023 rates and estimates, the program's rates\
     \ listed here apply to FY2022 and FY2023, and do not apply to FY2024.  The estimated\
     \ program improper payment rate for the RRF grant population is 0.0003 percent.\
-    \  The program’s Unknown payment rate for the period was 30.32 percent. At the\
+    \  The program's Unknown payment rate for the period was 30.32 percent. At the\
     \ time of this writing, the SBA had not completed its review of 122 awards of\
     \ the 384 awards in the sample of awards originated in FY2021. However, for 53\
     \ of the 122 Awards, SBA had collected enough information and completed a significant\

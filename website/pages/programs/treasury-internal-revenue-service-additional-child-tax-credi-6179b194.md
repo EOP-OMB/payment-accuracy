@@ -20,7 +20,7 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Proportion: 'The IRS runs various automated checks of certain
     data on a tax return before payment of a refund but is otherwise limited in its
-    ability to question and correct the taxpayer’s claim. The IRS must deploy a variety
+    ability to question and correct the taxpayer''s claim. The IRS must deploy a variety
     of costly enforcement tools, including audits, to verify the information on the
     tax return and then prevent the payment of tax refunds or collect any tax due.
     As a result, the IRS allocates a disproportionate amount of its enforcement resources
@@ -29,7 +29,7 @@ Data_By_Year:
     to a disproportionate number of audits (RTC claimants are audited at almost three
     times the rate of other taxpayers.) Since lower-income taxpayers make up a significant
     portion of taxpayers claiming RTCs, auditing these taxpayers can lead to a negative
-    perception of IRS’s treatment of taxpayers. This runs counter to the IRS’s mission
+    perception of IRS''s treatment of taxpayers. This runs counter to the IRS''s mission
     of fairness to all taxpayers.
 
 
@@ -80,8 +80,8 @@ Data_By_Year:
     \ Preparers.\nThe proposal would amend Title 31, U.S. Code (Money and Finance)\
     \ to provide the Secretary with explicit authority to regulate all paid preparers\
     \ of Federal tax returns, including by establishing mandatory minimum competency\
-    \ standards.\n \n(2) Expand and increase penalties for return preparation and\
-    \ e-filing – \nThe proposal would increase and expand the IRS’s authority to address\
+    \ standards.\n \n(2) Expand and increase penalties for return preparation and\
+    \ e-filing - \nThe proposal would increase and expand the IRS's authority to address\
     \ noncompliance or inappropriate behavior by paid tax return preparers and e-file\
     \ providers. First, it would increase the penalty amounts that apply to paid tax\
     \ return preparers for willful, reckless or unreasonable understatements, as well\
@@ -90,8 +90,8 @@ Data_By_Year:
     \ Preparer Tax Identification Numbers (PTINs) and Electronic Filing Identification\n\
     Numbers (EFINs) and for failing to disclose the use of a paid tax return preparer.\
     \ Third, the proposal would increase the limitations period during which the penalty\
-    \ for a failure to furnish the preparer’s identifying number may be assessed from\
-    \ three years to six years. Fourth, the proposal would clarify the\nSecretary’s\
+    \ for a failure to furnish the preparer's identifying number may be assessed from\
+    \ three years to six years. Fourth, the proposal would clarify the\nSecretary's\
     \ authority to regulate the conduct and suitability of persons who participate\
     \ in the authorized e-file program, including setting standards and imposing sanctions\
     \ to protect the integrity of the e-file program."
@@ -247,14 +247,14 @@ Data_By_Year:
     \ the existing Child Tax Credit (CTC) laws for tax year 2021, which provided Child\
     \ Tax Credit Improvements for Tax Year (TY) 2021 (TY 2021 CTC). Total claimed\
     \ under this new CTC was $125.9 billion which includes advanced payments totaling\
-    \ $92.7 billion to eligible taxpayers from July to December 2021.\n \nTY 2021\
+    \ $92.7 billion to eligible taxpayers from July to December 2021.\n \nTY 2021\
     \ CTC is structured and processed differently than any previous non-refundable\
     \ CTC, as eligible taxpayers automatically received advance payments (unless they\
     \ opted-out) and later had to reconcile the credit on their 2021 tax returns.\
     \ Eligibility and other criteria for ACTC also changed significantly. TY 2021\
     \ CTC was designed and implemented as part of the COVID-19 assistance programs;\
     \ thus, the credit is similarly temporary in nature and has no basis for future\
-    \ improper payment estimates. \n \nTo estimate improper payment rates for refundable\
+    \ improper payment estimates. \n \nTo estimate improper payment rates for refundable\
     \ tax credits, the IRS must perform comprehensive audits over a large sample of\
     \ tax returns. Given the statutory timelines, IRS needs a minimum of three years\
     \ to calculate an estimated improper payment rate, long after the TY 2021 CTC\
@@ -351,7 +351,7 @@ Data_By_Year:
       Database (DDb) meeting helps to mitigate the refundable tax credits (RTCs) improper
       payment primary root causes (1) data/information needed does not exist at the
       point of return filing and (2) inability to access data/information at the time
-      the return is filed. Due to the taxpayer’s misrepresentation or misunderstanding
+      the return is filed. Due to the taxpayer's misrepresentation or misunderstanding
       of key points of eligibility requirements, especially for self-employment or
       other income not reported to the IRS by third-parties, and reliance on taxpayer
       self-certification, errors (both unintentional and intentional) can occur. Improved
@@ -399,7 +399,7 @@ Data_By_Year:
       used to flag potentially erroneous returns. For example, patterns from prior
       filing seasons can reveal common errors, and by refining the IRS filters, the
       IRS can better prioritize returns with higher likelihoods of errors and prevent
-      improper payments by intervening earlier in the process. Due to the taxpayer’s
+      improper payments by intervening earlier in the process. Due to the taxpayer's
       misrepresentation or misunderstanding of key points of eligibility requirements,
       especially for self-employment or other income not reported to the IRS by third-parties,
       and reliance on taxpayer self-certification, errors (both unintentional and
@@ -622,7 +622,7 @@ Data_By_Year:
     \ effective tools for managing RTCs.  For the FY 2025 budget submission, the Administration\
     \ included the following proposals in its Budget submission: \n\n1. Expand and\
     \ increase Penalties for Return Preparation and E-filing - The proposal would\
-    \ increase and expand the IRS’s authority to address noncompliance or inappropriate\
+    \ increase and expand the IRS's authority to address noncompliance or inappropriate\
     \ behavior by paid tax return preparers and e-file providers.  First, it would\
     \ increase the penalty amounts that apply to paid tax return preparers for willful,\
     \ reckless or unreasonable understatements, as well as for forms of noncompliance\
@@ -630,9 +630,9 @@ Data_By_Year:
     \ new penalties for the appropriation of Preparer Tax Identification Numbers (PTINs)\
     \ and Electronic Filing Identification Numbers (EFINs) and for failing to disclose\
     \ the use of a paid tax return preparer.  Third, the proposal would increase the\
-    \ limitations period during which the penalty for a failure to furnish the preparer’s\
+    \ limitations period during which the penalty for a failure to furnish the preparer's\
     \ identifying number may be assessed from three years to six years.  Fourth, the\
-    \ proposal would clarify the Secretary’s authority to regulate the conduct and\
+    \ proposal would clarify the Secretary's authority to regulate the conduct and\
     \ suitability of persons who participate in the authorized e-file program, including\
     \ setting standards and imposing sanctions to protect the integrity of the e-file\
     \ program.  \n\n2. Increase Oversight of Paid Tax Return Preparers - The proposal\
@@ -727,7 +727,7 @@ Data_By_Year:
     and unknown payments. However, its ability to further reduce these payments is
     constrained by statutory limitations, such as the narrow scope of math error authority
     and the absence of regulatory oversight over unenrolled paid return preparers.
-    These constraints limit the agency’s capacity to prevent errors before refunds
+    These constraints limit the agency''s capacity to prevent errors before refunds
     are issued, despite having the human capital and information systems in place
     to act more proactively.
 
@@ -745,7 +745,7 @@ Data_By_Year:
     and unknown payments. The primary challenge stems from the statutory and regulatory
     framework of RTCs, which does not include a pre-approval process and instead relies
     heavily on taxpayer self-certification at the time of filing. This fundamental
-    limitation restricts the IRS’s ability to proactively prevent erroneous payments
+    limitation restricts the IRS''s ability to proactively prevent erroneous payments
     and instead requires a strategy focused on influencing taxpayer behavior, improving
     compliance through outreach and education, and leveraging third-party partners,
     such as paid preparers and tax software providers.
@@ -755,8 +755,8 @@ Data_By_Year:
     risk, return error trends, and the systemic challenges associated with verifying
     eligibility at the time of filing. Efforts such as annual DDb meetings allow the
     IRS to refine audit selection filters and compliance criteria based on past return
-    data. In parallel, the agency collaborates with external partners—such as the
-    OCSS, SSA, HHS, and CMS—to validate key eligibility data. While the IRS has the
+    data. In parallel, the agency collaborates with external partners-such as the
+    OCSS, SSA, HHS, and CMS-to validate key eligibility data. While the IRS has the
     capability to identify errors by type, correlating those with specific remedies
     is complex due to limited statutory authority to deny or suspend claims before
     refunds are issued. As such, the agency places heavy emphasis on preventative
@@ -767,14 +767,14 @@ Data_By_Year:
     This multipronged approach allows the IRS to maximize limited resources by addressing
     improper payments through taxpayer education, preparer engagement, and systemic
     data validation. While statutory targets have not yet been met, the IRS continues
-    to refine its strategies and remains transparent about the structural barriers—such
-    as the lack of pre-approval authority and reliance on self-certification—that
+    to refine its strategies and remains transparent about the structural barriers-such
+    as the lack of pre-approval authority and reliance on self-certification-that
     limit its ability to fully prevent errors at filing. The corrective actions in
     place reflect a long-term commitment to reducing improper and unknown payments.'
   Corrective_Actions_Appropriateness: "The IRS has undertaken several targeted corrective\
     \ actions across its refundable tax credit (RTC) programs to address and reduce\
     \ improper and unknown payments. These actions, all scheduled for completion by\
-    \ Q4 of FY 2026, reflect the agency’s cross-functional collaboration and data-driven\
+    \ Q4 of FY 2026, reflect the agency's cross-functional collaboration and data-driven\
     \ process improvement strategy.\n\nFor ACTC, the IRS conducted its annual Dependent\
     \ Database (DDb) meeting with stakeholders from Taxpayer Services (TS), Small\
     \ Business & Self-Employed (SBSE), and IT divisions. These meetings were designed\
@@ -797,14 +797,14 @@ Data_By_Year:
     because they are administered within the tax system and do not operate like traditional
     payment programs with upfront eligibility determinations. The fundamental root
     cause of RTC improper and unknown payments is the statutory lack of a required
-    pre-approval process, coupled with the IRS’s limited authority to deny claims
+    pre-approval process, coupled with the IRS''s limited authority to deny claims
     outright prior to refund issuance. As a result, the IRS must largely rely on taxpayer
     self-certification of eligibility at the time of filing, which increases the risk
     of error.
 
 
     The IRS has identified several contributing factors to improper payments: (a)
-    the inability to verify eligibility criteria at the time of filing—particularly
+    the inability to verify eligibility criteria at the time of filing-particularly
     those involving complex relationship and residency tests; (b) the misreporting
     of income, especially self-employment income or earnings not reported by third
     parties; and (c) the lack of taxpayer understanding, particularly among first-time
@@ -816,15 +816,15 @@ Data_By_Year:
     corrective action plan. This includes annual optimization of compliance filters
     through the Dependent Database (DDb) meetings, which involve cross-functional
     IRS teams to refine audit selection algorithms based on evolving taxpayer behavior.
-    Additionally, cross-agency data sharing efforts—such as collaborations with HHS,
-    SSA, and CMS—help the IRS verify key eligibility data outside its traditional
-    systems. These initiatives directly target the root causes by improving the IRS’s
+    Additionally, cross-agency data sharing efforts-such as collaborations with HHS,
+    SSA, and CMS-help the IRS verify key eligibility data outside its traditional
+    systems. These initiatives directly target the root causes by improving the IRS''s
     ability to validate claims without requiring pre-payment denials.
 
 
     Recognizing that education is a critical tool in preventing errors, the IRS also
-    invests in extensive taxpayer and tax professional outreach. These combined efforts—including
-    systemic filter recalibration, interagency data matching, and taxpayer education—reflect
+    invests in extensive taxpayer and tax professional outreach. These combined efforts-including
+    systemic filter recalibration, interagency data matching, and taxpayer education-reflect
     a comprehensive and proportional approach to the severity of the improper payment
     risks inherent in RTC administration.'
   End_Date: 12/2023
@@ -888,7 +888,7 @@ Data_By_Year:
     audit selections and taxpayer data validation. These modernization efforts are
     designed to standardize data across the enterprise, strengthen analytics and reporting,
     and accelerate the delivery of digital services, which will ultimately improve
-    the agency’s ability to prevent and detect improper and unknown payments.
+    the agency''s ability to prevent and detect improper and unknown payments.
 
 
     A key initiative is the continued expansion of the Enterprise Case Management
@@ -1080,7 +1080,7 @@ Data_By_Year:
     audit selections and taxpayer data validation. These modernization efforts are
     designed to standardize data across the enterprise, strengthen analytics and reporting,
     and accelerate the delivery of digital services, which will ultimately improve
-    the agency’s ability to prevent and detect improper and unknown payments.
+    the agency''s ability to prevent and detect improper and unknown payments.
 
 
     A key initiative is the continued expansion of the Enterprise Case Management
@@ -1088,7 +1088,7 @@ Data_By_Year:
     15,000 staff would be using ECM to reduce time and cost associated with critical
     compliance functions. Furthermore, during the 2025 filing season, the IRS used
     new identity theft filters that successfully identified and prevented issuance
-    of approximately $1 billion in fraudulent refunds across more than 84,000 tax
+    of approximately $1 billion in fraudulent refunds across more than 84,000 tax
     returns. These resource allocations reflect a strategic, data-driven approach
     to improving payment integrity while maximizing return on investment.'
   Start_Date: 01/2024

@@ -43,7 +43,7 @@ Data_By_Year:
   Program_Additional_Information: Per discussion with OMB, the Employment & Training
     Administration - Unemployment Insurance - Federal Pandemic Emergency Unemployment
     Compensation (PEUC) is listed as a program for payment integrity reporting purposes.
-    However because PEUC’s eligibility and payment structure are materially similar
+    However because PEUC's eligibility and payment structure are materially similar
     to the "traditional" Unemployment Insurance program, payment integrity rates are
     extrapolated and its outlays are included in the "traditional" Unemployment Insurance
     program's reporting for this report. This same format was used for FY21 reporting.
@@ -85,7 +85,7 @@ Data_By_Year:
 
       In addition, the SIDES team will explore opportunities for additional updates
       and enhancements to SIDES. The SIDES team will continue to conduct outreach
-      to employers and employers’ third-party administrators to encourage the adoption
+      to employers and employers'' third-party administrators to encourage the adoption
       and use of SIDES and will continue to attend and exhibit at employer conferences
       to provide information regarding the use of SIDES to streamline the UI process
       in the states where they have employees.
@@ -111,7 +111,7 @@ Data_By_Year:
       resources provided by the UI Integrity Center.
 
 
-      The UI National Integrity Academy, will continue to support states’ training
+      The UI National Integrity Academy, will continue to support states'' training
       needs by developing new training materials, adding new lessons to existing certificate
       programs, customizing training programs for states, training newly hired staff,
       and providing existing UI staff with refresher and skill-enhancement training.
@@ -158,11 +158,11 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2027+
     Description_Action_Taken: 'ETA will continue to conduct oversight and monitoring
-      of state UI programs in line with the ETOs to ensure states’ conformity and
+      of state UI programs in line with the ETOs to ensure states'' conformity and
       compliance with federal and state UC law, rules, regulations, and policies.
 
 
-      ETA Regional Offices will review states’ SQSP and IAP submissions and their
+      ETA Regional Offices will review states'' SQSP and IAP submissions and their
       corresponding quarterly updates, ETA 9178 reports submitted for grant funding,
       and ETA UI Required Reports for completeness and accuracy.
 
@@ -208,23 +208,23 @@ Data_By_Year:
       \ encourages states to view State Information Data Exchange System as a critical\
       \ part of their Unemployment Insurance integrity efforts and to connect to all\
       \ State Information Data Exchange System exchanges. In FY 2023, the following\
-      \ State Information Data Exchange System activities were completed:\n\n•\tConducted\
+      \ State Information Data Exchange System activities were completed:\n\n-\tConducted\
       \ monthly touch base calls with states and State Information Data Exchange System\
-      \ integrated partners.\n•\tEmployment and Training Administration issued Training\
+      \ integrated partners.\n-\tEmployment and Training Administration issued Training\
       \ and Employment Notice (TEN) No. 18-22, to announce the 2023 State Information\
-      \ Data Exchange System, “Don’t Miss the Train to Integrity” State Information\
+      \ Data Exchange System, \"Don't Miss the Train to Integrity\" State Information\
       \ Data Exchange System Seminar Informational Webinars.  The National Association\
       \ of State Workforce Agencies State Information Data Exchange System Team hosted\
       \ the bi-weekly webinar series to promote attendance at the State Information\
-      \ Data Exchange System Seminar.\n•\tEmployment and Training Administration issued\
+      \ Data Exchange System Seminar.\n-\tEmployment and Training Administration issued\
       \ Training Employment Notice Number 06-22, to announce the 2022 State Information\
-      \ Data Exchange System administrative website webinar series, “Moving the Integrity\
-      \ Needle Using State Information Data Exchange System Data”.  The National Association\
-      \ of State Workforce Agencies State Information Data Exchange System team hosted\
-      \ the bi-weekly webinar series, which provided an overview of the State Information\
-      \ Data Exchange System administrative website as well as a detailed look at\
-      \ the reports available. \n•\tEmployment and Training Administration issued\
-      \ Training Employment Notice Number 12-22, to provide information regarding\
+      \ Data Exchange System administrative website webinar series, \"Moving the Integrity\
+      \ Needle Using State Information Data Exchange System Data\".  The National\
+      \ Association of State Workforce Agencies State Information Data Exchange System\
+      \ team hosted the bi-weekly webinar series, which provided an overview of the\
+      \ State Information Data Exchange System administrative website as well as a\
+      \ detailed look at the reports available. \n-\tEmployment and Training Administration\
+      \ issued Training Employment Notice Number 12-22, to provide information regarding\
       \ the 2023 Unemployment Insurance State Information Data Exchange System Seminar.\
       \  The National Association of State Workforce Agencies State Information Data\
       \ Exchange System team hosted the 2023 State Information Data Exchange System\
@@ -239,52 +239,52 @@ Data_By_Year:
       \ information technology (IT); project planning; employer outreach; and roundtable\
       \ discussions.  A hands-on lab was available to learn strategies for maintaining\
       \ State Information Data Exchange System connectivity between the state/integrated\
-      \ partner system and the State Information Data Exchange System broker.\n•\t\
+      \ partner system and the State Information Data Exchange System broker.\n-\t\
       Coordinated a rewrite of the State Information Data Exchange System Monetary\
       \ and Potential Charges exchange to align with changes made to the Separation\
       \ Information exchange.  The rewrite successfully cut over to the updated standard\
       \ format on September 21, 2023, and included 10 states and 60 integrated partners.\
-      \    \n•\tConducted a system security assessment using the Federal Information\
-      \ Security Management Act (FISMA) standards.  \n•\tKicked off a business-to-business\
+      \    \n-\tConducted a system security assessment using the Federal Information\
+      \ Security Management Act (FISMA) standards.  \n-\tKicked off a business-to-business\
       \ project to provide states a template of a webpage to attract employer registration\
       \ and use of State Information Data Exchange System and to create an updated\
       \ toolkit for states to determine implementable promising practices.  Pilot\
-      \ states are reviewing materials and providing feedback.\n•\tInitiated the rewrite\
+      \ states are reviewing materials and providing feedback.\n-\tInitiated the rewrite\
       \ of the Earnings Verification information exchange project to review and update\
       \ the standard format to align with changes made in Separation Information and\
       \ Monetary and Potential Charges and will include the addition of the fraud\
-      \ indicator.\n•\tThe Department provided funding to support the development\
+      \ indicator.\n-\tThe Department provided funding to support the development\
       \ of a State Information Data Exchange System Power of Attorney exchange. This\
       \ will be the first exchange where the integrated partner will be initiating\
-      \ the flow of data to the state.\n•\tEmployment and Training Administration\
+      \ the flow of data to the state.\n-\tEmployment and Training Administration\
       \ continued to formalize State Information Data Exchange System best practices\
       \ within recommendations through Tiger Team engagements with states.\n\nEmployment\
       \ and Training Administration, in partnership with the Social Security Administration\
       \ (SSA) and National Association of State Workforce Agencies, established a\
       \ secure data exchange between the Interstate Connections Network (ICON) and\
-      \ Social Security Administration’s Prisoner Update Processing System (PUPS)\
+      \ Social Security Administration's Prisoner Update Processing System (PUPS)\
       \ to provide states with the ability to cross-match Unemployment Insurance claims\
       \ data with incarceration records to assist states in making accurate Unemployment\
       \ Insurance eligibility determinations (see Unemployment Insurance Program Letter\
       \ (UIPL) No. 01-22. National Association of State Workforce Agencies operates\
       \ Interstate Connections Network on behalf of the participating states.  In\
       \ FY 2023, Employment and Training Administration completed the following actions:\n\
-      \n•\tContinued to coordinate and streamline communications between states, SSA,\
-      \ and NASWA to facilitate states’ connection to the PUPS incarceration data\
-      \ exchange.  \n•\tUpdated and finalized the Interstate Connections Network Information\
+      \n-\tContinued to coordinate and streamline communications between states, SSA,\
+      \ and NASWA to facilitate states' connection to the PUPS incarceration data\
+      \ exchange.  \n-\tUpdated and finalized the Interstate Connections Network Information\
       \ Exchange Agreement to extend the agreement for an additional five years through\
-      \ July 2028.\n•\tContinued to promote the importance of incarceration cross-matches\
+      \ July 2028.\n-\tContinued to promote the importance of incarceration cross-matches\
       \ and encouraged state UI agencies to connect to incarceration data exchanges,\
-      \ including the ICON exchange that uses Social Security Administration’s Prisoner\
+      \ including the ICON exchange that uses Social Security Administration's Prisoner\
       \ Update Processing System data, as well as other datasets available for prisoner\
-      \ cross-matching.  \n•\tRecommended use of federal, state, and local incarceration\
+      \ cross-matching.  \n-\tRecommended use of federal, state, and local incarceration\
       \ cross-matches as fraud prevention and detection activities in UIPL No. 11-23.\
-      \  \n•\tContinued to formalize PUPS recommendations through Tiger Team engagements\
+      \  \n-\tContinued to formalize PUPS recommendations through Tiger Team engagements\
       \ for those states not currently in receipt of federal incarceration information.\n\
       \nThe Department is also using American Rescue Plan Act funds to make available\
       \ to states (for at least the next two years subject to available funding) both\
       \ in-person and digital, government-operated, Identification verification services\
-      \ (i.e., National ID Verification Offering). The Department’s National Identification\
+      \ (i.e., National ID Verification Offering). The Department's National Identification\
       \ Verification Offering provides a remote, mobile ready digital Identification\
       \ verification solution through Login.gov, in partnership with General Service\
       \ Administration. In- person Identification verification will be made available\
@@ -304,19 +304,19 @@ Data_By_Year:
       \ Search Planner and plain language resources, to supplement Behavioral Insights\
       \ Curriculum lessons and grow the offerings of the Behavioral Insights Toolkit\
       \ and Knowledge Exchange Library more broadly. In FY 2023, the following additional\
-      \ Behavioral Insights accomplishments were completed:\n\n•\tUpdated existing\
-      \ Behavioral Insights Glossary terms and added new terms.\n•\tSupported state\
+      \ Behavioral Insights accomplishments were completed:\n\n-\tUpdated existing\
+      \ Behavioral Insights Glossary terms and added new terms.\n-\tSupported state\
       \ research and implementation of Behavioral Insights projects and publications.\n\
-      •\tPresented on leveraging Behavioral Insights in Unemployment Insurance programs\
-      \ at NASWA conferences and meetings.\n•\tCompleted and published the Behavioral\
+      -\tPresented on leveraging Behavioral Insights in Unemployment Insurance programs\
+      \ at NASWA conferences and meetings.\n-\tCompleted and published the Behavioral\
       \ Insights Certificate program, which is a certificate training program for\
       \ Unemployment Insurance staff who want to learn more about Behavioral Insights\
       \ and/or are interested in learning how to design and use Behavioral Insights\
       \ interventions to increase adherence to Unemployment Insurance program rules,\
-      \ policies, laws, and guidelines.\n•\tContinued to work on the claimant education\
+      \ policies, laws, and guidelines.\n-\tContinued to work on the claimant education\
       \ video production projects for states and, which include behavioral nudging,\
       \ and developed cost estimates on foreign language versions of the videos.\n\
-      \nThe Department’s Tiger Team initiative with states also continued to provide\
+      \nThe Department's Tiger Team initiative with states also continued to provide\
       \ recommendations to states regarding the use of plain language and Behavioral\
       \ Insights to improve Unemployment Insurance systems, processes, and integrity.\n"
     Mitigation_Strategy: atp2_1
@@ -330,46 +330,46 @@ Data_By_Year:
       \ critical guidance, Unemployment Insurance performance measures, Employment\
       \ and Training Administration Unemployment Insurance reporting requirements,\
       \ and targeted trainings based on specific Unemployment Insurance programs areas.\
-      \  The Department’s Tiger Team initiative with states also identified and shared\
+      \  The Department's Tiger Team initiative with states also identified and shared\
       \ best practices/toolkits for reducing backlogs, increasing equity, and for\
       \ improving timeliness of Unemployment Insurance benefit payments.  Some of\
-      \ the highlighted resources in FY 2023 included:\n\n•\tTiger Team Promising\
+      \ the highlighted resources in FY 2023 included:\n\n-\tTiger Team Promising\
       \ Practices, which provides promising recommendations discovered through Tiger\
       \ Team engagements in the areas of equitable access, fraud prevention and detection,\
-      \ and ensuring timely payment of benefits.\n•\tRobotic Process Automation (RPA)\
+      \ and ensuring timely payment of benefits.\n-\tRobotic Process Automation (RPA)\
       \ Toolkit, which provides information on Robotic Process Automation as a technology\
       \ and is a comprehensive location for information to support states with use\
-      \ of the technology, including known states’ use of the tool, promising practices\
-      \ and lessons learned. \n•\tEquitable Access Toolkit, which provides an overview\
+      \ of the technology, including known states' use of the tool, promising practices\
+      \ and lessons learned. \n-\tEquitable Access Toolkit, which provides an overview\
       \ of promising practices to address and remove common barriers that make it\
       \ difficult for people to access Unemployment Insurance benefits.\n\nEmployment\
       \ and Training Administration also encourages states to attend relevant Unemployment\
       \ Insurance-related training conferences and symposiums and announces training\
       \ resources and events through Training Employment Notice Numbers.  In FY 2023,\
       \ Employment and Training Administration issued the following Training Employment\
-      \ Notice Numbers to announce these events and resources:\n\n•\tTraining Employment\
+      \ Notice Numbers to announce these events and resources:\n\n-\tTraining Employment\
       \ Notice Number. 06-22, to announce the 2022 State Information Data Exchange\
-      \ System administrative website webinar series, “Moving the Integrity Needle\
-      \ Using State Information Data Exchange System Data”.\n•\tTraining Employment\
+      \ System administrative website webinar series, \"Moving the Integrity Needle\
+      \ Using State Information Data Exchange System Data\".\n-\tTraining Employment\
       \ Notice Number. 11-22, to remind states of the continuing availability of the\
       \ self-paced, online Federal-State Unemployment Compensation Legislative Seminar.\n\
-      •\tTraining Employment Notice Number. 12-22, to provide information regarding\
+      -\tTraining Employment Notice Number. 12-22, to provide information regarding\
       \ the 2023 Unemployment Insurance State Information Data Exchange System Seminar.\n\
-      •\tTraining Employment Notice Number 18-22, to announce the 2023 State Information\
-      \ Data Exchange System “Don’t Miss the Train to Integrity” State Information\
-      \ Data Exchange System Seminar Informational Webinars.\n•\tTraining Employment\
+      -\tTraining Employment Notice Number 18-22, to announce the 2023 State Information\
+      \ Data Exchange System \"Don't Miss the Train to Integrity\" State Information\
+      \ Data Exchange System Seminar Informational Webinars.\n-\tTraining Employment\
       \ Notice Number 24-22, to announce the release of new Tiger Team Promising Practices\
-      \ content. \n•\tTraining Employment Notice Number 25-22, to announce the release\
-      \ of release of the Robotic Process Automation Toolkit. \n•\tTraining Employment\
+      \ content. \n-\tTraining Employment Notice Number 25-22, to announce the release\
+      \ of release of the Robotic Process Automation Toolkit. \n-\tTraining Employment\
       \ Notice Number 26-22, to announce the release of the Equitable Access Toolkit.\
-      \ \n•\tTraining Employment Notice Number 01-23, to provide information regarding\
-      \ the 2023 Unemployment Insurance Integrity Symposium.\n•\tTraining Employment\
-      \ Notice Number 02-23, to announce the “Leveraging Federal Funds to Support\
-      \ More Robust Integrity Data Hub Utilization” webinar.\n•\tTraining Employment\
+      \ \n-\tTraining Employment Notice Number 01-23, to provide information regarding\
+      \ the 2023 Unemployment Insurance Integrity Symposium.\n-\tTraining Employment\
+      \ Notice Number 02-23, to announce the \"Leveraging Federal Funds to Support\
+      \ More Robust Integrity Data Hub Utilization\" webinar.\n-\tTraining Employment\
       \ Notice Number 05-23, to announce Benefit Accuracy Measurement (BAM) Investigator\
-      \ Virtual Training sessions and Data Validation Training sessions.\n•\tIssued\
-      \ Training Employment Notice Number 06-23, to announce the “Fundamentals of\
-      \ Equitable Access in Unemployment Insurance” online training lesson.\n\nEmployment\
+      \ Virtual Training sessions and Data Validation Training sessions.\n-\tIssued\
+      \ Training Employment Notice Number 06-23, to announce the \"Fundamentals of\
+      \ Equitable Access in Unemployment Insurance\" online training lesson.\n\nEmployment\
       \ and Training Administration funds and oversees the National Association of\
       \ State Workforce Agencies Unemployment Insurance Integrity Center, which provides\
       \ training to state Unemployment Insurance agencies through the Unemployment\
@@ -382,13 +382,13 @@ Data_By_Year:
       \ Association of State Workforce Agencies to develop important Unemployment\
       \ Insurance program trainings.  In FY 2023, Employment and Training Administration\
       \ and National Association of State Workforce Agencies developed the following\
-      \ trainings for states:\n\n•\t“Fundamentals of Equitable Access in Unemployment\
-      \ Insurance”, which is a self-paced training lesson to address challenges and\
+      \ trainings for states:\n\n-\t\"Fundamentals of Equitable Access in Unemployment\
+      \ Insurance\", which is a self-paced training lesson to address challenges and\
       \ possible solutions to help ensure equitable access to the Unemployment Insurance\
-      \ program. \n•\tA virtual instructor led training course for state BAM investigators,\
+      \ program. \n-\tA virtual instructor led training course for state BAM investigators,\
       \ which provides instruction in the fundamentals of Benefit Accuracy Measurement\
       \ investigations, including fact finding, coding and writing the case summary.\
-      \ \n•\tA virtual instructor led training course for state staff, which provides\
+      \ \n-\tA virtual instructor led training course for state staff, which provides\
       \ instruction in the fundamentals of Data Validation for Benefits and Tax, including\
       \ how to diagnose errors and build proper extract files.\n\nThe Academy also\
       \ completed and published multiple lessons to the National Association of State\
@@ -400,7 +400,7 @@ Data_By_Year:
       \ total of 319 learners.  More than 225 hours of eLearning instruction are available\
       \ in seven certificate tracks, and 208 individual lessons and courses are offered\
       \ via eLearning, virtual classrooms, and instructor led training.  \n\nAdditionally,\
-      \ the Unemployment Insurance Integrity Center’s Integrity Data Hub team actively\
+      \ the Unemployment Insurance Integrity Center's Integrity Data Hub team actively\
       \ works with states to implement the datasets available through the Integrity\
       \ Data Hub for the prevention and detection of improper payments and fraud in\
       \ the Unemployment Insurance program.   The Integrity Data Hub team conducts\
@@ -442,43 +442,43 @@ Data_By_Year:
       \ in integrity grant funding and $200 million in IT modernization funding announced\
       \ under Unemployment Insurance Program Letter Number 11-23, in FY 2023, Employment\
       \ and Training Administration also continued to review grant applications, provide\
-      \ technical assistance to states’ applying for the equity grant funds, and award\
+      \ technical assistance to states' applying for the equity grant funds, and award\
       \ equity grant funds made available under Unemployment Insurance Program Letter\
       \   Number 23-21.\n\nThe Department is also using American Rescue Plan Act funds\
       \ to make available to states (for at least the next two years subject to available\
       \ funding) both in-person and digital, government-operated, identity verification\
-      \ services (i.e., National identity Verification Offering).  The Department’s\
+      \ services (i.e., National identity Verification Offering).  The Department's\
       \ National Identity Verification Offering provides a remote, mobile ready digital\
       \ identity verification solution through Login.gov, in partnership with GSA.\
       \  In-person identity verification will be made available to all states at over\
       \ 19,000 retail post office locations across the country in partnership with\
       \ United States Postal Service.  This initiative was announced in Unemployment\
-      \ Insurance Program Letter Number 11-23 in July 2023.\n\nFurthermore, the Department’s\
+      \ Insurance Program Letter Number 11-23 in July 2023.\n\nFurthermore, the Department's\
       \ Tiger Team initiative continued to work with states to identify needs and\
       \ issues focused on near-term improvements in customer experiences and improved\
       \ operational processes, while also making recommendations and proposing solutions\
       \ to address fraud and support more equitable access for legitimate claimants.\
-      \ In FY 2023, the Department’s Tiger Teams completed the following activities:\n\
-      \ \n•\tDelivered finalized Tiger Team recommendations for 34 participating states.\n\
-      •\tContinued to finalize and deliver recommendations based on Tiger Team consultative\
+      \ In FY 2023, the Department's Tiger Teams completed the following activities:\n\
+      \ \n-\tDelivered finalized Tiger Team recommendations for 34 participating states.\n\
+      -\tContinued to finalize and deliver recommendations based on Tiger Team consultative\
       \ assessments, providing more than 320 cumulative recommendations to date.\n\
-      •\tExpanded stakeholder support mechanisms in the Tiger Team initiative to provide\
-      \ ongoing operational support to states.\n•\tProcessed states’ grant applications\
-      \ to fund Tiger Team recommendations.?\n•\tConducted quarterly check-in meetings\
+      -\tExpanded stakeholder support mechanisms in the Tiger Team initiative to provide\
+      \ ongoing operational support to states.\n-\tProcessed states' grant applications\
+      \ to fund Tiger Team recommendations.?\n-\tConducted quarterly check-in meetings\
       \ with all states that engaged with Tiger Teams to track and ensure progress\
       \ on implementing recommendations as well as performance against metrics.\n\
-      •\tAssisted the Office of Unemployment Insurance (OUI) and the Office of Unemployment\
+      -\tAssisted the Office of Unemployment Insurance (OUI) and the Office of Unemployment\
       \ Insurance Modernization with target modernization project initiatives that\
-      \ intersect with Tiger Team technical assessment areas. \n•\tSupported the Department\
-      \ with the recruitment and onboarding of states to the Department’s National\
-      \ identity Verification Offering.\n•\tIdentified and shared best practices/toolkits\
+      \ intersect with Tiger Team technical assessment areas. \n-\tSupported the Department\
+      \ with the recruitment and onboarding of states to the Department's National\
+      \ identity Verification Offering.\n-\tIdentified and shared best practices/toolkits\
       \ for reducing backlogs, increasing equity, and for improving timeliness of\
       \ Unemployment Insurance benefit payments through the Unemployment Insurance\
-      \ Community of Practice (CoP) and through webinars.\n•\tAdded new American Rescue\
+      \ Community of Practice (CoP) and through webinars.\n-\tAdded new American Rescue\
       \ Plan Act Tiger Team content on Workforce GPS and aligned content with the\
-      \ Office of Unemployment Insurance Modernization reference site. \n•\tFinalized\
-      \ and announced the availability of “Fundamentals of Equitable Access in Unemployment\
-      \ Insurance” training.  \n\nLastly, the Unemployment Insurance Integrity Center\
+      \ Office of Unemployment Insurance Modernization reference site. \n-\tFinalized\
+      \ and announced the availability of \"Fundamentals of Equitable Access in Unemployment\
+      \ Insurance\" training.  \n\nLastly, the Unemployment Insurance Integrity Center\
       \ provided states with consultative and technical assistance services and provided\
       \ operational recommendations and best practices to support states' adoption\
       \ of strategies and process improvements that reduce the improper payment rate\
@@ -492,31 +492,31 @@ Data_By_Year:
       \ of Labor's Office of Inspector General (DOL- OIG) continued to meet regularly\
       \ to discuss emerging Unemployment Insurance fraud issues and antifraud measures\
       \ that target high risk areas.  The open dialog between Employment and Training\
-      \ Administration and Department of Labor’s Office of Inspector General also\
+      \ Administration and Department of Labor's Office of Inspector General also\
       \ provides opportunities to streamline communication with states and coordinate\
       \ fraud prevention and overpayment recovery efforts.  In FY 2023 Employment\
-      \ and Training Administration’s collaboration with Department of Labor’s Office\
-      \ of Inspector General included the following:\n\n•\tMet with Department of\
-      \ Labor’s Office of Inspector General to discuss civil prosecutions and explore\
+      \ and Training Administration's collaboration with Department of Labor's Office\
+      \ of Inspector General included the following:\n\n-\tMet with Department of\
+      \ Labor's Office of Inspector General to discuss civil prosecutions and explore\
       \ possibilities of using a self-disclosure program for Unemployment Insurance\
       \ fraud.  As a result, Employment and Training Administration:\no\tBegan development\
       \ of a Standard Operating Procedure (SOP) for federal law enforcement regarding\
       \ processing recovered Unemployment Insurance funds paid out on fraudulent claims\
       \ through civil prosecution under the False Claims Act.\no\tIncluded information\
       \ about and promotion of a fraud self-disclosure program as a recommended overpayment\
-      \ recovery activity in UIPL No. 11-23.\n•\tOn January 31, 2023, the Unemployment\
+      \ recovery activity in UIPL No. 11-23.\n-\tOn January 31, 2023, the Unemployment\
       \ Insurance Integrity Center completed development, testing, and release to\
-      \ production of the Department of Labor’s Office of Inspector General Integrity\
-      \ Data Hub Interface.  The Department of Labor’s Office of Inspector General\
+      \ production of the Department of Labor's Office of Inspector General Integrity\
+      \ Data Hub Interface.  The Department of Labor's Office of Inspector General\
       \ Integrity Data Hub Interface allows approved OIG Investigators to easily request\
       \ and receive a report of Integrity Data Hub results sent to states, which identifies\
       \ Unemployment Insurance claims reasonably believed to be potential fraud.\n\
-      •\tOn March 13, 2023, Employment and Training Administration hosted a national\
-      \ call with states and Department of Labor’s Office of Inspector General to\
-      \ share techniques Department of Labor’s Office of Inspector General uses to\
+      -\tOn March 13, 2023, Employment and Training Administration hosted a national\
+      \ call with states and Department of Labor's Office of Inspector General to\
+      \ share techniques Department of Labor's Office of Inspector General uses to\
       \ prepare Unemployment Insurance data for analysis to identify trends indicating\
       \ potential fraud and to provide states with information on money mule operations.\
-      \   \n•\tShared Department of Labor’s Office of Inspector General curated news\
+      \   \n-\tShared Department of Labor's Office of Inspector General curated news\
       \ articles each month with Employment and Training Administration Regional Offices\
       \ to ensure Regional Offices and states remain aware of the ongoing Unemployment\
       \ Insurance fraud arrests, actions, and prosecution efforts of federal, state,\
@@ -536,14 +536,14 @@ Data_By_Year:
       \ Center develops and disseminates tools and products to highlight best practices\
       \ and provides operational recommendations to improve Unemployment Insurance\
       \ program performance and reduce improper payments. The Unemployment Insurance\
-      \ Integrity Center’s Knowledge Exchange Library (Library) is an online, searchable,\
+      \ Integrity Center's Knowledge Exchange Library (Library) is an online, searchable,\
       \ knowledge-sharing platform that includes a repository of all Unemployment\
       \ Insurance Integrity Center resources including, model state operational processes,\
       \ promising state practices, and recommendations to strengthen Unemployment\
       \ Insurance program integrity. In FY 2023, the Unemployment Insurance Integrity\
       \ Center continued to add Unemployment Insurance integrity-related resource\
       \ documents to the Library, bringing total available Unemployment Insurance\
-      \ integrity-related resources to over 2,800. The Library’s COVID-19 special\
+      \ integrity-related resources to over 2,800. The Library's COVID-19 special\
       \ collection, dedicated to the pandemic and the Unemployment Insurance system\
       \ emergency response, includes over 400 resources.\n"
     Mitigation_Strategy: atp5_1
@@ -559,14 +559,14 @@ Data_By_Year:
       \ and manage improvement efforts as they strive for excellence in service. It\
       \ represents an approach to the UI performance management and planning process\
       \ that allows for an exchange of information between Federal and state partners\
-      \ to enhance the UI program’s ability to reflect their joint commitment to performance\
+      \ to enhance the UI program's ability to reflect their joint commitment to performance\
       \ excellence and client-centered services. The SQSP is part of the process by\
       \ which states receive Federal UI administrative grants. As part of the SQSP\
       \ process, each state must address UI program performance deficiencies by submitting\
       \ corrective action plans (CAPs) for UI performance measures falling below the\
       \ Acceptable Level of Performance (ALP). States provide quarterly updates on\
       \ their CAPs.  In addition, states must complete an Integrity Action Plan (IAP),\
-      \ outlining the state’s UI program integrity and antifraud strategies.  The\
+      \ outlining the state's UI program integrity and antifraud strategies.  The\
       \ IAP requires states to discuss their actions and planned activities to prevent\
       \ and detect fraud, reduce improper payments, and improve overpayment recoveries.\
       \  As part of the IAP, states also report UI fraud risk mitigation strategies\
@@ -574,26 +574,26 @@ Data_By_Year:
       \ and integrity-related National Priorities identified in the annual SQSP Additional\
       \ Planning Guidance.  In FY 2022, ETA began requiring states to provide a six-month\
       \ update to the IAP.  In FY 2023, ETA reports the following additional actions\
-      \ regarding the SQSP and IAP:\n\n•\tReviewed states’ FY 2023 SQSPs, IAPs, and\
-      \ corresponding updates. \n•\tIncluded “Ensuring UI program integrity by assessing\
+      \ regarding the SQSP and IAP:\n\n-\tReviewed states' FY 2023 SQSPs, IAPs, and\
+      \ corresponding updates. \n-\tIncluded \"Ensuring UI program integrity by assessing\
       \ and evaluating fraud risks, implementing and maintaining sufficient controls\
       \ to effectively mitigate the likelihood and impact of fraud, and reducing improper\
-      \ payments” as a National Priority for the FY 2024 SQSP.\n•\tUpdated the IAP\
+      \ payments\" as a National Priority for the FY 2024 SQSP.\n-\tUpdated the IAP\
       \ requirements for FY 2024, adding a topic for states to discuss plans and actions\
       \ to mitigate negative consequences for UI ID fraud victims, including ensuring\
-      \ simplified processes to remove the victim’s liability for overpayments resulting\
-      \ from ID fraud.  \n•\tIssued UIPL No. 09-23, the Additional Planning Guidance\
+      \ simplified processes to remove the victim's liability for overpayments resulting\
+      \ from ID fraud.  \n-\tIssued UIPL No. 09-23, the Additional Planning Guidance\
       \ for the FY 2024 SQSP, which in addition to providing SQSP guidance, highlighted\
       \ actions the Department is taking to update fraud risk management activities\
       \ and required states to report actions to develop their own state-specific\
-      \ antifraud strategy as part of the IAP. \n•\tIncluded in the IAP template for\
-      \ FY 2024, the Government Accountability Office’s (GAO) key elements of an antifraud\
+      \ antifraud strategy as part of the IAP. \n-\tIncluded in the IAP template for\
+      \ FY 2024, the Government Accountability Office's (GAO) key elements of an antifraud\
       \ strategy, to aid states in the development of their own state-specific antifraud\
-      \ strategy. \n•\tBegan exploring options to conduct in-depth analysis on states’\
-      \ SQSPs and IAPs to better inform the Department’s antifraud strategy, make\
+      \ strategy. \n-\tBegan exploring options to conduct in-depth analysis on states'\
+      \ SQSPs and IAPs to better inform the Department's antifraud strategy, make\
       \ data-driven decisions regarding fraud and improper payment risk mitigation\
       \ strategies, and streamline review of future SQSP and IAP submissions and updates.\
-      \ \n•\tContinued to reinforce state SQSP and IAP reporting requirements within\
+      \ \n-\tContinued to reinforce state SQSP and IAP reporting requirements within\
       \ recommendations through Tiger Team engagements.\n"
     Mitigation_Strategy: atp6_1
   - Action_Taken: Completed
@@ -607,99 +607,100 @@ Data_By_Year:
       \ for UI benefits.  The Department is using ARPA funds to make available to\
       \ states (for at least the next two years subject to available funding) both\
       \ in-person and digital, government-operated, ID verification services (i.e.,\
-      \ National ID Verification Offering).  The Department’s National ID Verification\
+      \ National ID Verification Offering).  The Department's National ID Verification\
       \ Offering provides a remote, mobile ready digital ID verification solution\
       \ through Login.gov, in partnership with GSA.  In-person ID verification will\
       \ be made available to all states at over 19,000 retail post office locations\
       \ across the country in partnership with USPS.  FY 2023, ETA reports the following\
-      \ actions:\n\n•\tIssued UIPL No. 11-23, which made available additional funding\
+      \ actions:\n\n-\tIssued UIPL No. 11-23, which made available additional funding\
       \ to support UI program integrity efforts, including strengthening ID verification\
-      \ in UC programs, and officially announced the Department’s National ID Verification\
+      \ in UC programs, and officially announced the Department's National ID Verification\
       \ Offering.\no\tThe guidance also defined a risk-based approach to ID verification\
-      \ for UC programs and introduced evidence-based ID verification.  \n•\tExpanded\
+      \ for UC programs and introduced evidence-based ID verification.  \n-\tExpanded\
       \ outreach regarding the National ID Verification Offering by conducting demonstrations\
       \ of the Login.gov and USPS services, holding discussions with states, and initiating\
       \ follow-up conversations with interested state UI agencies.  \no\tTotal outreach\
       \ included 45 states, with 39 states expressing interest in at least one, if\
-      \ not both, of the ID verification services. \n•\tDeployed both Login.gov and\
+      \ not both, of the ID verification services. \n-\tDeployed both Login.gov and\
       \ USPS ID verification services in Arkansas and Hawaii.\no\tEscalated Hawaii\
       \ implementation to coincide with their Disaster Unemployment Assistance (DUA)\
-      \ response to the Maui wildfires.\n•\tDeployed the USPS ID verification service\
-      \ in Oklahoma and Oregon.\n•\tContinued to formalize ID Verification recommendations\
+      \ response to the Maui wildfires.\n-\tDeployed the USPS ID verification service\
+      \ in Oklahoma and Oregon.\n-\tContinued to formalize ID Verification recommendations\
       \ through Tiger Team engagements.\n   \nETA continued to support and provide\
-      \ funding for enhancements to the UI Integrity Center’s IDH, which is a secure,\
+      \ funding for enhancements to the UI Integrity Center's IDH, which is a secure,\
       \ robust, centralized, multi-state data system that allows participating states\
       \ to cross-match, compare, and analyze UC claims data against a variety of datasets\
       \ for enhanced prevention and detection of improper payments and fraud in UC\
-      \ programs. The IDH currently has the following functionality:\n\n•\tSuspicious\
-      \ Actor Repository (SAR) – allows states to match UI claims against other states’\
+      \ programs. The IDH currently has the following functionality:\n\n-\tSuspicious\
+      \ Actor Repository (SAR) - allows states to match UI claims against other states'\
       \ known suspicious claims data. This tool allows each state to benefit from\
       \ the investigative work of all states as claims data associated with known\
       \ or probable UI fraud is submitted and stored in the SAR for cross- matching\
-      \ purposes.\n•\tSuspicious E-Mail Domains and Patterns – allows participating\
+      \ purposes.\n-\tSuspicious E-Mail Domains and Patterns - allows participating\
       \ states to cross-match their claims against a database of suspicious e-mail\
       \ domains and detects suspicious email patterns, that have been associated with\
       \ fraudulent activity, and flags claims with these domains and/or patterns for\
-      \ further investigation by the submitting state.\n•\tForeign IP Addresses –\
+      \ further investigation by the submitting state.\n-\tForeign IP Addresses -\
       \ allows participating states to receive flags on UI claims filed from Internet\
-      \ Protocol (IP) addresses outside of the U.S.\n•\tData Analysis – provides the\
+      \ Protocol (IP) addresses outside of the U.S.\n-\tData Analysis - provides the\
       \ unique ability to analyze national claims data and conduct cross-state analysis\
-      \ within a secure system.\n•\tMulti-State Cross-Match (MCSM) – provides the\
+      \ within a secure system.\n-\tMulti-State Cross-Match (MCSM) - provides the\
       \ ability to identify UI claims data used across multiple states and allows\
       \ a lookback capability to identify after-the-fact matches based on new claims\
-      \ or fraud activity data submitted to the IDH.\n•\tFraud Alerting – provides\
+      \ or fraud activity data submitted to the IDH.\n-\tFraud Alerting - provides\
       \ a secure messaging platform for states, ETA, and the DOL-OIG to share information\
-      \ through the IDH on emergent fraud schemes.\n•\tIdentity Verification (IDV)\
-      \ – provides states with a centralized, front-end ID verification tool by returning\
+      \ through the IDH on emergent fraud schemes.\n-\tIdentity Verification (IDV)\
+      \ - provides states with a centralized, front-end ID verification tool by returning\
       \ ID scoring information, including flagging of false and synthetic identities;\
-      \ this solution includes a cross-match to the SSA’s Death Master File.\n•\t\
-      Bank Account Verification (BAV) – provides states with access to near real-time\
+      \ this solution includes a cross-match to the SSA's Death Master File.\n-\t\
+      Bank Account Verification (BAV) - provides states with access to near real-time\
       \ information to proactively identify and authenticate bank account information\
-      \ provided by the UI claimant by validating the account’s status and ensuring\
+      \ provided by the UI claimant by validating the account's status and ensuring\
       \ the individual identified as the claimant is the account owner and/or authorized\
       \ user prior to initiating the UI benefit payment.\n\nThe UI Integrity Center\
-      \ and ETA report the following actions in FY 2023: \n\n•\tActively worked with\
+      \ and ETA report the following actions in FY 2023: \n\n-\tActively worked with\
       \ states to implement the datasets available through the IDH for the prevention\
-      \ and detection of improper payments and fraud in the UI program.\n•\tContinued\
-      \ supporting states’ connection to the IDH and assisted states with reviewing,\
+      \ and detection of improper payments and fraud in the UI program.\n-\tContinued\
+      \ supporting states' connection to the IDH and assisted states with reviewing,\
       \ processing, and analyzing IDH results.  As of September 30, 2023:\no\tAll\
       \ 53 states have executed an IDH participation agreement.\no\t51 states are\
       \ using SAR. \no\t50 states are using MSCM.\no\t45 states are using the IDV\
       \ solution.  \no\t40 states are using the BAV service.   \no\tAll states, ETA,\
-      \ and the DOL-OIG have access to Fraud Alerting in the IDH.\n•\tCompleted enhancements\
+      \ and the DOL-OIG have access to Fraud Alerting in the IDH.\n-\tCompleted enhancements\
       \ to the IDH Prioritization and the IDH Sorting, Filtering, and Outcomes (SFO)\
-      \ functionality, adding an “After the Fact Match” filter option as well as the\
-      \ capability to display priority rule violation detail on the results tab. \
-      \ \no\t“After the Fact Match” increases IDH users’ ability to review IDH results\
-      \ on current UI claims, thereby increasing investigative efficiencies.  It also\
-      \ provides users with the ability to identify matches that occurred after the\
-      \ lookups have been performed, such as those resulting from hijacked claims\
-      \ and multi-state schemes. \no\tPriority rule violation detail allows IDH users\
-      \ to view which rule(s) specifically were violated.  \no\tAdded an IDH prioritization\
-      \ rule to identify and flag high-risk age categories. \n•\tDeveloped and implemented\
-      \ an enhanced Fraud Alerting capability (Fraud Alert 2.0), capturing data elements\
-      \ identified in fraud alerts in a more structured format which allows new lookup\
-      \ requests to be cross-matched against “historical” fraud alerts.\n•\tOn January\
-      \ 31, 2023, the UI Integrity Center completed development, testing, and release\
-      \ to production of the DOL-OIG IDH Interface.  The DOL-OIG IDH Interface allows\
-      \ approved OIG Investigators to easily request and receive a report of IDH results\
-      \ sent to states, which identifies UI claims reasonably believed to be potential\
-      \ fraud.\n•\tDeveloped and reviewed new data visualizations related to duplicate\
-      \ records and IDH priority assignments.\n•\tConducted bi-weekly IDH update calls\
-      \ with states and provided direct technical assistance and peer-to-peer engagements.\
-      \ \n•\tContinued conducting onsite IDH implementation support services. The\
-      \ visits are designed as a short, in- person engagement between UI Integrity\
-      \ Center staff and the state to aid the state with the understanding and utilization\
-      \ of the IDH system and results data.\n•\tOn August 1, 2023, hosted the “Leveraging\
-      \ Federal Funds to Support More Robust IDH Utilization” webinar.\n•\tParticipated\
-      \ in a panel discussion at the National Automated Clearinghouse Association\
-      \ (NACHA) Smarter Faster Payments conference to discuss the IDH BAV capability\
-      \ and performance.\n•\tContinued to work with the Department and their IDH Evaluation\
-      \ Research Team to inform the IDH evaluation, which is an initial study to provide\
-      \ insights on the IDH’s effectiveness for identifying potential fraud.\n•\t\
-      The Department provided funding to support future enhancements to the IDH functionality,\
-      \ including methods to detect potential UI tax fraud schemes and to access and\
-      \ use additional data sources, including government data sets. \n"
+      \ functionality, adding an \"After the Fact Match\" filter option as well as\
+      \ the capability to display priority rule violation detail on the results tab.\
+      \  \no\t\"After the Fact Match\" increases IDH users' ability to review IDH\
+      \ results on current UI claims, thereby increasing investigative efficiencies.\
+      \  It also provides users with the ability to identify matches that occurred\
+      \ after the lookups have been performed, such as those resulting from hijacked\
+      \ claims and multi-state schemes. \no\tPriority rule violation detail allows\
+      \ IDH users to view which rule(s) specifically were violated.  \no\tAdded an\
+      \ IDH prioritization rule to identify and flag high-risk age categories. \n\
+      -\tDeveloped and implemented an enhanced Fraud Alerting capability (Fraud Alert\
+      \ 2.0), capturing data elements identified in fraud alerts in a more structured\
+      \ format which allows new lookup requests to be cross-matched against \"historical\"\
+      \ fraud alerts.\n-\tOn January 31, 2023, the UI Integrity Center completed development,\
+      \ testing, and release to production of the DOL-OIG IDH Interface.  The DOL-OIG\
+      \ IDH Interface allows approved OIG Investigators to easily request and receive\
+      \ a report of IDH results sent to states, which identifies UI claims reasonably\
+      \ believed to be potential fraud.\n-\tDeveloped and reviewed new data visualizations\
+      \ related to duplicate records and IDH priority assignments.\n-\tConducted bi-weekly\
+      \ IDH update calls with states and provided direct technical assistance and\
+      \ peer-to-peer engagements. \n-\tContinued conducting onsite IDH implementation\
+      \ support services. The visits are designed as a short, in- person engagement\
+      \ between UI Integrity Center staff and the state to aid the state with the\
+      \ understanding and utilization of the IDH system and results data.\n-\tOn August\
+      \ 1, 2023, hosted the \"Leveraging Federal Funds to Support More Robust IDH\
+      \ Utilization\" webinar.\n-\tParticipated in a panel discussion at the National\
+      \ Automated Clearinghouse Association (NACHA) Smarter Faster Payments conference\
+      \ to discuss the IDH BAV capability and performance.\n-\tContinued to work with\
+      \ the Department and their IDH Evaluation Research Team to inform the IDH evaluation,\
+      \ which is an initial study to provide insights on the IDH's effectiveness for\
+      \ identifying potential fraud.\n-\tThe Department provided funding to support\
+      \ future enhancements to the IDH functionality, including methods to detect\
+      \ potential UI tax fraud schemes and to access and use additional data sources,\
+      \ including government data sets. \n"
     Mitigation_Strategy: atp7_1
   - Action_Taken: Completed
     Action_Type: Statutory Change
@@ -708,31 +709,31 @@ Data_By_Year:
       \ a comprehensive package of provisions designed to provide new and expanded\
       \ tools and controls for states to help improve efforts to ensure entitled workers\
       \ are properly paid and to prevent fraud and improper payments in the UI system.\
-      \  The package includes the following components:\n\n•\tRequire states to use\
+      \  The package includes the following components:\n\n-\tRequire states to use\
       \ system(s) designated by the Secretary for cross-matching claimants to prevent\
       \ and detect improper payments, including fraud, which would currently include\
-      \ the IDH. \n•\tRequire states to use system(s) designated by the Secretary\
+      \ the IDH. \n-\tRequire states to use system(s) designated by the Secretary\
       \ for electronic transmission of requests for information relating to UC and\
       \ the provision of such information between the state UI agency and employers\
-      \ or their agents, which would currently include SIDES.\n•\tRequire states to\
+      \ or their agents, which would currently include SIDES.\n-\tRequire states to\
       \ cross-match against the NDNH to better identify individuals continuing to\
       \ claim UC after returning to work, which is one of the leading root causes\
-      \ of UI improper payments.\n•\tRequire states to cross-match with a system(s)\
+      \ of UI improper payments.\n-\tRequire states to cross-match with a system(s)\
       \ designated by the Secretary that contains information on individuals who are\
-      \ incarcerated, which would currently include the SSA’s PUPS.\n•\tRequire states\
+      \ incarcerated, which would currently include the SSA's PUPS.\n-\tRequire states\
       \ to disclose information to the DOL-OIG to conduct audits and investigations\
       \ to discover fraud, waste, and abuse or inefficiencies in the UC programs.\
-      \ \n•\tProvide the Secretary with meaningful enforcement authority and the ability\
+      \ \n-\tProvide the Secretary with meaningful enforcement authority and the ability\
       \ to reward good performance.  This proposal would create a new remedy so that\
-      \ instead of withholding a state’s entire administrative grant for failing to\
+      \ instead of withholding a state's entire administrative grant for failing to\
       \ meet the performance measures or achieve minimum technology standards, the\
-      \ Secretary can require a portion of the state’s administrative grant be used\
+      \ Secretary can require a portion of the state's administrative grant be used\
       \ to correct failing performance and/or have the state participate in required\
-      \ technical assistance activities offered by USDOL.\n•\tAllow states to retain\
+      \ technical assistance activities offered by USDOL.\n-\tAllow states to retain\
       \ up to five percent of recovered fraudulent UI overpayments for program integrity\
-      \ use.\n•\tRequire states to use penalty and interest collections solely for\
-      \ UI administration.\n•\tAllow states the authority to issue a formal warning\
-      \ when claimants are unclear on the work search requirements.\n•\tAllow states\
+      \ use.\n-\tRequire states to use penalty and interest collections solely for\
+      \ UI administration.\n-\tAllow states the authority to issue a formal warning\
+      \ when claimants are unclear on the work search requirements.\n-\tAllow states\
       \ to use contract support in recovery efforts under the Treasury Offset Program\
       \ (TOP).\n\nFurthermore, the ETA is considering changes to the UI confidentiality\
       \ regulations at 20 CFR Part 603, to address the issue of requiring states to\
@@ -751,7 +752,7 @@ Data_By_Year:
     of administrative funding, which significantly impacted resources and staffing
     level.
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Proportion: "All of ETA’s UI integrity strategies are focused\
+  Corrective_Actions_Proportion: "All of ETA's UI integrity strategies are focused\
     \ on reducing the top root causes of improper payments and mitigating fraud risks\
     \ in the UC programs. ETA will continue to develop new and update existing integrity\
     \ strategies to address the top root causes of UI improper payments and emerging\
@@ -759,8 +760,8 @@ Data_By_Year:
     \ strategies, document best practices, and provide guidance and technical assistance\
     \ to states to improve UI program operations and reduce improper payments. ETA\
     \ will continue to align UI fraud risk management activities with the leading\
-    \ practices in GAO's Fraud Risk Framework and strive to meet the Department’s\
-    \ “low” risk tolerance by continuing to assess program risks and employ strategies\
+    \ practices in GAO's Fraud Risk Framework and strive to meet the Department's\
+    \ \"low\" risk tolerance by continuing to assess program risks and employ strategies\
     \ to further reduce improper payments and fraud in the UC programs.\n\nETA will\
     \ continue to ensure UI program integrity remains a top agency priority. The Department\
     \ will regularly assess and update its antifraud and improper payment reduction\
@@ -817,7 +818,7 @@ Data_By_Year:
     \ differently. States with stringent or complex provisions tend to have higher\
     \ improper payment rates than those with simpler, more straightforward provisions.\n\
     \nFurthermore, Section 303(a)(1) of the Social Security Act requires UI payments\
-    \ to be made “when due” and once a person is determined eligible, this law prohibits\
+    \ to be made \"when due\" and once a person is determined eligible, this law prohibits\
     \ states from suspending payments until an official determination has been made\
     \ that payments are no longer due. This statutory factor requires states to make\
     \ payments that may later be determined as improper as a result of obtaining new\
@@ -839,7 +840,7 @@ Data_By_Year:
     \ outdated state UI IT systems, record claims volumes, and weaker integrity controls\
     \ in 2020, provided an opportunity for criminals to exploit vulnerabilities in\
     \ state UI systems, which resulted in elevated rates of improper payments. Serious\
-    \ underfunding and outdated technology systems limited states’ responsiveness\
+    \ underfunding and outdated technology systems limited states' responsiveness\
     \ and efficiency.  While states worked tirelessly to rapidly combat relentless\
     \ fraud attacks, the fraud schemes continue to evolve to circumvent many of the\
     \ prevention and detection tools and strategies implemented by states.  \n\nIn\
@@ -855,9 +856,9 @@ Data_By_Year:
     \ priority. ETA also continues to evolve and oversee implementation of improper\
     \ payment reduction and fraud mitigation strategies that target the highest root\
     \ causes of improper payments and address emerging and evolving risks. For more\
-    \ details on ETA’s FY 2023 UI program integrity actions see the FY 2023 UI Integrity\
+    \ details on ETA's FY 2023 UI program integrity actions see the FY 2023 UI Integrity\
     \ Strategic Plan available at https://oui.doleta.gov/unemploy/integrity_plan.asp.\n\
-    \nThe Department’s ETA bases the UI improper payment estimates on results of the\
+    \nThe Department's ETA bases the UI improper payment estimates on results of the\
     \ Benefit Accuracy Measurement (BAM) survey, which examines a nationwide statistically\
     \ valid sample of payments made in the three largest permanently authorized Unemployment\
     \ Compensation (UC) programs: State UI, Unemployment Compensation for Federal\
@@ -878,11 +879,11 @@ Data_By_Year:
     \ for this high-profile pandemic program. The negative value reflects the impact\
     \ of states recovering overpayments and reconciling accounts that exceed payouts\
     \ for the reporting period for this expired pandemic-related benefit. These recovery\
-    \ audit recoveries will be reflected in the OMB Data Call’s Agency wide Survey\
+    \ audit recoveries will be reflected in the OMB Data Call's Agency wide Survey\
     \ per the guidance received. This negative net outlay was not used to artificially\
     \ reduce normal UI program reported outlays or IP estimates."
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The FY 2024 President’s Budget request proposes a comprehensive
+  Resources_Requested_For_IP: The FY 2024 President's Budget request proposes a comprehensive
     package of provisions designed to provide new and expanded tools and controls
     for states to help improve efforts to ensure entitled workers are properly paid
     and to prevent fraud and improper payments in the UI system.  This includes a
@@ -890,7 +891,7 @@ Data_By_Year:
     The budget submission includes requested increases in UI National Activities funding
     for program integrity and anti-fraud activities to support ID verification services
     in the states, and funding to support technology modernization that will improve
-    States’ abilities to detect and prevent fraud and other improper payments in the
+    States' abilities to detect and prevent fraud and other improper payments in the
     program.
   Start_Date: 07/2022
   Technical_IP_Amount: '0'
@@ -953,8 +954,8 @@ Data_By_Year:
 
       State agencies operate the Unemployment Insurance (UI) program. Thus, overpayments
       originate from state agency administration issues and are not within the Federal
-      agency’s control. Responses to questions referring to activities “within the
-      agency’s control” reflect matters within state agencies’ control.'
+      agency''s control. Responses to questions referring to activities "within the
+      agency''s control" reflect matters within state agencies'' control.'
   overpayments_eligibility:
   - Key: cyp3_dit15_1
     Payment_Type: Overpayments Outside Agency Control
@@ -1033,7 +1034,7 @@ Data_By_Year:
       \ in the states. The SIDES team will host the annual 2025 SIDES Seminar.\n\n\
       In addition, the SIDES team will explore opportunities for additional updates\
       \ and enhancements to SIDES. The SIDES team will continue to conduct outreach\
-      \ to employers and employers’ third-party administrators to encourage the adoption\
+      \ to employers and employers' third-party administrators to encourage the adoption\
       \ and use of SIDES and will continue to attend and exhibit at employer conferences\
       \ to provide information regarding the use of SIDES to streamline the UI process\
       \ in the states where they have employees.  \n"
@@ -1055,8 +1056,8 @@ Data_By_Year:
       to states on critical guidance, UI performance measures, ETA UI reporting requirements,
       and other UI-related topics as needed. ETA will also continue to promote the
       training resources provided by the UI Integrity Center. The UI National Integrity
-      Academy, will continue to support states’ training needs by developing new training
-      materials, adding more lessons to existing certificate programs, customizing
+      Academy, will continue to support states'' training needs by developing new
+      training materials, adding more lessons to existing certificate programs, customizing
       training programs for states, training newly hired staff, and providing existing
       UI staff with refresher and skill-enhancement training.
 
@@ -1109,15 +1110,15 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2028+
     Description_Action_Taken: 'ETA will continue to conduct oversight and monitoring
-      of state UI programs in line with the ETOs to ensure states’ conformity and
+      of state UI programs in line with the ETOs to ensure states'' conformity and
       compliance with federal and state UC law, rules, regulations, and policies.
 
-      ETA Regional Offices will review states’ SQSP and IAP submissions and their
+      ETA Regional Offices will review states'' SQSP and IAP submissions and their
       corresponding quarterly updates, reports submitted for grant funding, and ETA
       UI Required Reports for completeness and accuracy.
 
 
-      ETA Regional Offices will review states’ SQSP and IAP submissions and their
+      ETA Regional Offices will review states'' SQSP and IAP submissions and their
       corresponding quarterly updates, reports submitted for grant funding, and ETA
       UI Required Reports for completeness and accuracy.
 
@@ -1139,7 +1140,7 @@ Data_By_Year:
     Completion_Date: FY2028+
     Description_Action_Taken: The Department will continue to provide legislative
       technical assistance on proposed UI Integrity legislation as needed and promote
-      the Department’s UI integrity legislative package as set out in the FY 2025
+      the Department's UI integrity legislative package as set out in the FY 2025
       budget proposal. In addition, ETA will continue its progress to make changes
       to the UI confidentiality regulations at 20 CFR Part 603, that would, in part,
       address the issue of providing the DOL-OIG with access to state UI data, including
@@ -1162,7 +1163,7 @@ Data_By_Year:
       \ (for up to two years subject to available funding) both in-person and digital,\
       \ government-operated,\nID verification services, known as the National ID Verification\
       \ Offering (NIDVO). NIDVO provides a remote, mobile ready digital ID verification\
-      \ solution through Login.gov, in partnership with GSA’s Login.gov. In-person\
+      \ solution through Login.gov, in partnership with GSA's Login.gov. In-person\
       \ ID verification is available to participating states at over 19,000 retail\
       \ post office locations across the country in partnership with USPS. \nThe Department\
       \ also used ARPA funds to provide states with implementation grants to automate\
@@ -1170,8 +1171,8 @@ Data_By_Year:
       \ with 36 state UI agencies. \n\nETA develops, updates, oversees, and communicates\
       \ UI antifraud strategies and program integrity controls through its robust\
       \ and dynamic UI Integrity Strategic Plan.  While this plan provides a detailed\
-      \ accounting of ETA’s FY 2024 actions, the plan is not made publicly available,\
-      \ as it contains confidential or sensitive information regarding the Department’s\
+      \ accounting of ETA's FY 2024 actions, the plan is not made publicly available,\
+      \ as it contains confidential or sensitive information regarding the Department's\
       \ UI fraud risk mitigation and improper payment reduction activities to strengthen\
       \ UI program integrity.  \n"
     Mitigation_Strategy: atp1_1
@@ -1190,7 +1191,7 @@ Data_By_Year:
       \ developing new tools and resources to support states in improving the administration\
       \ and operation of UI programs.  These efforts involve helping states address\
       \ unique challenges by engaging with states and supporting the implementation\
-      \ of states’ projects as they make improvements to UI systems, processes, communications,\
+      \ of states' projects as they make improvements to UI systems, processes, communications,\
       \ and CX.  \n"
     Mitigation_Strategy: atp2_1
   - Action_Taken: Completed
@@ -1241,7 +1242,7 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Cross Enterprise Sharing
     Completion_Date: FY2024 Q4
-    Description_Action_Taken: "ETA and the Department’s Office of Inspector General\
+    Description_Action_Taken: "ETA and the Department's Office of Inspector General\
       \ (DOL- OIG) continued to meet regularly to discuss emerging UI fraud issues\
       \ and antifraud measures that target high risk areas. The open dialog between\
       \ ETA and DOL-OIG provides opportunities to streamline communication with states\
@@ -1264,7 +1265,7 @@ Data_By_Year:
       \ obtained and overpaid funds and benefits.\n\nIn working with states, the UI\
       \ Integrity Center develops and disseminates tools and products to highlight\
       \ best practices and provides operational recommendations to improve UI program\
-      \ performance and reduce improper payments. The UI Integrity Center’s Knowledge\
+      \ performance and reduce improper payments. The UI Integrity Center's Knowledge\
       \ Exchange Library (Library) is an online, searchable, knowledge-sharing platform\
       \ that includes a repository of all UI Integrity Center resources including,\
       \ model state operational processes, promising state practices, integrity podcasts\
@@ -1284,13 +1285,13 @@ Data_By_Year:
       \ and manage improvement efforts as they strive for excellence in service. It\
       \ represents an approach to the UI performance management and planning process\
       \ that allows for an exchange of information between Federal and state partners\
-      \ to enhance the UI program’s ability to reflect their joint commitment to performance\
+      \ to enhance the UI program's ability to reflect their joint commitment to performance\
       \ excellence and client-centered services. As part of the SQSP process, each\
       \ state must address UI program performance deficiencies by submitting corrective\
       \ action plans (CAPs) for UI performance measures falling below the Acceptable\
       \ Level of Performance (ALP). States provide quarterly updates on their CAPs.\
       \ In addition, states must complete an Integrity Action Plan (IAP), outlining\
-      \ the state’s UI program integrity and antifraud strategies. The IAP requires\
+      \ the state's UI program integrity and antifraud strategies. The IAP requires\
       \ states to discuss their actions and planned activities to prevent and detect\
       \ fraud, reduce improper payments, and improve overpayment recoveries. As part\
       \ of the IAP, states also report UI fraud risk mitigation strategies and address\
@@ -1314,12 +1315,12 @@ Data_By_Year:
       \  \n\nThe Department considers NIDVO one of many the tools available to support\
       \ states with the multi-layered approach, by offering government-operated ID\
       \ verification options.  ETA also continued to support and provide funding for\
-      \ enhancements to the UI Integrity Center’s IDH, which is a secure, robust,\
+      \ enhancements to the UI Integrity Center's IDH, which is a secure, robust,\
       \ centralized, multi-state data system that allows participating states to cross-match,\
       \ compare, and analyze UC claims data against a variety of datasets for enhanced\
       \ prevention and detection of improper payments and fraud in UC programs.  In\
       \ FY 2024, the Department and Treasury jointly announced an exciting new data\
-      \ sharing partnership between Treasury’s Fiscal Service and the UI Integrity\
+      \ sharing partnership between Treasury's Fiscal Service and the UI Integrity\
       \ Center to make DNP data sources and services available to the IDH to further\
       \ support states in identifying fraud, preventing and detecting improper payments,\
       \ and strengthening UI program integrity (see TEN No. 28-23).  The UI Integrity\
@@ -1327,9 +1328,9 @@ Data_By_Year:
       \ which provides a fictitious employer repository in the IDH to support states\
       \ with the detection of UI tax fraud schemes, including fictitious employers.\
       \  \n\nETA also continued to work with the Social Security Administration, ETA\
-      \ Regional Offices, and the National Association of State Workforce Agencies’\
+      \ Regional Offices, and the National Association of State Workforce Agencies'\
       \ (NASWA) Interstate Connection Network (ICON) team to facilitate and expedite\
-      \ states’ connection to the Prisoner Update Processing System (PUPS) incarceration\
+      \ states' connection to the Prisoner Update Processing System (PUPS) incarceration\
       \ data exchange.  ETA, in partnership with the Social Security Administration\
       \ and NASWA, established the secure data exchange between the ICON system and\
       \ PUPS to provide states with the ability to cross-match UI claims data with\
@@ -1344,34 +1345,34 @@ Data_By_Year:
       \ a comprehensive package of provisions designed to provide new and expanded\
       \ tools and controls for states to help improve efforts to ensure entitled workers\
       \ are properly paid and to prevent fraud and improper payments in the UI system.\
-      \ The package includes the following components:\n\n•\tRequire states to use\
+      \ The package includes the following components:\n\n-\tRequire states to use\
       \ system(s) designated by the Secretary for cross-matching claimants to prevent\
       \ and detect improper payments, including fraud, which would currently include\
-      \ the IDH.\n\n•\tRequire states to use system(s) designated by the Secretary\
+      \ the IDH.\n\n-\tRequire states to use system(s) designated by the Secretary\
       \ for electronic transmission of requests for information relating to UC and\
       \ the provision of such information between the state UI agency and employers\
-      \ or their agents, which would currently include SIDES.\n\n•\tRequire states\
+      \ or their agents, which would currently include SIDES.\n\n-\tRequire states\
       \ to cross-match against the NDNH to better identify individuals continuing\
       \ to claim UC after returning to work, which is one of the leading root causes\
-      \ of UI improper payments.\n\n•\tRequire states to cross-match with a system(s)\
+      \ of UI improper payments.\n\n-\tRequire states to cross-match with a system(s)\
       \ designated by the Secretary that contains information on individuals who are\
-      \ incarcerated, such as the Social Security Administration’s PUPS or other systems\
+      \ incarcerated, such as the Social Security Administration's PUPS or other systems\
       \ for crossmatching incarceration data. This should result in increased prevention\
-      \ and detection of improper and fraudulent payments. \n\n•\tRequire states to\
+      \ and detection of improper and fraudulent payments. \n\n-\tRequire states to\
       \ disclose information to the DOL-OIG to conduct audits and investigations to\
       \ discover fraud, waste, and abuse or inefficiencies in the UC programs.\n\n\
-      •\tProvide the Secretary with meaningful enforcement authority and the ability\
+      -\tProvide the Secretary with meaningful enforcement authority and the ability\
       \ to reward good performance. This proposal would create a new remedy so that\
-      \ instead of withholding a state’s entire administrative grant for failing to\
+      \ instead of withholding a state's entire administrative grant for failing to\
       \ meet the performance measures or achieve minimum technology standards, the\
-      \ Secretary can require a portion of the state’s administrative grant be used\
+      \ Secretary can require a portion of the state's administrative grant be used\
       \ to correct failing performance and/or have the state participate in required\
-      \ technical assistance activities offered by the Department.\n\n•\tAllow states\
+      \ technical assistance activities offered by the Department.\n\n-\tAllow states\
       \ to retain up to five percent of recovered fraudulent UI overpayments for program\
-      \ integrity use.\n•\tRequire states to use penalty and interest collections\
-      \ solely for UI administration.\n\n•\tAllow states the authority to issue a\
+      \ integrity use.\n-\tRequire states to use penalty and interest collections\
+      \ solely for UI administration.\n\n-\tAllow states the authority to issue a\
       \ formal warning when claimants are unclear on the work search requirements.\n\
-      \n•\tAllow states to use contract support in recovery efforts under the Treasury\
+      \n-\tAllow states to use contract support in recovery efforts under the Treasury\
       \ Offset Program (TOP).\n\nThe Department issued a UI Transformation Plan (Building\
       \ Resilience: A plan to transform unemployment insurance) on April 5, 2024.\
       \  The plan included a compilation of legislative reforms needed to support\
@@ -1415,7 +1416,7 @@ Data_By_Year:
     \ program operations and reduce improper payments. ETA and the UI Integrity Center\
     \ also engaged with states to provide operational recommendations and assist states\
     \ with projects aimed to improve UI service delivery, CX, timeliness and backlog,\
-    \ equitable access, and fraud prevention and detection. \nETA’s actions taken\
+    \ equitable access, and fraud prevention and detection. \nETA's actions taken\
     \ to reduce improper payments and address fraud in FY 2024 have shown progress\
     \ as demonstrated by the continued decrease in the UI improper payment rate. While\
     \ the estimated improper payment rate for the UI program remains above 10 percent,\
@@ -1425,18 +1426,18 @@ Data_By_Year:
     \ and bring the estimated UI improper payment rate into compliance with the Payment\
     \ Integrity Information Act (PIIA). ETA will continue building on its work from\
     \ FY 2024 to further reduce improper payments in FY 2025."
-  Corrective_Actions_Association: All of Department’s UI antifraud strategies and
+  Corrective_Actions_Association: All of Department's UI antifraud strategies and
     integrity controls are focused on reducing the top root causes of improper payments
     and mitigating fraud risks in the UC programs. The Department conducts its UI
     fraud risk management activities in alignment with the leading practices in the
-    Government Accountability Office’s (GAO) Fraud Risk Framework and strives to meet
-    the Department’s determined risk tolerance level by continuing to assess program
+    Government Accountability Office's (GAO) Fraud Risk Framework and strives to meet
+    the Department's determined risk tolerance level by continuing to assess program
     risks and employ strategies to further reduce improper payments and fraud in the
     UC programs. ETA develops, updates, oversees, and communicates UI antifraud strategies
     and program integrity controls through its robust and dynamic UI Integrity Strategic
-    Plan.  While this plan provides a detailed accounting of ETA’s FY 2024 actions,
+    Plan.  While this plan provides a detailed accounting of ETA's FY 2024 actions,
     the plan is not made publicly available, as it contains confidential or sensitive
-    information regarding ETA’s UI fraud risk mitigation and improper payment reduction
+    information regarding ETA's UI fraud risk mitigation and improper payment reduction
     activities to strengthen UI program integrity. The Department will continue to
     develop new and update existing antifraud strategies and integrity controls to
     address the top root causes of UI improper payments and combat emerging fraud
@@ -1445,7 +1446,7 @@ Data_By_Year:
     assistance to states to improve UI program operations and reduce improper payments.
   Corrective_Actions_Implementation: "In FY 2024 the Department completely aligned\
     \ existing UI fraud risk management activities with the leading practices provided\
-    \ in the GAO’s Fraud Risk Framework and the leading practices are thoroughly embedded\
+    \ in the GAO's Fraud Risk Framework and the leading practices are thoroughly embedded\
     \ in the daily UI integrity work. Through the development of a UI Fraud Risk Profile,\
     \ the Department further strengthened an organizational culture that views the\
     \ creation, evaluation, monitoring, and evolution of risk mitigation strategies\
@@ -1459,7 +1460,7 @@ Data_By_Year:
     \ in the UI Integrity Strategic Plan. Whenever an antifraud strategy/improper\
     \ payment control is fully implemented, the Department assesses is effectiveness.\
     \ If the strategy/control proves to be effective, the Department reevaluates the\
-    \ priority level ranking of the risk and if the risk falls within the Department’s\
+    \ priority level ranking of the risk and if the risk falls within the Department's\
     \ established tolerance level, management determines if the residual risk warrants\
     \ further priority and decides if additional or new strategies/controls are necessary\
     \ to further reduce the risk. \n\nSince the UI program is funded and administered\
@@ -1471,7 +1472,7 @@ Data_By_Year:
     \ webpages on the WorkforceGPS UI Community of Practice, to remind states of their\
     \ UI fraud risk management responsibilities and to communicate national identified\
     \ fraud risks to state UI programs (see TEN No. 32-23). Also, in the FY 2025 SQSP\
-    \ guidance, ETA required states to report in their IAP the state’s actions to\
+    \ guidance, ETA required states to report in their IAP the state's actions to\
     \ evaluate UI fraud risks and implement and maintain sufficient controls to effectively\
     \ prevent fraud and reduce improper payments, including the state progress in\
     \ developing their own state-specific antifraud strategies (see UIPL No. 16-24).\
@@ -1485,7 +1486,7 @@ Data_By_Year:
     \ integrity activities to further reduce improper payments in FY 2025.\n"
   Corrective_Actions_Proportion: The Department will continue to provide legislative
     technical assistance on proposed UI Integrity legislation as needed and promote
-    the Department’s UI integrity legislative package as set out in the FY 2025 budget
+    the Department's UI integrity legislative package as set out in the FY 2025 budget
     proposal. In addition, ETA will continue its progress to make changes to the UI
     confidentiality regulations at 20 CFR Part 603, that would, in part, address the
     issue of providing the DOL-OIG with access to state UI data, including for investigations
@@ -1516,7 +1517,7 @@ Data_By_Year:
     \ for reduction of improper payments and recovery of overpayments. 53 states (including\
     \ Puerto Rico, US Virgin Islands, and Washington D.C.) administer the UI program\
     \ and set priorities within available resources. ETA uses performance measures\
-    \ to evaluate states’ UI operations and has established an FY 2025 Agency Priority\
+    \ to evaluate states' UI operations and has established an FY 2025 Agency Priority\
     \ Goal to reduce the UI improper payment rate. States are also required to report\
     \ illegal/fraudulent activity to the DOL-OIG (see UIPL No. 04-17). ETA and the\
     \ UI Integrity Center support states to prevent, detect, and recover improper\
@@ -1524,26 +1525,26 @@ Data_By_Year:
     \ and recovery activities, and BAM units conduct investigations to assess payment\
     \ accuracy. ETA uses BAM improper payment data to assess UI program risks and\
     \ develop mitigation strategies. \n\nAdditionally, the Department completely aligned\
-    \ its UI fraud risk management activities with the leading practices in GAO’s\
+    \ its UI fraud risk management activities with the leading practices in GAO's\
     \ Fraud Risk Framework. The UI program has internal controls in place and continues\
-    \ to enhance these resources to deter improper payments and fraud. ETA’s UI Integrity\
+    \ to enhance these resources to deter improper payments and fraud. ETA's UI Integrity\
     \ Strategic Plan addresses the top root causes of improper payments and outlines\
     \ integrity actions and antifraud strategies to support states in reducing improper\
     \ payments and mitigating fraud risks.\n\nFurthermore, development, delivery,\
     \ and/or implementation of these initiatives by managers and states is outlined\
-    \ in ETA’s annual Agency Management Plan. Annual performance standards for managers\
+    \ in ETA's annual Agency Management Plan. Annual performance standards for managers\
     \ reference strategies and include the completion of the activities/milestones\
-    \ below:\n\n•\tSQSP process requires states to submit IAPs to identify state-specific\
+    \ below:\n\n-\tSQSP process requires states to submit IAPs to identify state-specific\
     \ root causes, strategies to address each root cause, and CAPs if the improper\
-    \ payment rate is above 10%.\n\n•\tProvide annual funding and direction, and partner\
+    \ payment rate is above 10%.\n\n-\tProvide annual funding and direction, and partner\
     \ with the UI Integrity Center to provide tools, training, and technical assistance\
     \ to implement innovative strategies to prevent, detect and reduce improper payments\
-    \ and fraud.\n\n•\tEnsure states conduct annual the BAM survey to measure improper\
+    \ and fraud.\n\n-\tEnsure states conduct annual the BAM survey to measure improper\
     \ payments and root causes. ETA reviews BAM state data for validity, analyzes\
     \ trends, and makes data available at: https://www.dol.gov/agencies/eta/unemployment-insurance-payment-accuracy/data.\
-    \ \n \n•\tMonitor progress on the performance measures that states must meet.\n\
-    \n•\tStates failing to meet performance criteria are required to submit annual\
-    \ CAPs that include strategies to improve state performance. ETA’s oversight process\
+    \ \n \n-\tMonitor progress on the performance measures that states must meet.\n\
+    \n-\tStates failing to meet performance criteria are required to submit annual\
+    \ CAPs that include strategies to improve state performance. ETA's oversight process\
     \ includes quarterly reviews on CAP milestones and updates; triennial peer reviews\
     \ for BAM, Appeals, and Benefits Timeliness and Quality; and enhanced quarterly\
     \ monitoring and technical assistance to states with a high improper payment rate\
@@ -1565,12 +1566,12 @@ Data_By_Year:
   Overpayment_Mitigations_Taken: Audit, Automation, Behavioral/Psych Influence, Change
     Process, Cross Enterprise Sharing, Predictive Analytics, Statutory Change, Training
   Payment_Accuracy_Rate: 84.05468594844787
-  Program_Additional_Information: "In June 2022, in recognition of the UI system’s\
-    \ challenges (both before and during the pandemic), the GAO added “the UI system\
-    \ to its list of federal areas at ‘High Risk’ for waste, fraud, abuse, and mismanagement,\
-    \ or in need of broad-based transformation” and recommended that the Department\
-    \ “develop and implement a plan for transforming UI that meets GAO's high-risk\
-    \ criteria for transformations”. In response, the Department developed a comprehensive,\
+  Program_Additional_Information: "In June 2022, in recognition of the UI system's\
+    \ challenges (both before and during the pandemic), the GAO added \"the UI system\
+    \ to its list of federal areas at 'High Risk' for waste, fraud, abuse, and mismanagement,\
+    \ or in need of broad-based transformation\" and recommended that the Department\
+    \ \"develop and implement a plan for transforming UI that meets GAO's high-risk\
+    \ criteria for transformations\". In response, the Department developed a comprehensive,\
     \ strategic approach to improving the future integrity of the UI system by directing\
     \ ARPA funds and Department-provided supports directly to states to address fraud\
     \ prevention and UI system modernization. \n\nOn April 5, 2024, the Department\
@@ -1582,13 +1583,13 @@ Data_By_Year:
     \ legislative action. \n\nThe Department takes its oversight of federally funded\
     \ programs very seriously. Strengthening UI program integrity, by reducing improper\
     \ payments and mitigating fraud risks, remains a top priority for the Department.\
-    \ The Department’s UI Transformation Plan and UI Integrity Strategic Plan both\
+    \ The Department's UI Transformation Plan and UI Integrity Strategic Plan both\
     \ contain numerous corrective actions and strategies to address improper payments\
     \ and combat fraud.  The Department remains committed to reducing the UI improper\
     \ payment rate and coming into compliance with the requirements set forth in PIIA,\
     \ by supporting states with payment accuracy and fraud prevention.  \n"
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The FY 2025 President’s Budget request proposes a comprehensive
+  Resources_Requested_For_IP: The FY 2025 President's Budget request proposes a comprehensive
     package of provisions designed to provide new and expanded tools and controls
     for states to help improve efforts to ensure entitled workers are properly paid
     and to prevent fraud and improper payments in the UI system. This includes a number
@@ -1596,7 +1597,7 @@ Data_By_Year:
     budget submission includes requested increases in UI administrative funding, UI
     National Activities funding for program integrity and anti-fraud activities to
     support ID verification services in the states, and funding to support technology
-    modernization that will improve states’ abilities to detect and prevent fraud
+    modernization that will improve states' abilities to detect and prevent fraud
     and other improper payments in the program.
   Start_Date: 07/2023
   Technical_IP_Amount: '0.0'
@@ -1657,8 +1658,8 @@ Data_By_Year:
 
       State agencies operate the Unemployment Insurance (UI) program. Thus, overpayments
       originate from state agency administration issues and are not within the Federal
-      agency’s control. Report headings referring to activities “within the agency’s
-      control” reflect matters within state agencies’ control.
+      agency''s control. Report headings referring to activities "within the agency''s
+      control" reflect matters within state agencies'' control.
 
       '
   overpayments_eligibility:
@@ -1776,14 +1777,14 @@ Data_By_Year:
     Further, in FY 2025, ETA experienced a significant reduction in staffing levels
     of those responsible for monitoring and overseeing state operations. This creates
     challenges with being able to rapidly implement improper payment reduction strategies,
-    effectively monitor states’ UI operations, and provide timely guidance and resources
+    effectively monitor states'' UI operations, and provide timely guidance and resources
     to state UI agencies to improve program integrity and UI performance outcomes.
 
     '
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: 'The Department follows
-    the leading practices outlined in the Government Accountability Office’s (GAO)
-    Fraud Risk Framework and has thoroughly embedded those practices in ETA’s daily
+    the leading practices outlined in the Government Accountability Office''s (GAO)
+    Fraud Risk Framework and has thoroughly embedded those practices in ETA''s daily
     UI integrity work. Fraud risk mitigation is a constant and ever-evolving process
     that requires assessing risks, designing and implementing strategies and control
     activities to mitigate assessed risks, and continuous evaluation of outcomes to
@@ -1812,7 +1813,7 @@ Data_By_Year:
     and are jointly responsible for managing the process of assessing and mitigating
     fraud risks to the UI programs, reducing improper payments, and prioritizing payment
     integrity activities. ETA provides funding, at levels appropriated by Congress,
-    to states to administer the UI program and conducts monitoring of states’ performance
+    to states to administer the UI program and conducts monitoring of states'' performance
     and operations to hold states accountable for proper UI program administration
     and for meeting the established UI performance metrics. Additionally, ETA issues
     guidance in accordance with Federal statute and makes announcements to states
@@ -1829,7 +1830,7 @@ Data_By_Year:
     as their actions taken to recover overpayments.
 
 
-    ETA’s actions to reduce improper payments and address fraud in FY 2025 proved
+    ETA''s actions to reduce improper payments and address fraud in FY 2025 proved
     adequate as demonstrated by the continued decrease from the rates reported in
     2024, 2023, 2022, and 2021. However, the estimated improper payment rate for the
     UI program remains above 10 percent and ETA is committed to continuing to assess
@@ -1843,20 +1844,20 @@ Data_By_Year:
     \ payment reduction strategies employ a multi-layered approach, which requires\
     \ leveraging an array of controls, tools, strategies, and resources to detect\
     \ and fight fraud and reduce improper payments early, and wherever possible, before\
-    \ a payment is made. ETA’s actions to improve UI program integrity include:\n\
-    •\tHolding states accountable for reducing improper payments and correcting UI\
-    \ program performance deficiencies through monitoring and oversight;\n•\tProviding\
+    \ a payment is made. ETA's actions to improve UI program integrity include:\n\
+    -\tHolding states accountable for reducing improper payments and correcting UI\
+    \ program performance deficiencies through monitoring and oversight;\n-\tProviding\
     \ states with access to relevant UI program training and resources that support\
-    \ improvements to UI program integrity;\n•\tProviding states with improved access\
+    \ improvements to UI program integrity;\n-\tProviding states with improved access\
     \ to data sources and services to prevent and detect fraud and reduce improper\
-    \ payments;\n•\tStrengthening states’ access to enhanced identity verification\
-    \ services;\n•\tContinued partnership with the Department’s Office of Inspector\
+    \ payments;\n-\tStrengthening states' access to enhanced identity verification\
+    \ services;\n-\tContinued partnership with the Department's Office of Inspector\
     \ General (DOL-OIG) to collaborate on UI fraud matters and streamline the recovery\
-    \ of overpayments; and \n•\tWhere appropriate under federal statute, issuing UI\
+    \ of overpayments; and \n-\tWhere appropriate under federal statute, issuing UI\
     \ program guidance to states.\n\nThese actions are multi-year strategies aimed\
     \ at reducing improper payments in the UI program.  Throughout FY 2025, ETA celebrated\
     \ several significant UI program integrity achievements. For example, ETA built\
-    \ upon its ongoing partnership with the U.S. Department of Treasury’s Treasury\
+    \ upon its ongoing partnership with the U.S. Department of Treasury's Treasury\
     \ Bureau of the Fiscal Service (Fiscal Service) and the UI Integrity Center to\
     \ provide state UI agencies with expanded access to Do Not Pay (DNP) data sources\
     \ and services through the UI Integrity Data Hub (IDH). ETA initially announced\
@@ -1874,18 +1875,18 @@ Data_By_Year:
     \ the UI Integrity Center to support states with the prevention, detection, and\
     \ recovery of improper payments, including combatting fraud. The UI Integrity\
     \ Center is a critical integrity resource for state UI agencies, working in partnership\
-    \ with ETA to:\n•\tConduct ongoing data analysis of state UI improper payment\
+    \ with ETA to:\n-\tConduct ongoing data analysis of state UI improper payment\
     \ rates and root causes and engage directly with states to provide recommendation\
     \ and technical assistance to improve UI program integrity and strengthen performance.\n\
-    •\tProvide rigorous and relevant UI program training programs and materials for\
+    -\tProvide rigorous and relevant UI program training programs and materials for\
     \ states, including no-cost interrelated certificates that offer integrity training\
     \ for state staff via online, eLearning modules and virtual instructor led trainings\
-    \ that lead to credentials.\n•\tDevelop and disseminate UI program integrity resources\
+    \ that lead to credentials.\n-\tDevelop and disseminate UI program integrity resources\
     \ and promote innovative new tools and products that are transferable and scalable\
     \ for all states to reduce UI improper payments and enhance fraud management operations.\
-    \ \n•\tOperate and enhance the IDH to provide states valuable data sources for\
+    \ \n-\tOperate and enhance the IDH to provide states valuable data sources for\
     \ cross-matching to better identity potential fraud and reduce improper payments\
-    \ in the UI program.\n•\tMaintain the Knowledge Exchange Library, an online, searchable,\
+    \ in the UI program.\n-\tMaintain the Knowledge Exchange Library, an online, searchable,\
     \ knowledge-sharing platform that includes a repository of model state operational\
     \ processes, promising state practices, and recommendations to strengthen UI program\
     \ integrity.\n\nAdditionally, in FY 2025, ETA facilitated the return of over $520\
@@ -1900,55 +1901,55 @@ Data_By_Year:
     \ and collaboration between ETA and DOL-OIG on UI fraud matters and overpayment\
     \ recovery will continue in FY 2026.\n\nFurther, ETA continued to support ID verification\
     \ services for 21 states to access digital ID verification services through the\
-    \ General Services Administration’s Login.gov and/or in-person verification through\
+    \ General Services Administration's Login.gov and/or in-person verification through\
     \ the United States Postal Service. ETA is advancing its investment in these ID\
     \ verification services and hosted a webinar for states in September 2025 to learn\
     \ more about enhancements to the Login.gov and USPS services. ETA intends to continue\
-    \ to support states’ use of these services in FY 2026.\n\nETA’s UI Integrity Strategic\
+    \ to support states' use of these services in FY 2026.\n\nETA's UI Integrity Strategic\
     \ Plan contains additional UI antifraud and improper payment reduction strategies,\
     \ and actions associated with the implementation of each strategy will continue\
     \ to be tracked throughout FY 2026."
-  Corrective_Actions_Proportion: "All of the strategies outlined in ETA’s UI Integrity\
+  Corrective_Actions_Proportion: "All of the strategies outlined in ETA's UI Integrity\
     \ Strategic Plan aim to mitigate fraud and improper payments in UC programs. Each\
     \ strategy is aligned with the associated risk(s) identified in the UI Fraud Risk\
     \ Profile to ensure strategies are targeting the highest risks of improper payments\
     \ in the UI program.\n\nWhile fraud is a contributing factor to improper payments,\
-    \ most improper payments are not fraudulent – occurring because of mistakes made\
+    \ most improper payments are not fraudulent - occurring because of mistakes made\
     \ by state UI agencies, UI claimants, and/or the lack of timely or adequate responses\
-    \ from employers. For example, a claimant’s misunderstanding of a state’s UI requirement(s)\
+    \ from employers. For example, a claimant's misunderstanding of a state's UI requirement(s)\
     \ and/or failure to keep adequate documentation are leading factors contributing\
     \ to high improper payments in the UI program. Employers also play an important\
     \ role in reducing improper payments by providing timely and accurate responses\
     \ to the UI agency when the employer receives requests for information regarding\
-    \ an employee’s wages and/or earnings, or the reason for an individual’s separation\
+    \ an employee's wages and/or earnings, or the reason for an individual's separation\
     \ from employment. As such, these eligibility-related non-fraud issues have and\
     \ continue to be the primary drivers of UI improper payments with the top three\
     \ leading root causes being Work Search, BYE, and Separation improper payments.\n\
     \nThe two primary types of fraud impacting UC programs include eligibility fraud\
-    \ and ID fraud.\n•\tEligibility fraud occurs when benefits or services are acquired\
+    \ and ID fraud.\n-\tEligibility fraud occurs when benefits or services are acquired\
     \ as a result of false information provided with the intent to receive benefits\
     \ for which an individual would not otherwise be eligible.  State law determines\
     \ the criteria for establishing a fraud determination. Examples of UI eligibility\
     \ fraud include claimants intentionally not reporting earnings from employment\
     \ after returning to work, working full time while still collecting unemployment,\
-    \ or misrepresenting their reason for separation from employment.\n•\tID fraud\
+    \ or misrepresenting their reason for separation from employment.\n-\tID fraud\
     \ occurs when one person or a group of persons uses the identifying information\
     \ of another person to illegally receive benefits. ID fraud also occurs when an\
-    \ individual’s UI account is taken over by a person or group and the benefit payments\
+    \ individual's UI account is taken over by a person or group and the benefit payments\
     \ are re-directed to another account by changing data such as the bank account\
     \ and/or address after the claim has been established (i.e., payment redirect/ATO\
     \ fraud). ID fraud includes fictitious employer schemes, which involve the creation\
     \ of companies that exist only on paper with no actual employees, business operations,\
     \ or business expenses for the sole purpose of reporting fake wages and subsequently\
     \ filing fraudulent unemployment claims using the fake wages. In addition to using\
-    \ stolen IDs or misusing an individual’s ID, synthetic ID fraud is another form\
+    \ stolen IDs or misusing an individual's ID, synthetic ID fraud is another form\
     \ of ID fraud that occurs when real and/or fake information is combined to create\
     \ a new false ID (e.g., a real stolen Social Security Number (SSN) is combined\
     \ with a fake name, address, and date of birth).\n\nETA is investing in new and/or\
     \ enhancing existing tools, datasets, and resources and making these available\
     \ to aid states in more quickly identifying potential fraud and improper payments.\
     \ For example, investments in the IDH include adding more DNP data sources and\
-    \ improving employer-related data to increase states’ ability and timeliness in\
+    \ improving employer-related data to increase states' ability and timeliness in\
     \ preventing and detecting improper payments.\n\nTo address Work Search and BYE\
     \ improper payments, state UI agencies must ensure UI claimants understand their\
     \ responsibilities to conduct an active search for work and accurately report\
@@ -1963,11 +1964,11 @@ Data_By_Year:
     \ providing complex instructions and incorporating BI techniques to help claimants\
     \ make better decisions and comply with program requirements. ETA also encourages\
     \ states to gather work search activities from UI claimants at the time of filing\
-    \ a weekly claim for benefits – before payment is released.\n\nETA also continues\
+    \ a weekly claim for benefits - before payment is released.\n\nETA also continues\
     \ investing in, and improving, the State Information Data Exchange System (SIDES)\
     \ to help state UI agencies prevent Separation improper payments. SIDES allows\
     \ employers and their third-party administrators to provide state UI agencies\
-    \ with more timely and accurate information regarding an individual’s reason for\
+    \ with more timely and accurate information regarding an individual's reason for\
     \ separation from work.\n\nThese strategies, along with additional antifraud and\
     \ improper payment reduction strategies outlined in ETA UI Integrity Strategic\
     \ Plan, provide a comprehensive set of actions targeting the top UI improper payment\
@@ -2008,7 +2009,7 @@ Data_By_Year:
     \ (CAPs) aimed at reducing their improper payment rate. States are also required\
     \ to report allegations which the state reasonably believes constitutes UC fraud,\
     \ waste, abuse, mismanagement, or misconduct to the DOL-OIG (see UIPL No. 04-17,\
-    \ Change 1). ETA’s oversight process includes quarterly reviews of CAP milestones\
+    \ Change 1). ETA's oversight process includes quarterly reviews of CAP milestones\
     \ and updates; peer reviews for BAM, Appeals, and Benefits Timeliness and Quality;\
     \ and enhanced quarterly monitoring and technical assistance to states with a\
     \ high improper payment rate or chronic poor performance.\n\nETA uses BAM improper\
@@ -2017,9 +2018,9 @@ Data_By_Year:
     \ improper payments and root causes. ETA reviews BAM state data for validity,\
     \ analyzes trends, and makes this data publicly available at: \nhttps://www.dol.gov/agencies/eta/unemployment-insurance-payment-accuracy/data\n\
     \nAdditionally, the Department completely aligned its UI fraud risk management\
-    \ activities with the leading practices in GAO’s Fraud Risk Framework. The UI\
+    \ activities with the leading practices in GAO's Fraud Risk Framework. The UI\
     \ program has internal controls in place and continues to enhance these resources\
-    \ to deter improper payments and fraud. ETA’s UI Integrity Strategic Plan addresses\
+    \ to deter improper payments and fraud. ETA's UI Integrity Strategic Plan addresses\
     \ the top root causes of improper payments and outlines integrity actions and\
     \ antifraud strategies to support states in reducing improper payments and mitigating\
     \ fraud risks.\n"
@@ -2038,21 +2039,21 @@ Data_By_Year:
   Payment_Accuracy_Rate: 85.13928141770572
   Program_Additional_Information: "Protecting American workers by reducing fraud,\
     \ waste, and abuse in the UI system is a top priority for ETA. To achieve this\
-    \ objective, ETA’s vision for improving the UI system is centered around three\
-    \ elements: Repair, Reform, and Overhaul.\n•\tRepair represents a reminder to\
+    \ objective, ETA's vision for improving the UI system is centered around three\
+    \ elements: Repair, Reform, and Overhaul.\n-\tRepair represents a reminder to\
     \ states about the existing obligations within the UI program and holding states\
-    \ accountable for UI program performance.\n•\tReform focuses on meaningful policy\
+    \ accountable for UI program performance.\n-\tReform focuses on meaningful policy\
     \ and operational changes that will promote integrity and timeliness within the\
-    \ UI system. This includes aligning UI modernization with America’s Talent Strategy\
-    \ (see America’s Talent Strategy: Building the Workforce for the Golden Age at\
+    \ UI system. This includes aligning UI modernization with America's Talent Strategy\
+    \ (see America's Talent Strategy: Building the Workforce for the Golden Age at\
     \ https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/2025/08/Americas-Talent-Strategy-Building-the-Workforce-for-the-Golden-Age.pdf)\
     \ to maximize efficiency and effectiveness in propelling American workers into\
     \ high-wage careers, upholding the dignity of hard work, and delivering the talent\
-    \ businesses need to power the nation’s economic resurgence.\n•\tOverhaul emphasizes\
+    \ businesses need to power the nation's economic resurgence.\n-\tOverhaul emphasizes\
     \ transformative and innovative changes that will fundamentally enhance the UI\
     \ system and bring it into the modern economy.\n\nStrengthening UI program integrity\
     \ and reducing IP requires dedicated focus, strong processes, and a system-wide\
-    \ commitment. ETA’s FY 2026 efforts to reduce improper payments build on many\
+    \ commitment. ETA's FY 2026 efforts to reduce improper payments build on many\
     \ of the strategies started in FY 2025, and include providing enhanced ID verification\
     \ services for states and continuing to facilitate access to critical payment\
     \ integrity data sources states need for cross-matching and data analytics. ETA\
@@ -2060,12 +2061,12 @@ Data_By_Year:
     \ 10 percent and hold states accountable for reducing their rates to an acceptable\
     \ level.\n"
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The FY 2026 President’s Budget request includes a number
+  Resources_Requested_For_IP: The FY 2026 President's Budget request includes a number
     of provisions to improve the administration and integrity of the UI program. The
     budget submission includes requested increases in UI administrative funding, continued
     funding for the UI Integrity Center, UI National Activities funding for program
     integrity and anti-fraud activities to support ID verification services in the
-    states, and funding to support technology modernization that will improve states’
+    states, and funding to support technology modernization that will improve states'
     abilities to detect and prevent fraud and other improper payments in the program.
   Start_Date: 07/2024
   Technical_IP_Amount: '0.0'
@@ -2097,15 +2098,15 @@ Data_By_Year:
     \ broader work search requirements. Most Work Search overpayments do not typically\
     \ occur due to fraudulent activity. Many Work Search improper payments result\
     \ from mistakes made by claimants, either because the claimant misunderstood the\
-    \ state’s work search requirements or because the claimant did not keep good records\
+    \ state's work search requirements or because the claimant did not keep good records\
     \ documenting their work search efforts. Further, if a claimant does provide documentation\
     \ of their work search efforts, state UI agencies struggle to verify work search\
     \ attempts with employers. Most employers do not maintain detailed records of\
     \ all job inquiries and/or applications and there are no incentives for employers\
     \ to do so.\n\nBYE improper payments often occur when a UI claimant intentionally\
     \ or unintentionally fails to report earnings or underreports their earnings to\
-    \ receive benefits – when intentionally withheld, state law may find it to be\
-    \ fraudulent. BYE improper payments may also result from a UI claimant’s misunderstanding\
+    \ receive benefits - when intentionally withheld, state law may find it to be\
+    \ fraudulent. BYE improper payments may also result from a UI claimant's misunderstanding\
     \ regarding how to report their earnings. For example, a UI claimant may report\
     \ only their net wages instead of their gross wages, as required. Another common\
     \ cause of BYE improper payments occurs when a UI claimant waits to report their\
@@ -2114,15 +2115,15 @@ Data_By_Year:
     \ benefits and are later determined to be ineligible due to a disqualifying separation\
     \ from previous employment. Employer participation is critical for maintaining\
     \ program integrity and states must request information from employers on the\
-    \ reason for the claimant’s separation from employment. However, if states are\
+    \ reason for the claimant's separation from employment. However, if states are\
     \ unable to get timely and accurate information from employers, states are legally\
     \ required to make a determination using the best available information (also\
-    \ known as the “payment when due” requirement discussed in more detail below).\
+    \ known as the \"payment when due\" requirement discussed in more detail below).\
     \ Failure of employers or their third-party administrators to provide timely and\
-    \ adequate information on the reason for an individual’s separation from employment\
+    \ adequate information on the reason for an individual's separation from employment\
     \ presents a major challenge to addressing Separation improper payments. Additionally,\
     \ individuals may misrepresent or misunderstand their separation reason at the\
-    \ time of filing – either intentionally (which may result in a finding of fraud\
+    \ time of filing - either intentionally (which may result in a finding of fraud\
     \ under state UI law) or unintentionally (e.g., when communication at the time\
     \ of separation between the worker and their employer was unclear).\n\nUnknown\
     \ payments occur when the Federal deadlines for improper payment reporting come\
@@ -2131,13 +2132,13 @@ Data_By_Year:
     \ cases become unknown improper payments. Unknown improper payments are also caused\
     \ by insufficient and/or untrained state BAM staff.  This is found in states experiencing\
     \ significant turnover of staff which may be the result of retirements and/or\
-    \ state hiring constraints – contributing to a lack of both staff capacity in\
+    \ state hiring constraints - contributing to a lack of both staff capacity in\
     \ general and particularly experienced staff to complete investigations. \n\n\
     The UI program is a federal-state partnership based on Federal law and administered\
-    \ through individual state laws by 53 different state UI agencies (the 53 “state\
-    \ UI agencies” are the 50 states, the District of Columbia, the Commonwealth of\
-    \ Puerto Rico, and the U.S. Virgin Islands. See 26 U.S.C. § 3306(j)(1)). State\
-    \ UI agencies vary in their organizational structures within state government\
+    \ through individual state laws by 53 different state UI agencies (the 53 \"state\
+    \ UI agencies\" are the 50 states, the District of Columbia, the Commonwealth\
+    \ of Puerto Rico, and the U.S. Virgin Islands. See 26 U.S.C. Sec. 3306(j)(1)).\
+    \ State UI agencies vary in their organizational structures within state government\
     \ and infrastructure, such as information technology systems, level of automation,\
     \ and staffing capacity. While all states must meet certain federal requirements,\
     \ state laws also vary in methods and strategies for prevention, detection, and\
@@ -2146,10 +2147,10 @@ Data_By_Year:
     \ in these conditions influence the potential for error and improper payments.\
     \ States with stringent or complex provisions tend to have higher improper payment\
     \ rates than those with simpler, more straightforward provisions.\n\nSection 303(a)(1)\
-    \ of the Social Security Act requires UI payments to be made “when due.”  Once\
+    \ of the Social Security Act requires UI payments to be made \"when due.\"  Once\
     \ a person is determined initially eligible, states are prohibited from suspending\
     \ payments beyond a certain time period if a new eligibility issue arises and\
-    \ while it is investigated – until an official determination on the new eligibility\
+    \ while it is investigated - until an official determination on the new eligibility\
     \ issue has been made that payments are no longer due. Put another way, after\
     \ an individual is determined to be eligible, states must continue paying benefits\
     \ until due process occurs (notice and an opportunity for a hearing is provided\
@@ -2227,7 +2228,7 @@ Data_By_Year:
     \ how states administer the program. \n"
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: 'DOL applies Government
-    Accountability Office’s (GAO) Fraud Risk Framework to UI integrity work through
+    Accountability Office''s (GAO) Fraud Risk Framework to UI integrity work through
     a continuous cycle: assessing risks via its UI Fraud Risk Profile, tracking mitigation
     strategies through its UI Integrity Strategic Plan, and evaluating outcomes to
     refine approaches. When a strategy proves effective, ETA reassesses risk ratings
@@ -2264,7 +2265,7 @@ Data_By_Year:
     \ strategy emphasizing transparency, accountability, and innovation. Key actions\
     \ include holding states accountable for performance, investing in systemwide\
     \ improvements, expanding access to training and data resources, strengthening\
-    \ ID verification, partnering with DOL’s Office of Inspector General (OIG), and\
+    \ ID verification, partnering with DOL's Office of Inspector General (OIG), and\
     \ issuing program guidance. These efforts are outlined in ETA's UI Integrity Strategic\
     \ Plan, which contains the UI antifraud and IP reduction strategies.\n\nIn FY\
     \ 2026, DOL took aggressive action to hold states accountable for combatting fraud,\
@@ -2276,13 +2277,13 @@ Data_By_Year:
     \ initiatives, policy issues, and reemployment strategies. Between March and September,\
     \ ETA deployed UI Strike Teams to the worst-performing states, resulting in 22\
     \ onsite engagements and one additional engagement to assess to what extent fraud\
-    \ was impacting the state’s UI program. In June, ETA launched public State Performance\
+    \ was impacting the state's UI program. In June, ETA launched public State Performance\
     \ Scorecards (https://oui.doleta.gov/unemploy/performance/StatePerfScorecard.html),\
     \ tracking metrics like IP and fraud rates and benefit timeliness measures.  In\
     \ July, ETA issued model national UI standards for states to adopt to improve\
     \ UI integrity, following a letter from the Secretary to state governors demanding\
     \ action on fraud and performance. Results from the UI Strike Team engagements\
-    \ and ETA’s model national UI standards are being incorporated into state FY 2027\
+    \ and ETA's model national UI standards are being incorporated into state FY 2027\
     \ State Quality Service Plans (SQSP) (see UIPL No. 14-26).\n\nETA also leveraged\
     \ funding to support integrity goals. The Reemployment Services and Eligibility\
     \ Assessment (RESEA) program is aimed at improving employment outcomes and reducing\
@@ -2311,15 +2312,15 @@ Data_By_Year:
   Corrective_Actions_Proportion: "ETA's UI Integrity Strategic Plan ties each antifraud\
     \ and IP reduction strategy to risks identified in the UI Fraud Risk Profile.\
     \  ETA is coordinating across multiple stakeholders, including through the Vice\
-    \ President’s Task Force to Eliminate Fraud (Fraud Task Force), which includes\
-    \ strong representation from DOL’s Secretary and Inspector General.  In June 2026,\
+    \ President's Task Force to Eliminate Fraud (Fraud Task Force), which includes\
+    \ strong representation from DOL's Secretary and Inspector General.  In June 2026,\
     \ DOL issued a letter to the governors of all 53 states and territories, announcing\
     \ its intent to crack down on UI fraud and mismanagement, using enforcement tools\
     \ like withholding administrative funds. In July 2026, ETA followed up with letters\
     \ to states, outlining the model national UI standards and expectations that states\
     \ describe how they are addressing the model standards as part of their strategic\
     \ planning for SQSP. ETA issued UIPL No. 14-26 in September 2026 to describe requirements\
-    \ for states’ FY 2027 SQSP, which included ETA’s National Priorities for the UI\
+    \ for states' FY 2027 SQSP, which included ETA's National Priorities for the UI\
     \ program and further amplified the model national UI standards.  States are also\
     \ required to submit an Integrity Action Plan (IAP) detailing their antifraud\
     \ efforts.\n\nUI fraud falls into two categories: eligibility fraud (false information\
@@ -2333,13 +2334,13 @@ Data_By_Year:
     \ addressing these errors through plain-language communication and behavioral\
     \ insights (BI) techniques like honesty prompts and nudges.\n\nDOL also supports\
     \ states through several other strategic investments, including, but not limited\
-    \ to: \n•\tState Information Data Exchange System (SIDES): Streamlines employer\
+    \ to: \n-\tState Information Data Exchange System (SIDES): Streamlines employer\
     \ information requests leading to more timely and accurate benefit determinations.\
-    \ \n•\tThe UI Integrity Center: Provides access to the Integrity Data Hub (IDH)\
+    \ \n-\tThe UI Integrity Center: Provides access to the Integrity Data Hub (IDH)\
     \ for crossmatching and data analytics, technical assistance, consultative services,\
-    \ training, and BI support to states to improve UI program integrity. \n•\tUI\
+    \ training, and BI support to states to improve UI program integrity. \n-\tUI\
     \ Information Technology Support Center (ITSC): Offers products and services to\
-    \ support states with IT modernization in UI programs.\n•\tUI Interstate Connection\
+    \ support states with IT modernization in UI programs.\n-\tUI Interstate Connection\
     \ Network (ICON): Supports the exchange of information for states to process interstate\
     \ benefits claims and collect overpayments. \n\nTogether, these investments form\
     \ a comprehensive, risk-prioritized approach to reducing UI fraud and IPs.\n"
@@ -2371,23 +2372,23 @@ Data_By_Year:
     \ are required to develop corrective action plans (CAPs) aimed at reducing their\
     \ IP rate. States are also required to report allegations which the state reasonably\
     \ believes constitutes UI fraud, waste, abuse, mismanagement, or misconduct to\
-    \ the DOL OIG (see UIPL No. 04-17, Change 1). ETA’s oversight process includes\
+    \ the DOL OIG (see UIPL No. 04-17, Change 1). ETA's oversight process includes\
     \ UI Strike Team engagements with states reporting a high IP rate or chronic poor\
     \ performance; regular reviews of CAP milestones and updates; peer reviews for\
     \ BAM, Appeals, and Benefits Timeliness and Quality; and monitoring and technical\
     \ assistance to states on an ongoing basis. In FY 2026, ETA conducted a national\
     \ BAM peer review with all states, providing intensive training in BAM coding,\
     \ alongside UI Strike Team observations aimed at improving program performance.\n\
-    \nFurther, ETA’s Agency Management Plan (AMP) outlines the following “Strategic\
-    \ Goal” for UI program integrity:\n•\tReducing the Improper Payment Rate. ETA\
+    \nFurther, ETA's Agency Management Plan (AMP) outlines the following \"Strategic\
+    \ Goal\" for UI program integrity:\n-\tReducing the Improper Payment Rate. ETA\
     \ will hold states accountable by 1) prioritizing its resources toward more direct\
     \ oversight of the UI program; 2) addressing root cause issues and providing system\
     \ supports and tools to states whose performance has fallen short of acceptable\
     \ levels; and 3) coordinating with the DOL OIG to strengthen UI fraud prevention\
     \ and detection across the UI program, including direct engagement with states\
     \ to address UI fraud. These efforts will support reduction of the Improper Payment\
-    \ Rate. \n\nETA’s AMP also outlines the following “Strategic Goal” for the timely\
-    \ payment of UI benefits:\n•\tLeveraging Strategic DOL Investments: ETA will support\
+    \ Rate. \n\nETA's AMP also outlines the following \"Strategic Goal\" for the timely\
+    \ payment of UI benefits:\n-\tLeveraging Strategic DOL Investments: ETA will support\
     \ the timeliness of UI benefit payments by encouraging states to fully leverage\
     \ the IDH and SIDES. These systems help ensure timely and accurate responses from\
     \ employers and support states in detecting potential fraud and IPs by facilitating\
@@ -2411,9 +2412,9 @@ Data_By_Year:
     Training
   Payment_Accuracy_Rate: 85.21288911066095
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The FY 2027 President’s Budget request included $25,000,000
+  Resources_Requested_For_IP: The FY 2027 President's Budget request included $25,000,000
     to fund identity verification activities to help states combat identity fraud
-    in the UI system. The FY 2028 President’s Budget has not yet been released. ETA
+    in the UI system. The FY 2028 President's Budget has not yet been released. ETA
     is working with OMB to assess whether there are specific proposals to include
     in the forthcoming FY 2028 President's Budget.
   Start_Date: 07/2025
@@ -2435,7 +2436,7 @@ Data_By_Year:
     \ for Ex-service members (UCX). In addition to estimating the UI IP rate, ETA\
     \ produces data from the BAM survey identifying the top root causes of IPs. The\
     \ top root causes of UI IPs for 2026 were: Work Search, Benefit Year Earnings\
-    \ (BYE), and Separation IPs.\n\nRoot Cause – Work Search. Work Search IPs occur\
+    \ (BYE), and Separation IPs.\n\nRoot Cause - Work Search. Work Search IPs occur\
     \ when UI claimants fail to properly document or report their work search efforts\
     \ or fail to comply with state work search requirements. Federal law requires\
     \ that, as a condition of eligibility, all states require UI claimants to make\
@@ -2444,32 +2445,32 @@ Data_By_Year:
     \ report these activities prior to releasing payment. Most Work Search overpayments\
     \ do not typically occur due to fraudulent activity. Many Work Search IPs result\
     \ from mistakes made by claimants, either because the claimant misunderstood the\
-    \ state’s work search requirements or because the claimant did not keep good records\
+    \ state's work search requirements or because the claimant did not keep good records\
     \ documenting their work search efforts. Further, if a claimant does provide documentation\
     \ of their work search efforts, states struggle to verify work search attempts\
     \ with employers. Most employers do not maintain detailed records of all job inquiries\
     \ and/or applications and there are a lack of incentives for employers to do so.\n\
-    \nRoot Cause – BYE. BYE IPs often occur when a UI claimant intentionally or unintentionally\
+    \nRoot Cause - BYE. BYE IPs often occur when a UI claimant intentionally or unintentionally\
     \ fails to report earnings or underreports their earnings to receive benefits\
-    \ – when intentionally withheld, state law may find it to be fraudulent. BYE IPs\
-    \ may also result from a UI claimant’s misunderstanding regarding how to report\
+    \ - when intentionally withheld, state law may find it to be fraudulent. BYE IPs\
+    \ may also result from a UI claimant's misunderstanding regarding how to report\
     \ their earnings. For example, a UI claimant may report only their net wages instead\
     \ of their gross wages, as required. Another common cause of BYE IPs occurs when\
     \ a UI claimant waits to report their earnings from employment until they are\
     \ paid by the employer instead of reporting their earnings when they are earned.\n\
-    \nRoot Cause – Separations. Separation IPs occur when UI claimants receive benefits\
+    \nRoot Cause - Separations. Separation IPs occur when UI claimants receive benefits\
     \ and are later determined to be ineligible due to a disqualifying separation\
     \ from previous employment. Employer participation is critical for maintaining\
     \ program integrity and states must request information from employers on the\
-    \ reason for the claimant’s separation from employment. However, if states are\
+    \ reason for the claimant's separation from employment. However, if states are\
     \ unable to get timely and accurate information from employers, states are legally\
     \ required to make a determination using the best available information (also\
-    \ known as the “payment when due” requirement discussed in more detail below).\
+    \ known as the \"payment when due\" requirement discussed in more detail below).\
     \ Failure of employers or their third-party administrators to provide timely and\
-    \ adequate information on the reason for an individual’s separation from employment\
+    \ adequate information on the reason for an individual's separation from employment\
     \ presents a major challenge to addressing Separation IPs. Additionally, individuals\
     \ may misrepresent or misunderstand their separation reason at the time of filing\
-    \ – either intentionally (which may result in a finding of fraud under state UI\
+    \ - either intentionally (which may result in a finding of fraud under state UI\
     \ law) or unintentionally (e.g., when communication at the time of separation\
     \ between the worker and their employer was unclear).\n\nUnknown Payments. Unknown\
     \ payments occur when the Federal deadlines for IP reporting come earlier than\
@@ -2480,7 +2481,7 @@ Data_By_Year:
     \ The UI program is a federal-state partnership based on Federal law and administered\
     \ through individual state laws by 53 different workforce agencies (SWAs), which\
     \ are the 50 states, the District of Columbia, the Commonwealth of Puerto Rico,\
-    \ and the U.S. Virgin Islands. See 26 U.S.C. § 3306(j)(1). States vary in their\
+    \ and the U.S. Virgin Islands. See 26 U.S.C. Sec. 3306(j)(1). States vary in their\
     \ organizational structures within state government and infrastructure, such as\
     \ IT systems, level of automation, and staffing capacity. While all states must\
     \ meet certain federal requirements, state laws vary in methods and strategies\
@@ -2488,7 +2489,7 @@ Data_By_Year:
     \ laws, regulations, and policies specifying UI eligibility conditions are identical,\
     \ and differences in these conditions influence the potential for error and IPs.\
     \ \n\nState agencies operate the UI program and administer benefit payments. Thus,\
-    \ overpayments originate from state UI agency program administration issues. DOL’s\
+    \ overpayments originate from state UI agency program administration issues. DOL's\
     \ oversight role requires holding states accountable and if DOL determines a state\
     \ is out of conformity and/or substantial compliance with Federal law, it can\
     \ withhold certification of a state's law after notice and hearing. This results\
@@ -2498,10 +2499,10 @@ Data_By_Year:
     \ more intermediate level, such as by withholding a portion of funding to address\
     \ any issues. Additionally, Federal law does not provide DOL with the authority\
     \ to prescribe, beyond a certain level, how states administer the program. \n\n\
-    “Payment When Due” Provision. Section 303(a)(1) of the Social Security Act requires\
+    \"Payment When Due\" Provision. Section 303(a)(1) of the Social Security Act requires\
     \ UI payments to be made when due, meaning once a person is determined initially\
     \ eligible, states are prohibited from suspending payments beyond a certain time\
-    \ period if a new eligibility issue arises and while it is investigated – until\
+    \ period if a new eligibility issue arises and while it is investigated - until\
     \ an official determination on the new eligibility issue has been made that payments\
     \ are no longer due. Put another way, after an individual is determined to be\
     \ eligible, states must continue paying benefits until due process occurs (notice\

@@ -82,7 +82,7 @@ ProgramSurveyData:
       Database (DDb) meeting helps to mitigate the refundable tax credits (RTCs) improper
       payment primary root causes (1) data/information needed does not exist at the
       point of return filing and (2) inability to access data/information at the time
-      the return is filed. Due to the taxpayer’s misrepresentation or misunderstanding
+      the return is filed. Due to the taxpayer's misrepresentation or misunderstanding
       of key points of eligibility requirements, especially for self-employment or
       other income not reported to the IRS by third-parties, and reliance on taxpayer
       self-certification, errors (both unintentional and intentional) can occur. Improved
@@ -130,7 +130,7 @@ ProgramSurveyData:
       used to flag potentially erroneous returns. For example, patterns from prior
       filing seasons can reveal common errors, and by refining the IRS filters, the
       IRS can better prioritize returns with higher likelihoods of errors and prevent
-      improper payments by intervening earlier in the process. Due to the taxpayer’s
+      improper payments by intervening earlier in the process. Due to the taxpayer's
       misrepresentation or misunderstanding of key points of eligibility requirements,
       especially for self-employment or other income not reported to the IRS by third-parties,
       and reliance on taxpayer self-certification, errors (both unintentional and
@@ -203,7 +203,7 @@ ProgramSurveyData:
       \ for managing RTCs.  For the FY 2025 budget submission, the Administration\
       \ included the following proposals in its Budget submission: \n\n1. Expand and\
       \ increase Penalties for Return Preparation and E-filing - The proposal would\
-      \ increase and expand the IRS’s authority to address noncompliance or inappropriate\
+      \ increase and expand the IRS's authority to address noncompliance or inappropriate\
       \ behavior by paid tax return preparers and e-file providers.  First, it would\
       \ increase the penalty amounts that apply to paid tax return preparers for willful,\
       \ reckless or unreasonable understatements, as well as for forms of noncompliance\
@@ -212,8 +212,8 @@ ProgramSurveyData:
       \ Numbers (PTINs) and Electronic Filing Identification Numbers (EFINs) and for\
       \ failing to disclose the use of a paid tax return preparer.  Third, the proposal\
       \ would increase the limitations period during which the penalty for a failure\
-      \ to furnish the preparer’s identifying number may be assessed from three years\
-      \ to six years.  Fourth, the proposal would clarify the Secretary’s authority\
+      \ to furnish the preparer's identifying number may be assessed from three years\
+      \ to six years.  Fourth, the proposal would clarify the Secretary's authority\
       \ to regulate the conduct and suitability of persons who participate in the\
       \ authorized e-file program, including setting standards and imposing sanctions\
       \ to protect the integrity of the e-file program.  \n\n2. Increase Oversight\
@@ -536,7 +536,7 @@ ProgramSurveyData:
       \ changes over the years aimed at providing more effective tools for managing\
       \ RTCs.  For the FY 2025 budget submission, the Administration included the\
       \ following proposals: \n\n1. Expand and increase Penalties for Return Preparation\
-      \ and E-filing - The proposal would increase and expand the IRS’s authority\
+      \ and E-filing - The proposal would increase and expand the IRS's authority\
       \ to address noncompliance or inappropriate behavior by paid tax return preparers\
       \ and e-file providers.  First, it would increase the penalty amounts that apply\
       \ to paid tax return preparers for willful, reckless or unreasonable understatements,\
@@ -545,9 +545,9 @@ ProgramSurveyData:
       \ of Preparer Tax Identification Numbers (PTINs) and Electronic Filing Identification\
       \ Numbers (EFINs) and for failing to disclose the use of a paid tax return preparer.\
       \  Third, the proposal would increase the limitations period during which the\
-      \ penalty for a failure to furnish the preparer’s identifying number may be\
+      \ penalty for a failure to furnish the preparer's identifying number may be\
       \ assessed from three years to six years.  Fourth, the proposal would clarify\
-      \ the Secretary’s authority to regulate the conduct and suitability of persons\
+      \ the Secretary's authority to regulate the conduct and suitability of persons\
       \ who participate in the authorized e-file program, including setting standards\
       \ and imposing sanctions to protect the integrity of the e-file program.  \n\
       \n2. Increase Oversight of Paid Tax Return Preparers - The proposal would amend\
@@ -746,11 +746,11 @@ ProgramSurveyData:
       for Tax Year (TY) 2021, under the American Rescue Plan Act of 2021 (ARPA), as
       part of the COVID-19 pandemic assistance programs. The changes to the CDCTC
       were temporary, applying only to TY 2021. The short-term nature of this program
-      limits the IRS’s ability to calculate improper payment estimates. To generate
+      limits the IRS's ability to calculate improper payment estimates. To generate
       an improper payment estimate, the IRS needs to conduct comprehensive audits
-      over a large sample of tax returns, requiring at least three years’ worth of
-      data to ensure accuracy. However, because ARPA’s changes to the CDCTC were limited
-      to TY 2021, there isn’t enough time or data to create an estimate before the
+      over a large sample of tax returns, requiring at least three years' worth of
+      data to ensure accuracy. However, because ARPA's changes to the CDCTC were limited
+      to TY 2021, there isn't enough time or data to create an estimate before the
       refundable nature of this program ends. Accordingly, the credit has no basis
       for improper payment estimates. In August 2022 Treasury determined that due
       to the short-term nature of these programs, quantifying the amount and rate
@@ -854,7 +854,7 @@ ProgramSurveyData:
       \ at providing more effective tools for managing RTCs.  For the FY 2025 budget\
       \ submission, the Administration included the following proposals in its Budget\
       \ submission: \n\nA. Expand and increase Penalties for Return Preparation and\
-      \ E-filing - The proposal would increase and expand the IRS’s authority to address\
+      \ E-filing - The proposal would increase and expand the IRS's authority to address\
       \ noncompliance or inappropriate behavior by paid tax return preparers and e-file\
       \ providers.  First, it would increase the penalty amounts that apply to paid\
       \ tax return preparers for willful, reckless or unreasonable understatements,\
@@ -863,9 +863,9 @@ ProgramSurveyData:
       \ of Preparer Tax Identification Numbers (PTINs) and Electronic Filing Identification\
       \ Numbers (EFINs) and for failing to disclose the use of a paid tax return preparer.\
       \  Third, the proposal would increase the limitations period during which the\
-      \ penalty for a failure to furnish the preparer’s identifying number may be\
+      \ penalty for a failure to furnish the preparer's identifying number may be\
       \ assessed from three years to six years.  Fourth, the proposal would clarify\
-      \ the Secretary’s authority to regulate the conduct and suitability of persons\
+      \ the Secretary's authority to regulate the conduct and suitability of persons\
       \ who participate in the authorized e-file program, including setting standards\
       \ and imposing sanctions to protect the integrity of the e-file program.  \n\
       \nB. Increase Oversight of Paid Tax Return Preparers - The proposal would amend\
@@ -1180,7 +1180,7 @@ ProgramSurveyData:
       \ changes over the years aimed at providing more effective tools for managing\
       \ RTCs.  For the FY 2025 budget submission, the Administration included the\
       \ following proposals:\n\n1. Expand and increase Penalties for Return Preparation\
-      \ and E-filing - The proposal would increase and expand the IRS’s authority\
+      \ and E-filing - The proposal would increase and expand the IRS's authority\
       \ to address noncompliance or inappropriate behavior by paid tax return preparers\
       \ and e-file providers.  First, it would increase the penalty amounts that apply\
       \ to paid tax return preparers for willful, reckless or unreasonable understatements,\
@@ -1189,9 +1189,9 @@ ProgramSurveyData:
       \ of Preparer Tax Identification Numbers (PTINs) and Electronic Filing Identification\
       \ Numbers (EFINs) and for failing to disclose the use of a paid tax return preparer.\
       \  Third, the proposal would increase the limitations period during which the\
-      \ penalty for a failure to furnish the preparer’s identifying number may be\
+      \ penalty for a failure to furnish the preparer's identifying number may be\
       \ assessed from three years to six years.  Fourth, the proposal would clarify\
-      \ the Secretary’s authority to regulate the conduct and suitability of persons\
+      \ the Secretary's authority to regulate the conduct and suitability of persons\
       \ who participate in the authorized e-file program, including setting standards\
       \ and imposing sanctions to protect the integrity of the e-file program.  \n\
       \n2. Increase Oversight of Paid Tax Return Preparers - The proposal would amend\

@@ -2,7 +2,7 @@
 Agency: OPM
 Agency_Name: Office of Personnel Management
 Data_By_Year:
-- Agency_Needs_Satisfied: Using the existing corrective actions, RS’s improper payment
+- Agency_Needs_Satisfied: Using the existing corrective actions, RS's improper payment
     rate is 0.37 percent which is well below the OMB 10 percent threshold. Improper
     payments include both overpayments and underpayments. The improper payment rate
     for overpayments was 0.28 percent.
@@ -19,12 +19,12 @@ Data_By_Year:
     \ deficiencies.  \n\nDelayed reporting or sometimes no reporting by the annuitant's\
     \ family or other sources, can result in an improper payment.  OPM conducts two\
     \ matches to detect deaths that are unreported or delayed reporting of deaths.\
-    \  The Consolidated Death Match (CDM) is compared with OPM’s annuity roll weekly\
+    \  The Consolidated Death Match (CDM) is compared with OPM's annuity roll weekly\
     \ to identify annuitants who are reported as deceased by the SSA. The Validated\
     \ Agency Match System processes the death information in order to terminate Federal\
     \ benefits and prevent subsequent improper payments. Collection actions are initiated\
     \ for any overpayments that are discovered. The SSA Death Master File (DMF) match\
-    \ is conducted yearly and is also compared with OPM’s annuity roll and the SSA\
+    \ is conducted yearly and is also compared with OPM's annuity roll and the SSA\
     \ Death Master File (DMF).  \n\nThe improper payment rate decreased from FY 2021\
     \ to FY 2022 which demonstrates the effectiveness of the current corrective actions.\
     \   \n"
@@ -103,13 +103,13 @@ Data_By_Year:
       family members and other sources to officially report the annuitant's death.  However,
       OPM conducts surveys and matches to mitigate potential improper payments resulting
       from these events. OPM conducts two matches to identify discrepancies that may
-      exist between the OPM annuity roll and the Social Security Administration’s
-      (SSA) pay system. The Consolidated Death Match (CDM) is compared with OPM’s
+      exist between the OPM annuity roll and the Social Security Administration's
+      (SSA) pay system. The Consolidated Death Match (CDM) is compared with OPM's
       annuity roll weekly to identify annuitants who are reported as deceased by SSA.
       The Validated Agency Match System processes the death information in order to
       terminate Federal benefits and prevent subsequent improper payments. Collection
       actions are initiated for any overpayments that are discovered. The SSA Death
-      Master File (DMF) match is conducted yearly and is also compared with OPM’s
+      Master File (DMF) match is conducted yearly and is also compared with OPM's
       annuity roll and the SSA Death Master File (DMF).
   overpayments_outside:
     Address_Location: 0.0
@@ -131,7 +131,7 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Training
     Completion_Date: FY2024
-    Description_Action_Taken: 'OPM’s annuity calculations have automated and manual
+    Description_Action_Taken: 'OPM''s annuity calculations have automated and manual
       components. The manual components are subject to human error. Errors can include
       entering incorrect effective dates, salary rates, and/or tours of duty, which
       all impact annuity calculations. Identifying specific skill gaps and developing
@@ -167,11 +167,11 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2023 Q4
     Description_Action_Taken: 'RS is aware of the improper payments; however, systemic
-      limitations prevent RS from providing the needed level of specificity. OPM’s
+      limitations prevent RS from providing the needed level of specificity. OPM''s
       systems were not designed or built to perform analyses of vast quantities of
       data. Therefore, based on OMB''s predetermined root cause categories, only the
       category "failure to access data" applies. There are overpayments within the
-      agency’s control that are are the result of annuitant''s family members and
+      agency''s control that are are the result of annuitant''s family members and
       other sources failing to report annuitant''s death. The overpayments are considered
       to be within the agency''s control because RS has access to the death master
       file but does not
@@ -179,18 +179,18 @@ Data_By_Year:
       access for each recurring payment. However, as our on-going internal control
       activities, OPM conducts surveys and matches to mitigate potential improper
       payments resulting from these events. OPM conducts two matches to identify discrepancies
-      that may exist between the OPM annuity roll and the Social Security Administration’s
-      (SSA) pay system. The Consolidated Death Match (CDM) is compared with OPM’s
+      that may exist between the OPM annuity roll and the Social Security Administration''s
+      (SSA) pay system. The Consolidated Death Match (CDM) is compared with OPM''s
       annuity roll weekly to identify annuitants who are reported as deceased by SSA.
       The Validated Agency Match System processes the death information in order to
       terminate Federal benefits and prevent
 
       subsequent improper payments. Collection actions are initiated for any overpayments
       that are discovered. The SSA Death Master File (DMF) match is conducted yearly
-      and is also compared with OPM’s annuity roll and the SSA Death Master File (DMF).
-      OPM also utilizes Treasury''s Do Not Pay Portal to identify annuitants that
-      should have been reported as deceased. Using these mechanisms, in FY 2023 Retirement
-      Services collected $208.5 million in improper payments.'
+      and is also compared with OPM''s annuity roll and the SSA Death Master File
+      (DMF). OPM also utilizes Treasury''s Do Not Pay Portal to identify annuitants
+      that should have been reported as deceased. Using these mechanisms, in FY 2023
+      Retirement Services collected $208.5 million in improper payments.'
     Mitigation_Strategy: atp6_1
   Agency_Needs_Satisfied: Using the existing internal controls, human capital, and
     information systems and other infrastructure RS was able to reduce the Improper
@@ -213,15 +213,15 @@ Data_By_Year:
     Delayed reporting or sometimes no reporting by the annuitant''s family or other
     sources, can result in an improper payment. OPM conducts two matches to detect
     deaths that are unreported or delayed reporting of deaths. The Consolidated Death
-    Match (CDM) is compared with OPM’s annuity roll weekly to identify
+    Match (CDM) is compared with OPM''s annuity roll weekly to identify
 
     annuitants who are reported as deceased by the SSA. The Validated Agency Match
     System processes the death information in order to terminate Federal benefits
     and prevent subsequent improper payments. Collection actions are initiated for
     any overpayments that are discovered. The SSA Death Master File
 
-    (DMF) match is conducted yearly and is also compared with OPM’s annuity roll and
-    the SSA Death Master File (DMF).
+    (DMF) match is conducted yearly and is also compared with OPM''s annuity roll
+    and the SSA Death Master File (DMF).
 
 
     The improper payment rate decreased from FY 2022 to FY 2023 which demonstrates
@@ -320,19 +320,19 @@ Data_By_Year:
     Financial: 0.0
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '224.33'
-    Overpayments_Within_Control_Why: Overpayments within the agency’s control are
+    Overpayments_Within_Control_Why: Overpayments within the agency's control are
       generally the result of antiquated systems that fail to automate the processing
       of available intra-agency data while the payments are being processed. Additionally,
       the outdated systems fail to provide large quantities of specific data in order
       to pinpoint risk areas of improper payments. For example, overpayments occurred
-      because the death data isn’t directly linked to the payment file to allow for
+      because the death data isn't directly linked to the payment file to allow for
       immediate suspension of accounts. The overpayments are considered to be within
-      the agency’s control because RS has access to the death data. The agency has
+      the agency's control because RS has access to the death data. The agency has
       put measures in place to mitigate improper payments to include annuitant surveys
       sent electronically or by mail to solicit eligibility. It also conducts a Consolidated
       Death Match (CDM), comparing the annuity roll to the full death master file
       from SSA on a weekly cadence, suspending and dropping accounts on the list that
-      fail to respond to notices. The agency also utilizes Bureau of Fiscal Services’
+      fail to respond to notices. The agency also utilizes Bureau of Fiscal Services'
       Do Not Pay (DNP) portal, conducting monthly searches of annuitants who are reported
       as deceased through the death data sources (i.e. EVVE-FOD, DOD, DOS, AIS-OBIT,
       AIS-PROB, PACER, DMF-Public), verifying death and stopping further payments.
@@ -368,7 +368,7 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Training
     Completion_Date: FY2025
-    Description_Action_Taken: OPM’s annuity calculations involve both automated and
+    Description_Action_Taken: OPM's annuity calculations involve both automated and
       manual components, the latter being susceptible to human error. Mistakes can
       arise from incorrect entries of effective dates, salary rates, or tours of duty,
       all of which impact annuity calculations. Identifying specific skill gaps and
@@ -391,7 +391,7 @@ Data_By_Year:
       Tool converts information into a confidence score based on the likelihood the
       individual is truly deceased. The Office of Payment Integrity at the Department
       of Treasury then uses the confidence score in combination with payment information
-      within the customer’s dataset to identify the records that have the greatest
+      within the customer''s dataset to identify the records that have the greatest
       potential impact for at-risk dollars.'
     Mitigation_Strategy: app6_1
   - Action_Taken: Completed
@@ -411,14 +411,14 @@ Data_By_Year:
       however, systemic limitations hinder the provision of detailed specificity.
       OPM's systems were not designed to analyze large data sets. Consequently, based
       on OMB's established root cause categories, only "failure to access data" is
-      applicable. Overpayments within the agency’s purview result from family members
+      applicable. Overpayments within the agency's purview result from family members
       or other sources failing to report an annuitant's death. These overpayments
-      are deemed under the agency’s control because RS has access to the Do Not Pay
+      are deemed under the agency's control because RS has access to the Do Not Pay
       file but is unable to search Do Not Pay prior to each recurring payment. Nevertheless,
       OPM engages in ongoing internal control activities, including surveys and data
       matching, to reduce potential improper payments from these occurrences. OPM
       performed the Consolidated Death Match (CDM) to identify discrepancies between
-      the OPM annuity roll and the Social Security Administration’s (SSA) pay system.
+      the OPM annuity roll and the Social Security Administration's (SSA) pay system.
       This weekly match helps identify annuitants reported deceased by the SSA, while
       the Validated Agency Match System processes death information to terminate federal
       benefits and prevent further improper payments. Collection actions are initiated
@@ -510,7 +510,7 @@ Data_By_Year:
     0.38 percent due to existing corrective actions. In the FY 2023 survey, RS projected
     that the Improper Payment Rate and Unknown Payment rate would stay at or below
     0.37 percent for FY 2024. RS successfully met this expectation, maintaining 0.38
-    percent as the tolerable rate. Additionally, RS’s improper payment rate remains
+    percent as the tolerable rate. Additionally, RS's improper payment rate remains
     significantly below the OMB threshold of 10 percent for non-compliance. OPM will
     continue to evaluate current corrective actions to determine if any can be expanded
     to further reduce the improper payment rate.
@@ -636,23 +636,23 @@ Data_By_Year:
     audits and monitoring indicate improvements in payment accuracy and increased
     visibility into error trends, allowing management to further refine corrective
     actions. While some improper and unknown payments persist due to factors outside
-    the agency’s direct control, such as delayed third-party reporting, the actions
+    the agency''s direct control, such as delayed third-party reporting, the actions
     implemented to date are reducing risk exposure and are expected to continue lowering
     improper and unknown payment amounts as modernization efforts mature.'
   Corrective_Actions_Appropriateness: 'OPM performed the Consolidated Death Match
     (CDM) to identify discrepancies between the OPM annuity roll and the Social Security
-    Administration’s (SSA) pay system. This weekly match helps identify annuitants
+    Administration''s (SSA) pay system. This weekly match helps identify annuitants
     reported deceased by the SSA, while the Validated Agency Match System processes
     death information to terminate federal benefits and prevent further improper payments.
     Collection actions are initiated for any discovered overpayments. Additionally,
     OPM utilizes the Treasury''s Do Not Pay Portal to identify annuitants who should
     have been reported deceased.
 
-    OPM’s annuity calculations involve both automated and manual components, the latter
-    being susceptible to human error. Mistakes can arise from incorrect entries of
-    effective dates, salary rates, or tours of duty, all of which impact annuity calculations.
-    Identifying specific skill gaps and developing targeted training can enhance accuracy
-    and reduce improper payments.
+    OPM''s annuity calculations involve both automated and manual components, the
+    latter being susceptible to human error. Mistakes can arise from incorrect entries
+    of effective dates, salary rates, or tours of duty, all of which impact annuity
+    calculations. Identifying specific skill gaps and developing targeted training
+    can enhance accuracy and reduce improper payments.
 
     RS uses the Death Record Confidence Scoring Tool (DRCST), which is an automated
     process that matches data from the Death Master File with the Consolidated Death
@@ -665,7 +665,7 @@ Data_By_Year:
     issued to a deceased payee. The DRC Scoring Tool converts information into a confidence
     score based on the likelihood the individual is truly deceased. The Office of
     Payment Integrity at the Department of the Treasury then uses the confidence score
-    in combination with payment information within the customer’s dataset to identify
+    in combination with payment information within the customer''s dataset to identify
     the records that have the greatest potential impact for at-risk dollars.'
   Corrective_Actions_Proportion: 'An upgrade to the current legacy system is necessary
     to accurately categorize the root causes of improper payments. In FY 2026 OPM,
@@ -735,8 +735,8 @@ Data_By_Year:
     systemic limitations hinder the provision of detailed specificity. OPM's systems
     were not designed to analyze large data sets. Consequently, based on OMB's established
     root cause categories, only "failure to access data" is applicable. Overpayments
-    within the agency’s purview result from family members or other sources failing
-    to report an annuitant's death. These overpayments are deemed under the agency’s
+    within the agency's purview result from family members or other sources failing
+    to report an annuitant's death. These overpayments are deemed under the agency's
     control because RS has access to the Do Not Pay file but is unable to search Do
     Not Pay prior to each recurring payment. Nevertheless, OPM engages in ongoing
     internal control activities, including surveys and data matching, to reduce potential
@@ -782,25 +782,25 @@ Data_By_Year:
     payments; however, system limitations hinder the provision of detailed specificity.
     OPM''s systems were not designed to analyze large data sets. Consequently, based
     on OMB''s established root cause categories, only "failure to access data" is
-    applicable. Overpayments within the agency’s purview result from family members
+    applicable. Overpayments within the agency''s purview result from family members
     or other sources failing to report an annuitant''s death. These overpayments are
-    deemed under the agency’s control because RS has access to the Do Not Pay file
+    deemed under the agency''s control because RS has access to the Do Not Pay file
     but is unable to search Do Not Pay prior to each recurring payment. Nevertheless,
     OPM engages in ongoing internal control activities, including surveys and data
     matching, to reduce potential improper payments from these occurrences. OPM performed
     the Consolidated Death Match(CDM) to identify discrepancies between the OPM annuity
-    roll and the Social Security Administration’s (SSA) pay system. This weekly match
+    roll and the Social Security Administration''s (SSA) pay system. This weekly match
     helps identify annuitants reported deceased by the SSA, while the Validated Agency
     Match System processes death information to terminate federal benefits and prevent
     further improper payments. Collection actions are initiated for any discovered
     overpayments.  Additionally, OPM utilizes the Treasury''s Do Not Pay Portal to
     identify annuitants who should have been reported deceased.
 
-    OPM’s annuity calculations involve both automated and manual components, the latter
-    being susceptible to human error. Mistakes can arise from incorrect entries of
-    effective dates, salary rates, or tours of duty, all of which impact annuity calculations.
-    Identifying specific skill gaps and developing targeted training can enhance accuracy
-    and reduce improper payments.
+    OPM''s annuity calculations involve both automated and manual components, the
+    latter being susceptible to human error. Mistakes can arise from incorrect entries
+    of effective dates, salary rates, or tours of duty, all of which impact annuity
+    calculations. Identifying specific skill gaps and developing targeted training
+    can enhance accuracy and reduce improper payments.
 
     RS plans to use Death Record Confidence Scoring Tool (DRCST). Which is an automated
     process that matches data from the Death Master File with the Consolidated Death
@@ -813,7 +813,7 @@ Data_By_Year:
     issued to a deceased payee. The DRC Scoring Tool converts information into a confidence
     score based on the likelihood the individual is truly deceased. The Office of
     Payment Integrity at the Department of Treasury then uses the confidence score
-    in combination with payment information within the customer’s dataset to identify
+    in combination with payment information within the customer''s dataset to identify
     the records that have the greatest potential impact for at-risk dollars.'
   Corrective_Actions_Proportion: An upgrade to the current legacy system is necessary
     to accurately categorize the root causes of improper payments. RS is currently
@@ -880,8 +880,8 @@ Data_By_Year:
     system limitations hinder the provision of detailed specificity. OPM's systems
     were not designed to analyze large data sets. Consequently, based on OMB's established
     root cause categories, only "failure to access data" is applicable. Overpayments
-    within the agency’s purview result from family members or other sources failing
-    to report an annuitant's death. These overpayments are deemed under the agency’s
+    within the agency's purview result from family members or other sources failing
+    to report an annuitant's death. These overpayments are deemed under the agency's
     control because RS has access to the Do Not Pay file but is unable to search Do
     Not Pay prior to each recurring payment. Nevertheless, OPM engages in ongoing
     internal control activities, including surveys and data matching, to reduce potential

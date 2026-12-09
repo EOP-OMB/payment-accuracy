@@ -28,7 +28,7 @@ Data_By_Year:
     with the improper payments were counseled and provided one-on-one training focused
     on the specific procedural and documentation deficiencies that contributed to
     the overpayments. These actions were effectively implemented and prioritized based
-    on risk and ensured compliance for the remainder of the program’s lifecycle.
+    on risk and ensured compliance for the remainder of the program''s lifecycle.
 
 
     Because the program has ended, all funding has been exhausted, all sampled reviews
@@ -157,7 +157,7 @@ Data_By_Year:
   Unknown_Payments_Rate: 0
   Year: 2025
   detail_IP_Causes: 'The root cause of all identified improper payments for this program
-    was the lender’s inability to substantiate the payment request with sufficient
+    was the lender''s inability to substantiate the payment request with sufficient
     supporting documentation at the time of review. In these cases, required documentation
     was incomplete, insufficient, or did not adequately support the amount requested,
     preventing the agency from fully validating the payment. No improper payments

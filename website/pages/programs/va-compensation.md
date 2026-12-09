@@ -87,13 +87,13 @@ Data_By_Year:
     unknown payments for the first time since FY 2020. In FY 2026, VA''s Senior Accountable
     Official and program personnel will be focused on prevention
 
-    and recovery of overpayments as appropriate. VA’s executive managers to include
+    and recovery of overpayments as appropriate. VA''s executive managers to include
     the Senior Accountable Official for the Compensation Program and
 
     program personnel will be held accountable through annual performance criteria
     contained within their performance plans. Performance criteria will be
 
-    unique to and inclusive of all their duties. Depending on each employee’s responsibilities,
+    unique to and inclusive of all their duties. Depending on each employee''s responsibilities,
     duties can include preventing improper and unknown
 
     payments through effective internal controls, recovering overpayments if appropriate,
@@ -134,7 +134,7 @@ Data_By_Year:
   Unknown_Mitigations_Taken: Audit, Training
   Unknown_Payments_Rate: 0.9405857432331372
   Year: 2025
-  detail_IP_Causes: Overpayments were within the agency’s control and occurred when
+  detail_IP_Causes: Overpayments were within the agency's control and occurred when
     the program failed to access the data/information needed to validate correct beneficiary
     award amounts. In these instances, the Veteran received a higher payment than
     owed for their disability benefit or dependency(spouse/children) status. Underpayments
@@ -185,7 +185,7 @@ Data_By_Year:
     payments and adjudicating new claims timely, VA possesses the internal controls,
     human capital, information systems, and infrastructure needed to sustain improvements,
     including automated decision support tools, enhanced routing logic, and systems
-    that facilitate real‑time data access and error tracking.
+    that facilitate real-time data access and error tracking.
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: "VA updates corrective action\
     \ plans annually based on testing results, and no less than quarterly, to ensure\
@@ -202,7 +202,7 @@ Data_By_Year:
     \ This discovery highlighted potential existing issues affecting the benefit.\
     \ VA also completed a Systems Compliance and Operational Performance Evaluation\
     \ to pinpoint areas needing improvement, with a focus on over- and under-evaluations\
-    \ – two of the most common errors identified during FY 2025 testing. As a result\
+    \ - two of the most common errors identified during FY 2025 testing. As a result\
     \ of the Systems Compliance and Operational Performance Evaluation review, system\
     \ enhancements were implemented to reduce rating evaluation errors caused by insufficient\
     \ supporting medical evidence.\n\nIn FY 2027, VA will also conduct an effectiveness\
@@ -357,7 +357,7 @@ Data_By_Year:
     \ titles or performance metrics for establishing and maintaining internal controls\
     \ or identifying and recovering overpayments. Payment integrity functions are\
     \ dispersed geographically across the continental United States as well as outside\
-    \ the Continental United States and extend well beyond VA’s finance employees.\
+    \ the Continental United States and extend well beyond VA's finance employees.\
     \ For example, a Veterans Service Representative is responsible for developing\
     \ claims to support the rating decision process while also making benefit calculations.\
     \ \n\nVA actively monitors the progress programs made in improving payment integrity\
@@ -371,7 +371,7 @@ Data_By_Year:
     \ for effectiveness both informally by discussing testing results and corrective\
     \ actions in regularly scheduled meetings with programs executive managers and/or\
     \ staff as well as formal effectiveness reviews in accordance with VA Financial\
-    \ Policy. In July 2026, the Government Accountability Office evaluated VA’s process\
+    \ Policy. In July 2026, the Government Accountability Office evaluated VA's process\
     \ of evaluating effectiveness using established benchmarks and found no deficiencies\
     \ or areas of improvement. These measures ensure that payment integrity remains\
     \ a visible and prioritized responsibility among management and staff throughout\

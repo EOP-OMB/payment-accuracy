@@ -77,7 +77,7 @@ detail_Additional_IP_Information: MSPB reviewed its payment activities, includin
   payments.
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
-detail_DNP_Discussion: MSPB uses Treasury’s Do Not Pay system through its financial
+detail_DNP_Discussion: MSPB uses Treasury's Do Not Pay system through its financial
   service provider, which validates vendor data weekly to identify prohibited vendors
   and potential matches. Improper payments or awards have not been an identified issue
   for MSPB; therefore, no measurable reduction is attributable to Do Not Pay. The

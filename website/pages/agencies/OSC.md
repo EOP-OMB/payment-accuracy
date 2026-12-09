@@ -73,7 +73,7 @@ detail_Additional_IP_Information: OSC utilizes a shared service provider, DOI/IB
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
 detail_DNP_Discussion: Our shared service provider utilizes the DNP portal from Treasury.
-  Specifically, IBC utilizes the “Online Search” and “Continuous Monitoring” services
+  Specifically, IBC utilizes the "Online Search" and "Continuous Monitoring" services
   that help identify suppliers that may need to be inactivated in OFF and help prevent
   improper payments based on this data.
 detail_DNP_Frequency_Identify: My agency did not identify any incorrect information
@@ -81,8 +81,8 @@ detail_DNP_Reduced: 'Yes'
 detail_DNP_Used: 'Yes'
 detail_Disposition_of_Funds: null
 detail_Executive_Summary: OSC is compliant with the Payment Integrity Information
-  Act (PIIA) through a variety of methods. OSC utilizes Department of Interior – Interior
-  Business Center’s (IBC) Oracle Federal Financials (OFF) shared services solution
+  Act (PIIA) through a variety of methods. OSC utilizes Department of Interior - Interior
+  Business Center's (IBC) Oracle Federal Financials (OFF) shared services solution
   to create and maintain our financial management processes and business solutions,
   which aids greatly in this process. Namely, IBC utilizes the DNP Portal, Death Screening,
   TIN validation, and Bank Account Verification.

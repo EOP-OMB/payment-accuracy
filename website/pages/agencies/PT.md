@@ -44,25 +44,25 @@ Unknown_Payments_Rate_Min: 0
 Unknown_Payments_Rates: '[]'
 Years_Available:
 - 2026
-detail_Additional_IP_Information: The Presidio Trust (“Trust”) does not have congressionally
-  defined “programs”. The Trust is a government corporation established by the Presidio
-  Trust Act, 16 U.S.C.§460bb note (“Trust Act”), to manage the leasing, maintenance,
+detail_Additional_IP_Information: The Presidio Trust ("Trust") does not have congressionally
+  defined "programs". The Trust is a government corporation established by the Presidio
+  Trust Act, 16 U.S.C.Sec. 460bb note ("Trust Act"), to manage the leasing, maintenance,
   rehabilitation, repair, and improvement of property within the Presidio of San Francisco,
   a national park site. The Trust operates like a business to manage complex park,
   business, leasing, and real estate development operations.   All responses in this
-  plan are in reference to this single purpose or “program”. (The Trust has no programs
+  plan are in reference to this single purpose or "program". (The Trust has no programs
   in the Federal Program Inventory or reported on PaymentAccuracy.gov).
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
 detail_DNP_Discussion: The Trust has a centralized payment certification process within
-  its Accounting Department and uses the Department of Treasury’s Do Not Pay (DNP)
+  its Accounting Department and uses the Department of Treasury's Do Not Pay (DNP)
   services as part of its payment integrity controls. During supplier setup, Accounting
-  conducts a DNP eligibility search before a supplier is entered into the Trust’s
+  conducts a DNP eligibility search before a supplier is entered into the Trust's
   financial management system, screening against applicable data sources including
   death and federal exclusion records.  In addition, the Trust submits payment files
-  weekly to Treasury’s Payment Automation Manager (PAM) for payment verification,
+  weekly to Treasury's Payment Automation Manager (PAM) for payment verification,
   where payment requests are screened for potential eligibility and payment issues
-  before disbursement. These controls supplement the Trust’s other pre-certification
+  before disbursement. These controls supplement the Trust's other pre-certification
   controls, including verification of funds availability, payment and payee information,
   taxpayer identification information, and applicable Treasury account information.
 detail_DNP_Frequency_Identify: My agency did not identify any incorrect information
@@ -74,9 +74,9 @@ detail_Executive_Summary: "The Presidio Trust maintains internal controls design
   \ to significant improper payments in accordance with the Payment Integrity Information\
   \ Act of 2019 (PIIA) and applicable OMB guidance. \n\nTo maintain payment integrity,\
   \ the Trust uses the Treasury Do Not Pay services and submits payment files weekly\
-  \ to Treasury’s Payment Automation Manager (PAM) for payment verification, where\
+  \ to Treasury's Payment Automation Manager (PAM) for payment verification, where\
   \ payment requests are screened for potential eligibility and payment issues before\
-  \ disbursement. These controls supplement the Trust’s other pre-certification controls,\
+  \ disbursement. These controls supplement the Trust's other pre-certification controls,\
   \ including verification of funds availability, payment and payee information, taxpayer\
   \ identification information, and applicable Treasury account information.\n\nThe\
   \ Trust is compliant and has not identified programs or activities susceptible to\

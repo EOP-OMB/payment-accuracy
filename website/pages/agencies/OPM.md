@@ -136,17 +136,17 @@ Risks:
     Program_Name: Federal Employees Health Benefits - Community Rated Carriers
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Federal Employees Health Benefits - Experience Rated Carriers
     Slug: opm-federal-employees-health-benefits-experience-rated-carri-510c90c7
-    Susceptible: 'No'
+    Susceptible: 'Yes'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Federal Employees’ Group Life Insurance (FEGLI)
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Federal Retirement Services
     Slug: opm-federal-retirement-services
@@ -156,7 +156,7 @@ Risks:
     Program_Name: Payroll - Office of Personnel Management
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Purchase Cards - Office of Personnel Management
     Slug: null
@@ -187,7 +187,7 @@ detail_DNP_Discussion: "OPM's Retirement Services (RS) uses the Do Not Pay (DNP)
   \ in conjunction with other methods, monthly to detect, prevent, and reduce improper\
   \ payments. OPM's RS Fraud Analysts access the DNP portal monthly, pulling nationally\
   \ reported deaths of annuitants through the following death data sources: Department\
-  \ of State(DOS); Department of War (DOW); American Infosource (AIS) – Probate, American\
+  \ of State(DOS); Department of War (DOW); American Infosource (AIS) - Probate, American\
   \ Infosource (AIS) - Obituary; and the full Death Master File (DMF). There were\
   \ over 40,000 hits/names/payments reviewed in FY 2026. All hits/names/payments were\
   \ verified by Fraud Analysts through open and closed source investigative tools.\
@@ -198,9 +198,9 @@ detail_DNP_Discussion: "OPM's Retirement Services (RS) uses the Do Not Pay (DNP)
   \ the Federal Employees Health Benefits (FEHB) and PSHB Programs use the Do Not\
   \ Pay (DNP) portal once a year, in February/March, to check new carrier applicants.\
   \ There were no new carrier applicants in FY2026, so neither the FEHB nor PSHB used\
-  \ DNP to check new carrier applicants in 2026. OPM’s review is not based on individual\
+  \ DNP to check new carrier applicants in 2026. OPM's review is not based on individual\
   \ transactions with specific dollar amounts. OPM neither prevented nor recovered\
-  \ any improper payments by using DNP.\n\nBeginning September 2026, HI’s use of DNP\
+  \ any improper payments by using DNP.\n\nBeginning September 2026, HI's use of DNP\
   \ expanded to include:\nUse of the Death Record Confidence Scoring Tool (DRCST):\
   \ To support fraud, waste, and abuse (FWA) efforts, HI uses DRCST, accessed through\
   \ the DNP portal, to identify potentially deceased members and providers whose records\
@@ -212,7 +212,7 @@ detail_DNP_Discussion: "OPM's Retirement Services (RS) uses the Do Not Pay (DNP)
   \ the OPM OIG investigates provider fraud and administers debarments and suspensions\
   \ of providers from the FEHB and PSHB Programs. HI is using the DNP to verify that\
   \ providers associated with the program are not on the exclusion lists. These new\
-  \ uses started in September of 2026 and thus haven’t yielded cost savings as of\
+  \ uses started in September of 2026 and thus haven't yielded cost savings as of\
   \ this time."
 detail_DNP_Frequency_Identify: Monthly
 detail_DNP_Reduced: 'Yes'
@@ -222,9 +222,9 @@ detail_Executive_Summary: "OPM is committed to advancing a transparent, accounta
   \ and collaborative financial management environment to fulfill its federal requirements\
   \ and provide stakeholders with accessible and actionable financial information.\
   \ An essential part of this commitment is the continuous improvement of payment\
-  \ accuracy in OPM’s programs and robust internal controls. OPM continues to implement\
+  \ accuracy in OPM's programs and robust internal controls. OPM continues to implement\
   \ solutions to prevent, detect, and reduce improper payments while reducing its\
-  \ stakeholders’ unnecessary administrative burden. OPM's Inspector General concluded\
+  \ stakeholders' unnecessary administrative burden. OPM's Inspector General concluded\
   \ that the agency was compliant with the Payment Integrity Information Act of 2019\
   \ (PIIA) in the most recent compliance audit. PIIA requires the agency to review\
   \ and assess all programs and activities with annual outlays greater than $10,000,000\
@@ -234,20 +234,20 @@ detail_Executive_Summary: "OPM is committed to advancing a transparent, accounta
   \ In FY 2026 OPM conducted improper payments risk assessments for two programs.\
   \ All programs analyzed this FY remained Phase I programs. OPM continues to only\
   \ have two Phase II programs; Retirement Services and Federal Employee Health Benefits\
-  \ Experience Rated Carriers.\n\nOPM Retirement Services’ improper payment rate is\
+  \ Experience Rated Carriers.\n\nOPM Retirement Services' improper payment rate is\
   \ 0.33 percent.  The improper payment rate after including the unknown rate also\
-  \ is 0.33 percent – the unknow rate is small enough that it does not increase the\
+  \ is 0.33 percent - the unknow rate is small enough that it does not increase the\
   \ improper payment rate. Retirement Services is under the tolerable improper payment\
   \ rate, which is 0.38 percent. Retirement Services is aware of the improper payment\
   \ drivers; however, systemic limitations prevent RS from providing the OIG survey's\
-  \ requested level of specificity. OPM’s systems were not designed or built to perform\
+  \ requested level of specificity. OPM's systems were not designed or built to perform\
   \ analysis of vast quantities of data. Additionally, some overpayments result from\
   \ family members and other sources failing to report annuitant deaths. That said,\
   \ as a part of our on-going internal control activities, OPM: (1) conducts surveys\
   \ and matches to mitigate potential improper payments resulting from these events,\
   \ (2) conducts a match to identify discrepancies that may exist between the OPM\
-  \ annuity roll and the Social Security Administration’s (SSA) pay system, (3) Compares\
-  \ the Death Match (DM) with OPM’s annuity roll weekly to identify annuitants who\
+  \ annuity roll and the Social Security Administration's (SSA) pay system, (3) Compares\
+  \ the Death Match (DM) with OPM's annuity roll weekly to identify annuitants who\
   \ are reported as deceased by SSA, (4) using the Validated Agency Match System,\
   \ processes the death information and terminates Federal benefits thereby preventing\
   \ subsequent improper payments, and (5) utilizes Treasury's Do Not Pay Portal to\
@@ -263,7 +263,7 @@ detail_Executive_Summary: "OPM is committed to advancing a transparent, accounta
   \ audit resolution process. Through structural safeguards and this oversight, HI\
   \ has maintained a proper payment rate of over 99% for its Phase 2 program for each\
   \ year that program has produced statistically valid estimates.\n\nPHASE 1 PROGRAMS\n\
-  HI has 2 Phase 1 Activities and performed 2 risk assessments in 2026. HI’s Community-Rated\
+  HI has 2 Phase 1 Activities and performed 2 risk assessments in 2026. HI's Community-Rated\
   \ Activity is a Phase 1 Activity. This Activity last had a risk assessment in 2026,\
   \ which found the Activity is not susceptible to significant improper payments.\
   \ The time frame for the risk assessment was 2025. This Activity is monitored in\
@@ -273,10 +273,10 @@ detail_Executive_Summary: "OPM is committed to advancing a transparent, accounta
   \ in 2026, which found the Activity is not susceptible to significant improper payments.\
   \ The time frame for the risk assessment was 2025. This Activity is monitored in\
   \ off-cycle years through contract compliance audits by the OIG and annual performance\
-  \ assessments.\n\nPHASE 2 PROGRAMS\nHI has 1 Phase 2 Activity. HI’s Experience-Rated\
+  \ assessments.\n\nPHASE 2 PROGRAMS\nHI has 1 Phase 2 Activity. HI's Experience-Rated\
   \ (ER) Activity is a Phase 2 Activity. This Activity is reporting a statistically\
   \ valid improper payment estimate for the second consecutive year and is working\
-  \ to establish a baseline. The ER Activity’s estimated improper payment (IP) and\
+  \ to establish a baseline. The ER Activity's estimated improper payment (IP) and\
   \ unknown payment (UP) amount is $303,792,643 which results in an estimated IP and\
   \ UP rate of 0.43%. This is an increase of $208,961,723 and 0.29% from the estimates\
   \ reported for FY2025. \n\nHI has only two years of statistically valid IP data\
@@ -284,17 +284,17 @@ detail_Executive_Summary: "OPM is committed to advancing a transparent, accounta
   \ absence of baseline data, HI has been able to identify a number of factors that\
   \ contributed to the increase of improper payments reported for the ER Activity.\
   \ \n\nOne significant factor was the inability of one Carrier to complete the required\
-  \ sampling and testing. HI treated the entire value of the Carrier’s outlays as\
+  \ sampling and testing. HI treated the entire value of the Carrier's outlays as\
   \ unknown payments, thereby increasing the total combined IP and UP amount by $96,247,931\
-  \ and rate by 0.14%. The Carrier’s failure to report as required will be considered\
-  \ as part of the evaluation of the Carrier’s Plan Performance Assessment. If the\
+  \ and rate by 0.14%. The Carrier's failure to report as required will be considered\
+  \ as part of the evaluation of the Carrier's Plan Performance Assessment. If the\
   \ Carrier cannot come into compliance in future years, HI may take additional remedial\
-  \ actions with respect to this Carrier. \n\nIn addition to the individual Carrier’s\
-  \ impact on HI’s rate, HI reported an increase in improper payments due to a variety\
+  \ actions with respect to this Carrier. \n\nIn addition to the individual Carrier's\
+  \ impact on HI's rate, HI reported an increase in improper payments due to a variety\
   \ of carrier specific issues experienced during the year. These include implementation\
   \ of the Postal Service Health Benefits (PSHB) Program which affected enrollment,\
   \ eligibility, pharmacy processing and administrative expense allocations. In some\
-  \ instances, Carriers’ increases were due to platform migration issues, and other\
+  \ instances, Carriers' increases were due to platform migration issues, and other\
   \ non-recurring events. \n\nThe primary causes of IPs identified are human errors,\
   \ system errors and recordkeeping errors. Primary corrective actions include training\
   \ and process changes to eliminate primary root causes of the identified improper\
@@ -318,7 +318,7 @@ detail_Recovery_Audits_Skipped: 'No'
 detail_Recovery_Justifications_Audits: null
 detail_Recovery_Not_Cost_Effective_Justification: HI does not have a single centralized
   system for the payment of claims. OPM contracts with carriers who provide health
-  benefits to enrolled FEHB members. OPM’s existing recovery mechanisms provide an
+  benefits to enrolled FEHB members. OPM's existing recovery mechanisms provide an
   efficient and effective means for identifying and recovering payments, so HI has
   determined that separate recovery audits would not be cost-effective. Carriers are
   required to maintain robust internal controls to identify and recover overpayments.

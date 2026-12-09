@@ -66,7 +66,7 @@ DHS,Federal Emergency Management Agency - Emergency Management Baseline Assessme
 DHS,Federal Emergency Management Agency - Emergency Management Performance Grants,97.042
 DHS,Federal Emergency Management Agency - Emergency Operations Center Community Project Grants,97.052
 DHS,Federal Emergency Management Agency - Federal Insurance & Mitigation Administration: Claims and Non-Claims,97.022
-DHS,Federal Emergency Management Agency - Federation Internationale de Football Association World Cup Grant Program,97.160
+DHS,Federal Emergency Management Agency - Fédération Internationale de Football Association World Cup Grant Program,97.160
 DHS,Federal Emergency Management Agency - Fire Management Assistance Grant Program,97.046
 DHS,Federal Emergency Management Agency - Flood Mitigation Assistance,97.029
 DHS,Federal Emergency Management Agency - Funeral Assistance,97.050
@@ -101,12 +101,12 @@ DHS,Federal Emergency Management Agency - Safeguarding Tomorrow through Ongoing 
 DHS,Federal Emergency Management Agency - Securing the Cities Program,97.106
 DHS,Federal Emergency Management Agency - Severe Repetitive Loss Program,97.110
 DHS,Federal Emergency Management Agency - Shelter and Services Program,97.141
-DHS,Federal Emergency Management Agency - Shelter and Services Program - Competitive,97.149
+DHS,Federal Emergency Management Agency - Shelter and Services Program – Competitive,97.149
 DHS,Federal Emergency Management Agency - State Border Security Reinforcement Fund,97.159
 DHS,Federal Emergency Management Agency - Targeted Violence and Terrorism Prevention,97.132
 DHS,Federal Emergency Management Agency - Training Grants,97.005
 DHS,Federal Emergency Management Agency - Transit Security Grant Program,97.075
-DHS,Federal Emergency Management Agency - United States Fire Administration,97.043
+DHS,Federal Emergency Management Agency – United States Fire Administration,97.043
 DHS,Federal Emergency Management Agency - Urban Search and Rescue,97.025
 DHS,Immigration and Customs Enforcement - Homeland Security Investigations - CyberTipline,97.076
 DHS,Science and Technology Directorate - Centers of Excellence,97.061
@@ -456,7 +456,7 @@ DOI,"Cooperative Endangered Species Conservation Fund, United States Fish and Wi
 DOI,Cooperative Inspection Agreements with States and Tribes,15.222
 DOI,Cooperative Landscape Conservation,15.669
 DOI,Cooperative Management of Ebey's Landing National Historical Reserve.,15.956
-DOI,Cooperative Research and Training Programs - Resources of the National Park System ,15.945
+DOI,Cooperative Research and Training Programs – Resources of the National Park System ,15.945
 DOI,Cooperative Research Units,15.812
 DOI,Cooperative Watershed Management,15.554
 DOI,Crow Tribe Water Rights Settlement,15.556
@@ -651,7 +651,7 @@ DOI,San Joaquin River Restoration,15.555
 DOI,Save America's Treasures,15.929
 DOI,Science and Technology Projects Related to Coal Mining and Reclamation,15.255
 DOI,Secure Rural Schools and Community Self-Determination ,15.234
-DOI,SECURE Water Act - Research Agreements ,15.560
+DOI,SECURE Water Act – Research Agreements ,15.560
 DOI,September 11 National Memorial Trail,15.991
 DOI,"Services to Indian Children, Elderly and Families",15.025
 DOI,Small Surface Water and Groundwater Storage Projects,15.074
@@ -699,7 +699,7 @@ DOI,Water Resources Development Act,15.581
 DOI,Water Resources on Indian Lands ,15.037
 DOI,Water Storage Enhancement,15.574
 DOI,Water Use and Data Research,15.981
-DOI,WaterSMART (Sustain and Manage America's Resources for Tomorrow) ,15.507
+DOI,WaterSMART (Sustain and Manage America’s Resources for Tomorrow) ,15.507
 DOI,WaterSMART Drought Response Program ,15.590
 DOI,WaterSMART Enhancing Water Resources Projects ,15.579
 DOI,White Mountain Apache Tribe Rural Water System,15.558
@@ -885,7 +885,7 @@ DOL,Employment & Training Administration - Workforce Data Quality Initiative,17.
 DOL,Employment & Training Administration - Youth Activities,17.259
 DOL,Employment & Training Administration - YouthBuild,17.274
 DOL,International Labor Affairs Bureau,17.401
-DOL,Mine Health and Safety and Safety Counseling and Technical Assistance,17.601
+DOL,Mine Health and Safety Counseling and Technical Assistance,17.601
 DOL,Mine Safety and Health Administration - Brookwood-Sago Grant,17.603
 DOL,Mine Safety and Health Administration - Mine Health and Safety Project Grants,17.600
 DOL,Mine Safety and Health Administration - Safety and Health Cooperative Grants,17.604
@@ -899,7 +899,7 @@ DOL,Office of Workers' Compensation - Longshore and Harbor Workers Compensation,
 DOL,Veterans Employment Training Service - Homeless Veterans' Reintegration Program,17.805
 DOL,Veterans Employment Training Service - Jobs for Veterans State Grants,17.801
 DOL,Veterans Employment Training Service - Transition Assistance Program Employment Workshop,17.807
-DOL,Women's Bureau - Women in Apprenticeship and Nontraditional Occupations Technical Assistance,17.701
+DOL,Women’s Bureau - Women in Apprenticeship and Nontraditional Occupations Technical Assistance,17.701
 DOL,Women's Bureau,17.700
 DOT,FAA Air Transportation Centers of Excellence,20.109
 DOT,FAA Aircraft Pilots Workforce Development Grant Program,20.111
@@ -930,7 +930,7 @@ DOT,FHWA Exploratory Advanced Research (EAR) Program,20.221
 DOT,FHWA Federal Lands Access Program,20.224
 DOT,FHWA Federal Lands Transportation Program,20.260
 DOT,FHWA Garrett A. Morgan Technology and Transportation Education Program,20.293
-DOT,Federal Highway Administration Highway Planning and Construction,20.205
+DOT,FHWA Highway Planning and Construction,20.205
 DOT,FHWA Highway Research & Development Program,20.225
 DOT,FHWA Highway Safety Improvement Program,20.272
 DOT,FHWA Highway Training & Education Local Technical Assistance (504b),20.294
@@ -1177,7 +1177,7 @@ ED,Adult Education National Leadership Activities,84.191
 ED,American History and Civics Education,84.422
 ED,American Overseas Research Centers,84.274
 ED,Business and International Education Projects,84.153
-ED,Career and Technical Education -- National Programs,84.051
+ED,Career and Technical Education - National Programs,84.051
 ED,Centers for International Business Education,84.220
 ED,Civil Rights Training and Advisory Services (also known as Equity Assistance Centers),84.004
 ED,Directed Grants and Awards,84.417
@@ -1339,12 +1339,12 @@ EXIM,Medium-Term Authorizations,31.007
 EXIM,Short-Term Authorizations,31.007
 FCC,FCC Emergency Connectivity Fund (ECF),32.009
 FCC,FCC Secured & Trusted Communications Network Reimbursement Program (STCNRP),32.010
-FCC,Universal Service Fund – Connected Care Pilot Program,32.007
+FCC,Universal Service Fund - Connected Care Pilot Program,32.007
 FCC,Universal Service Fund – Cybersecurity Pilot Program,32.012
 FCC,Universal Service Fund - High Cost Legacy,32.002
-FCC,Universal Service Fund – High Cost Modernized,32.002
+FCC,Universal Service Fund - High Cost Modernized,32.002
 FCC,Universal Service Fund – Lifeline,32.003
-FCC,Universal Service Fund – Rural Health Care,32.005
+FCC,Universal Service Fund - Rural Health Care,32.005
 FCC,Universal Service Fund - Schools and Libraries,32.004
 GCRC,Gulf Coast Ecosystem Restoration Council Comprehensive Plan Component Program,87.051
 GCRC,Gulf Coast Ecosystem Restoration Council Oil Spill Impact Program,87.052
@@ -1418,17 +1418,16 @@ HHS,Medicare Fee-For-Service (FFS),57.006
 HHS,Medicare Fee-For-Service (FFS),93.774
 HHS,Medicare Fee-For-Service (FFS),93.773
 HHS,Medicare Fee-For-Service (FFS),93.774
-HHS,Medicare Fee-For-Service (FFS),93.774
-HHS,Medicare Fee-For-Service (FFS),93.773
-HHS,Medicare Fee-For-Service (FFS),93.774
-HHS,Medicare Fee-For-Service (FFS),93.774
-HHS,Medicare Fee-For-Service (FFS),93.774
-HHS,Medicare Fee-For-Service (FFS),93.774
-HHS,Medicare Fee-For-Service (FFS),93.774
 HHS,Medicare Prescription Drug Benefit (Part D),93.770
+HHS,Medicare Fee-For-Service (FFS),93.773
 HHS,Money Follows the Person Rebalancing Demonstration,93.791
-HHS,Cooperative Agreement to Support Navigators in Federally-facilitated Exchanges,93.332
+HHS,Medicare Fee-For-Service (FFS),93.774
+HHS,Medicare Fee-For-Service (FFS),93.774
 HHS,1332 State Innovation Waivers,93.423
+HHS,Medicare Fee-For-Service (FFS),93.774
+HHS,Medicare Fee-For-Service (FFS),93.774
+HHS,Medicare Fee-For-Service (FFS),93.774
+HHS,Medicare Fee-For-Service (FFS),93.774
 HHS,State Survey Certification of Health Care Providers and Suppliers (Title XIX) Medicaid,93.796
 HHS,State Survey and Certification of Health Care Providers and Suppliers (Title XVIII) Medicare,93.777
 HHS,Indian Health Service Community Health Aide Program,93.382
@@ -1436,7 +1435,7 @@ HHS,Special Diabetes Program for Indians Diabetes Prevention and Treatment Proje
 HHS,Indian Health Service Behavioral Health Programs,93.654
 HHS,Public Health Nursing,93.383
 HHS,Urban Indian Health Services,93.193
-HHS,Adavanced Research Projects Agency for Health (ARPA-H),93.384
+HHS,Advanced Research Projects Agency for Health (ARPA-H),93.384
 HHS,Child Health and Human Development Extramural Research,93.865
 HHS,National Center for Advancing Translational Sciences,93.350
 HHS,Research and Training in Complementary and Integrative Health,93.213
@@ -1468,7 +1467,7 @@ HHS,Protection and Advocacy for Individuals with Mental Illness,93.138
 HHS,Opioid STR,93.788
 HHS,Block Grants for Prevention and Treatment of Substance Abuse,93.959
 HHS,Family Violence Prevention and Services/Culturally Specific Domestic Violence and Sexual Violence Services,93.496
-HHS,ARRA - Emergency Contingency Fund for Temporary Assistance for Needy Families (TANF) State Program,93.714
+HHS,ARRA – Emergency Contingency Fund for Temporary Assistance for Needy Families (TANF) State Program,93.714
 HHS,Child Care Disaster Relief,93.489
 HHS,Child Support Enforcement Demonstrations and Special Projects,93.601
 HHS,Demonstration Grants for Domestic Victims of Human Trafficking,93.327
@@ -1478,8 +1477,8 @@ HHS,Refugee and Entrant Assistance Targeted Assistance Grants,93.584
 HHS,Tribal Work Grants,93.594
 HHS,U.S. Repatriation,93.579
 HHS,"Welfare Reform Research, Evaluations and National Studies",93.595
-HHS,Empowering Older Adults and Adults with Disabilities through Chronic Disease Self-Management Education Programs - financed by Prevention and Public Health Funds (PPHF),93.734
-HHS,Elder Justice Act - Adult Protective Services,93.698
+HHS,Empowering Older Adults and Adults with Disabilities through Chronic Disease Self-Management Education Programs – financed by Prevention and Public Health Funds (PPHF),93.734
+HHS,Elder Justice Act – Adult Protective Services,93.698
 HHS,Evidence-Based Falls Prevention Programs Financed Solely by Prevention and Public Health Funds (PPHF),93.761
 HHS,Medicare Enrollment Assistance Program,93.071
 HHS,"Public Health Response, Forecasting, and Analytic Capacities Related to Disease Outbreaks, Epidemics, and Pandemics",93.823
@@ -1589,8 +1588,8 @@ HHS,Child Health and Human Development Extramural Research Projects,93.HDR
 HHS,Child Health and Human Development Implementing a Maternal health and PRegnancy Outcomes Vision for Everyone (IMPROVE) Initiative,93.HDM
 HHS,Child Health and Human Development Other Research,93.HDT
 HHS,Child Health and Human Development Research Centers,93.HDC
-HHS,Child Health and Human Development Research Training - Individual Awards,93.HDD
-HHS,Child Health and Human Development Research Training - Institutional Awards,93.HDN
+HHS,Child Health and Human Development Research Training – Individual Awards,93.HDD
+HHS,Child Health and Human Development Research Training – Institutional Awards,93.HDN
 HHS,Child Health and Human Development Small Business Innovation Research & Small Business Technology Transfer Research,93.HDS
 HHS,"Protecting and Improving Health Globally: Building and Strengthening Public Health Impact, Systems, Capacity and Security",93.318
 HHS,"Protecting and Improving Health Globally: Building and Strengthening Public Health Impact, Systems, Capacity and Security",93.318
@@ -1660,10 +1659,10 @@ HHS,Emergency Medical Services for Children,93.127
 HHS,Emergency System for Advance Registration of Volunteer Health Professionals,93.089
 HHS,Emerging Infections Programs,93.317
 HHS,Emerging Infections Sentinel Networks,93.860
-HHS,Ending the HIV Epidemic:  A Plan for America - Ryan White HIV/AIDS Program Parts A and B,93.686
+HHS,Ending the HIV Epidemic:  A Plan for America — Ryan White HIV/AIDS Program Parts A and B,93.686
 HHS,Engaging State and Local Emergency Management Agencies to Improve Ability to Prepare for and Respond to All - Hazards Events,93.684
 HHS,Enhance the Ability of Emergency Medical Services (EMS) to transport patients with highly infectious diseases (HID),93.878
-HHS,Enhancing the Logical Observation Identifiers Names and Codes (LOINC) Standard to meet U.S. Interoperability Needs,93.346
+HHS,Enhancing the Logical Observation Identifiers Names and Codes (LOINC®) Standard to meet U.S. Interoperability Needs,93.346
 HHS,Environmental Health,93.113
 HHS,Nurse Corps Scholarship,93.303
 HHS,Nurse Corps Scholarship,93.303
@@ -1713,14 +1712,14 @@ HHS,Grants to Provide Outpatient Early Intervention Services with Respect to HIV
 HHS,Grants to States for Loan Repayment,93.165
 HHS,Grants to States for Operation of State Offices of Rural Health,93.913
 HHS,Grants to States to Support Oral Health Workforce Activities,93.236
-HHS,Hazardous Substances Research and Training Program - Other Research,93.SR0
-HHS,Hazardous Substances Research and Training Program - Research Centers,93.SRP
+HHS,Hazardous Substances Research and Training Program – Other Research,93.SR0
+HHS,Hazardous Substances Research and Training Program – Research Centers,93.SRP
 HHS,National Health Service Corps Loan Repayment,93.162
 HHS,National Health Service Corps Loan Repayment,93.162
 HHS,Hazardous Substances Research and Training Program - Research Projects,93.SRR
-HHS,Hazardous Substances Research and Training Program - SBIR,93.SRS
-HHS,Hazardous Waste Worker Health and Safety Training Program - Other Research,93.WTP
-HHS,Hazardous Waste Worker Health and Safety Training Program - SBIR,93.WTS
+HHS,Hazardous Substances Research and Training Program – SBIR,93.SRS
+HHS,Hazardous Waste Worker Health and Safety Training Program – Other Research,93.WTP
+HHS,Hazardous Waste Worker Health and Safety Training Program – SBIR,93.WTS
 HHS,Health Care and Public Health (HPH) Sector Information Sharing and Analysis Organization (ISAO),93.893
 HHS,Health Careers Opportunity Program (HCOP),93.822
 HHS,Health Data Access Program (HeDAP),93.695
@@ -1895,14 +1894,14 @@ HHS,Native American Programs,93.612
 HHS,Native Public Health Resilience,93.00P
 HHS,Native Public Health Resilience Planning,93.682
 HHS,Networking2Save: CDC's National Network Approach to Preventing and Controlling Tobacco-related Cancers in Special Populations,93.431
-HHS,Neurosciences and Neurological Disorders - Other Research (OR),93.NS4
-HHS,Neurosciences and Neurological Disorders - Research Centers (RC),93.NS3
-HHS,Neurosciences and Neurological Disorders - Research Projects (RP),93.NS1
-HHS,Neurosciences and Neurological Disorders - SBIR-STTR (SB),93.NS2
-HHS,"Neurosciences and Neurological Disorders - Training, Individual (TR)",93.NS5
+HHS,Neurosciences and Neurological Disorders – Other Research (OR),93.NS4
+HHS,Neurosciences and Neurological Disorders – Research Centers (RC),93.NS3
+HHS,Neurosciences and Neurological Disorders – Research Projects (RP),93.NS1
+HHS,Neurosciences and Neurological Disorders – SBIR-STTR (SB),93.NS2
+HHS,"Neurosciences and Neurological Disorders – Training, Individual (TR)",93.NS5
 HHS,Family Violence Prevention and Services/Discretionary,93.592
 HHS,Family Violence Prevention and Services/Discretionary,93.592
-HHS,"Neurosciences and Neurological Disorders - Training, Institutional (TI)",93.NS6
+HHS,"Neurosciences and Neurological Disorders – Training, Institutional (TI)",93.NS6
 HHS,NIEHS Hazardous Waste Worker Health and Safety Training,93.142
 HHS,NIEHS Superfund Hazardous Substances Basic Research and Education,93.143
 HHS,NIH Office of Data Science Strategy (ODSS),93.DSS
@@ -1912,13 +1911,13 @@ HHS,NIH Office of Research on Women's Health - ORWH,93.WHR
 HHS,Family Violence Prevention and Services/State Domestic Violence Coalitions,93.591
 HHS,Family Violence Prevention and Services/State Domestic Violence Coalitions,93.591
 HHS,NIH Tribal Health Research Office (THRO),93.THR
-HHS,NIMHD Research - Congressional Mandates,93.1CM
-HHS,NIMHD Research - Other Research (OR),93.10R
-HHS,NIMHD Research - Research Centers (RC),93.1RC
+HHS,NIMHD Research – Congressional Mandates,93.1CM
+HHS,NIMHD Research – Other Research (OR),93.10R
+HHS,NIMHD Research – Research Centers (RC),93.1RC
 HHS,NIMHD Research - Research Projects (RP),93.1RP
-HHS,NIMHD Research - SBIR/STTR (SB),93.1SB
-HHS,"NIMHD Research - Training, Individual (TR)",93.1TR
-HHS,"NIMHD Research - Training, Institutional (TI)",93.1T1
+HHS,NIMHD Research – SBIR/STTR (SB),93.1SB
+HHS,"NIMHD Research – Training, Individual (TR)",93.1TR
+HHS,"NIMHD Research – Training, Institutional (TI)",93.1T1
 HHS,Nurse Anesthetist Traineeship,93.124
 HHS,"Nurse Education, Practice Quality and Retention Grants",93.359
 HHS,Flexible Funding Model - Infrastructure Development and Maintenance for State Manufactured Food Regulatory Programs,93.367
@@ -2085,7 +2084,7 @@ HHS,Telehealth Technical Assistance,93.481
 HHS,Telehealth Training and Workforce Development,93.482
 HHS,"The Healthy Brain Initiative: Technical Assistance to Implement Public Health Actions related to Cognitive Health, Cognitive Impairment, and Caregiving at the State and Local Levels",93.334
 HHS,The National Cardiovascular Health Program,93.426
-HHS,The National Institute of Neurological Disorders and Stroke (NINDS) Helping to End Addiction Long-term (HEAL) Initiative,93.HEA
+HHS,The National Institute of Neurological Disorders and Stroke (NINDS) Helping to End Addiction Long-term® (HEAL) Initiative,93.HEA
 HHS,The Reduction of Issuer Burden Through Technology Grant Program and The Health Insurance Enforcement and Consumer Protections Grant Program,93.881
 HHS,The State Flexibility to Stabilize the Market Grant Program,93.413
 HHS,The Undiagnosed Disease Network,93.UDN
@@ -2114,7 +2113,7 @@ HHS,Voting Access for Individuals with Disabilities-Grants for Protection and Ad
 HHS,Well-Integrated Screening and Evaluation for Women Across the Nation (WISEWOMAN),93.436
 HHS,Youth Regional Treatment Center Aftercare Programs,93.00B
 HHS,988 and Behavioral Health Crisis Services Programs,93.00R
-HHS,A Comprehensive Approach to Good Health and Wellness in Indian County - financed solely by Prevention and Public Health,93.762
+HHS,A Comprehensive Approach to Good Health and Wellness in Indian County – financed solely by Prevention and Public Health,93.762
 HHS,State Court Improvement Program,93.586
 HHS,State Court Improvement Program,93.586
 HHS,State Court Improvement Program,93.586
@@ -2135,17 +2134,17 @@ HHS,Affordable Care Act Program for Early Detection of Certain Medical Condition
 HHS,Telehealth Programs,93.211
 HHS,Telehealth Programs,93.211
 HHS,AIDS Education and Training Centers (AETC) Program,93.484
-HHS,Alcohol Research Programs - Other Research,93.AA5
-HHS,Alcohol Research Programs - Research Centers,93.AA6
-HHS,Alcohol Research Programs - Research Projects,93.AA1
-HHS,Alcohol Research Programs - SBIR/STTR,93.8NB
-HHS,"Alcohol Research Programs - Training, Individual",93.AA3
+HHS,Alcohol Research Programs – Other Research,93.AA5
+HHS,Alcohol Research Programs – Research Centers,93.AA6
+HHS,Alcohol Research Programs – Research Projects,93.AA1
+HHS,Alcohol Research Programs – SBIR/STTR,93.8NB
+HHS,"Alcohol Research Programs – Training, Individual",93.AA3
 HHS,Trans-NIH Research Support,93.310
 HHS,Trans-NIH Research Support,93.310
 HHS,Trans-NIH Research Support,93.310
 HHS,Trans-NIH Research Support,93.310
 HHS,Trans-NIH Research Support,93.310
-HHS,"Alcohol Research Programs - Training, Institutional",93.AA4
+HHS,"Alcohol Research Programs – Training, Institutional",93.AA4
 HHS,Alzheimer's Disease Demonstration Grants to States,93.051
 HHS,Alzheimer's Disease Initiative: Specialized Supportive Services Project (ADI-SSS) thru Prevention and Public Health Funds (PPHF),93.763
 HHS,"Analyses, Research and Studies to Address the Impact of CMS' Programs on American Indian/Alaska Native (AI/AN) Beneficiaries and the Health Care System Serving these Beneficiaries",93.341
@@ -2155,6 +2154,7 @@ HHS,"Arthritis, Musculoskeletal and Skin Diseases Research - Other Research (OR)
 HHS,"Arthritis, Musculoskeletal and Skin Diseases Research - Research Centers (RC)",93.AR5
 HHS,"Arthritis, Musculoskeletal and Skin Diseases Research - Research Projects",93.AR1
 HHS,"Arthritis, Musculoskeletal and Skin Diseases Research - Training Individual (TR)",93.AR3
+HHS,Cooperative Agreement to Support Navigators in Federally-facilitated Exchanges,93.332
 HUD,Choice Neighborhoods Implementation Grants,14.889
 HUD,Choice Neighborhoods Planning Grants ,14.892
 HUD,Choice Neighborhoods Planning Grants ,14.892
@@ -2246,6 +2246,8 @@ HUD,Section 8 Moderate Rehabilitation Single Room Occupancy,14.249
 HUD,Self-Help Homeownership Opportunity Program,14.247
 HUD,Supportive Housing for Persons with Disabilities,14.181
 HUD,Supportive Housing for Persons with Disabilities,14.181
+HUD,Supportive Housing for the Elderly,14.157
+HUD,Supportive Housing for the Elderly,14.157
 HUD,Supportive Housing for the Elderly,14.157
 HUD,Tenant Education and Outreach Program,14.322
 HUD,Veterans Housing Rehabilitation and Modification Program,14.278
@@ -2347,7 +2349,7 @@ NASA,Planetary Science Research,43.001
 NASA,Radioisotope Power,43.001
 NASA,Responsive Science Initiative (RSI),43.001
 NASA,RMB-ARMD Programmatic Reimbursables,43.009
-NASA,RMB_ESMD Institution (706Q),43.009
+NASA,RMB‑ESMD Institution (706Q),43.009
 NASA,RMB-ESMD Programmatic Program,43.009
 NASA,RMB-OIG Institution (171G),43.009
 NASA,RMB-Reim Space Tech Programmatic Program (446T),43.009
@@ -2378,13 +2380,13 @@ NASA,Surface Infrastructure & Expl Cap (703Q),43.012
 NASA,Technology Demonstration,43.012
 NASA,Technology Maturation,43.012
 NASA,Transformative Aero Concepts Program,43.002
-NASA,Transformative Aero Concepts Program,43.003
+NASA,xEVA and Human Surface Mobility Program,43.003
 NBRC,Northern Border Regional Development,90.601
 NCUA,Community Development Revolving Loan Fund Program for Credit Unions (CDLRF),44.002
 NEA,Promotion of the Arts - Grants and Partnerships,45.025
 NEA,Promotion of the Arts - Grants and Partnerships,45.201
 NEA,Promotion of the Arts - Grants and Partnerships,45.024
-NEA,National Endowment for the Humanities Collaborative Research,45.035
+NEH,National Endowment for the Humanities Collaborative Research,45.035
 NEH,Promotion of the Humanities Challenge Grants,45.130
 NEH,Promotion of the Humanities Division of Preservation and Access,45.149
 NEH,Promotion of the Humanities Federal/State Partnership,45.129
@@ -2928,7 +2930,7 @@ USDA,Nutrition Assistance for Puerto Rico,10.566
 USDA,School Breakfast Program,10.553
 USDA,Senior Farmers Market Nutrition Program,10.576
 USDA,"WIC Special Supplemental Nutrition Program for Women, Infants, and Children",10.557
-USDA,Summer Food Service Program for Children,10.559
+USDA,Summer Food Service Program for Children ,10.559
 USDA,Supplemental Nutrition Assistance Program,10.551
 USDA,Emergency Food Assistance Program (Food Commodities),10.569
 USDA,Food for Education,10.608
@@ -2939,7 +2941,6 @@ USDA,Snow Survey and Water Supply Forecasting,10.907
 USDA,Soil Survey,10.903
 USDA,Urban Agriculture and Innovative Production Grants Program (UAIP),10.935
 USDA,Water Bank Program,10.929
-USDA,Rural Development Policy Public Service and Leadership Development Program,10.996
 USDA,Federal Crop Insurance Corporation (FCIC),10.450
 USDA,Intermediary Relending Program,10.767
 USDA,Section 538 Rural Rental Housing Guaranteed Loans,10.438
@@ -3016,8 +3017,8 @@ USDA,Emergency Relief Program,10.964
 USDA,Emergency Relief Program 2022,10.979
 USDA,Emergency Relief Program Outreach Education and Technical Assistance,10.975
 USDA,Emergency Watershed Protection Program,10.923
-USDA,Emergency Watershed Protection Program - Disaster Relief Appropriations Act,10.927
-USDA,Emergency Watershed Protection Program - Floodplain Easements & Disaster Relief Appropriations Act,10.928
+USDA,Emergency Watershed Protection Program – Disaster Relief Appropriations Act,10.927
+USDA,Emergency Watershed Protection Program – Floodplain Easements & Disaster Relief Appropriations Act,10.928
 USDA,Emerging Markets Program,10.603
 USDA,Environmental Quality Incentives Program,10.912
 USDA,Faculty Exchange Program,10.613
@@ -3052,7 +3053,7 @@ USDA,Farm Service Agency (FSA) Texas 1944 Water Treaty Grant,10.126
 USDA,"Farm Service Agency (FSA) Urban Agriculture and Urban County Committee Outreach, Technical Assistance, and Education",10.971
 USDA,Farm to School Grant Program,10.575
 USDA,Farm to School State Formula Grant,10.645
-USDA,Farmers' Market Supplemental Nutrition Assistance Program Support Grants,10.545
+USDA,Farmers’ Market Supplemental Nutrition Assistance Program Support Grants,10.545
 USDA,Feral Swine Eradication and Control Pilot Program,10.934
 USDA,Child and Adult Care Food Program,10.558
 USDA,Food Safety Grants,10.585
@@ -3062,7 +3063,7 @@ USDA,Food Loss and Waste Reduction,10.292
 USDA,Foreign Market Development Cooperator Program,10.600
 USDA,Fresh Fruit and Vegetable Program,10.582
 USDA,Hazardous Waste Management,10.125
-USDA,Heirs' Property Relending Program,10.128
+USDA,Heirs’ Property Relending Program,10.128
 USDA,International Agricultural Education Fellowship Program,10.619
 USDA,Livestock Forage Disaster Program,10.089
 USDA,Market Access Program,10.601
@@ -3076,7 +3077,7 @@ USDA,Natural Resources Conservation Service (NRCS) Conservation Security Program
 USDA,Natural Resources Conservation Service (NRCS) Farm and Ranch Lands Protection Program,10.913
 USDA,Natural Resources Conservation Service (NRCS) Gulf Coast Ecosystem Restoration Council Comprehensive Plan Component Program,10.936
 USDA,Natural Resources Conservation Service (NRCS) Office of Urban Agriculture and Innovative Production,10.940
-USDA,Natural Resources Conservation Service (NRCS) People's Garden Initiative Cooperative Agreements Program,10.939
+USDA,Natural Resources Conservation Service (NRCS) People’s Garden Initiative Cooperative Agreements Program,10.939
 USDA,Natural Resources Conservation Service (NRCS) Wetlands Reserve Program ,10.072
 USDA,Natural Resources Conservation Service (NRCS) Wildlife Habitat Incentive Program,10.914
 USDA,Norman E. Borlaug International Agricultural Science and Technology Fellowship,10.777
@@ -3138,7 +3139,7 @@ USDA,Infrastructure Investment and Job Act Joint Fire Science Program (Research 
 USDA,International Forestry Programs,10.684
 USDA,Research Joint Venture and Cost Reimbursable Agreements,10.707
 USDA,Good Neighbor Authority,10.691
-USDA,Bipartisan Infrastructure Law - Removal and Production of Flammable Vegetation to Produce Biochar and Innovative Wood Products,10.733
+USDA,Bipartisan Infrastructure Law – Removal and Production of Flammable Vegetation to Produce Biochar and Innovative Wood Products,10.733
 USDA,Community Wood Energy and Wood Innovation Program,10.708
 USDA,Cooperative Forest Road Agreements,10.705
 USDA,Cooperative Forestry Assistance,10.664
@@ -3201,7 +3202,7 @@ USDA,Gus Schumacher Nutrition Incentive Program,10.331
 USDA,Renewable Resources Extension Act,10.515
 USDA,Rural Health and Safety Education Competitive Grants Program,10.516
 USDA,Smith-Lever Extension Funding,10.511
-USDA,"Special Supplemental Nutrition Program for Women, Infants, and Children - National Workforce Strategy Development",10.244
+USDA,"Special Supplemental Nutrition Program for Women, Infants, and Children — National Workforce Strategy Development",10.244
 USDA,Tribal Colleges Extension Programs,10.517
 USDA,"Women and Minorities in Science, Technology, Engineering, and Mathematics Fields",10.318
 USDA,Crop Protection and Pest Management Competitive Grants Program,10.329
@@ -3387,7 +3388,6 @@ VA,VA U.S. Paralympics Monthly Assistance Allowance Program,64.037
 VA,Veteran and Spouse Transitional Assistance Grant Program (VSTAGP),64.058
 VA,Veteran Rapid Retraining Assistance Program (VRRAP),64.130
 VA,Veteran Readiness and Employment,64.116
-VA,Veteran Readiness and Employment,64.116
 VA,Veterans Cemetery Grants Program,64.203
 VA,Veterans Compensation for Non-Service-Connected Disability for Veterans,64.104
 VA,Veterans Dependency and Indemnity Compensation for Service-Connected Death,64.110
@@ -3409,4 +3409,5 @@ USDA,Supplemental Disaster Relief Program,10.988
 USDA,Emergency Livestock Relief Program 2023 and 2024 Flood and Wildfire,10.987
 USDA,Price Loss Coverage Program,10.112
 USDA,Agriculture Risk Coverage Program,10.113
-HHS,21st Century Cures Act - Beau Biden Cancer Moonshot,93.353
+HHS,21st Century Cures Act – Beau Biden Cancer Moonshot,93.353
+USDA,Rural Development Policy Public Service and Leadership Development Program,10.996

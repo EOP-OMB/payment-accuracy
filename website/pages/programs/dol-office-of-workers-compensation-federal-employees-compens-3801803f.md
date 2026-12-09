@@ -40,7 +40,7 @@ Data_By_Year:
     does not have
 
     direct control over the amount of adjudicated fraud that occurs each year. Due
-    to agency success in uncovering fraud and OIG’s successful prosecution of high-dollar
+    to agency success in uncovering fraud and OIG''s successful prosecution of high-dollar
     cases, court ordered adjudicated amounts may continue to rise on average before
     dropping as these fraudsters are caught.
 
@@ -82,16 +82,16 @@ Data_By_Year:
     from work. If a beneficiary fails to submit requested medical reports, or the
     medical evidence shows the beneficiary is able to return to work or full recovered,
     the program may suspend or terminate benefits. However, statutory and regulatory
-    barriers limit the program’s ability to stop or adjust payments based on a medical
+    barriers limit the program''s ability to stop or adjust payments based on a medical
     review without due process. The compensation payments would continue until a final
     decision is issued.
 
     '
   Tolerable_Rate_Not_Determined_Reason: The program remains committed to reducing
-    its’ IPs by focusing on identifying, reporting and implementing new policies to
+    its' IPs by focusing on identifying, reporting and implementing new policies to
     reduce areas of vulnerabilities, however, due to some of these actions the rate
-    will remain at a base level. DOL’s Office of Workers’ Compensation (OWCP) estimates
-    that the FECA program’s IP rate will increase in FY 2023, due to FECA’s increased
+    will remain at a base level. DOL's Office of Workers' Compensation (OWCP) estimates
+    that the FECA program's IP rate will increase in FY 2023, due to FECA's increased
     capacity to root out what is considered fraudulent IPs.
   Unknown_Payments_Rate: 0.11151742374226477
   Unknown_Why: 'The program is unable to discern whether the payment was proper or
@@ -99,7 +99,7 @@ Data_By_Year:
     various elements of payments. The beneficiaries employing Federal agency, is required
     to provide all salary information when a claim for wage-loss is submitted. In
     most instances, the information provided by the Federal employing agency is incomplete
-    or inaccurate. This highlights the ongoing challenges facing the program’s payment
+    or inaccurate. This highlights the ongoing challenges facing the program''s payment
     process, namely reliance on reporting by other Federal agencies to provide accurate
     information.
 
@@ -198,7 +198,7 @@ Data_By_Year:
   Future_Outlook_Reduction_Vs_Estimated: The improper payment rate includes adjudicated
     fraud as established by the courts and averaged over the last three years. OWCP
     does not have direct control over the amount of adjudicated fraud that occurs
-    each year. Due to agency success in uncovering fraud and OIG’s successful prosecution
+    each year. Due to agency success in uncovering fraud and OIG's successful prosecution
     of high-dollar cases, court ordered adjudicated amounts may continue to rise on
     average before dropping as these fraudsters are caught.
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
@@ -242,15 +242,15 @@ Data_By_Year:
     from work. If a beneficiary fails to submit requested medical reports, or the
     medical evidence shows the beneficiary is able to return to work or full recovered,
     the program may suspend or terminate benefits. However, statutory and regulatory
-    barriers limit the program’s ability to stop or adjust payments based on a medical
+    barriers limit the program's ability to stop or adjust payments based on a medical
     review without due process. The compensation payments would continue until a final
     decision is issued.
   Tolerable_Rate_Not_Determined_Reason: 'The program remains committed to reducing
-    its’ IPs by focusing on identifying, reporting and implementing new policies to
-    reduce areas of vulnerabilities, however, due to some of these actions the rate
-    will remain at a base level. DOL’s Office of Workers’ Compensation (OWCP) estimates
-    that the FECA program’s IP rate will increase in FY 2024, due to FECA’s increased
-    capacity to root out what is
+    its'' IPs by focusing on identifying, reporting and implementing new policies
+    to reduce areas of vulnerabilities, however, due to some of these actions the
+    rate will remain at a base level. DOL''s Office of Workers'' Compensation (OWCP)
+    estimates that the FECA program''s IP rate will increase in FY 2024, due to FECA''s
+    increased capacity to root out what is
 
     considered fraudulent IPs.'
   Underpayment_Mitigations_Planned: Training
@@ -449,7 +449,7 @@ Data_By_Year:
     disability from work.  If a beneficiary fails to submit requested medical reports,
     or the medical evidence shows the beneficiary can return to work or full recovered,
     the program may suspend or terminate benefits.  However, statutory and regulatory
-    barriers limit the program’s ability to stop or adjust payments based on medical
+    barriers limit the program's ability to stop or adjust payments based on medical
     review without due process.  The compensation payments would continue until a
     final decision is issued.
   Tolerable_Rate_Not_Determined_Reason: The program remains committed to reducing
@@ -473,7 +473,7 @@ Data_By_Year:
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '2.94'
     Overpayments_Within_Control_Why: Payments are within agency control because they
-      are either issued directly by program staff or through the agency’s contractor,
+      are either issued directly by program staff or through the agency's contractor,
       which utilizes a system programmed to the specifications of the agency.  Throughout
       the year, the agency conducts audits of both internal and system processes to
       identify issues.  The agency has staff with duties focused on reviewing payment
@@ -619,18 +619,18 @@ Data_By_Year:
   Underpayment_Mitigations_Taken: Training
   Unknown_Payments_Rate: 0
   Year: 2025
-  detail_IP_Causes: "The program’s improper and unknown payments are broken down into\
+  detail_IP_Causes: "The program's improper and unknown payments are broken down into\
     \ 3 categories; medical payments; compensation payments and rolling 3-year average\
     \ of adjudicated fraud.\n\nThe program utilizes a medical bill pay contractor\
     \ to process claims for reimbursement for services. The bill pay system is automated\
     \ and coded to process reimbursements based on inputs from providers and staff,\
     \ which may include miss keyed data elements.  \nCompensation payments determined\
     \ to be improper, or unknown are caused by a lack of available data to support\
-    \ dependency and marital status determinations.  Another cause is the program’s\
+    \ dependency and marital status determinations.  Another cause is the program's\
     \ inability to access payrate information from payroll service providers and benefit\
     \ payments being made by other federal agencies.\n\nAdjudicated fraud is determined\
     \ by the courts, and the program has no control over the amount of restitution\
-    \ awarded each year.  However, the program’s Program Integrity Unit (PIU) plays\
+    \ awarded each year.  However, the program's Program Integrity Unit (PIU) plays\
     \ an integral role in identifying fraud through different types of audit procedures\
     \ and collaborates with the OIG community and Department of Justice to pursue\
     \ civil and criminal charges, whenever appropriate."
@@ -762,18 +762,18 @@ Data_By_Year:
   Underpayment_Mitigations_Taken: Training
   Unknown_Payments_Rate: 0
   Year: 2026
-  detail_IP_Causes: "The program’s improper and unknown payments are broken down into\
+  detail_IP_Causes: "The program's improper and unknown payments are broken down into\
     \ 3 categories; medical payments; compensation payments and rolling 3-year average\
     \ of adjudicated fraud.  \n\nThe program utilizes a medical bill pay contractor\
     \ to process claims for reimbursement for services.  The bill pay system is automated\
     \ and coded to process reimbursements based on inputs from providers and staff,\
     \ which may include miss keyed data elements.   \n \nCompensation payments determined\
     \ to be improper, or unknown are caused by a lack of available data to support\
-    \ dependency and marital status determinations.  Another cause is the program’s\
+    \ dependency and marital status determinations.  Another cause is the program's\
     \ inability to access payrate information from payroll service providers and benefit\
     \ payments being made by other federal agencies.  \nAdjudicated fraud is determined\
     \ by the courts, and the program has no control over the amount of restitution\
-    \ awarded each year.  \n\nHowever, the program’s Program Integrity Unit (PIU)\
+    \ awarded each year.  \n\nHowever, the program's Program Integrity Unit (PIU)\
     \ plays an integral role in identifying fraud through different types of audit\
     \ procedures and collaborates with the OIG community and Department of Justice\
     \ to pursue civil and criminal charges, whenever appropriate.  \n"

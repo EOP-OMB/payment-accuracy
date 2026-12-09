@@ -52,7 +52,7 @@ Data_By_Year:
     \ and collect on claims. State agencies use various methods to collect claims.\
     \ The two primary methods are allotment reduction and the Federal debt collection\
     \ programs such as the Treasury Offset Program (TOP). Allotment reduction is when\
-    \ the household’s benefits are reduced each month to collect the claim. Allotment\
+    \ the household's benefits are reduced each month to collect the claim. Allotment\
     \ reduction is the primary collection method for households that continue to participate\
     \ in SNAP. \nState agencies refer delinquent claims to the TOP. This is the most\
     \ effective collection method for households that no longer participate in SNAP.\
@@ -69,7 +69,7 @@ Data_By_Year:
     \ management objectives. With this information, FNS can identify the types, frequency,\
     \ and scope of problems that are occurring and target resources to correcting\
     \ the problems. \nFNS regional offices conduct Recipient Claims Management Evaluation\
-    \ Reviews (RCMERs) which examine a State agency’s or local SNAP office’s operations\
+    \ Reviews (RCMERs) which examine a State agency's or local SNAP office's operations\
     \ to determine compliance with Federal SNAP requirements governing establishment\
     \ and collection of SNAP claims. The review focuses on recipient claim establishment\
     \ activities, including recoupment and collection, TOP procedures, and quality\
@@ -80,7 +80,7 @@ Data_By_Year:
     \ \nOne example of technical assistance conducted in FY 2021 to help prevent improper\
     \ payments and ensure those that do occur are promptly detected and recovered\
     \ involved verification of household earned income. State agencies are required\
-    \ to verify a household’s gross non-exempt income prior to certification in all\
+    \ to verify a household's gross non-exempt income prior to certification in all\
     \ cases. States typically meet this requirement for earned income, a common top\
     \ driver of errors year to year, by requesting that the household provide documentary\
     \ evidence such as pay stubs. In addition, many States consult a third-party income\
@@ -831,11 +831,11 @@ Data_By_Year:
     \ to address payment error rates that exceed six percent, a standard established\
     \ by law. States are responsible for developing and implementing their own CAPs\
     \ to address program deficiencies that resulted in high improper payment rates.\
-    \ State CAPs are based on each State’s own root cause analysis. State agencies\
+    \ State CAPs are based on each State's own root cause analysis. State agencies\
     \ follow FNA guidance and conduct their own root cause analysis to identify the\
     \ sources, magnitude, and causes of deficiencies leading to improper payments.\
     \ As States conduct their root cause analysis, they are encouraged to request\
-    \ technical assistance from FNA’s regional offices in interpreting data and identifying\
+    \ technical assistance from FNA's regional offices in interpreting data and identifying\
     \ root causes.\n\nIn addition, the Food and Nutrition Act of 2008, as amended,\
     \ provides disincentives in the form of financial penalties to encourage States\
     \ to accurately issue SNAP benefits and maintain low improper payment rates. \n\
@@ -843,7 +843,7 @@ Data_By_Year:
     \ Working Families Tax Cuts Act (Public Law 119-21) requiring certain States to\
     \ fund a portion of SNAP benefits they issue based on their payment error rate.\
     \ This change is designed to incentivize States to make more accurate benefit\
-    \ payments. Matching requirements are based on a State’s payment error rate and\
+    \ payments. Matching requirements are based on a State's payment error rate and\
     \ range from a State share of 0 to 15 percent of program allotments. Requirements\
     \ generally begin in Fiscal Year (FY) 2028."
   Corrective_Actions_Proportion: The Food and Nutrition Administration (FNA) will
@@ -910,7 +910,7 @@ Data_By_Year:
     of ideas and information. This line item also provides funding for the Federal
     Quality Control (QC) system and computer systems designed to provide states with
     greater access to Supplemental Nutrition Assistance Program (SNAP) integrity tools.
-    These activities are a core part of USDA’s program integrity investments.
+    These activities are a core part of USDA''s program integrity investments.
 
 
     For the FY 2027 budget submission, FNA requested $8,727,000, an increase of $237,000,

@@ -104,7 +104,7 @@ Data_By_Year:
     transportation-related expenses. The Department currently uses Defense Travel
     System (DTS) for its temporary travel and Integrated Automated Travel System (IATS)
     for its permanent travel. The Department is currently in the process of replacing
-    the DTS with SAP Concur – MyTravel, a commercial-of-the-shelf solution. This system
+    the DTS with SAP Concur - MyTravel, a commercial-of-the-shelf solution. This system
     migration is anticipated to greatly reduce the occurrence of improper payments
     once fully deployed across the Department.
   Program_Design_or_Structural_Issue: 238.25
@@ -130,7 +130,7 @@ Data_By_Year:
     that has been approved by the DoD OIG to produce more reliable estimates and sufficient
     sample sizes by testing higher and lower risk payment types accordingly. This
     new formula and process will produce estimates that are more reliable and streamline
-    the Department’s efforts to achieve Payment Integrity Information Act (PIIA) Compliance
+    the Department's efforts to achieve Payment Integrity Information Act (PIIA) Compliance
     during the FY 2023 Payment Integrity compliance audit. Once the Department has
     DoD OIG confirmed reliable estimates; the Department will be able to establish
     effective and cost beneficial tolerable rates for the Payment Integrity programs.
@@ -138,7 +138,7 @@ Data_By_Year:
   Unknown_Payments_Rate: 0.11231115901784844
   Unknown_Why: The vast majority of DoD unknown payments are due to the traveler failing
     to upload the receipt for various travel expenses (most commonly lodging, rental
-    car, and airfare) to the Department’s travel system (Defense Travel System or
+    car, and airfare) to the Department's travel system (Defense Travel System or
     DTS). A valid receipt shows the name of the entity providing the goods/services,
     the dates that the goods/services were provided, the price, any tax levied, the
     total amount due, and must indicate that the total amount was paid. Hence, a missing
@@ -200,8 +200,8 @@ Data_By_Year:
     Description_Action_Taken: Periodic training conducted at military bases and mandatory
       training provided to approving officials.  Every four months, the Army conducted
       a Travel PIIA Program collaborative session with the Army Commands, Army Service
-      Component Commands, Direct Report Units and Field Army’s Lead Defense Travel
-      Administrators (LDTA).  Twice a year, the Army command’s G-8 GS-15, Colonel
+      Component Commands, Direct Report Units and Field Army's Lead Defense Travel
+      Administrators (LDTA).  Twice a year, the Army command's G-8 GS-15, Colonel
       or Chief of Staff equivalent attends with their respective LDTA.  In these two
       sessions during DTS testing year, the USAFMCOM Army Financial Services (AFS)
       Director addressed and emphasized the significance of the travel PIIA program,
@@ -302,11 +302,11 @@ Data_By_Year:
     receipt for substantiating travel-related expenses.  The pillars of travel pay
     (the traveler, reviewing official and approving official), particularly the reviewing
     and approving officials, must ensure travelers provide valid documentations to
-    support proper reimbursements for the traveler’s expenses incurred in the performance
+    support proper reimbursements for the traveler's expenses incurred in the performance
     of official/business travel missions.  Approving/Certifying Officials failing
     to identify vendor invalid receipts and verifying adherence to Department of Defense
     (DoD) Regulations prior to approving travel expenses exacerbates the underlying
-    issues associated with the DoD’s reliance on Travel Pay record-keeping systems
+    issues associated with the DoD's reliance on Travel Pay record-keeping systems
     that are decentralized, heavily interfaced, manually intensive, and susceptible
     to human error.
   Underpayment_Mitigations_Planned: Training
@@ -315,14 +315,14 @@ Data_By_Year:
   Unknown_Documentation_Why: Some organizations, within the Department, review and
     approve Defense Travel System (DTS) vouchers without first validating that travelers
     upload proper documentations to justify associated expenses.  The approving officials/certifying
-    officers do not always match the traveler’s claimed expenses to the valid documents
+    officers do not always match the traveler's claimed expenses to the valid documents
     to support reimbursement.  Nor, do these approving officials return the DTS voucher
     to the traveler requesting the document(s) for expenses such as lodging/hotel,
     rental cars, and other authorized travel expense.  Organizations do not routinely
     generate internal reports to assist and track completion in the voucher review
     process.  An end-to-end tracking and management program should have been enforced
     to ensure instances of missing or invalid documents are resolved in a timely manner.  Additionally,
-    vendors fail to provide receipts that meet the Department’s requirements.  There
+    vendors fail to provide receipts that meet the Department's requirements.  There
     are no known industry standards for vendor receipts.  Without a valid receipt,
     the certifying officer is unable to determine whether there was a valid reimbursable
     expense incurred.
@@ -330,7 +330,7 @@ Data_By_Year:
   Unknown_Due_To_Scenario_Not_Specified_Description: Some organizations, within the
     Department, review and approve Defense Travel System (DTS) vouchers without first
     validating that travelers upload proper documentations to justify associated expenses.  The
-    approving officials/certifying officers do not always match the traveler’s claimed
+    approving officials/certifying officers do not always match the traveler's claimed
     expenses to the valid documents to support reimbursement.  Nor, do these approving
     officials return the DTS voucher to the traveler requesting the document(s) for
     expenses such as lodging/hotel, rental cars, and other authorized travel expense.  Organizations
@@ -338,14 +338,14 @@ Data_By_Year:
     voucher review process.  An end-to-end tracking and management program should
     have been enforced to ensure instances of missing or invalid documents are resolved
     in a timely manner.  Additionally, vendors fail to provide receipts that meet
-    the Department’s requirements.  There are no known industry standards for vendor
+    the Department's requirements.  There are no known industry standards for vendor
     receipts.  Without a valid receipt, the certifying officer is unable to determine
     whether there was a valid reimbursable expense incurred.
   Unknown_Mitigations_Planned: Training
   Unknown_Mitigations_Taken: Training
   Unknown_Payments_Rate: 0.6505539930024099
   Unknown_Why: The travelers did not furnish proper documents to substantiate claims
-    for the expenses incurred during official travel.  The travelers’ reviewing/approving
+    for the expenses incurred during official travel.  The travelers' reviewing/approving
     official also overlooked this requirement to support reimbursement upon the Defense
     Travel System (DTS) voucher review and approval process.  The pillars of the travel
     pay program also did not conduct an end-to-end solution and exercise internal

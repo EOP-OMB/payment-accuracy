@@ -378,31 +378,31 @@ Risks:
     Program_Name: Departmental Offices - Cybersecurity Enhancement Account
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2021'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Economic Stabilization Direct Loan Financing
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2022'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Economic Stabilization Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2023'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Emergency Capital Investment Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Emergency Rental Assistance
     Slug: treasury-departmental-offices-emergency-rental-assistance
     Susceptible: 'Yes'
-  - Fiscal_Year: '2021'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Exchange Stabilization Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Federal Financing Bank
@@ -429,21 +429,21 @@ Risks:
     Program_Name: Departmental Offices - International Affairs Technical Assistance
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Local Assistance and Tribal Consistency Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Office of Terrorism and Financial Intelligence
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Pandemic Relief for Aviation Workers
     Slug: treasury-departmental-offices-pandemic-relief-for-aviation-w-da17ec73
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Salaries and Expenses
@@ -471,22 +471,22 @@ Risks:
       Assistance Grant Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Departmental Offices - Treasury Forfeiture Fund- Equitable Sharing
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices- Air Carrier Worker Support
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices- Coronavirus Relief Fund -Coronavirus State
       and Local Fiscal Recovery Funds
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Departmental Offices- Department-Wide Systems and Capital Investments
@@ -967,11 +967,11 @@ Risks:
     Program_Name: Fiscal Service - Federal Payment - DC Water and Sewer
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Fiscal Service - Federal Payment- School Improvement
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Fiscal Service - Federal Reserve Bank Reimbursement Fund
@@ -1159,7 +1159,7 @@ Risks:
     Program_Name: Interest Charge Domestic International Sales Corporations (IC-DISCs)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Additional Child Tax Credit
     Slug: treasury-internal-revenue-service-additional-child-tax-credi-6179b194
@@ -1169,7 +1169,7 @@ Risks:
     Program_Name: Internal Revenue Service - Advanced Manufacturing Investment Credit
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - American Opportunity Tax Credit
     Slug: treasury-internal-revenue-service-american-opportunity-tax-c-f4ab3ebf
@@ -1200,7 +1200,7 @@ Risks:
     Program_Name: Internal Revenue Service - Credit for Previously Owned Clean Vehicles
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Earned Income Tax Credit
     Slug: treasury-internal-revenue-service-earned-income-tax-credit
@@ -1211,16 +1211,16 @@ Risks:
       Electricity Produced
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Energy Security
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2022'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Healthcare Credit Exceeds Liability
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Informant Reimbursement
@@ -1270,7 +1270,7 @@ Risks:
     Program_Name: Internal Revenue Service - Refund Collection - Interest
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Internal Revenue Service - Refundable Premium Assistance Tax Credit
     Slug: treasury-internal-revenue-service-refundable-premium-assista-3c3ccaa3
@@ -1395,11 +1395,11 @@ Risks:
     Program_Name: New markets tax credit
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of Financial Stability - Home Affordable Modification Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of Financial Stability - Troubled Asset Relief Program Equity
@@ -1418,12 +1418,12 @@ Risks:
       Bank
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - Contribution to African Development
       Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - Contribution to Clean Technology
@@ -1477,22 +1477,22 @@ Risks:
     Program_Name: Office of International Assistance - Debt Restructuring
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - Global Environment Facility
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2023'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - Global Food Security
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2023'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - International Fund for Agriculture
       Development
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Office of International Assistance - Treasury International Assistance
@@ -1582,11 +1582,11 @@ Risks:
     Program_Name: Special Inspector General for Pandemic Recovery
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Special Inspector General for Troubled Asset Relief Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Special deduction for teacher expenses

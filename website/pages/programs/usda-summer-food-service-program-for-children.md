@@ -40,8 +40,8 @@ Data_By_Year:
     \ the program as Phase 2, susceptible to improper payments.  During the FY19 SFSP\
     \ risk assessment, program outlays were estimated as $528 million (actual $472\
     \ million) requiring only 2% of the outlays to be improperly paid to exceed the\
-    \ statutory threshold of $10 million. \nSFSP’s Sampling & Estimation Methodology\
-    \ Plan (S&EMP) identified FNS’ proposal of a study to measure improper payments,\
+    \ statutory threshold of $10 million. \nSFSP's Sampling & Estimation Methodology\
+    \ Plan (S&EMP) identified FNS' proposal of a study to measure improper payments,\
     \ with collection activities planned for the summer of 2020. The planned study\
     \ involved collecting and reviewing records from State agencies and sponsoring\
     \ organizations, along with visits to a sample of SFSP sites, to measure certification\
@@ -53,21 +53,21 @@ Data_By_Year:
     \ on-site data collections.  Moreover, waivers to program operations meant SFSP\
     \ was not operating the program as it normally does, therefore any data collected\
     \ during COVID would not reflect the program operations going forward.\nSpecific\
-    \ details of the planned 2023 study include the following: \nFNS’ planned study\
-    \ to measure SFSP improper payments (IP), is structured similarly to USDA’s study\
+    \ details of the planned 2023 study include the following: \nFNS' planned study\
+    \ to measure SFSP improper payments (IP), is structured similarly to USDA's study\
     \ to measure IP in the school meal programs.  The study will require collecting\
     \ and reviewing records from State agencies and sponsoring organizations, along\
-    \ with on-site data collection from a sample of the program’s 50,000 sites.  These\
+    \ with on-site data collection from a sample of the program's 50,000 sites.  These\
     \ sites are in locations such as parks, schools, and community centers.  On-site\
     \ data collection is very costly.  Therefore, to reduce costs, FNS has designed\
-    \ a study similar to the Census Bureau’s American Community Survey to use sponsor-level\
+    \ a study similar to the Census Bureau's American Community Survey to use sponsor-level\
     \ data for establishing improper payments in certification, reimbursement rate,\
     \ and aggregation. FNS will also collect site-level data to assess meal claiming\
     \ error. This approach will not initially produce a nationally representative\
     \ study that meets PIIA requirements, so FNS plans to combine data collected over\
     \ five years to develop its full, IP estimates.  After the fifth year, FNS will\
     \ maintain a five-year moving average error rate and dollar value of program error\
-    \ by replacing the oldest year’s data with data collected in the current year."
+    \ by replacing the oldest year's data with data collected in the current year."
   Program_Design_or_Structural_Issue: 0.0
   Year: 2022
   detail_Reduction_Target: null
@@ -136,11 +136,11 @@ Data_By_Year:
     (S&EMP) submitted for approval to Office of Management and Budget (OMB). FNS will
     collect data over a 5-year period that began in the summer of 2023. Because FNS
     has not yet determined an improper payment rate for SFSP, the agency is reporting
-    zeroes in the survey’s improper payment and outlay fields. During FY23, FNS undertook
+    zeroes in the survey''s improper payment and outlay fields. During FY23, FNS undertook
     and planned the following activities to mitigate SFSP improper payments: 1) State
     agencies must offer training to sponsors each year prior to the annual sponsor
-    application period. The training covers the sponsoring organization’s responsibilities
-    and the site supervisor’s responsibilities. Every sponsoring organization must
+    application period. The training covers the sponsoring organization''s responsibilities
+    and the site supervisor''s responsibilities. Every sponsoring organization must
     send key staff members (including directors) to that State agency training in
     order to be eligible to participate in the program. As a condition of approval
     to participate, and as part of their program agreement with the State agency,
@@ -477,7 +477,7 @@ Data_By_Year:
     \ developed a S&EMP in 2019 and is committed to building upon these efforts. Data\
     \ collection is ongoing for the SFSP improper payment study, which is described\
     \ in the S&EMP and estimates meal counting error in the SFSP. FNS began data collection\
-    \ for the SFSP improper payments study in summer 2023. The agency’s previous sampling\
+    \ for the SFSP improper payments study in summer 2023. The agency's previous sampling\
     \ and estimation plan proposed to continue data collection annually through 2028.\
     \ However, the agency did not collect data in the summer of 2025. FNS will resume\
     \ data collection in the future contingent on agency resources and priorities.\n\
@@ -485,16 +485,16 @@ Data_By_Year:
     \ and Adult Care Food Program (CACFP) Family Day Care Home (FDCH) Tiering Determination\
     \ study, which will also measure area eligibility in SFSP, which is the primary\
     \ determinant of program eligibility. The study will also address improper payments\
-    \ in the program’s rural non-congregate option, a new feature of the program available\
+    \ in the program's rural non-congregate option, a new feature of the program available\
     \ since 2023 and only allowed in areas designated as rural, by examining errors\
     \ in rural determinations for non-congregate site locations. FNS plans to analyze\
     \ data on program operations from 2025. \n\nDespite these ongoing data collections\
     \ and studies, FNS does not yet have error measures for meal counting error or\
     \ certification error in SFSP, which are the two types of error that could cause\
     \ improper payments in the program and that we are working to estimate. Following\
-    \ consultation with USDA’s Office of the Inspector General (OIG) and the OMB,\
+    \ consultation with USDA's Office of the Inspector General (OIG) and the OMB,\
     \ for FY 2025 reporting purposes FNS will not report an error rate for FY 2024,\
-    \ consistent with the approach it has taken since SFSP’s S&EMP was originally\
+    \ consistent with the approach it has taken since SFSP's S&EMP was originally\
     \ developed in 2019. At present, the agency believes the available data are insufficient\
     \ to produce an adequate and reliable estimate."
   detail_Overpayments_Due_To_Data_DNE: null
@@ -505,7 +505,7 @@ Data_By_Year:
     system of internal controls that include state agency (SA)-led reviews of sponsors,
     FNA-led Management Evaluations (MEs) of SAs, and various meal claim validation
     checks conducted by sponsors, SAs and FNA. FNA, the states, and sponsors developed
-    these controls over many years. FNA periodically evaluates and  adjusts its ME
+    these controls over many years. FNA periodically evaluates and  adjusts its ME
     process in response to evolving risk in the program. FNA believes that these controls,
     a combination of on-site reviews, off-site reviews of documentation, and automated
     edits checks, are the right tools to identify program error that leads to improper
@@ -537,7 +537,7 @@ Data_By_Year:
   Corrective_Actions_Appropriateness: 'Internal Process/Policy Change
 
 
-    - USDA issued guidance and supporting materials on its interim final rule “Establishing
+    - USDA issued guidance and supporting materials on its interim final rule "Establishing
     the Summer EBT Program and Rural Non-Congregate Option in the Summer Meal Programs.":
     To promote program integrity in the administration of rural non-congregate summer
     operations, USDA released guidance focused on specific areas of concern such as
@@ -730,7 +730,6 @@ Scorecard_Links: []
 Technically_Improper_Amounts: '[0]'
 Underpayment_Amounts: '[4.61]'
 Unknown_Amounts: '[0]'
-fpi_link: https://fpi.omb.gov/program/10.559
 layout: program-specific
 permalink: program/usda-summer-food-service-program-for-children
 ---

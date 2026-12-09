@@ -52,7 +52,7 @@ Data_By_Year:
   Agency_Needs_Satisfied: 'Internal Controls:
 
     The Department has the internal controls in place to support the reduction of
-    improper payments in the Commercial Pay – MOCAS program to the levels the Department
+    improper payments in the Commercial Pay - MOCAS program to the levels the Department
     has targeted. However, a material weakness in Contract Administration related
     to improper payments was reported in fiscal year (FY) 2021 through the Risk Management/Internal
     Control Program. Moreover, the Office of the Under Secretary of the Defense (Comptroller)
@@ -65,7 +65,7 @@ Data_By_Year:
     Human Capital:
 
     The Department has the human capital it needs to reduce improper payments in the
-    Commercial Pay – MOCAS program to the levels the Department has targeted. However,
+    Commercial Pay - MOCAS program to the levels the Department has targeted. However,
     as the Commercial Pay -MOCAS program evolves and DoD operations change, additional
     skill sets and personnel resources may be needed to sustain and advance the program.
 
@@ -172,7 +172,7 @@ Data_By_Year:
 
     Furthermore, the Department of Defense Payment Integrity Senior Accountable Officials
     Steering Committee (the Committee) was created in FY 2018, and it institutionalized
-    a forum of accountability to oversee and guide the Department’s actions required
+    a forum of accountability to oversee and guide the Department''s actions required
     by Appendix C of the OMB Circular Number A-123 to achieve full compliance with
     the Payment Integrity Information Act of 2019 (PIIA). The Committee is chaired
     by the Office of the Under Secretary of Defense (Comptroller)/Deputy Chief Financial
@@ -227,13 +227,13 @@ Data_By_Year:
     Financial: 0.0
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '73.28'
-    Overpayments_Within_Control_Why: The Department’s Payment Integrity Commercial
-      Pay – Mechanization of Contract Administration Services (MOCAS) program focuses
+    Overpayments_Within_Control_Why: The Department's Payment Integrity Commercial
+      Pay - Mechanization of Contract Administration Services (MOCAS) program focuses
       on commercial vendors who deliver goods to or perform services for the DoD.
-      The Department’s contractual payments require a three-way match between contract,
+      The Department's contractual payments require a three-way match between contract,
       invoice, and goods receipt and acceptance. Through internal controls and prepayment
       authorizations, overpayments are usually prevented. The Department's overpayments
-      within the agency control under the Commercial Pay – MOCAS program in FY 2024
+      within the agency control under the Commercial Pay - MOCAS program in FY 2024
       were mainly attributed to human input error. During the FY 2024 post-payment
       reviews of the program, it was found that payment terms were entered incorrectly
       into MOCAS when contract modifications were implemented. These overpayments
@@ -298,7 +298,7 @@ Data_By_Year:
   Corrective_Actions_Adequacy_Association_Implementation: 'The Department of War (DoW)
     has established a robust oversight structure to ensure the effective implementation
     and prioritization of corrective actions related to improper and unknown payments
-    under the Commercial Pay – MOCAS program. Proposed corrective action plans undergo
+    under the Commercial Pay - MOCAS program. Proposed corrective action plans undergo
     rigorous review and approval processes, requiring sign-off from the DFAS Site
     Director, responsible for overseeing the specific payment program, the DFAS Enterprise
     Accounting & Audit Support Director, and the Office of the Under Secretary of
@@ -308,7 +308,7 @@ Data_By_Year:
     financial management objectives. To maintain continuous monitoring of progress,
     the DFAS Site Director and DFAS Enterprise Accounting & Audit Support Director
     receive monthly briefings on the status of corrective action plan milestone completion
-    and program improper and unknown payment rates. The Department’s Payment Integrity
+    and program improper and unknown payment rates. The Department''s Payment Integrity
     Team creates and issues Provided-By-Client (PBC) requests in the Payment Integrity
     SharePoint, assigned to the owner of each corrective action plan, where individual
     milestones for each corrective action plan are monitored from inception through
@@ -392,8 +392,8 @@ Data_By_Year:
 
 
     The long-term success of these corrective actions relies on establishing and enforcing
-    key data integrity standards. The Department’s Corrective Action Plan (CAP) for
-    the Commercial Pay – MOCAS program emphasizes strengthening the implementation
+    key data integrity standards. The Department''s Corrective Action Plan (CAP) for
+    the Commercial Pay - MOCAS program emphasizes strengthening the implementation
     of, and ensuring ongoing compliance with, critical standards that underpin the
     contract payment process. These include: (a) (OSD) Procure-to-Pay (P2P) Handshakes,
     which ensure seamless and accurate data exchange throughout the P2P lifecycle;
@@ -453,7 +453,7 @@ Data_By_Year:
     eliminate improper payments, the CAP also recognizes the importance of maintaining
     operational efficiency and effectiveness. The enhanced data integrity and streamlined
     processes resulting from these improvements will not only reduce errors but will
-    also contribute to the Department’s ability to minimize late payment interest
+    also contribute to the Department''s ability to minimize late payment interest
     penalties, preserve government funds, and maintain crucial purchasing power in
     support of the warfighter. This balanced approach ensures that corrective actions
     are not only effective in addressing improper payments but also supportive of
@@ -483,11 +483,11 @@ Data_By_Year:
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "Pursuant to the January 20, 2025, Presidential Memorandum\
-    \ entitled “Restoring Accountability for Career Senior Executives” and consistent\
-    \ with the President’s direction U.S. Office of Personnel Management (OPM) established\
+    \ entitled \"Restoring Accountability for Career Senior Executives\" and consistent\
+    \ with the President's direction U.S. Office of Personnel Management (OPM) established\
     \ new Senior Executive Service (SES) performance plans that all agencies must\
-    \ adopt beginning with the FY 2026 performance cycle. The “Faithful Administration\
-    \ of the Law and the President’s Policies” critical performance element has the\
+    \ adopt beginning with the FY 2026 performance cycle. The \"Faithful Administration\
+    \ of the Law and the President's Policies\" critical performance element has the\
     \ highest weighted rating.  Part of implementing these new directives that DoW\
     \ mandates additional performance requirements specific to Financial Improvement\
     \ and Audit Remediation (FIAR) standards. \n\nSES members within the Secretary\
@@ -496,8 +496,8 @@ Data_By_Year:
     \ priorities in their Achieving Organizational Goals critical elements. These\
     \ requirements articulate specific, measurable, attainable, relevant and time-based\
     \ performance measures that will support each organizational performance goal.\
-    \ As an example “Supports the annual financial statement audit by accelerating\
-    \ the path to an unmodified audit opinion.” SES members with a direct role must\
+    \ As an example \"Supports the annual financial statement audit by accelerating\
+    \ the path to an unmodified audit opinion.\" SES members with a direct role must\
     \ comply with the policies and regulations, implement internal control procedures,\
     \ document transactions, submit auditor-requested materials timely, remediate\
     \ high risk/priority material weaknesses, develop/update audit roadmaps and drive\
@@ -516,7 +516,7 @@ Data_By_Year:
     \ direction and oversight, the Department of War Payment Integrity Senior Accountable\
     \ Officials Steering Committee (the Committee) was established in FY 2018. This\
     \ Committee, institutionalizes a forum of accountability designed to oversee and\
-    \ guide the Department’s actions required by Appendix C of OMB Circular A-123,\
+    \ guide the Department's actions required by Appendix C of OMB Circular A-123,\
     \ aiming for full compliance with the PIIA. The Committee is chaired by the Office\
     \ of the Under Secretary of War (Comptroller)/Deputy Chief Financial Officer and\
     \ co-chaired by the Defense Finance and Accounting Service, Deputy Director of\
@@ -776,8 +776,8 @@ Data_By_Year:
     Beginning in FY 2026, all agencies must adopt the new Senior Executive Service
     (SES) performance plans established by the U.S. Office of Personnel Management
     pursuant to the January 20, 2025, Presidential Memorandum, Restoring Accountability
-    for Career Senior Executives. The highest-weighted element, “Faithful Administration
-    of the Law and the President’s Policies,” reinforces executive accountability
+    for Career Senior Executives. The highest-weighted element, "Faithful Administration
+    of the Law and the President''s Policies," reinforces executive accountability
     for achieving Department of War (DoW) priorities.
 
 

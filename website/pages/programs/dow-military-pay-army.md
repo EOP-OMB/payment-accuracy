@@ -10,7 +10,7 @@ Data_By_Year:
     \ Statement on Standards for Attestation Engagements (SSAE) No. 18 in FY 2022.\n\
     \nHuman Capital:\nThe Army has the human capital it needs to reduce improper payments\
     \ in the Military Pay program to the levels the Department has targeted.  As the\
-    \ Army’s Military Pay program evolves and DoD operations change, additional skill\
+    \ Army's Military Pay program evolves and DoD operations change, additional skill\
     \ sets, and personnel resources may be needed to sustain and advance the program.\
     \ However, implementing the new strategy for achieving compliance will necessitate\
     \ a considerable increase in payment sampling which will require additional human\
@@ -27,7 +27,7 @@ Data_By_Year:
     \ Services FY 2021 SSAE No. 18 examination, which received an unmodified SOC 1\
     \ Type 2 report.  However, DJMS is a legacy entitlement system requiring manual\
     \ handoffs and processing.  It will be replaced by the Integrated Pay and Personnel\
-    \ System – Army (IPPS-A) in the future.  Under IPPS-A, improper payments will\
+    \ System - Army (IPPS-A) in the future.  Under IPPS-A, improper payments will\
     \ be reduced because entitlements will be directly inputted into the Military\
     \ Pay payroll system by an authorized personnel source thereby eliminating all\
     \ manual processing. Moreover, the Automated Disbursing System, the Centralized\
@@ -38,7 +38,7 @@ Data_By_Year:
   Corrective_Actions_Proportion: 'The FY 2021 Corrective Action Plan (CAP) reassessed
     the errors identified to obtain the applicable key supporting document to the
     error to not improper. The actions implemented to obtain the applicable key supporting
-    document included a Detailed review of the Soldier’s pay system, Finance repository
+    document included a Detailed review of the Soldier''s pay system, Finance repository
     (CEDMS) and the Army Personnel repository (iPERMS). Additionally, the Army coordinated
     with various Department Components such as DFAS, HRC, Office of the Surgeon General,
     Army Units/S-1s. These efforts improved our collection of applicable key supporting
@@ -94,7 +94,7 @@ Data_By_Year:
   Outlays: 40061.36
   Outlays_Current_Year_Plus_1_Amount: 42865.66
   Payment_Accuracy_Rate: 97.9581322251666
-  Program_Additional_Information: The Department’s Military Pay –Army Payment Integrity
+  Program_Additional_Information: The Department's Military Pay -Army Payment Integrity
     program consists of payments disbursed by Defense Finance and Accounting Service
     for the Army to Active, Reserve, and National Guard Military Service members for
     salary, benefits, and other compensation entitlements.
@@ -122,7 +122,7 @@ Data_By_Year:
     have collaborated and have a specific formula that has been approved by the DoD
     OIG to produce more reliable estimates and sufficient sample sizes by testing
     higher and lower risk payment types accordingly. This new formula and process
-    is anticipated to produce more reliable estimates and streamline the Department’s
+    is anticipated to produce more reliable estimates and streamline the Department's
     efforts to achieve Payment Integrity Information Act (PIIA) Compliance during
     the FY 2023 Payment Integrity compliance audit. Once the Department has DoD OIG
     confirmed reliable estimates, the Department will be able to establish effective
@@ -135,7 +135,7 @@ Data_By_Year:
     After researching the unknown sample, the Soldier acquired a debt for being over-agent-in
     transit. Because of this, the debt was caused systematically generated, due to
     the late processing of the arrival finance transaction of the Soldier. The key
-    supporting documents (KSDs) to resolve this error is the Soldier’s finance arrival
+    supporting documents (KSDs) to resolve this error is the Soldier's finance arrival
     packet (PCS orders, Leave Form, etc.,), which has been obtained. Army will continue
     to research the appropriate repositories to obtain the applicable KSDs to resolve
     these errors.
@@ -178,19 +178,19 @@ Data_By_Year:
     Action_Type: Training
     Completion_Date: FY2024
     Description_Action_Taken: The Military Pay - Army program's corrective action
-      plan describes the Army National Guard identifying each Soldier’s State and
+      plan describes the Army National Guard identifying each Soldier's State and
       United States Financial Pay Office (USFPO) to include their audit teams in order
       to obtain the required key supporting documents.  Additionally, if the Soldier
       was mobilized prior to time of payment, the mobilization platform supporting
       finance office will be contacted to request for the key supporting document.  Guidance
       will be provided to the States, USFPO, and Internal Review Offices to ensure
-      key supporting documents are properly archived in the Soldier’s iPERMS account.
+      key supporting documents are properly archived in the Soldier's iPERMS account.
     Mitigation_Strategy: app3_1
   - Action_Taken: Completed
     Action_Type: Training
     Completion_Date: FY2023 Q4
     Description_Action_Taken: The FY 2023 Corrective Action Plan for the Military
-      Pay – Army Program was developed to address unknown payments due to the lack
+      Pay - Army Program was developed to address unknown payments due to the lack
       of or inability to provide adequate key supporting documentation for disbursements
       from samples selected during post pay review of the program.  The error reason
       for the majority of the unknown payments was that entitlements were not uploaded
@@ -212,7 +212,7 @@ Data_By_Year:
     Human Capital:
 
     The Army has the human capital it needs to reduce improper payments in the Military
-    Pay program to the levels the Department has targeted. As the Army’s Military
+    Pay program to the levels the Department has targeted. As the Army''s Military
     Pay program evolves and DoD operations change, additional skill sets, and personnel
     resources may be needed to sustain and advance the program.
 
@@ -230,7 +230,7 @@ Data_By_Year:
     to improve the accuracy and efficiency of Military Pay through implementation
     of new integrated pay and personnel processing systems. The Army continues to
     make progress towards fully implementing the Integrated Pay and Personnel System
-    – Army (IPPS-A) in the future. Under IPPS-A, improper payments will be reduced
+    - Army (IPPS-A) in the future. Under IPPS-A, improper payments will be reduced
     because entitlements will be directly inputted into the Military Pay payroll system
     by an authorized personnel source thereby eliminating all manual processing. Moreover,
     the Automated Disbursing System, the Centralized Disbursing System, and the Deployable
@@ -241,7 +241,7 @@ Data_By_Year:
   Confidence_Level: 90% to <95%
   Corrective_Actions_Proportion: The vast majority of the Army errors were due to
     the Army National Guard structural or technical and unknown payments.  With the
-    improvements of the Integrated Pay and Personnel System – Army (IPPS-A), which
+    improvements of the Integrated Pay and Personnel System - Army (IPPS-A), which
     automatically uploads assignment orders in the Soldiers iPERMS record.  This will
     significantly improve the Army audit readiness.  To include maintaining the joint
     efforts between the Army National Guard, States, United States Financial Pay Office
@@ -314,7 +314,7 @@ Data_By_Year:
     adhere to the current Army regulations and policies regarding document retention
     or processing and uploading the finalized document to the Army repository. The
     key supporting documentation (KSD) must be stored in the proper repository (i.e.
-    IPERMS) readily available for audit. The stakeholder’s inability to retain the
+    IPERMS) readily available for audit. The stakeholder's inability to retain the
     paid entitlements KSDs in IPERMS causes the Military Pay- Army program's Improper
     Pay rate estimates to increase in fiscal year 2023.
   Unknown_Due_To_Scenario_Not_Specified_Amount: '168.15'
@@ -324,7 +324,7 @@ Data_By_Year:
     do not strictly adhere to the current Army regulations and policies regarding
     document retention or processing and uploading the finalized document to the Army
     repository. The key supporting documentation (KSD) must be stored in the proper
-    repository (i.e. IPERMS) readily available for audit. The stakeholder’s inability
+    repository (i.e. IPERMS) readily available for audit. The stakeholder's inability
     to retain the paid entitlements KSDs in IPERMS causes the Military Pay- Army program's
     Improper Pay rate estimates to increase in fiscal year 2023.
   Unknown_Mitigations_Planned: Training

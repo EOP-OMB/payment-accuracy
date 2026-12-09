@@ -1490,28 +1490,28 @@ Risks:
     Program_Name: Community Development Block Grant- PRO Housing Competition
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Community Development Block Grants/Entitlement Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Community Development Block Grants/Special Purpose Grants/Insular
       Areas
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Community Development Block Grants/State's program and Non-Entitlement
       Grants in Hawaii
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2020'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Community Development Loan Guarantees- Section 108
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Community Planning and Development - Appalachian Regional Commission
@@ -1564,29 +1564,29 @@ Risks:
       Tenant Based Rental Assistance
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2019'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Community Planning and Development - Nehemiah Housing Opportunity
       Grants
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'Community Planning and Development - Office of University Partnership
       Grants: (Special Purpose Grants)'
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2019'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Community Planning and Development - Rural Housing and Economic
       Development
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2020'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Community Planning and Development - Rural Innovation Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Community Planning and Development - Sustainable Communities Initiative
@@ -1629,11 +1629,11 @@ Risks:
     Program_Name: Emergency Solutions Grant Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Eviction Protection Grant Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 1
     Program_Name: Fair Housing Assistance Program
@@ -1644,37 +1644,37 @@ Risks:
     Program_Name: Fair Housing Organization Initiatives
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Family Self-Sufficiency Program
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2021'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Housing Administration - Multi-Family Premium Refunds
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2020'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Housing Administration - Single Family Notes
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2019'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Housing Administration - Single Family Premium Refunds -
       Distributive Shares and Refund System (DSRS)
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2020'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Housing Administration - Title I Notes
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: null
+    Susceptible: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Financing Account
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 1
     Program_Name: GRRP
@@ -1695,11 +1695,11 @@ Risks:
     Program_Name: Healthy Homes Weatherization Cooperation Demonstration Grants
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Home Equity Conversion Mortgages
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Home Investment Partnerships Program
@@ -1730,16 +1730,16 @@ Risks:
     Program_Name: Housing - MultiFamily Upfront Grants- GI AND SRI INSURANCE FUND
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2019'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Housing - Rent Supplement
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: null
+    Susceptible: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Housing Counseling Assistance Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Housing Counseling Program Homeownership Initiative
@@ -1782,83 +1782,83 @@ Risks:
       Income Families
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Jobs-Plus Pilot Initiative
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Lead Hazard Control for High Risk Areas
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Lead Hazard Reduction Demonstration Grant Program
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Lead Hazard Reduction Grant Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Lead Technical Studies Grants
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Lead-Based Paint Capital Fund Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Liquidating Account
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Lower Income Housing Assistance Program Section 8 Moderate Rehabilitation
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Lower Income Housing Assistance Program-Section 8 New Construction/Substantial
       Rehabilitation (1991B)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Mainstream Vouchers
     Slug: hud-mainstream-vouchers
-    Susceptible: null
+    Susceptible: 'Yes'
   - Fiscal_Year: '2026'
     MethodologyChanged: 1
     Program_Name: Manufactured Housing
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Mortgage Insurance Homes
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Mortgage Insurance Hospitals
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Mortgage Insurance Nursing Homes, Intermediate Care Facilities,
       Board and Care Homes and Assisted Living Facilities
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Mortgage Insurance Purchase of Units in Condominiums
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Mortgage Insurance Rental Housing for the Elderly
@@ -1875,11 +1875,11 @@ Risks:
     Program_Name: Multifamily Assisted Housing Reform and Affordability Act
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Multifamily Housing Service Coordinators
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 1
     Program_Name: National Disaster Resilience Competition
@@ -1916,27 +1916,27 @@ Risks:
     Program_Name: Private Enforcement Initiatives
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Program Account (Mandatory)
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Project Rental Assistance Program of the Section 811 Supportive
       Housing for Persons with Disabilities (811 PRA).
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Project-Based Rental Assistance (PBRA)
     Slug: hud-project-based-rental-assistance-pbra
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'Yes'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Public Housing Capital Fund
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 1
     Program_Name: Public Housing Operating Fund
@@ -1947,11 +1947,11 @@ Risks:
     Program_Name: Public and Indian Housing Indian Loan Guarantee Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Rehabilitation Mortgage Insurance
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Rent Supplements Rental Housing for Lower Income Families
@@ -1962,11 +1962,11 @@ Risks:
     Program_Name: Research, Evaluation, and Demonstrations
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Resident Opportunity and Supportive Services - Service Coordinators
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Rural Capacity Building for Community Development and Affordable
@@ -1984,21 +1984,21 @@ Risks:
       Housing
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Section 8 Housing Choice Vouchers
     Slug: hud-section-8-housing-choice-vouchers
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'Yes'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Section 8 Moderate Rehabilitation Single Room Occupancy
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Self-Help Homeownership Opportunity Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 1
     Program_Name: Supportive Housing for Persons with Disabilities
@@ -2040,7 +2040,7 @@ Years_Available:
 - 2022
 detail_Additional_IP_Information: "Executive Summary: In fiscal year (FY) 2025, HUD\
   \ reported estimates for the HUD's Public and Indian Housing - Tenant Based Rental\
-  \ Assistance Section 8 and Multifamily Housing – Project-Based Rental Housing Assistance\
+  \ Assistance Section 8 and Multifamily Housing - Project-Based Rental Housing Assistance\
   \ programs. In FY 2026, these two programs cover three Assistance Listing Numbers\
   \ (ALNs). \n\nHUD's Public and Indian Housing - Rental Housing Assistance Program\
   \ (RHAP) - Tenant Based Rental Assistance Section 8 - Housing Certificate Fund &\
@@ -2052,8 +2052,8 @@ detail_Additional_IP_Information: "Executive Summary: In fiscal year (FY) 2025, 
   \ HUD's Housing - Rental Housing Assistance Program (RHAP) - Project Based Rental\
   \ Assistance - Project Based Section 8 - Rental Housing Assistance Program- Section\
   \ 236 - Housing for Persons with Disability- Section 811 did not report an estimate\
-  \ in FY 2026 because it split into seven ALNs/programs in FY 2026 in accordance\
-  \ with OMB guidance for the Federal Program Inventory. One of the 'new’ ALNs/programs,\
+  \ in FY 2026 because it split into seven ALNs/programs in FY 2026 in accordance\
+  \ with OMB guidance for the Federal Program Inventory. One of the 'new' ALNs/programs,\
   \ the Project-Based Rental Assistance (PBRA) program remained susceptible and continued\
   \ to report improper payment estimates in FY 2026, the other six ALNs/programs are\
   \ in Phase 1 or Phase 0 for the FY 2026 reporting period. \n\nThe results in the\
@@ -2064,22 +2064,22 @@ detail_Additional_IP_Information: "Executive Summary: In fiscal year (FY) 2025, 
   \ (FY) 2025, HUD identified $14,316,692.69 in confirmed fraud. The total reported\
   \ in Confirmed Fraud, $25,439,497.77, also includes $11,122,805.08 in confirmed\
   \ fraud from FY 2024, because the final FY 2024 confirmed fraud amount was not available\
-  \ to the agency at the time of the prior year’s reporting.\n"
+  \ to the agency at the time of the prior year's reporting.\n"
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: '0'
 detail_Compliance_Status: Non-Compliant
 detail_DNP_Discussion: "HUD has begun to utilize the DNP Working System to conduct\
   \ pre-award and pre-payment checks to determine eligibility and to review payment\
-  \ verification results. For example:\n•\tFederal Housing Administration’s Computerized\
+  \ verification results. For example:\n-\tFederal Housing Administration's Computerized\
   \ Homes Underwriting Management System (CHUMS) went live in August 2026 with a connection\
   \ to the legacy DNP Application Programming Interface (API), with the goal of determining\
-  \ borrower eligibility based on debt data.\n• HUD’s Line of Credit Control System\
+  \ borrower eligibility based on debt data.\n- HUD's Line of Credit Control System\
   \ (LOCCS) went live with a pilot release of its DNP Connect API integration in August\
   \ 2026, with a HUD-wide launch in late September. This allows DNP module users to\
-  \ check thousands of potential payees at a time. \n• HUD’s Financial Data Mart went\
+  \ check thousands of potential payees at a time. \n- HUD's Financial Data Mart went\
   \ live with its DNP Connect API in FY 2026, which will provide continuous monitoring\
-  \ of PHAs to fulfill pre-payment requirements.\n•Ginnie Mae has used DNP to perform\
+  \ of PHAs to fulfill pre-payment requirements.\n-Ginnie Mae has used DNP to perform\
   \ an average of 550 monthly pre-payment checks amounting to around $310 million\
-  \ in payment disbursements, strengthening Ginnie Mae’s ability to validate vendor\
+  \ in payment disbursements, strengthening Ginnie Mae's ability to validate vendor\
   \ eligibility and providing greater confidence that payments are made only to qualified\
   \ recipients.\n\nWhile HUD is still working diligently to expand access to the DNP\
   \ Working System, the existing utilization has already prevented improper payments.\
@@ -2093,37 +2093,34 @@ detail_DNP_Discussion: "HUD has begun to utilize the DNP Working System to condu
   \ that they have not encountered incorrect information through their use of the\
   \ DNP Working System. CPD has reported that they've found minor issues with the\
   \ data provided related to out-of-date information in the IRS Automatic Revocation\
-  \ of Exemption List. CPD’s current usage of the DNP Working system involving Continuum\
+  \ of Exemption List. CPD's current usage of the DNP Working system involving Continuum\
   \ of Care (CoC) program, awarded annually, supports the idea that DNP could help\
   \ HUD identify incorrect information on an annual basis."
 detail_DNP_Frequency_Identify: Monthly
 detail_DNP_Reduced: 'Yes'
 detail_DNP_Used: 'Yes'
-detail_Disposition_of_Funds: '14.108 Rehabilitation Mortgage Insurance, 14.117 Mortgage
-  Insurance Homes, 14.133 Mortgage Insurance Purchase of Units in Condominiums:
-
-  The funds are returned by the servicer to the Mutual Insurance Fund as a lump sum
-  payment as identified through our audit that is remitted through either HUD’s Accounts
-  Receivable System or collected from the Albany Financial Operations Center’s Debt
-  Collection process. 
-
-  '
+detail_Disposition_of_Funds: "14.108 Rehabilitation Mortgage Insurance, 14.117 Mortgage\
+  \ Insurance Homes, 14.133 Mortgage Insurance Purchase of Units in Condominiums:\n\
+  The funds are returned by the servicer to the Mutual Insurance Fund as a lump sum\
+  \ payment as identified through our audit that is remitted through either HUD's\
+  \ Accounts Receivable System or collected from the Albany Financial Operations Center's\
+  \ Debt Collection process. \n"
 detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD Resolved\
   \ Prior Year Potential Payment Errors and Deployed Solutions to Support Proactive\
   \ Control Management to Reduce Future Errors\n\nThe U.S. Department of Housing and\
   \ Urban Development (HUD) is committed to safeguarding taxpayer resources while\
-  \ supporting access to quality, affordable housing for the American people. HUD’s\
+  \ supporting access to quality, affordable housing for the American people. HUD's\
   \ payment integrity assessment activities are central to that commitment, seeking\
   \ to demonstrate that federal resources reach eligible households and strengthen\
-  \ communities. \n\nHUD’s FY 2026 Payment Integrity Results: \n-\tFY 2026 Improvements:\
+  \ communities. \n\nHUD's FY 2026 Payment Integrity Results: \n-\tFY 2026 Improvements:\
   \ Implemented new solutions to enhance controls, monitoring, and accountability\n\
   -\tFY 2026 Improper and Unknown Payment Estimate: Housing Choice Voucher = $1.4B,\
   \ Mainstream Voucher = $31M, Project-Based Rental Assistance = $1.3B \n-\tFY 2027\
   \ Priorities: Provide training gap analysis, Simplify Policies, and Evaluate technology-enabled\
   \ solutions\n\nIn fiscal year (FY) 2026, HUD built on the foundation established\
   \ in FY 2025 to strengthen oversight and accountability across its two largest and\
-  \ most complex rental assistance programs, Office of Public and Indian Housing’s\
-  \ Tenant-Based Rental Assistance (PIH-TBRA) and Multifamily Housing’s Project-Based\
+  \ most complex rental assistance programs, Office of Public and Indian Housing's\
+  \ Tenant-Based Rental Assistance (PIH-TBRA) and Multifamily Housing's Project-Based\
   \ Rental Assistance (MFH-PBRA). HUD translated the results of its FY 2025 reporting\
   \ of $5.8 billion of unknown payments into targeted investigations, enhanced monitoring,\
   \ and stronger controls. The targeted investigations confirmed that many of the\
@@ -2138,7 +2135,7 @@ detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD
   \ the Inspector General (OIG) to leverage their independent tenant-level testing\
   \ results, avoiding duplicative testing activities for HUD's improper payment estimates\
   \ and focusing resources on corrective actions to strengthen payment integrity monitoring.\
-  \ Between the two programs’ combined FY 2025 disbursements of $58+ billion, HUD\
+  \ Between the two programs' combined FY 2025 disbursements of $58+ billion, HUD\
   \ estimates improper and unknown/unsupported payments of $1.4 billion for PIH-TBRA\
   \ Section 8 Housing Choice Voucher (HCV) (3.4%), $31 million for PIH-TBRA Mainstream\
   \ Voucher (3.4%), and $1.3 billion for MFH-PBRA (7.5%).\nHUD also conducted its\
@@ -2146,14 +2143,14 @@ detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD
   \ programs with annual outlays exceeding $10 million. As part of this process, HUD\
   \ evaluated each program's vulnerability to improper payments and developed a comprehensive\
   \ risk profile to identify and assess potential payment integrity risks.  This process\
-  \ reaffirmed that HUD’s two rental assistance programs remain the only ones deemed\
+  \ reaffirmed that HUD's two rental assistance programs remain the only ones deemed\
   \ highly susceptible to improper payments. These results reinforced the effectiveness\
   \ of the Department's risk-based approach and confirmed that ongoing attention should\
   \ remain focused on the payment integrity challenges related to rental assistance.\n\
   \nIn FY 2027, HUD will focus on corrective actions that address the underlying structural\
   \ complexities resulting in the estimated improper payments, including policy simplification,\
-  \ technology modernization, and targeted training. This will support HUD’s continued\
-  \ efforts to improve payment accuracy and strengthen the Department’s ability to\
+  \ technology modernization, and targeted training. This will support HUD's continued\
+  \ efforts to improve payment accuracy and strengthen the Department's ability to\
   \ demonstrate sound payment integrity.\n\nThe sections that follow describe HUD's\
   \ FY 2026 payment integrity efforts in greater detail, including the Department's\
   \ evaluation and resolution of potential payment errors identified through FY 2025\
@@ -2200,7 +2197,7 @@ detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD
   \ controls over recipient eligibility and payment processing\n\nRisk Assessments\
   \ and Improper Payment Estimates\n\nPHAs, landlords, contract administrators, property\
   \ owners, and management agents perform key eligibility, and payment functions on\
-  \ behalf of HUD. HUD’s reliance on these third parties to carry out these critical\
+  \ behalf of HUD. HUD's reliance on these third parties to carry out these critical\
   \ activities and maintain the documentation to support tenant eligibility and subsidy\
   \ payment calculations creates challenges in proving payment integrity within the\
   \ PIH-TBRA and MFH-PBRA programs. \nAs stated above, HUD conducts payment integrity\
@@ -2209,18 +2206,18 @@ detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD
   \ continued off-cycle monitoring of program outlays and other risk indicators to\
   \ determine whether additional programs should be assessed in future years. As a\
   \ result, HUD did not identify any additional programs as highly susceptible to\
-  \ improper payments, confirming that HUD’s payment integrity efforts should remain\
+  \ improper payments, confirming that HUD's payment integrity efforts should remain\
   \ focused on the unique challenges associated within the rental assistance programs.\
-  \ \n\nIn FY 2026, HUD leveraged the results of OIG’s independent Report: 2026-FO-0006,\
-  \ HUD’s Public and Indian Housing Tenant-Based Rental Assistance Program Had Significant\
-  \ Improper Payments, and Report: 2026-BO-0002, HUD’s Multifamily Project-Based Rental\
+  \ \n\nIn FY 2026, HUD leveraged the results of OIG's independent Report: 2026-FO-0006,\
+  \ HUD's Public and Indian Housing Tenant-Based Rental Assistance Program Had Significant\
+  \ Improper Payments, and Report: 2026-BO-0002, HUD's Multifamily Project-Based Rental\
   \ Assistance Program Had Significant Improper Payments, to prepare its estimate\
   \ for payment integrity reporting purposes. Through these audits, HUD OIG evaluated\
   \ the eligibility and accuracy of payments made on behalf of individual tenants\
   \ by sampling and testing payments to validate that housing assistance payments\
   \ (HAP) from PHAs and contract administrators to landlords and property owners were\
-  \ calculated correctly and supported by tenant-level documentation. \nHUD’s improper\
-  \ and unknown payment estimate, developed using OIG’s testing results, are shown\
+  \ calculated correctly and supported by tenant-level documentation. \nHUD's improper\
+  \ and unknown payment estimate, developed using OIG's testing results, are shown\
   \ below. \nFY 2026 Improper and Unknown Payment Estimate*:\n\nPIH-TBRA** Section\
   \ 8 Housing Choice Vouchers\nTotal Estimated Error (Estimated Error % of Total Disbursements):\
   \ $1,389,469,259 (3.4%)\nTotal Improper Payments: $847,925,092\nTotal Unknown Payments:\
@@ -2236,7 +2233,7 @@ detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD
   \ it demonstrates that most identified errors reflect administrative and compliance\
   \ challenges rather than actual overpayments or financial loss.\n\nThe Improper\
   \ and Unknown HAP Payment Breakdown subsection highlights the root causes observed\
-  \ from OIG’s testing results, which were concentrated in complex eligibility determinations\
+  \ from OIG's testing results, which were concentrated in complex eligibility determinations\
   \ made by third-party providers and subsidy payment calculations, where manual processing\
   \ and documentation requirements increase the likelihood of errors. \n\nImproper\
   \ and Unknown HAP Payment Breakdown:\n-\tOf the $2.7 billion total error identified,\
@@ -2250,7 +2247,7 @@ detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD
   \ challenges, HUD is furthering corrective actions in FY 2027 to focus on addressing\
   \ the structural complexities of the rental assistance programs, as described in\
   \ the FY 2027 Corrective Actions Breakdown subsection. These initiatives will support\
-  \ HUD’s continued efforts to produce a compliant payment integrity estimate, improve\
+  \ HUD's continued efforts to produce a compliant payment integrity estimate, improve\
   \ payment accuracy, and strengthen program administration. \n\nFY 2027 Corrective\
   \ Actions Breakdown:\n-\tSimplification of Program Requirements: Streamline policies\
   \ impacting payment integrity; assess the policies and regulations governing tenant\
@@ -2265,18 +2262,18 @@ detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD
   \ payment calculations, documentation retention, and timely updates to tenant and\
   \ recipient information\n\nDo Not Pay (DNP)\n\nHUD has begun to utilize the DNP\
   \ Working System to conduct pre-award and pre-payment checks to determine eligibility\
-  \ and to review payment verification results. For example:\n-\tFederal Housing Administration’s\
+  \ and to review payment verification results. For example:\n-\tFederal Housing Administration's\
   \ Computerized Homes Underwriting Management System (CHUMS) went live in August\
   \ 2026 with a connection to the legacy DNP Application Programming Interface (API),\
-  \ with the goal of determining borrower eligibility based on debt data.\n-\tHUD’s\
+  \ with the goal of determining borrower eligibility based on debt data.\n-\tHUD's\
   \ Line of Credit Control System (LOCCS) went live with a pilot release of its DNP\
   \ Connect API integration in August 2026, with a HUD-wide launch in late September.\
   \ This allows DNP module users to check thousands of potential payees at a time.\n\
-  -\tHUD’s Financial Data Mart went live with its DNP Connect API in FY 2026, which\
+  -\tHUD's Financial Data Mart went live with its DNP Connect API in FY 2026, which\
   \ will provide continuous monitoring of PHAs to fulfill pre-payment requirements.\n\
   -\tGinnie Mae has used DNP to perform an average of 550 monthly pre-payment checks\
   \ amounting to around $310 million in payment disbursements, strengthening Ginnie\
-  \ Mae’s ability to validate vendor eligibility and providing greater confidence\
+  \ Mae's ability to validate vendor eligibility and providing greater confidence\
   \ that payments are made only to qualified recipients.\nWhile HUD is still working\
   \ diligently to expand access to the DNP Working System, the existing utilization\
   \ has already prevented improper payments. As of September 2026,  HUD has reviewed\
@@ -2286,9 +2283,9 @@ detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD
   \ used approximately weekly. The HUD-wide DNP policy also went into effect in FY\
   \ 2026. Looking ahead, HUD anticipates reporting expansive data on how the DNP Working\
   \ System is assisting HUD in preventing improper payments.   \n\nPayment Integrity\
-  \ Compliance \n\nWhile OIG‘s Audit Report 2026-FO-0004: HUD Did Not Comply with\
+  \ Compliance \n\nWhile OIG's Audit Report 2026-FO-0004: HUD Did Not Comply with\
   \ the Payment Integrity Information Act of 2019 for Fiscal Year (FY) 2025, reflects\
-  \ this \nadministration’s commitment to strengthening HUD’s payment integrity, OIG\
+  \ this \nadministration's commitment to strengthening HUD's payment integrity, OIG\
   \ found that HUD was not in compliance with PIIA for the PIH-TBRA and MFH-PBRA programs.\
   \ The audit report shows HUD did not perform sufficient testing to report compliant\
   \ improper and unknown payment estimates, did not submit a detailed corrective action\
@@ -2300,12 +2297,12 @@ detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD
   \ HUD used these insights to inform its ongoing efforts to design targeted solutions\
   \ and controls, improve testing and estimation methodologies, and establish stronger\
   \ governance to support full compliance. \n\nTo address the challenges that have\
-  \ historically limited HUD’s ability to produce a compliant estimate, HUD is implementing\
+  \ historically limited HUD's ability to produce a compliant estimate, HUD is implementing\
   \ a more efficient estimation approach and enhancing its methods for obtaining supporting\
   \ documentation. HUD expects these improvements to streamline the review process,\
   \ improve access to necessary information, and support the development of a compliant\
   \ improper payment estimate.\nWhile improper payment testing helps HUD estimate\
-  \ overall improper payments, HUD’s reviews consistently demonstrate that many identified\
+  \ overall improper payments, HUD's reviews consistently demonstrate that many identified\
   \ improper payments stem from the inherent complexity of the programmatic requirements\
   \ that affect the rental assistance eligibility determinations, income verifications,\
   \ and subsidy payment calculations. Until HUD addresses these underlying drivers,\
@@ -2318,21 +2315,21 @@ detail_Executive_Summary: "PAYMENT INTEGRITY INFORMATION ACT REPORTING   \n\nHUD
   \ for the agency and can be accessed by navigating from the Resources page on PaymentAccuracy.gov\
   \ to the \n\nCongressional Reports page and then selecting the relevant report from\
   \ the dropdown list for the relevant agency and fiscal year. \n-\tThe Annual Risk\
-  \ Assessment Report required under 31 U.S.C. § 3352(a)(3)(C)\n-\tThe Annual Improper\
-  \ Payment Estimation Report required as accompanying materials under 31 U.S.C. §\
+  \ Assessment Report required under 31 U.S.C. Sec. 3352(a)(3)(C)\n-\tThe Annual Improper\
+  \ Payment Estimation Report required as accompanying materials under 31 U.S.C. Sec.\
   \ 3352(c) incorporated by reference in the HUD AFR\n-\tThe Annual Report on Actions\
   \ to Reduce Improper Payments required as accompanying materials under 31 U.S.C.\
-  \ § 3352(d) incorporated by reference in the HUD AFR\n-\tThe Annual Report on Actions\
-  \ to Recover Improper Payments Identified in a Recovery Audit required as accompanying\
-  \ materials under 31 U.S.C § 3352(e) incorporated by reference in the HUD AFR\n\
-  -\tThe Agency Compliance Plan required under 31 U.S.C. § 3353(b)(1)\n-\tThen Agency\
-  \ Noncompliance Report required under 31 U.S.C. § 3353(b)(5)\n\nEnd Notes\n*Results\
-  \ reflect the lower bound based on the 95% confidence interval for the $2,147,518,700\
-  \ PIH-TBRA point estimate and $1,972,653,129 MFH-PBRA point estimate\n**The Consolidated\
-  \ Appropriations Act, 2026 combined the HCV program and Mainstream renewal funding\
-  \ into a single funding stream; while HUD has implemented this change for 2026,\
-  \ the payment error reflects improper and unknown payments from FY 2025\n***As of\
-  \ 09/30/2026 report\n"
+  \ Sec. 3352(d) incorporated by reference in the HUD AFR\n-\tThe Annual Report on\
+  \ Actions to Recover Improper Payments Identified in a Recovery Audit required as\
+  \ accompanying materials under 31 U.S.C Sec. 3352(e) incorporated by reference in\
+  \ the HUD AFR\n-\tThe Agency Compliance Plan required under 31 U.S.C. Sec. 3353(b)(1)\n\
+  -\tThen Agency Noncompliance Report required under 31 U.S.C. Sec. 3353(b)(5)\n\n\
+  End Notes\n*Results reflect the lower bound based on the 95% confidence interval\
+  \ for the $2,147,518,700 PIH-TBRA point estimate and $1,972,653,129 MFH-PBRA point\
+  \ estimate\n**The Consolidated Appropriations Act, 2026 combined the HCV program\
+  \ and Mainstream renewal funding into a single funding stream; while HUD has implemented\
+  \ this change for 2026, the payment error reflects improper and unknown payments\
+  \ from FY 2025\n***As of 09/30/2026 report\n"
 detail_OIG_Recommendations: "In August 2026, HUD's Office of the Inspector General\
   \ (OIG) reported that HUD did not comply with the Payment Integrity Information\
   \ Act (PIIA) in fiscal year (FY) 2025. HUD did not comply with PIIA because it reported\
@@ -2362,9 +2359,9 @@ detail_OIG_Recommendations: "In August 2026, HUD's Office of the Inspector Gener
   \ stronger governance, improved testing and estimation methodologies, expanded coordination\
   \ across OCFO, PIH, and MFH, enhanced monitoring, and automation designed to improve\
   \ error detection, validation, and prevention. As a measurable milestone, HUD leveraged\
-  \ the results of OIG’s independent Report: 2026-FO-0006, HUD’s Public and Indian\
+  \ the results of OIG's independent Report: 2026-FO-0006, HUD's Public and Indian\
   \ Housing Tenant-Based Rental Assistance Program Had Significant Improper Payments,\
-  \ and Report: 2026-BO-0002, HUD’s Multifamily Project-Based Rental Assistance Program\
+  \ and Report: 2026-BO-0002, HUD's Multifamily Project-Based Rental Assistance Program\
   \ Had Significant Improper Payments, to prepare its estimate for payment integrity\
   \ reporting purposes. HUD also remains on track to complete Department-wide Do Not\
   \ Pay implementation and supporting policy updates needed to strengthen ongoing\
@@ -2376,9 +2373,9 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ for claiming Federal Housing Administration (FHA) single family mortgage insurance\
   \ benefits. This is an on-line database management system with control exercised\
   \ primarily on an exception basis. The system was designed to speed the payment\
-  \ of mortgagees’ claims, reduce paperwork burdens, enhance the level of control,\
+  \ of mortgagees' claims, reduce paperwork burdens, enhance the level of control,\
   \ and improve service. The integrity of this automated claims processing system\
-  \ is dependent on mortgagee compliance with HUD’s claim processing requirements.\
+  \ is dependent on mortgagee compliance with HUD's claim processing requirements.\
   \ Expenses are reported by category on the claim form and must be supported by a\
   \ complete claim file maintained by the mortgagee. Mortgagees are not required to\
   \ furnish receipts for reimbursable expenses at the time insurance benefits are\
@@ -2394,7 +2391,7 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ Purchase of Units in Condominiums\n14.135 - Mortgage Insurance Rental and Cooperative\
   \ Housing for Moderate Income Families and Elderly, Market Interest Rate\n14.138\
   \ - Mortgage Insurance Rental Housing for the Elderly\nThe Office of Housing-Federal\
-  \ Housing Administration’s (HSNG–FHA) recovery audit program is part of its overall\
+  \ Housing Administration's (HSNG-FHA) recovery audit program is part of its overall\
   \ program of effective internal control over payments. Internal control policies\
   \ and procedures establish a system to monitor improper payments and their causes,\
   \ and includes controls and actions for detecting, preventing, and recovering improper\
@@ -2419,9 +2416,9 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ and to purchase manufactured homes. Lenders are required to pay premiums covering\
   \ the insurance of their loans and submit applications for insurance benefits for\
   \ defaulted loans. HUD is required to collect the unpaid loan balance, including\
-  \ eligible expenses, from the defaulted borrower. The FOC’s Title I Insurance Processing\
+  \ eligible expenses, from the defaulted borrower. The FOC's Title I Insurance Processing\
   \ Branch (TIIPB) is responsible for evaluating and approving lender applications\
-  \ for insurance benefits. The lender’s application must include loan information\
+  \ for insurance benefits. The lender's application must include loan information\
   \ and any documentation necessary for the TIIPB to calculate a claim payment. There\
   \ are three types of claims: initial, resubmitted, and supplemental. An initial\
   \ claim is a first submission. A resubmitted claim is one that the TIIPB had previously\
@@ -2435,10 +2432,10 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ by the documentation provided. If these conditions are satisfied, the examiner\
   \ processes the claim calculation and authorization for payment in TIIS/F72. TIIS/F72\
   \ processes the payments authorized on the same day in a single batch file, sends\
-  \ the file to Treasury’s Payment Application Modernization system, and sends another\
+  \ the file to Treasury's Payment Application Modernization system, and sends another\
   \ file to the Cash Management Branch to authorize the Treasury disbursement. TIIS/F72\
-  \ sends a file of paid claims to the Debt Collection and Management System – Title\
-  \ I (DCAMS-TI/F71), which converts the paid claims to notes receivable. The FOC’s\
+  \ sends a file of paid claims to the Debt Collection and Management System - Title\
+  \ I (DCAMS-TI/F71), which converts the paid claims to notes receivable. The FOC's\
   \ Asset Recovery Division (ARD) is responsible for pursuing collection against the\
   \ debtor (defaulted borrower). The TIIPB conducts quality reviews of paid Title\
   \ I claims to ensure consistent processing and examination quality. Each month,\
@@ -2449,7 +2446,7 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ issues to address), unacceptable (serious issues to address), or mitigated (issues\
   \ found but readily resolved). The outcomes of quality reviews are documented in\
   \ both the Case Notes screen of TIIS/F72 and in the Title I Quality Reviews folder\
-  \ of the FOC’s SharePoint site. \nIf the review identified a deficiency that resulted\
+  \ of the FOC's SharePoint site. \nIf the review identified a deficiency that resulted\
   \ in an overpaid claim, the TIIPB Branch Chief or examiner will issue a request\
   \ to the lender for a full (for an unacceptable claim) or partial (for a deficient\
   \ claim) repurchase of the loan. The request instructs the lender to repurchase\
@@ -2458,11 +2455,11 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ fails to submit documentation that satisfactorily resolves the deficiency or to\
   \ remit payment within the established timeframes, TIIPB issues a repurchase demand\
   \ which gives the lender 30 days to remit the repurchase funds and informs the lender\
-  \ of the actions HUD will take if the funds aren’t remitted, including transferring\
-  \ the unpaid repurchase to the FOC’s ARD for delinquent debt collection, which includes\
+  \ of the actions HUD will take if the funds aren't remitted, including transferring\
+  \ the unpaid repurchase to the FOC's ARD for delinquent debt collection, which includes\
   \ referral to the Treasury Offset Program (TOP) for administrative offset. \nBoth\
   \ paid and unpaid repurchase requests and demands involve coordination between the\
-  \ FOC’s TIIPB and ARD. The ARD ensures that the Title I Note receivable is reclassified\
+  \ FOC's TIIPB and ARD. The ARD ensures that the Title I Note receivable is reclassified\
   \ as a full or partial repurchase. Payments for full and partial repurchases are\
   \ sent to the Title I Notes lockbox which transmits a collection file to DCAMS-TI/F71\
   \ to credit the funds to the Title I Note receivable associated with the claim.\
@@ -2474,7 +2471,7 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ along with an executed reassignment of the Title I promissory note and lien, if\
   \ applicable. Unpaid full or partial repurchase requests and demands are transferred\
   \ to the ARD for delinquent debt collection. The ARD establishes a Title I Repurchase\
-  \ receivable in the Debt Collection and Asset Management System – Generic Debt (DCAMS-GD/F71A),\
+  \ receivable in the Debt Collection and Asset Management System - Generic Debt (DCAMS-GD/F71A),\
   \ which initiates the collection process by issuing an automated demand letter describing\
   \ the debt and instructing the lender to remit payment in full within 30 days or\
   \ contact the designated ARD Debt Servicing Representative (DSR) to request a plan\
@@ -2483,21 +2480,21 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ (NOI) to Collect by Administrative Offset. The NOI notifies the lender that HUD\
   \ intends to refer the debt to the TOP, describes the TOP process for administrative\
   \ offset of federal payments, and provides the lender with steps to take to contest\
-  \ the basis of the debt or the amount demanded by filing an appeal with HUD’s Board\
+  \ the basis of the debt or the amount demanded by filing an appeal with HUD's Board\
   \ of Appeals (BOA) within 65 days. If the lender files an appeal, DCAMS-GD/F71A\
   \ suspends referral to TOP pending a decision and order from the BOA administrative\
   \ law judge. (BOA adjudicates appeals by gathering and evaluating statements and\
   \ documents from both parties.) If the BOA judge issues a decision and order declaring\
   \ the debt unenforceable, the ARD closes the debt as unenforceable and notifies\
   \ the TIIPB. The TIIPB will reverse the pending repurchase in TIIS/F72. If the decision\
-  \ and order results in a dismissal of the lender’s appeal, the DSR updates debt\
+  \ and order results in a dismissal of the lender's appeal, the DSR updates debt\
   \ status in DCAMS-GD/F71A making the debt eligible for referral to TOP. DCAMS-GD/F71A\
   \ refers eligible debts that are 121 or more days delinquent to TOP and the Treasury\
   \ Cross-Servicing Program. DCAMS-GD/F71A also reports lenders to commercial credit\
   \ reporting agencies (Dun & Bradstreet, Experian, and Equifax). \nThe TIIPB may,\
   \ rather than transfer the unpaid repurchase to the ARD for delinquent debt collection,\
   \ pursue internal offset of payments on subsequent claims submitted by the lender.\
-  \ In most cases, however, it’s more effective to transfer the debt to the ARD, since\
+  \ In most cases, however, it's more effective to transfer the debt to the ARD, since\
   \ any federal payment made to the lender, including Title I claim payments, will\
   \ be collected through TOP. \nCollections, both voluntary and involuntary, received\
   \ on a Title Repurchase debt are credited to the account. When a debt is paid in\
@@ -2511,11 +2508,11 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ to the lender and report the debt accordingly to the IRS. The TIIPB will pursue\
   \ secondary recovery activities on the uncollectible repurchase by internally offsetting\
   \ future claims payments to the lender or blocking payments on subsequent claims\
-  \ submitted by the lender. The TIIPB may also refer the lender to FHA’s Mortgagee\
+  \ submitted by the lender. The TIIPB may also refer the lender to FHA's Mortgagee\
   \ Review Board for sanctions.\nThe Debt Collection Asset Management System (DCAMS)\
   \ is the application used to support the generic debt collection process. DCAMS\
   \ is designed to automatically send collection letters, report delinquent debt to\
-  \ credit bureaus and HUD’s Credit Alert Interactive Voice Response System (CAIVRS),\
+  \ credit bureaus and HUD's Credit Alert Interactive Voice Response System (CAIVRS),\
   \ assess penalties and administrative costs, and refer eligible debts to the TOP\
   \ and Cross-Servicing. Based on predefined criteria and the status of that case\
   \ as reflected in DCAMS data fields (not later than 180 days after the demand letter),\
@@ -2523,7 +2520,7 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   For internal offsets, over-claimed amounts (negative claims) occur when the mortgagee\
   \ owes FHA. The Single-Family Claims Branch (SFCB) sends billing letters to lenders\
   \ for the excess amounts claimed and tracks the receivables using the Accounts Receivables\
-  \ Sub-system (ARS). Receivables are established in SFCB’s ARS and identified by\
+  \ Sub-system (ARS). Receivables are established in SFCB's ARS and identified by\
   \ an FHA case number. Each FHA case number is further identified by Section of the\
   \ Act (which is linked to the appropriate fund) and endorsement date. This later\
   \ date identifies the cohort year. The Holder of record to which the claim funds\
@@ -2542,7 +2539,7 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ claims is reviewed for compliance with FHA servicing and claim filing requirements.\
   \ A report on findings is prepared and issued to the individual mortgagee. Mortgagees\
   \ can refute the findings by providing additional documents before a final report\
-  \ is issued. If the Mortgagee chooses to pay the monetary findings prior to HUD’s\
+  \ is issued. If the Mortgagee chooses to pay the monetary findings prior to HUD's\
   \ issuance of the final report, those funds are deposited to ARS, which applies\
   \ them to the Mortgage Insurance (MI) fund. Upon issuance of the final report, it\
   \ is referred to the FOC which establishes it as a receivable and tracks it until\
@@ -2553,42 +2550,42 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ the 30-day or 60-day period after final settlement, the reviewer sends a follow-up\
   \ letter at the end of each period advising the mortgagee of the penalties and interest\
   \ assessed. If it is still not resolved after 90 days, the overpayment is electronically\
-  \ transferred to HUD’s FOC in Albany, New York for collection. Lastly, for Treasury\
+  \ transferred to HUD's FOC in Albany, New York for collection. Lastly, for Treasury\
   \ Cross-Servicing, the collection of generic debt is governed by the Debt Collection\
   \ Improvement Act and HUD policies (Title I and Other Debt Collection Guidance 4740.2).\
   \ The Act requires federal agencies to refer eligible delinquent debts to Treasury\
-  \ (for Cross-Servicing and TOP) when the debt is 120 days delinquent. \nThe Treasury’s\
+  \ (for Cross-Servicing and TOP) when the debt is 120 days delinquent. \nThe Treasury's\
   \ TOP allows federal agencies to report delinquent non-tax debt to the BFS. BFS\
   \ performs computer matching with disbursement data and processes an offset when\
   \ an appropriate match is determined. After referral, Treasury and its private collection\
   \ agencies are responsible for contacting the debtor to collect the payment of the\
-  \ debt. The Treasury’s Cross-Servicing is a process used by BFS to refer the debt\
+  \ debt. The Treasury's Cross-Servicing is a process used by BFS to refer the debt\
   \ collection to a private collection agency, among other actions, to collect delinquent\
-  \ debts on behalf of Federal Agencies. \nThe FOC’s recapture process establishes\
+  \ debts on behalf of Federal Agencies. \nThe FOC's recapture process establishes\
   \ receivables in DCAMS and issues a demand notice to the debtor(s). If the debt\
-  \ remains unpaid, DCAMS issues a “Notice of Intent” warning regarding enforced collection\
-  \ measures and informs the debtor regarding their due process rights. DCAMS automatically\
-  \ reports information to credit bureaus and CAIVRS. Penalty and administrative cost\
-  \ charges are also automatically assessed if warranted. \nIf the debt remains unpaid,\
-  \ it is referred to Treasury (within 180 days) for offset via the government-wide\
-  \ TOP and for direct collection action by Treasury and Treasury contracted private\
-  \ collection agencies. Treasury also initiates referral to the Department of Justice\
-  \ (DOJ) for civil litigation and/or initiates Administrative Wage Garnishment (AWG)\
-  \ action if they deem such action to be appropriate. If Treasury’s Cross-Servicing\
-  \ action is not successful, Treasury “returns” the debt to the FOC. If older than\
-  \ two years, the receivable is written-off and the case is reclassified “currently\
-  \ not collectible.” The FOC keeps the case open if offset via TOP appears fruitful\
-  \ or if other collection measures are applicable (e.g., AWG action by HUD). Otherwise,\
-  \ the FOC terminates collection action, closes the case, and the system issues an\
-  \ IRS Form 1099C “Cancellation of Debt,” the following January if appropriate. Write-off,\
-  \ Termination, close-out, and 1099C issuance can also occur at any point in the\
-  \ above collection cycle if determined appropriate (e.g., debtor is discharged as\
-  \ bankrupt). \nCollections from debtors to HUD go to the Treasury Lockbox Network\
+  \ remains unpaid, DCAMS issues a \"Notice of Intent\" warning regarding enforced\
+  \ collection measures and informs the debtor regarding their due process rights.\
+  \ DCAMS automatically reports information to credit bureaus and CAIVRS. Penalty\
+  \ and administrative cost charges are also automatically assessed if warranted.\
+  \ \nIf the debt remains unpaid, it is referred to Treasury (within 180 days) for\
+  \ offset via the government-wide TOP and for direct collection action by Treasury\
+  \ and Treasury contracted private collection agencies. Treasury also initiates referral\
+  \ to the Department of Justice (DOJ) for civil litigation and/or initiates Administrative\
+  \ Wage Garnishment (AWG) action if they deem such action to be appropriate. If Treasury's\
+  \ Cross-Servicing action is not successful, Treasury \"returns\" the debt to the\
+  \ FOC. If older than two years, the receivable is written-off and the case is reclassified\
+  \ \"currently not collectible.\" The FOC keeps the case open if offset via TOP appears\
+  \ fruitful or if other collection measures are applicable (e.g., AWG action by HUD).\
+  \ Otherwise, the FOC terminates collection action, closes the case, and the system\
+  \ issues an IRS Form 1099C \"Cancellation of Debt,\" the following January if appropriate.\
+  \ Write-off, Termination, close-out, and 1099C issuance can also occur at any point\
+  \ in the above collection cycle if determined appropriate (e.g., debtor is discharged\
+  \ as bankrupt). \nCollections from debtors to HUD go to the Treasury Lockbox Network\
   \ or Pay.gov. Collections from debtors to Treasury or DOJ come to HUD via interagency\
   \ transfer (i.e., Intra-Governmental Payment and Collection (IPAC)). No matter the\
   \ route, all payments are posted to the receivable in DCAMS.\n\nPayment Recapture\
   \ Audit Plan - Home Equity Conversion Mortgages: \n14.183 - Home Equity Conversion\
-  \ Mortgages\nThe Office of Housing-Federal Housing Administration’s (HSNG–FHA) recovery\
+  \ Mortgages\nThe Office of Housing-Federal Housing Administration's (HSNG-FHA) recovery\
   \ audit program is part of its overall program of effective internal control over\
   \ payments. Internal control policies and procedures establish a system to monitor\
   \ improper payments and their causes, and includes controls and actions for detecting,\
@@ -2606,7 +2603,7 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ to/from debtors, and compromise agreements and supporting documents. \nThe Debt\
   \ Collection Asset Management System (DCAMS) is the application used to support\
   \ the generic debt collection process. DCAMS is designed to automatically send collection\
-  \ letters, report delinquent debt to credit bureaus and HUD’s Credit Alert Interactive\
+  \ letters, report delinquent debt to credit bureaus and HUD's Credit Alert Interactive\
   \ Voice Response System (CAIVRS), assess penalties and administrative costs, and\
   \ refer eligible debts to the Treasury Offset Program (TOP) and Cross-Servicing.\
   \ Based on predefined criteria and the status of that case as reflected in DCAMS\
@@ -2615,7 +2612,7 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ amounts (negative claims) occur when the mortgagee owes FHA. The Single-Family\
   \ Claims Branch (SFCB) sends billing letters to lenders for the excess amounts claimed\
   \ and tracks the receivables using the Accounts Receivables Sub-system (ARS). Receivables\
-  \ are established in SFCB’s ARS and identified by an FHA case number. Each FHA case\
+  \ are established in SFCB's ARS and identified by an FHA case number. Each FHA case\
   \ number is further identified by Section of the Act (which is linked to the appropriate\
   \ fund) and endorsement date. This later date identifies the cohort year. The Holder\
   \ of record to which the claim funds were originally disbursed is identified in\
@@ -2635,7 +2632,7 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ requirements. A report on findings is prepared and issued to the individual mortgagee.\
   \ Mortgagees can refute the findings by providing additional documents before a\
   \ final report is issued. If the Mortgagee chooses to pay the monetary findings\
-  \ prior to HUD’s issuance of the final report, those funds are deposited to ARS,\
+  \ prior to HUD's issuance of the final report, those funds are deposited to ARS,\
   \ which applies them to the Mortgage Insurance (MI) fund. Upon issuance of the final\
   \ report, it is referred to the FOC which establishes it as a receivable and tracks\
   \ it until paid in full. If a lender is overpaid on a Multifamily claim, the Multifamily\
@@ -2645,32 +2642,32 @@ detail_Overpayment_Conditions_And_Methods: "14.108 - Rehabilitation Mortgage Ins
   \ Debt Collection Improvement Act and HUD policies (Title I and Other Debt Collection\
   \ Guidance 4740.2). The Act requires federal agencies to refer eligible delinquent\
   \ debts to Treasury (for Cross-Servicing and TOP) when the debt is 120 days delinquent.\
-  \ \nThe Treasury’s TOP allows federal agencies to report delinquent non-tax debt\
+  \ \nThe Treasury's TOP allows federal agencies to report delinquent non-tax debt\
   \ to the Bureau of Fiscal Service (BFS). BFS performs computer matching with disbursement\
   \ data and processes an offset when an appropriate match is determined. After the\
   \ referral, Treasury and its private collection agencies are responsible for contacting\
-  \ the debtor to collect the payment of the debt. The Treasury’s Cross-Servicing\
+  \ the debtor to collect the payment of the debt. The Treasury's Cross-Servicing\
   \ is a process used by BFS to refer the debt collection to a private collection\
   \ agency, among other actions, to collect delinquent debts on behalf of Federal\
-  \ Agencies. \nThe FOC’s recapture process establishes receivables in DCAMS and issues\
-  \ a demand notice to the debtor(s). If the debt remains unpaid, DCAMS issues a “Notice\
-  \ of Intent” warning regarding enforced collection measures and informs the debtor\
-  \ regarding their due process rights. DCAMS automatically reports information to\
-  \ credit bureaus and CAIVRS. Penalty and administrative cost charges are also automatically\
-  \ assessed if warranted. \nIf the debt remains unpaid, it is referred to Treasury\
-  \ (within 180 days) for offset via the government-wide TOP and for direct collection\
-  \ action by Treasury and Treasury contracted private collection agencies. Treasury\
-  \ also initiates referral to the Department of Justice (DOJ) for civil litigation\
-  \ and/or initiates Administrative Wage Garnishment (AWG) action if they deem such\
-  \ action to be appropriate. \nIf Treasury’s Cross-Servicing action is not successful,\
-  \ Treasury “returns” the debt to the FOC. If older than two years, the receivable\
-  \ is written-off and the case is reclassified “currently not collectible.” The FOC\
-  \ keeps the case open if offset via TOP appears fruitful or if other collection\
+  \ Agencies. \nThe FOC's recapture process establishes receivables in DCAMS and issues\
+  \ a demand notice to the debtor(s). If the debt remains unpaid, DCAMS issues a \"\
+  Notice of Intent\" warning regarding enforced collection measures and informs the\
+  \ debtor regarding their due process rights. DCAMS automatically reports information\
+  \ to credit bureaus and CAIVRS. Penalty and administrative cost charges are also\
+  \ automatically assessed if warranted. \nIf the debt remains unpaid, it is referred\
+  \ to Treasury (within 180 days) for offset via the government-wide TOP and for direct\
+  \ collection action by Treasury and Treasury contracted private collection agencies.\
+  \ Treasury also initiates referral to the Department of Justice (DOJ) for civil\
+  \ litigation and/or initiates Administrative Wage Garnishment (AWG) action if they\
+  \ deem such action to be appropriate. \nIf Treasury's Cross-Servicing action is\
+  \ not successful, Treasury \"returns\" the debt to the FOC. If older than two years,\
+  \ the receivable is written-off and the case is reclassified \"currently not collectible.\"\
+  \ The FOC keeps the case open if offset via TOP appears fruitful or if other collection\
   \ measures are applicable (e.g., AWG action by HUD). Otherwise, the FOC terminates\
-  \ collection action, closes the case, and the system issues an IRS Form 1099C “Cancellation\
-  \ of Debt,” the following January if appropriate. Write-off, Termination, close-out,\
-  \ and 1099C issuance can also occur at any point in the above collection cycle if\
-  \ determined appropriate (e.g., debtor is discharged as bankrupt). \nCollections\
+  \ collection action, closes the case, and the system issues an IRS Form 1099C \"\
+  Cancellation of Debt,\" the following January if appropriate. Write-off, Termination,\
+  \ close-out, and 1099C issuance can also occur at any point in the above collection\
+  \ cycle if determined appropriate (e.g., debtor is discharged as bankrupt). \nCollections\
   \ from debtors to HUD go to the Treasury Lockbox Network or Pay.gov. Collections\
   \ from debtors to Treasury or DOJ come to HUD via interagency transfer (i.e., Intra-Governmental\
   \ Payment and Collection (IPAC)). No matter the route, all payments are posted to\
@@ -2680,28 +2677,28 @@ detail_PIIA_Incentives: "The Trump Administration leadership team continues its 
   \ transparent HUD. This focus prioritizes a comprehensive oversight of federal funds\
   \ and strengthening payment integrity. \n\nThe Senior Executive Service Critical\
   \ Elements listed below describe the performance mechanisms HUD senior officials\
-  \ fulfill in achieving the Trump Administration’s priorities related to payment\
+  \ fulfill in achieving the Trump Administration's priorities related to payment\
   \ integrity and eliminating waste. Through their fulfillment, HUD is better positioned\
   \ to optimize the use and oversight of federal funds. \n\nCritical Element 1: Faithful\
-  \ Administration of the Law and the President’s Policies: This is the most critical\
+  \ Administration of the Law and the President's Policies: This is the most critical\
   \ element for reviewing the job performance of someone who serves under the elected\
   \ President. All senior executives must clearly and demonstrably execute congressionally\
   \ authorized tasks pursuant to the leadership and executive authority of the President.\
-  \ Faithful administration of one’s role in the Executive Branch requires commitment\
+  \ Faithful administration of one's role in the Executive Branch requires commitment\
   \ to the principles of the Founding, including equality under the law and democratic\
   \ self-government. Senior executives must demonstrate specific results that align\
-  \ with and advance the President’s specific policy agenda. \n\nCritical Element\
+  \ with and advance the President's specific policy agenda. \n\nCritical Element\
   \ 2: Government Efficiency: Senior executives are expected to drive efficiency in\
   \ government and save time and money for the American taxpayer. They should achieve\
   \ demonstrable improvements in efficiency, productivity, and quality of work and\
   \ government services, including significant reductions in costs and paperwork.\
   \ They must use government resources in a cost-effective manner, budget effectively,\
-  \ and adhere to budgetary and fiscal constraints.\n\nHUD’s accountable officials\
+  \ and adhere to budgetary and fiscal constraints.\n\nHUD's accountable officials\
   \ exceeded these performance incentives. They have generated unprecedented visibility\
   \ into its payments and producing an unknown payment estimate for the high-risk\
   \ rental assistance programs. They have also outlined goals to address identified\
   \ control deficiencies through technology, automation, and process improvements.\
-  \ The leadership’s unrelenting focus on program integrity continues to drive HUD’s\
+  \ The leadership's unrelenting focus on program integrity continues to drive HUD's\
   \ successful progress."
 detail_PIIA_Official: 'Joseph M. Gormley, performing delegable duties of Assistant
   Secretary for Housing
@@ -2714,7 +2711,7 @@ detail_PIIA_Official: 'Joseph M. Gormley, performing delegable duties of Assista
 detail_Recovery_Audits_Skipped: 'Yes'
 detail_Recovery_Justifications_Audits: null
 detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n14.021\
-  \ - GRRP\nThe Green and Resilient Retrofit Program (GRRP) is subject to HUD’s financial\
+  \ - GRRP\nThe Green and Resilient Retrofit Program (GRRP) is subject to HUD's financial\
   \ oversight, which includes processes to prevent overpayments for identified eligible\
   \ costs or projects that fail to meet program requirements. Payments under GRRP\
   \ fall under two categories: grants and contracts. All grant payment requests are\
@@ -2736,7 +2733,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ of the current oversight protocols used, it is not cost effective to implement\
   \ an additional payment recapture audit plan. A payment recapture audit plan would\
   \ add an additional cost burden that would exceed the benefit of any improper payments\
-  \ recovered. OHC uses Office of Management and Budget (OMB) and HUD’s Grants Management\
+  \ recovered. OHC uses Office of Management and Budget (OMB) and HUD's Grants Management\
   \ and Financial policies as a framework to provide oversight for grant activities\
   \ and payments. OHC also implements both front-end (i.e. prior to payment) and back-end\
   \ (i.e. subsequent to payment) monitoring protocols and quality control measures\
@@ -2763,14 +2760,14 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ approve Line of Credit Control System (LOCCS) payment forms submitted for reimbursement.\
   \ OHC staff complete an initial review of LOCCS payment forms. Additionally, OHC\
   \ LOCCS approvers also complete a second quality control review of LOCCS payment\
-  \ forms submitted by grantees. As necessary, OHC staff also use contractors to conduct\
+  \ forms submitted by grantees. As necessary, OHC staff also use contractors to conduct\
   \ financial reviews on grantees. During these reviews, contractors sample grantee\
   \ records and financial systems to ensure that grantees have proper documentation\
   \ to support reimbursement requests and payments from HUD. Contractors may also\
   \ review grantee financial policies and procedures to ensure that measures are in\
   \ place to safeguard against misuse of funds.  \nThe various systems used in the\
   \ process include: LOCCS, InfoPath, and Microsoft Excel. Key parties involved in\
-  \ the process include: OHC – Grantee Points of Contact, LOCCS Voucher Approvers,\
+  \ the process include: OHC - Grantee Points of Contact, LOCCS Voucher Approvers,\
   \ OHC Management Staff, and Support Contractor. Therefore, the cost of any additional\
   \ attempts to recover improper payments would exceed the benefit of improper payments\
   \ recovered. \n\nRecovery Activities for Community Development Block Grant - PRICE\
@@ -2791,9 +2788,9 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ (HUD Handbook 6509.3), which include: Special Need Assistance Programs (SNAP),\
   \ Office of Policy Development and Coordination (OPDC), Office of Rural Housing\
   \ and Economic Development (ORHED), Office of General Counsel (OGC), Budget and\
-  \ the Office of the Chief Financial Officer, and Field Offices. CPD’s program exhibit\
+  \ the Office of the Chief Financial Officer, and Field Offices. CPD's program exhibit\
   \ 34-1a, Guide for Review of Financial Management and Audits, is designed to monitor\
-  \ non-federal entity’s compliance with requirements of Subpart D and Subpart F of\
+  \ non-federal entity's compliance with requirements of Subpart D and Subpart F of\
   \ 2 CFR 200: Uniform Administrative Requirements, Cost Principles, and Audit Requirements\
   \ for Federal Awards, except for cost allowability, procurement and equipment.\n\
   During the monitoring process, program expenditures are reviewed to determine if\
@@ -2805,25 +2802,25 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ Credit Control System (LOCCS), and validation that disbursements align with approved\
   \ activities and budgeted amounts. If discrepancies or unsupported costs are identified,\
   \ CPD evaluates whether the issue represents an overpayment and determines whether\
-  \ the grantee’s internal controls failed to prevent or detect the error in a timely\
+  \ the grantee's internal controls failed to prevent or detect the error in a timely\
   \ manner.\nIf an issue is identified, CPD determines whether the appropriate corrective\
   \ actions took place, including whether the grantee has implemented process improvements\
   \ to prevent recurrence. Monitoring also includes follow-up procedures to ensure\
   \ that findings are resolved, questioned costs are addressed, and any required repayments\
   \ are completed within established timeframes. \nIn most cases, CPD will recapture\
   \ overpayments by offsetting future draws. Overpayments are addressed through reduction\
-  \ of future allocations as opposed to future draws within HUD’s Central Accounting\
+  \ of future allocations as opposed to future draws within HUD's Central Accounting\
   \ Program System. If there are no remaining funds on the grant, HUD will typically\
-  \ instruct the grantee to either repay funds from non-federal sources to their grant’s\
-  \ line of credit in LOCCS or to the Treasury’s account if the grant has been closed.\
+  \ instruct the grantee to either repay funds from non-federal sources to their grant's\
+  \ line of credit in LOCCS or to the Treasury's account if the grant has been closed.\
   \ A remittance to the line of credit of less than $2,000 may be made by sending\
   \ a check to HUD-FAD Collections Ft. Worth PO Box 6200-05, whereas any remittance\
-  \ of more than $2,000 must be sent via wire transfer to the Department of U.S. Treasury’s\
+  \ of more than $2,000 must be sent via wire transfer to the Department of U.S. Treasury's\
   \ Financial Communications System. CPD programs could also withhold additional funding\
   \ until the overpayment has been recovered.\nIn addition, monitoring activities\
   \ emphasize documenting findings, tracking questioned costs, and ensuring that corrective\
   \ actions are sustained over time through continued oversight and risk-based monitoring.\
-  \ The results of HUD’s payment integrity risk assessment identified these programs\
+  \ The results of HUD's payment integrity risk assessment identified these programs\
   \ as not susceptible to significant improper payments. Therefore, the cost of any\
   \ additional attempts to recover improper payments would exceed the benefit of improper\
   \ payments recovered.\n\nRecovery Activities for Interest Reduction Payments:\n\
@@ -2832,7 +2829,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ Lower Income Families Program has determined that as a result of the current oversight\
   \ protocols used, it is not cost effective to implement an additional payment recapture\
   \ audit plan. Following the pre-payment of a Section 236 loan, HUD can allow the\
-  \ Owner’s IRP subsidy stream to remain in place even after the underlying Section\
+  \ Owner's IRP subsidy stream to remain in place even after the underlying Section\
   \ 236 loan is prepaid as long as the project continues to operate as a Section 236\
   \ project through the remaining term of the original 236 financing, plus five years.\
   \ The schedule of payment is established contractually in an Agreement between HUD\
@@ -2849,10 +2846,10 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ for Housing Rental Assistance:\n14.157 - Supportive Housing for the Elderly\n\
   14.181 - Supportive Housing for Persons with Disabilities\nAll owners receiving\
   \ Project Rental Assistance Contracts funding are mandated by 24 Code of Federal\
-  \ Regulation 5.233 to fully utilize HUD’s Enterprise Income Verification (EIV) system.\
+  \ Regulation 5.233 to fully utilize HUD's Enterprise Income Verification (EIV) system.\
   \ EIV is a web-based application which provides owners with employment, wage, unemployment\
   \ compensation and social security benefit information for tenants participating\
-  \ in HUD’s assisted housing programs. Tenant Rental Assistance Certification System\
+  \ in HUD's assisted housing programs. Tenant Rental Assistance Certification System\
   \ (TRACS) is a system developed to improve the fiscal control over assisted housing\
   \ programs and acts as the sole repository of all tenant certification data, assistance\
   \ contract data, and crucial payment data. EIV is matched against TRACS and a variance\
@@ -2862,10 +2859,10 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ disbursed to Owners following initial closing to meet bills that are due and payable,\
   \ including invoices submitted by contractors for completed work and/or materials\
   \ delivered to and stored on or off the construction site. The Owner applies for\
-  \ disbursements using form HUD‑92403‑CA, Requisition for Disbursements of Capital\
+  \ disbursements using form HUD-92403-CA, Requisition for Disbursements of Capital\
   \ Advance Funds, which serves as the primary control document for requesting funds.\
-  \ HUD staff review each requisition in accordance with Handbooks 4470.1 REV‑1, 4480.1,\
-  \ and Housing Notice 2014‑10 to ensure that disbursements are supported, reasonable,\
+  \ HUD staff review each requisition in accordance with Handbooks 4470.1 REV-1, 4480.1,\
+  \ and Housing Notice 2014-10 to ensure that disbursements are supported, reasonable,\
   \ and aligned with approved construction progress and contractual requirements.\
   \ This review includes validation of submitted invoices, inspection reports, and\
   \ supporting documentation, as well as confirmation that costs are consistent with\
@@ -2889,18 +2886,18 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ Representative (COR) contacts the Contracting Officer (CO) to recapture funds.\
   \ When overpayments are made to state partners (state-administered programs), the\
   \ overpayment is documented, and the adjustment or recapture of the funds is made\
-  \ the following month. Furthermore, the results of HUD’s payment integrity risk\
+  \ the following month. Furthermore, the results of HUD's payment integrity risk\
   \ assessment identified this program to be at low likelihood of significant improper\
   \ payments. \nPayment eligibility decisions are made within HUD. Payment decisions\
   \ as it relates to the states is primarily driven by the National Manufactured Housing\
   \ Construction and Safety Standards Act of 1974 and HUD regulations. Payments regarding\
   \ contracts are made based on the Government cost estimate for services and the\
-  \ CO’s evaluation of the contractor costs proposed. The CO ensures proposed costs\
+  \ CO's evaluation of the contractor costs proposed. The CO ensures proposed costs\
   \ are fair and reasonable prior to awarding contracts and making payments.  \nThe\
   \ Office of Manufactured Housing Programs (OMHP) does not use any systems to process\
   \ payments as payments are processed outside our office. The Fort Worth Accounting\
   \ Operations Center (AOC) processes payments for states and the Office of the Chief\
-  \ Procurement Officer (OCPO) and Housing’s Procurement Management Division (PMD)\
+  \ Procurement Officer (OCPO) and Housing's Procurement Management Division (PMD)\
   \ processes payments for contracts with support from AOC. Key parties involved are\
   \ the states, OMHP, COR, OCPO CO, and PMD COR. Therefore, the cost of any additional\
   \ attempts to recover improper payments would exceed the benefit of improper payments\
@@ -2919,38 +2916,38 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ for salary expenses. With each disbursement, the Owner must submit bills or receipts\
   \ as supporting documentation along with a 50080 form. The 50080 form is a payment\
   \ voucher and expense report in the Line of Credit Control System (LOCCS) to request\
-  \ and track grant funds. \nHUD requires that grantees use the eLOCCS system to draw\
+  \ and track grant funds. \nHUD requires that grantees use the eLOCCS system to draw\
   \ down funds on a monthly (preferred) or quarterly (mandatory) basis. Each draw\
   \ down from eLOCCS must be used to cover expenses through the end of the previous\
-  \ month. Failure to do this may impact future extension funding amounts.  Grantees\
-  \ must drawdown funds based on the requirements established.  Timely drawdowns help\
+  \ month. Failure to do this may impact future extension funding amounts.  Grantees\
+  \ must drawdown funds based on the requirements established.  Timely drawdowns help\
   \ ensure program compliance. \nGrantees are required to maintain detailed expense\
-  \ documentation in their files.  All vouchers must be supported by basic payment\
+  \ documentation in their files.  All vouchers must be supported by basic payment\
   \ documents, either hard copy or soft copy source records, which include purchase\
   \ orders, contracts, receiving reports, invoices, bills, statements of accounts,\
-  \ etc., showing sufficient information to adequately account for the disbursements. \
-  \ HUD may randomly review monthly/quarterly voucher to ensure compliance and reserve\
+  \ etc., showing sufficient information to adequately account for the disbursements.\
+  \  HUD may randomly review monthly/quarterly voucher to ensure compliance and reserve\
   \ the right to request documentation as deemed necessary.  \nIn accordance with\
   \ the Prompt Payment Act, HUD must make payment within (30) calendar days after\
   \ receipt of the reimbursement request through eLOCCS, unless HUD reasonably believes\
   \ the request to be improper in accordance with 2 CFR 200.305. \nHUD may terminate\
   \ an award if a grant has been inactive for more than 180 days and the grantee fails\
-  \ to provide a justification and has not complied with HUD’s request to satisfy\
-  \ the terms of the agreement.  \nIf an owner’s eligibility status changes during\
+  \ to provide a justification and has not complied with HUD's request to satisfy\
+  \ the terms of the agreement.  \nIf an owner's eligibility status changes during\
   \ the course of a funding period, making the owner ineligible to receive Service\
-  \ Coordinator funding, HUD has the right to terminate this award.  A change in eligibility\
+  \ Coordinator funding, HUD has the right to terminate this award.  A change in eligibility\
   \ status may be due to prepayment of the mortgage, sale of the property or opting\
-  \ out of an assistance contract. \nHUD staff must notify the grantee of HUD’s intention\
+  \ out of an assistance contract. \nHUD staff must notify the grantee of HUD's intention\
   \ to terminate the grant. HUD staff must conduct the necessary reviews to ascertain\
   \ that the statutory, regulatory and programmatic requirements have been met prior\
   \ to closing out a grant. Therefore, the cost of any additional attempts to recover\
   \ improper payments would exceed the benefit of improper payments recovered.\n \n\
   Other Mechanisms for Project-Based Rental Assistance:\n14.195 - Project-Based Rental\
   \ Assistance (PBRA)\nAll owners receiving PBRA funding are mandated by 24 Code of\
-  \ Federal Regulations (CFR) 5.233 to fully utilize HUD’s Enterprise Income Verification\
+  \ Federal Regulations (CFR) 5.233 to fully utilize HUD's Enterprise Income Verification\
   \ (EIV) system. EIV is a web-based application which provides owners with employment,\
   \ wage, unemployment compensation and social security benefit information for tenants\
-  \ participating in HUD’s assisted housing programs. Tenant Rental Assistance Certification\
+  \ participating in HUD's assisted housing programs. Tenant Rental Assistance Certification\
   \ System (TRACS) is a system developed to improve the fiscal control over assisted\
   \ housing programs and acts as the sole repository of all tenant certification data,\
   \ assistance contract data and crucial payment data. EIV is matched against TRACS\
@@ -2966,13 +2963,13 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ along with any supporting documentation, in order to calculate the amount the\
   \ tenant must reimburse to the owner.  The owner is not required to reimburse HUD\
   \ immediately for overpayments of assistance where the overpayment was caused by\
-  \ the tenant's submission of incorrect information. Owner’s may retain a portion\
+  \ the tenant's submission of incorrect information. Owner's may retain a portion\
   \ of the repayments collected from tenants who improperly reported their income\
   \ at the time of certification or recertification.  Amounts retained by the Owner\
-  \ must be deposited into the project’s operating account to offset expenses.  Owners\
+  \ must be deposited into the project's operating account to offset expenses.  Owners\
   \ are required to keep documentation of receipt and disbursement of amounts collected\
   \ from tenants.  If an owner receives an overpayment of housing assistance payments\
-  \ from HUD due to an owner’s error or failure to follow program requirements.  HUD\
+  \ from HUD due to an owner's error or failure to follow program requirements.  HUD\
   \ or Contract Administrator may permit the owner to repay the overpayment in either\
   \ a lump sum or over through the reduction in the monthly housing assistance payment\
   \ if immediate repayment would jeopardize the financial condition of the property.\
@@ -3000,8 +2997,8 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ involved include the Special Need Assistance Programs, Field Offices, the Office\
   \ of Policy Development and Coordination, the Office of Rural Housing and Economic\
   \ Development, the Office of General Counsel, Budget, and the Office of the Chief\
-  \ Financial Officer. CPD’s program Exhibit 34-1a, Guide for Review of Financial\
-  \ Management and Audits, is designed to monitor non-federal entity’s compliance\
+  \ Financial Officer. CPD's program Exhibit 34-1a, Guide for Review of Financial\
+  \ Management and Audits, is designed to monitor non-federal entity's compliance\
   \ with requirements of Subparts D and F of 2 Code of Federal Regulations part 200,\
   \ Uniform Administrative Requirements, Cost Principles, and Audit Requirements for\
   \ Federal Awards, except for cost allowability, procurement and equipment.\nDuring\
@@ -3014,29 +3011,29 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ System (LOCCS), and validation that disbursements align with approved activities\
   \ and budgeted amounts. If discrepancies or unsupported costs are identified, CPD\
   \ evaluates whether the issue represents an overpayment and determines whether the\
-  \ grantee’s internal controls failed to prevent or detect the error in a timely\
+  \ grantee's internal controls failed to prevent or detect the error in a timely\
   \ manner.\nIf identified, CPD determines whether the appropriate corrective actions\
   \ took place, including whether the grantee has implemented process improvements\
   \ to prevent recurrence. Monitoring also includes follow-up procedures to ensure\
   \ findings are resolved, questioned costs are addressed, and any required repayments\
   \ are completed within established timeframes. \n\nIn most cases, CPD will recapture\
   \ overpayments by offsetting future draws. Overpayments are addressed through reduction\
-  \ of future allocations as opposed to future draws within HUD’s Central Accounting\
+  \ of future allocations as opposed to future draws within HUD's Central Accounting\
   \ Program System. If there are no remaining funds on the grant, HUD will typically\
-  \ instruct the grantee to either repay funds from non-federal sources to their grant’s\
-  \ line of credit in LOCCS or to the Treasury’s account if the grant has been closed.\
+  \ instruct the grantee to either repay funds from non-federal sources to their grant's\
+  \ line of credit in LOCCS or to the Treasury's account if the grant has been closed.\
   \ A remittance to the line of credit of less than $2,000 may be made by sending\
   \ a check to HUD-FAD Collections Ft. Worth PO Box 6200-05, whereas any remittance\
-  \ of more than $2,000 must be sent via wire transfer to the Department of U.S. Treasury’s\
+  \ of more than $2,000 must be sent via wire transfer to the Department of U.S. Treasury's\
   \ Financial Communications System. CPD programs could also withhold additional funding\
   \ until the overpayment has been recovered.\nIn addition, monitoring activities\
   \ emphasize documenting findings, tracking questioned costs, and ensuring corrective\
   \ actions are sustained over time through continued oversight and risk-based monitoring.\
-  \ The results of HUD’s payment integrity risk assessment identified these programs\
+  \ The results of HUD's payment integrity risk assessment identified these programs\
   \ as not susceptible to significant improper payments. Therefore, the cost of any\
   \ additional attempts to recover improper payments would exceed the benefit of improper\
   \ payments recovered.\n\nRecovery Activities for Emergency Solutions Grant Program:\n\
-  14.231 - Emergency Solutions Grant Program\n​​The grants funded under the Emergency\
+  14.231 - Emergency Solutions Grant Program\nThe grants funded under the Emergency\
   \ Solutions Grants (ESG) programs are set amounts, meaning that when we award funds\
   \ they are processed to load in the Integrated Disbursement and Information System\
   \ (IDIS) for ESG, based on the amount we awarded. Because these are set amounts,\
@@ -3056,9 +3053,9 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ that might be replicated by other CPD program grantees.  \nParties involved include\
   \ the Office of Special Needs Assistance Programs, Field Offices, the Office of\
   \ Rural Housing and Economics Development, the Office of General Counsel, Budget,\
-  \ and the Office of the Chief Financial Officer. CPD’s program exhibit 34-1, Guide\
+  \ and the Office of the Chief Financial Officer. CPD's program exhibit 34-1, Guide\
   \ for Review of Financial Management and Audits, is designed to monitor non-federal\
-  \ entity’s compliance with requirements of Subparts D and F of 2 Code of Federal\
+  \ entity's compliance with requirements of Subparts D and F of 2 Code of Federal\
   \ Regulations part 200, Uniform Administrative Requirements, Cost Principles, and\
   \ Audit Requirements for Federal Awards, except for cost allowability, procurement\
   \ and equipment. During the monitoring process, program expenditures are reviewed\
@@ -3066,14 +3063,14 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ the appropriate corrective actions took place. In most cases, CPD will recapture\
   \ improper payments by offsetting future draws. If there are no remaining funds\
   \ on the grant, HUD will typically instruct the grantee to either repay funds from\
-  \ non-federal funds sources to their grant’s line of credit in the electronic Line\
-  \ of Credit Control System (LOCCS) or to the Treasury’s account if the grant has\
+  \ non-federal funds sources to their grant's line of credit in the electronic Line\
+  \ of Credit Control System (LOCCS) or to the Treasury's account if the grant has\
   \ been closed. A remittance to the line of credit of less than $2,000 may be made\
   \ by sending a check to HUD-Financial Assistance Division Collections Ft. Worth\
   \ PO Box 6200-05, whereas any remittance of more than $2,000 must be sent via wire\
   \ transfer to the TFCS. CPD programs could also withhold additional funding until\
   \ the overpayment has been recovered.  \nTherefore, the cost of any additional attempts\
-  \ to recover improper payments would exceed the benefit of improper payments recovered.​\
+  \ to recover improper payments would exceed the benefit of improper payments recovered.\
   \ \n\nRecovery Activities for Self-Help Homeownership Opportunity Program:\n14.247\
   \ - Self-Help Homeownership Opportunity Program\nGrant monitoring processes help\
   \ detect and address instances of fraud, waste, and abuse.  To that end the Office\
@@ -3086,14 +3083,14 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ review related documents, requests for payment, requests for grant term extensions,\
   \ and on-going and as needed communication with grantee. Chapter 31 provides guidance\
   \ on the assessment and evaluation of grantee compliance with Subparts D and F of\
-  \ 2 Code of Federal Regulations Part 200—Uniform Administrative Requirements, Cost\
+  \ 2 Code of Federal Regulations Part 200-Uniform Administrative Requirements, Cost\
   \ Principles, and Audit Requirements for Federal Awards (excluding cost allowability,\
   \ procurement, and equipment). Program expenditures, at the time they are submitted,\
   \ are reviewed to identify any improper payments. \n\nMonitoring activities emphasize\
   \ documenting findings, tracking questioned costs, and ensuring that corrective\
   \ actions are sustained over time through continued oversight and risk-based monitoring.\n\
   The monitoring exhibit process is designed to assess the overall administration\
-  \ of the grantee’s SHOP grant program.  The exhibit is divided into eight sections:\
+  \ of the grantee's SHOP grant program.  The exhibit is divided into eight sections:\
   \ Overall Management; Program Progress, Reporting and Oversight; Written Agreements;\
   \ SHOP Affordability Requirements; Property Standards; Other Requirements; Recordkeeping;\
   \ and Financial Management. Because the SHOP Notice of Funding Opportunity (NOFO)\
@@ -3103,17 +3100,17 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ are detected, corrective actions are determined. Typically, HUD recovers overpayments\
   \ funds by offsetting future draws through the Disaster Recovery Grant Reporting\
   \ System. In cases where no funds remain on the grant, the grantee may be required\
-  \ to return the overpayment using non-federal sources, either to the grant’s line\
+  \ to return the overpayment using non-federal sources, either to the grant's line\
   \ of credit in the Line of Credit Control System or to the U.S. Treasury if the\
   \ grant has closed.\nAfter an overpayment has been confirmed, if the amount to be\
   \ repaid is less than $2,000, the grantee may remit payment by check to the HUD\
   \ Accounting Center - FAD Collections in Fort Worth, TX.  Amounts in excess of $2,000\
-  \ are returned to HUD via wire transfer through the U.S. Treasury’s Financial Communications\
+  \ are returned to HUD via wire transfer through the U.S. Treasury's Financial Communications\
   \ System. The funds will be recorded on the grantee affected grant number. Additionally,\
   \ SHOP funds may be withheld until the overpayment is fully recovered.  If there\
   \ are no remaining funds on the grant, HUD will typically instruct the grantee to\
-  \ either repay funds from non-federal sources to their grant’s line of credit in\
-  \ the Line of Credit Control System (LOCCS) or to the Treasury’s account if the\
+  \ either repay funds from non-federal sources to their grant's line of credit in\
+  \ the Line of Credit Control System (LOCCS) or to the Treasury's account if the\
   \ grant has been closed.  As necessary, HUD may also withhold additional funding\
   \ until the overpayment has been recovered.\n\nOther Mechanisms for CPD Programs:\n\
   14.251 - Economic Development Initiative, Community Project Funding, and Miscellaneous\
@@ -3143,23 +3140,23 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ practices in management, implementation, and evaluation that could be shared across\
   \ the RCB network. The parties involved in this oversight process may include Headquarter\
   \ Operations, the Office of Rural Housing and Economic Development, the Office of\
-  \ Policy Development and Coordination, the Office of General Counsel, and HUD’s\
+  \ Policy Development and Coordination, the Office of General Counsel, and HUD's\
   \ Budget and Chief Financial Officer teams. \nThe monitoring process follows the\
-  \ Office of Community Planning and Development’s (CPD) program Exhibit 34-1a, Guide\
+  \ Office of Community Planning and Development's (CPD) program Exhibit 34-1a, Guide\
   \ for Review of Financial Management and Audits, which evaluates grantee compliance\
-  \ with Subparts D and F of 2 Code of Federal Regulations Part 200—Uniform Administrative\
+  \ with Subparts D and F of 2 Code of Federal Regulations Part 200-Uniform Administrative\
   \ Requirements, Cost Principles, and Audit Requirements for Federal Awards (excluding\
   \ cost allowability, procurement, and equipment). Program expenditures are reviewed\
   \ to identify any improper payments. If overpayments are detected, corrective actions\
   \ are assessed. Typically, HUD will recover these funds by offsetting future draws\
   \ through the Line of Credit Control System. In cases where no funds remain on the\
   \ grant, the grantee may be required to return the overpayment using non-federal\
-  \ sources, either to the grant’s line of credit or to the U.S. Treasury if the grant\
+  \ sources, either to the grant's line of credit or to the U.S. Treasury if the grant\
   \ has closed. \n \nIf the amount to be repaid is less than $2,000, the grantee may\
   \ remit payment by check to HUD-FAD Collections in Fort Worth. Amounts over $2,000\
-  \ must be sent via wire transfer through the U.S. Treasury’s Financial Communications\
+  \ must be sent via wire transfer through the U.S. Treasury's Financial Communications\
   \ System. Additionally, RCB funds may be withheld until the overpayment is fully\
-  \ recovered. \nImportantly, HUD’s payment integrity risk assessment has determined\
+  \ recovered. \nImportantly, HUD's payment integrity risk assessment has determined\
   \ that the RCB program is not susceptible to significant improper payments. As a\
   \ result, the cost of further recovery efforts would generally outweigh the benefit\
   \ of any remaining improper payment recovery. \n\nOther Mechanisms for Community\
@@ -3170,7 +3167,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ tasking of work to the grantee, approving wage rates, reviewing and approving\
   \ Technical Assistance (TA) work plans, ongoing monitoring and participation in\
   \ TA strategies and execution, reviewing quarterly performance reports (QPRs), and\
-  \ reviewing/approving high risk (over threshold) reimbursement requests. CCTA’s\
+  \ reviewing/approving high risk (over threshold) reimbursement requests. CCTA's\
   \ model is Demand-Response; meaning HUD tasks the grantee (TA Provider) with work\
   \ as a result of a program need. The Provider responds with a work plan the HUD\
   \ program and Government Technical Representative (GTR) approve of before work begins.\
@@ -3259,9 +3256,9 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ reports and audits, and periodic meetings. Monitoring also provides opportunities\
   \ to identify program participant accomplishments as well as successful management/implementation/evaluation\
   \ techniques that might be replicated by other CPD program grantees. \nParties involved\
-  \ include the Office of SNAPS, Field Offices, ORHED, OGC, Budget and OCFO. CPD’s\
+  \ include the Office of SNAPS, Field Offices, ORHED, OGC, Budget and OCFO. CPD's\
   \ program exhibit 34-1, Guide for Review of Financial Management and Audits, is\
-  \ designed to monitor non-federal entity’s compliance with requirements of Subparts\
+  \ designed to monitor non-federal entity's compliance with requirements of Subparts\
   \ D and F of 2 CFR part 200, Uniform Administrative Requirements, Cost Principles,\
   \ and Audit Requirements for Federal Awards, except for cost allowability, procurement\
   \ and equipment. During the monitoring process, program expenditures are reviewed\
@@ -3269,14 +3266,14 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ the appropriate corrective actions took place. In most cases, CPD will recapture\
   \ improper payments by offsetting future draws. If there are no remaining funds\
   \ on the grant, HUD will typically instruct the grantee to either repay funds from\
-  \ non-federal funds sources to their grant’s line of credit in the electronic Line\
-  \ of Credit Control System (LOCCS) or to the Treasury’s account if the grant has\
+  \ non-federal funds sources to their grant's line of credit in the electronic Line\
+  \ of Credit Control System (LOCCS) or to the Treasury's account if the grant has\
   \ been closed. A remittance to the line of credit of less than $2,000 may be made\
   \ by sending a check to HUD-Financial Assistance Division Collections Ft. Worth\
   \ PO Box 6200-05, whereas any remittance of more than $2,000 must be sent via wire\
   \ transfer to Treasury's Financial Communication System. CPD programs could also\
   \ withhold additional funding until the overpayment has been recovered. \nIn addition,\
-  \ the results of HUD’s payment integrity risk assessment identified these programs\
+  \ the results of HUD's payment integrity risk assessment identified these programs\
   \ as not susceptible to significant improper payments. Therefore, the cost of any\
   \ additional attempts to recover improper payments would exceed the benefit of improper\
   \ payments recovered.\n\nRecovery Activities for Hurricane Sandy Community Development\
@@ -3295,9 +3292,9 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ might be replicated by other CPD program participants.\nParties involved include\
   \ Special Need Assistance Programs (SNAP), Field Offices, Office of Policy Development\
   \ and Coordination (OPDC), Office of Rural Housing and Economic Development (ORHED),\
-  \ Office of General Counsel (OGC), Budget and OCFO. CPD’s program exhibit 34-1a,\
+  \ Office of General Counsel (OGC), Budget and OCFO. CPD's program exhibit 34-1a,\
   \ Guide for Review of Financial Management and Audits, is designed to monitor non-federal\
-  \ entity’s compliance with requirements of Subparts D and F of 2 Code of Federal\
+  \ entity's compliance with requirements of Subparts D and F of 2 Code of Federal\
   \ Regulations (CFR) part 200, Uniform Administrative Requirements, Cost Principles,\
   \ and Audit Requirements for Federal Awards, except for cost allowability, procurement\
   \ and equipment.\nDuring the monitoring process, program expenditures are reviewed\
@@ -3308,7 +3305,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ expenditures to supporting documentation, review of drawdowns in systems such\
   \ as LOCCS, and validation that disbursements align with approved activities and\
   \ budgeted amounts. If discrepancies or unsupported costs are identified, CPD evaluates\
-  \ whether the issue represents an overpayment and determines whether the grantee’s\
+  \ whether the issue represents an overpayment and determines whether the grantee's\
   \ internal controls failed to prevent or detect the error in a timely manner.\n\
   If identified, CPD determines whether the appropriate corrective actions took place,\
   \ including whether the grantee has implemented process improvements to prevent\
@@ -3316,25 +3313,25 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ are resolved, questioned costs are addressed, and any required repayments are\
   \ completed within established timeframes. \nIn most cases, CPD will recapture overpayments\
   \ by offsetting future draws. Overpayments are addressed through reduction of future\
-  \ allocations as opposed to future draws within HUD’s Central Accounting Program\
+  \ allocations as opposed to future draws within HUD's Central Accounting Program\
   \ System. If there are no remaining funds on the grant, HUD will typically instruct\
-  \ the grantee to either repay funds from non-federal sources to their grant’s line\
-  \ of credit in LOCCS or to the Treasury’s account if the grant has been closed.\
+  \ the grantee to either repay funds from non-federal sources to their grant's line\
+  \ of credit in LOCCS or to the Treasury's account if the grant has been closed.\
   \ A remittance to the line of credit of less than $2,000 may be made by sending\
   \ a check to HUD-FAD Collections Ft. Worth PO Box 6200-05, whereas any remittance\
-  \ of more than $2,000 must be sent via wire transfer to the Department of U.S. Treasury’s\
+  \ of more than $2,000 must be sent via wire transfer to the Department of U.S. Treasury's\
   \ Financial Communications System (TFCS). For CDBG-DR, up to $1 million dollars\
   \ in returns may be processed through www.pay.gov. CPD programs could also withhold\
   \ additional funding until the overpayment has been recovered.\nIn addition, monitoring\
   \ activities emphasize documenting findings, tracking questioned costs, and ensuring\
   \ that corrective actions are sustained over time through continued oversight and\
-  \ risk-based monitoring. The results of HUD’s payment integrity risk assessment\
+  \ risk-based monitoring. The results of HUD's payment integrity risk assessment\
   \ identified these programs as not susceptible to significant improper payments.\
   \ Therefore, the cost of any additional attempts to recover improper payments would\
   \ exceed the benefit of improper payments recovered. In addition, monitoring activities\
   \ emphasize documenting findings, tracking questioned costs, and ensuring that corrective\
   \ actions are sustained over time through continued oversight and risk-based monitoring.\n\
-  In addition, the results of HUD’s payment integrity risk assessment identified these\
+  In addition, the results of HUD's payment integrity risk assessment identified these\
   \ programs as not susceptible to significant improper payments. Therefore, the cost\
   \ of any additional attempts to recover improper payments would exceed the benefit\
   \ of improper payments recovered.\n\nRecovery Activities for Housing Trust Fund:\n\
@@ -3350,9 +3347,9 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ techniques that might be replicated by other CPD program participants.\nParties\
   \ involved include Office of Affordable Housing Programs, the CPD Office of Field\
   \ Management, CPD Field Offices, CPD Office of Field Operations, the Office of General\
-  \ Counsel, CPD Budget, and the Office of the Chief Financial Officer. CPD’s program\
+  \ Counsel, CPD Budget, and the Office of the Chief Financial Officer. CPD's program\
   \ Exhibit 34-1, Guide for Review of Financial Management and Audits, is designed\
-  \ to monitor non-federal entity’s compliance with requirements of Subparts D and\
+  \ to monitor non-federal entity's compliance with requirements of Subparts D and\
   \ F of 2 Code of Federal Regulations part 200, Uniform Administrative Requirements,\
   \ Cost Principles, and Audit Requirements for Federal Awards, except for cost allowability,\
   \ procurement and equipment. \nDuring the monitoring process, program expenditures\
@@ -3364,18 +3361,18 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ such as LOCCS, and validation that disbursements align with approved activities\
   \ and budgeted amounts. If discrepancies or unsupported costs are identified, CPD\
   \ evaluates whether the issue represents an overpayment and determines whether the\
-  \ grantee’s internal controls failed to prevent or detect the error in a timely\
+  \ grantee's internal controls failed to prevent or detect the error in a timely\
   \ manner. \nIf identified CPD determines whether the appropriate corrective actions\
   \ took place. A Housing Trust Fund (HTF) grantee must expend HTF funds for eligible\
   \ costs after disbursing funds from its HTF Treasury account. Grantees are required\
   \ to repay funds used for ineligible costs or activities and are required to return\
   \ funds that were drawn in excess of need. A repayment is typically made to the\
-  \ grantee’s HTF local account and is then used by the grantee for another eligible\
+  \ grantee's HTF local account and is then used by the grantee for another eligible\
   \ HTF activity cost. A grantee may also request a voluntary grant reduction in lieu\
   \ of repayment, which is an offset against current or future HTF grants. Grantees\
   \ typically only repay their HTF Treasury account if the ineligible cost was drawn\
   \ for a program administration and planning activity. \nIn addition, the results\
-  \ of HUD’s payment integrity risk assessment identified these programs as not susceptible\
+  \ of HUD's payment integrity risk assessment identified these programs as not susceptible\
   \ to significant improper payments. Therefore, the cost of any additional attempts\
   \ to recover improper payments would exceed the benefit of improper payments recovered.\n\
   \nRecovery Activities for Veterans Housing Rehabilitation and Modification Pilot\
@@ -3392,14 +3389,14 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ term extensions, and on-going and as needed communication with grantee. These\
   \ actions take place throughout the life of the grant. Chapter 39 provides guidance\
   \ on the assessment and evaluation of grantee compliance with Subparts D and F of\
-  \ 2 Code of Federal Regulations (CFR) Part 200—Uniform Administrative Requirements,\
+  \ 2 Code of Federal Regulations (CFR) Part 200-Uniform Administrative Requirements,\
   \ Cost Principles, and Audit Requirements for Federal Awards (excluding cost allowability,\
   \ procurement, and equipment). Program expenditures, at the time they are submitted,\
   \ are reviewed to identify any improper payments. \nMonitoring activities emphasize\
   \ documenting findings, tracking questioned costs, and ensuring that corrective\
   \ actions are sustained over time through continued oversight and risk-based monitoring.\n\
   The monitoring exhibit process is designed to assess the overall administration\
-  \ of the grantee’s VHRMP grant program.  The exhibit is divided into eight sections:\
+  \ of the grantee's VHRMP grant program.  The exhibit is divided into eight sections:\
   \ Overall Management; Program Progress, Reporting and Oversight; Written Agreements;\
   \ VHRMP Affordability Requirements; Property Standards; Other Requirements; Recordkeeping;\
   \ and Financial Management. Because the VHRMP Notice of Funding Opportunity (NOFO)\
@@ -3410,27 +3407,27 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ HUD recovers overpayments funds by offsetting future draws through the Disaster\
   \ Recovery Grant Reporting System. In cases where no funds remain on the grant,\
   \ the grantee may be required to return the overpayment using non-federal sources,\
-  \ either to the grant’s line of credit in the Line of Credit Control System or to\
+  \ either to the grant's line of credit in the Line of Credit Control System or to\
   \ the U.S. Treasury if the grant has closed.\nAfter an overpayment has been confirmed,\
   \ if the amount to be repaid is less than $2,000, the grantee may remit payment\
   \ by check to the HUD Accounting Center - FAD Collections in Fort Worth, TX.  Amounts\
-  \ in excess of $2,000 are returned to HUD via wire transfer through the U.S. Treasury’s\
+  \ in excess of $2,000 are returned to HUD via wire transfer through the U.S. Treasury's\
   \ Financial Communications System. The funds will be recorded on the grantee affected\
   \ grant number. Additionally, VHRMP funds may be withheld until the overpayment\
   \ is fully recovered.  If there are no remaining funds on the grant, HUD will typically\
-  \ instruct the grantee to either repay funds from non-federal sources to their grant’s\
-  \ line of credit in the Line of Credit Control System (LOCCS) or to the Treasury’s\
+  \ instruct the grantee to either repay funds from non-federal sources to their grant's\
+  \ line of credit in the Line of Credit Control System (LOCCS) or to the Treasury's\
   \ account if the grant has been closed.  As necessary, HUD may also withhold additional\
   \ funding until the overpayment has been recovered. \nVHRMP program was enacted\
   \ as a pilot program.  All but one of the grant periods for performance ends at\
   \ the end of 2026.  The same overpayment recovery procedure provided in 2 CFR Part\
   \ 200 applies to the program.\n\nOther Mechanisms for 811 PRA:\n14.326 - Project\
   \ Rental Assistance Program of the Section 811 Supportive Housing for Persons with\
-  \ Disabilities (811 PRA)\nThe results of HUD’s payment integrity risk assessment\
+  \ Disabilities (811 PRA)\nThe results of HUD's payment integrity risk assessment\
   \ identified this program as not susceptible to significant program wide improper\
   \ payments. Housing has a recovery process. Other Mechanisms for 811 PRA. Once improper\
   \ payments are identified, the grantee is notified of the improper payments using\
-  \ data in HUD’s LOCCS system. A demand for repayment is made and the grantee has\
+  \ data in HUD's LOCCS system. A demand for repayment is made and the grantee has\
   \ 90 days to repay the improperly paid funds back to the Treasury. Overpayments\
   \ are offset from prior vouchers. Any additional efforts that go beyond the recovery\
   \ activities would not likely result in findings of additional overpayments. Therefore,\
@@ -3453,12 +3450,12 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ the agency met and did not meet. For the standards not met, the PAR will include\
   \ suggested corrective actions and recommendations and FHAP will provide technical\
   \ assistance to the agency. When creating corrective actions, FHAP follows 24 CFR\
-  \ §115.210 and provides guidance to the agency to improve its performance. If an\
-  \ overpayment is identified, FHAP instructs grantees to send a refund to the US\
-  \ Bank HUD Financial Assistance Division Collections account, which is successful\
+  \ Sec. 115.210 and provides guidance to the agency to improve its performance. If\
+  \ an overpayment is identified, FHAP instructs grantees to send a refund to the\
+  \ US Bank HUD Financial Assistance Division Collections account, which is successful\
   \ at recovering overpayments. Therefore, the cost of any additional attempts to\
   \ recover improper payments would exceed the benefit of improper payments recovered.\n\
-  Recovery Activities for Fair Housing and Equal Opportunity:\n14.417 – Mortgage Insurance\
+  Recovery Activities for Fair Housing and Equal Opportunity:\n14.417 - Mortgage Insurance\
   \ Homes\n14.418 - Mortgage Insurance Hospitals\nFair Housing and Equal Opportunity,\
   \ for the Fair Housing Organizations Initiatives and Private Enforcement Initiatives,\
   \ has determined that as a result of the current oversight protocols used, it is\
@@ -3471,7 +3468,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ referrals to the Departmental Enforcement Center. HUD reserves the right to withhold\
   \ future payments if the grantee fails to comply with the terms of the grant. Any\
   \ erroneous payments made by the grantee must be refunded to HUD. Funds can be returned\
-  \ electronically or by check. Furthermore, the results of HUD’s payment integrity\
+  \ electronically or by check. Furthermore, the results of HUD's payment integrity\
   \ risk assessment identified this program to be at low likelihood of significant\
   \ improper payments. Therefore, the cost of any additional attempts to recover improper\
   \ payments would exceed the benefit of improper payments recovered. \n\nRecovery\
@@ -3494,19 +3491,19 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ (2 CFR) Part 200. This includes validating supporting documentation, assessing\
   \ cost eligibility, and ensuring proper alignment with the approved budget and period\
   \ of performance. The GO is the only official authorized to formally approve vouchers\
-  \ and authorize payment within HUD’s financial systems. While the GTR’s programmatic\
+  \ and authorize payment within HUD's financial systems. While the GTR's programmatic\
   \ review is a critical input, it does not constitute approval for payment. Consistent\
   \ with 2 CFR 200.305(b)(3), the GO, in consultation with the GTR, will determine\
   \ approval of payment requests submitted through the Line of Credit Control System\
   \ or Disaster Recovery Grant Reporting System as soon as practical, but not later\
-  \ than 30 days after the Recipient’s request is received, unless the billing is\
+  \ than 30 days after the Recipient's request is received, unless the billing is\
   \ improper or an extenuating circumstance requires additional HUD time to approve\
   \ a payment request. Together, this coordinated review structure serves as a key\
   \ internal control, ensuring that payments are accurate, properly supported, and\
   \ aligned with both programmatic performance and federal financial management standards.\
   \ To execute this responsibility effectively, both GTRs and GOs should be familiar\
   \ with the governing framework for their assigned award(s), including the applicable\
-  \ Notice of Funding Opportunity, the award’s terms and conditions, and federal requirements\
+  \ Notice of Funding Opportunity, the award's terms and conditions, and federal requirements\
   \ under 2 CFR Part 200. These authorities collectively define what costs are eligible\
   \ for reimbursement, what documentation is required, and what review standards must\
   \ be applied to safeguard federal funds. As a result, the program maintains ongoing\
@@ -3517,7 +3514,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ attempts to recover improper payments would exceed the benefit of improper payments\
   \ recovered. \n\nRecovery Activities for Eviction Protection Grant Programs:\n14.537\
   \ - Eviction Protection Grant Program\nEviction Protection Grant Program (EPGP)\
-  \ uses Office of Management and Budget (OMB) and HUD’s Grants Management and Financial\
+  \ uses Office of Management and Budget (OMB) and HUD's Grants Management and Financial\
   \ policies as a framework to provide oversight for grant activities and payments.\
   \ EPGP also implements both front-end (i.e. prior to payment) and back-end (i.e.\
   \ subsequent to payment) monitoring protocols and quality control measures to help\
@@ -3592,9 +3589,9 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ grounds. The PASS inspections provide HUD and the Operating Fund program a monitoring\
   \ tool to consider how PHAs are performing maintenance activities paid for by the\
   \ program.  \nPIH also has a comprehensive recovery process. PIH processes a Year\
-  \ End Settlement at the end of each PHA’s fiscal year. The settlement determines\
+  \ End Settlement at the end of each PHA's fiscal year. The settlement determines\
   \ how much money is owed to the PHA or overpayments made to the PHA. Overpayments\
-  \ are offset from the following year’s approved payment schedule. Any additional\
+  \ are offset from the following year's approved payment schedule. Any additional\
   \ efforts that go beyond the recovery activities would not likely result in findings\
   \ of additional overpayments. Public Housing Operating Fund has determined that\
   \ as a result of the current oversight protocols used, it is not cost effective\
@@ -3606,9 +3603,9 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ that as a result of the comprehensive recovery process used, it is not cost effective\
   \ to implement an additional payment recapture audit plan. The amount in the Risk\
   \ Assessment matrix constitutes the offsets for the Mod Rehab program. PIH processes\
-  \ a Year End Settlement at the end of each PHA’s fiscal year. The settlement determines\
+  \ a Year End Settlement at the end of each PHA's fiscal year. The settlement determines\
   \ how much money is owed to the PHA or overpayments made to the PHA. Overpayments\
-  \ are offset from the following year’s approved payment schedule. Any additional\
+  \ are offset from the following year's approved payment schedule. Any additional\
   \ efforts that go beyond the recovery activities would not likely result in findings\
   \ of additional overpayments. Therefore, a payment recapture audit would not be\
   \ cost beneficial.\n\nOther Mechanisms for Indian Community Development Block Grant\
@@ -3631,7 +3628,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ HUD only disburses funds to Section 184-approved lenders in the event of a default\
   \ or claim. In the event of a default and claim, the financial lender submits an\
   \ application for a loan guarantee (claim request) and supporting documentation\
-  \ (including payment history, collection records, evaluation of the borrower’s capacity,\
+  \ (including payment history, collection records, evaluation of the borrower's capacity,\
   \ and loss mitigation efforts) to HUD. If the claim is approved by HUD, a disbursement\
   \ is made to the financial lender. \nMortgagees must design programs that meet these\
   \ basic goals:\nAssure compliance with HUD Section 184 program requirements and\
@@ -3642,14 +3639,14 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ and the lender remits overpaid funds to OLG. Lenders must be approved to participate\
   \ in the program. Approved lenders are cooperative in accessing the overpayment\
   \ amount and repaying any amount to which they are not entitled. Furthermore, the\
-  \ results of HUD’s payment integrity risk assessment identified this program to\
+  \ results of HUD's payment integrity risk assessment identified this program to\
   \ be at low likelihood of significant improper payments. Therefore, the cost of\
   \ any additional attempts to recover improper payments would exceed the benefit\
   \ of improper payments recovered. \n\nOther Mechanisms for Demolition and Revitalization\
   \ of Severely Distressed Public Housing:\n14.866 - Demolition and Revitalization\
   \ of Severely Distressed Public Housing\nLast HOPE VI grant was awarded in FY 2011\
   \ and nearly all grant funds have been expended or recaptured.  \nThe results of\
-  \ HUD’s payment integrity risk assessments identified these programs as not susceptible\
+  \ HUD's payment integrity risk assessments identified these programs as not susceptible\
   \ to significant improper payments. There is no empirical evidence, either through\
   \ risk assessments, OMB Circular A-123 internal control reviews, and other monitoring\
   \ reviews, that suggests significant improper payments exist within these programs\
@@ -3677,9 +3674,9 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ recapture audit plan would largely duplicate current processes. Therefore, the\
   \ cost of additional recovery efforts would exceed the expected benefit of improper\
   \ payment recoveries.\n\nRecovery Activities for Resident Opportunity and Supportive\
-  \ Services (ROSS) – Service Coordinators:\n14.870 - Resident Opportunity and Supportive\
+  \ Services (ROSS) - Service Coordinators:\n14.870 - Resident Opportunity and Supportive\
   \ Services - Service Coordinators\nThe Resident Opportunity and Supportive Services\
-  \ (ROSS) – Service Coordinators program has a monitoring framework in place to assess\
+  \ (ROSS) - Service Coordinators program has a monitoring framework in place to assess\
   \ grantee performance and ensure funds are used in accordance with grant requirements.\
   \ HUD evaluates grantees through on-site monitoring visits, off-site reviews, and\
   \ audits, which collectively assess compliance with program requirements and help\
@@ -3717,10 +3714,10 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ and Corrective Actions Tracking System, Public and Indian Housing (PIH) Information\
   \ Center, Financial Management Assessment System - Public Housing Agency, the Voucher\
   \ Management System, and associated policies and procedures that outline debt collection\
-  \ processes and reconciles quarterly debts to HUD’s CFO AOC accounts receivable\
-  \ ledger. PIH also processes a Year End Settlement at the end of each PHA’s fiscal\
+  \ processes and reconciles quarterly debts to HUD's CFO AOC accounts receivable\
+  \ ledger. PIH also processes a Year End Settlement at the end of each PHA's fiscal\
   \ year. The settlement determines how much money is owed to the PHA or overpayments\
-  \ made to the PHA. Overpayments are offset from the following year’s approved payment\
+  \ made to the PHA. Overpayments are offset from the following year's approved payment\
   \ schedule. Any additional efforts that go beyond recovery activities would not\
   \ likely result in findings of additional overpayments. Therefore, the cost of any\
   \ additional attempts to recover improper payments would exceed the benefit of improper\
@@ -3728,7 +3725,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   14.872 - Public Housing Capital Fund\nThe Public Housing Capital Fund (CFP) program\
   \ has an established monitoring and compliance framework to ensure that funds are\
   \ used for eligible activities and in accordance with HUD requirements. Public Housing\
-  \ Agencies (PHAs) must have an approved Capital Fund 5‑Year Action Plan and execute\
+  \ Agencies (PHAs) must have an approved Capital Fund 5-Year Action Plan and execute\
   \ a Capital Fund Annual Contributions Contract (CF ACC) amendment before accessing\
   \ funds. These requirements ensure that all expenditures are planned, reviewed,\
   \ and approved prior to disbursement and are tied to eligible modernization, development,\
@@ -3745,12 +3742,12 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ unsupported costs, or excess funds identified during monitoring, reporting reviews,\
   \ or audits are evaluated to determine whether they constitute questioned costs\
   \ or overpayments.  \nIf an overpayment is identified, HUD may require corrective\
-  \ action, including reimbursement from non‑HUD sources or recovery through offsets\
+  \ action, including reimbursement from non-HUD sources or recovery through offsets\
   \ and other administrative remedies. In addition, all funds in excess of actual\
   \ project costs, as determined during fiscal closeout, are subject to recapture.\
   \ HUD may also impose sanctions, including withholding or reducing future funding,\
-  \ to ensure compliance and recovery of improper payments. \nGiven the program’s\
-  \ structured approval requirements, detailed reporting, audit processes, and built‑in\
+  \ to ensure compliance and recovery of improper payments. \nGiven the program's\
+  \ structured approval requirements, detailed reporting, audit processes, and built-in\
   \ recapture mechanisms at closeout, implementing an additional payment recapture\
   \ audit plan would duplicate existing controls. Therefore, the cost of any additional\
   \ attempts to recover improper payments would exceed the benefit of improper payments\
@@ -3789,7 +3786,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ future grant disbursements, consistent with HUD grant management practices. HUD\
   \ may also impose administrative remedies, including withholding of funds or requiring\
   \ additional oversight, to ensure compliance and prevent recurrence.\nGiven the\
-  \ program’s defined eligibility requirements, documentation standards, and ongoing\
+  \ program's defined eligibility requirements, documentation standards, and ongoing\
   \ monitoring of financial and program performance, implementing an additional payment\
   \ recapture audit plan would duplicate existing oversight processes. Therefore,\
   \ the cost of any additional attempts to recover improper payments would exceed\
@@ -3810,15 +3807,15 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ and addressed through existing closeout and audit controls, the cost of performing\
   \ a separate recapture audit would exceed the expected benefit of additional recoveries.\
   \ \nRecovery Activities for Jobs-Plus Pilot Initiative:\n14.895 - Jobs-Plus Pilot\
-  \ Initiative\nThe HUD Jobs‑Plus Pilot Initiative has a monitoring and oversight\
+  \ Initiative\nThe HUD Jobs-Plus Pilot Initiative has a monitoring and oversight\
   \ framework in place to ensure that grant funds are used in accordance with program\
   \ requirements and approved activities. The program provides competitive grants\
-  \ to public housing authorities (PHAs) and their partners to implement employment‑focused\
+  \ to public housing authorities (PHAs) and their partners to implement employment-focused\
   \ services, financial incentives, and community support designed to increase earnings\
-  \ and employment outcomes among public housing residents.\nHUD monitors Jobs‑Plus\
+  \ and employment outcomes among public housing residents.\nHUD monitors Jobs-Plus\
   \ grantees through review of required program and financial reporting, grant agreements,\
   \ and performance against approved activities outlined in the Notice of Funding\
-  \ Opportunity (NOFO) (FR‑6900‑N‑14). Grantees are required to implement planned\
+  \ Opportunity (NOFO) (FR-6900-N-14). Grantees are required to implement planned\
   \ activities consistent with their approved budgets and program design, and to maintain\
   \ documentation supporting expenditures, program delivery, and participant outcomes.\
   \ Monitoring activities may include review of financial records, supporting documentation,\
@@ -3827,7 +3824,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ monitoring and review processes, particularly through validation of reported expenditures\
   \ against approved budgets and supporting documentation. This includes review of\
   \ financial records to confirm that costs are allowable, properly supported, and\
-  \ directly tied to Jobs‑Plus program activities such as employment services, program\
+  \ directly tied to Jobs-Plus program activities such as employment services, program\
   \ administration, and supportive services. Any inconsistencies, unsupported costs,\
   \ or discrepancies identified during monitoring or audits are assessed to determine\
   \ whether they constitute questioned costs or overpayments.\nIf an overpayment is\
@@ -3836,7 +3833,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ achieved through repayment by the grantee or offset against future grant disbursements,\
   \ consistent with HUD grant management practices. Additionally, HUD may impose corrective\
   \ actions or administrative remedies to ensure compliance and prevent recurrence.\n\
-  Given the program’s structured grant requirements, ongoing monitoring of financial\
+  Given the program's structured grant requirements, ongoing monitoring of financial\
   \ and performance data, and established mechanisms for identifying and recovering\
   \ improper payments, implementing an additional payment recapture audit plan would\
   \ duplicate existing oversight processes. Therefore, the cost of any additional\
@@ -3854,7 +3851,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ of FSS programs. Grantees must also submit financial and program reports to HUD\
   \ to assess whether spendings aligns with program performance.  \nFSS overpayments\
   \ are identified through a combination of financial monitoring of drawdown activity\
-  \ in HUD’s eLOCCS system, review of supporting documentation, and grantee reporting\
+  \ in HUD's eLOCCS system, review of supporting documentation, and grantee reporting\
   \ on financial and program performance as required under the grant agreement. Once\
   \ an overpayment is identified, the recipient is formally notified and required\
   \ to return the excess funds. In most cases, recipients either repay the overpayment\
@@ -3869,15 +3866,15 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ grantee over time and promptly resolve the findings of audits and other reviews.\
   \ During grant or contract execution, OLHCHH reviews funding recipient invoices,\
   \ vouchers and supporting documentation. If an improper payment is identified, the\
-  \ Government Technical Representative (GTR) or the Contracting Officer’s Representative\
+  \ Government Technical Representative (GTR) or the Contracting Officer's Representative\
   \ (COR), as applicable, provides the funding recipient with documentation of the\
   \ determination of the improper payment, the regulatory, grant-specific, and/or\
   \ contractual basis for recovering the improper payment, a due date for recoupment,\
   \ a request for the funding recipient explanation for the problem, and a description\
-  \ of the appeal process the funding recipient may choose to use.  \nOLHCHH’s grant\
+  \ of the appeal process the funding recipient may choose to use.  \nOLHCHH's grant\
   \ and contract monitoring processes assure quality spending and monitoring for reimbursable\
-  \ funding. The likelihood of grant payments (virtually all the OLHCHH’s payments)\
-  \ being improper is low for several reasons: OLHCHH’s grant programs are a reimbursement\
+  \ funding. The likelihood of grant payments (virtually all the OLHCHH's payments)\
+  \ being improper is low for several reasons: OLHCHH's grant programs are a reimbursement\
   \ programs; the funds distributed are for services that have already been completed\
   \ and invoiced, and have had the invoices and supporting documentation reviewed\
   \ and approved by the GTR. Additionally, every three months, grantees submit detailed\
@@ -3890,19 +3887,19 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ funds are available) after a risk analysis is completed and/or a grant is determined\
   \ to be high risk. A poorly performing grantee is required to submit weekly or monthly\
   \ progress reports (vs. the standard quarterly reports), as determined by the GTR\
-  \ based on the severity of the grantee’s performance.   \nA funding recipient may\
-  \ appeal a GTR’s or COR’s finding of improper payment to the Grants Division Director\
+  \ based on the severity of the grantee's performance.   \nA funding recipient may\
+  \ appeal a GTR's or COR's finding of improper payment to the Grants Division Director\
   \ (for grants) or the Business Operations Division Director (for contracts). If\
   \ the appeal is denied, the funding recipient may submit a second-level appeal to\
-  \ the Office’s Deputy Director. If the funding recipient does not refund the improper\
+  \ the Office's Deputy Director. If the funding recipient does not refund the improper\
   \ payment although the request for recovery was not appealed, or although the highest-level\
   \ appeal was denied, the matter is sent to OGC for action.  \nIf the funding recipient\
   \ submits a check for overpayment, the GTR or COR forwards the check, the funding\
-  \ recipient’s letter of explanation, and a cover message to the OLHCHH’s Budget\
+  \ recipient's letter of explanation, and a cover message to the OLHCHH's Budget\
   \ Officer to initiate recapturing the funds. For grants, the Grants Officer documents\
   \ the returned funds on form HUD-1044 (Assistance Award/Assistance). For contracts,\
   \ the COR documents the returned funds in the Contract File. The Budget Officer\
-  \ works with HUD’s OCFO and, as applicable, with Treasury on having the proceeds\
+  \ works with HUD's OCFO and, as applicable, with Treasury on having the proceeds\
   \ of the check deposited in the applicable OLHCHH or Treasury account. Therefore,\
   \ the cost of any additional attempts to recover improper payments would exceed\
   \ the benefit of improper payments recovered.\n\nOther Mechanisms for Assisted Housing\
@@ -3912,7 +3909,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ the invoices submitted. Payment is issued solely for the amount billed, with no\
   \ payments made outside of or in excess of what is invoiced; based on this review\
   \ of obligation and payment controls, no discrepancies or improper payments were\
-  \ identified for this contract.​ AHIRA identifies overpayments through financial\
+  \ identified for this contract. AHIRA identifies overpayments through financial\
   \ reviews and reconciliations. When an overpayment is identified, HUD establishes\
   \ the amount due and pursues recovery through repayment, offset, or other debt collection\
   \ measures. In addition, the Payment Integrity risk assessment shows that AHIRA\
@@ -3951,18 +3948,18 @@ detail_Recovery_Not_Cost_Effective_Justification: "Other Mechanisms for GRRP:\n1
   \ communicate any findings or concerns with the AO for further review and validation.\
   \  If the AO determines the products were not for a valid need, the cardholder would\
   \ be tasked with returning the products to the vendor for a credit. Purchases deemed\
-  \ not to be mission related could also be recovered by offsetting the cardholder’s\
+  \ not to be mission related could also be recovered by offsetting the cardholder's\
   \ salary or other penalties established in the OCPO Government Purchase Card Policy:\
   \ Consequences for Fraud and Misuse.  The AO could also be held monetarily liable\
   \ (or other adverse action) if they approved the purchase.  The cost of any additional\
   \ attempts to recover improper payments would exceed the benefit of improper payments\
   \ recovered.\n\nRecovery Activities for S&E Travel Program:\nSalaries and Expenses\
   \ (S&E) - Travel Program\nOverpayments for travel services are either self-identified\
-  \ by the traveler or by Treasury’s Bureau of Fiscal Services (BFS) Administrative\
+  \ by the traveler or by Treasury's Bureau of Fiscal Services (BFS) Administrative\
   \ Resources Center (ARC) Travel Services random audit. If an overpayment is determined,\
   \ ARC Travel Services contacts HUD to verify and request concurrence to set up the\
   \ Accounts Receivable (AR). The AR email/letter to the traveler with a copy to HUDTravelQuestions@hud.gov\
-  \ includes the Traveler’s Name, Travel Authorization/Voucher Number, Reason Overpayment\
+  \ includes the Traveler's Name, Travel Authorization/Voucher Number, Reason Overpayment\
   \ was Determined, Payment Due Date, Overpayment Amount, and an Overpayment Number.\
   \ The email/letter includes where to mail the check or money order and the possible\
   \ consequences for failure to adhere by the 90-day due date. If no payment is received\

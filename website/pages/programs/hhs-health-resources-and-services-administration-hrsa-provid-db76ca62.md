@@ -195,10 +195,10 @@ Data_By_Year:
   Unknown_Mitigations_Planned: Change Process
   Unknown_Mitigations_Taken: Audit, Change Process, Training
   Unknown_Payments_Rate: 0.011858246982634026
-  Unknown_Why: A payment is considered “Unknown” when an agency is unable to obtain
+  Unknown_Why: A payment is considered "Unknown" when an agency is unable to obtain
     the documentation needed for a reviewer to determine whether the payment was made
     to the right recipient and/or for the right amount. Concerning FY24 UIP testing,
-    HRSA had some “unknown payments” because health-care providers’ eligibility could
+    HRSA had some "unknown payments" because health-care providers' eligibility could
     not be verified due to the Tax Identification Number (TINs) per the sample data
     not matching the TINs in the supporting documentation, and HRSA could not determine
     if the payments were made the right health-care providers.

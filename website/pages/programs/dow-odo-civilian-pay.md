@@ -26,7 +26,7 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Change Process
     Completion_Date: FY2025
-    Description_Action_Taken: 'The Department’s unknown payments within the Civilian
+    Description_Action_Taken: 'The Department''s unknown payments within the Civilian
       Pay Other Defense Organization were primarily a result of the lack of sufficient
       key supporting documentation (KSD) to substantiate whether payments were proper
       or improper at the time of post-payment reviews. Specifically, with payments
@@ -128,8 +128,8 @@ Data_By_Year:
   Corrective_Actions_Association: 'The Corrective Action Plan (CAP) is a combination
     of both mitigation strategies and corrective actions aimed at reducing the likelihood
     of Technically Improper or Unknown Payment errors occurring during the payment
-    process. A CAP was developed to address the root cause of the Department’s unknown
-    payments under the Civilian Pay – Other Defense Organizations program. The CAP
+    process. A CAP was developed to address the root cause of the Department''s unknown
+    payments under the Civilian Pay - Other Defense Organizations program. The CAP
     will address unknown payments by developing training materials outlining the steps
     to be taken related to pulling key documents. The goal is to disseminate a standard
     and repeatable process and to establish a set of guidelines that will ensure that
@@ -170,8 +170,8 @@ Data_By_Year:
     will correct the improper payments that were due to technical reasons.'
   End_Date: 09/2023
   Future_Outlook_Has_Baseline: 'Yes'
-  Future_Outlook_Reduction_Vs_Estimated: The Department’s Payment Integrity program
-    - Other Defense Organization Civilian Pay’s reduction target is less than the
+  Future_Outlook_Reduction_Vs_Estimated: The Department's Payment Integrity program
+    - Other Defense Organization Civilian Pay's reduction target is less than the
     estimated future Improper Payment and Unknown Payment rate. The Department is
     fully confident in the two ODO Civilian Pay corrective action plans. These CAPs
     will be effectively implemented by DoDEA and DHA-MTF and will be fully effective
@@ -212,7 +212,7 @@ Data_By_Year:
 
     The Defense Payment Integrity Senior Accountable Officials Steering Committee
     (the Committee) was created in FY 2018 and it institutionalized a forum of accountability
-    to oversee and guide the Department’s actions required by Appendix C of the OMB
+    to oversee and guide the Department''s actions required by Appendix C of the OMB
     Circular Number A-123 to achieve full compliance with the Payment Integrity Information
     Act of 2019 (PIIA). The Committee is chaired by the Office of the Under Secretary
     of Defense (Comptroller)/Deputy Chief Financial Officer and co-chaired by the
@@ -296,7 +296,7 @@ Data_By_Year:
   Unknown_Mitigations_Planned: Automation, Change Process
   Unknown_Mitigations_Taken: Automation, Change Process
   Unknown_Payments_Rate: 3.1293880866268347
-  Unknown_Why: The Department’s unknown payments were primarily a result of the lack
+  Unknown_Why: The Department's unknown payments were primarily a result of the lack
     of sufficient key supporting documentation (KSD) to substantiate whether payments
     were proper or improper at the time of post-payment reviews. Specifically, with
     payments related to the Military Treatment Facilities (MTF) under the Defense
@@ -331,7 +331,7 @@ Data_By_Year:
       \ amount.  \n2)\tEmployees were paid Danger Pay past the time of the Danger\
       \ Pay end date.  \n3)\tCost of Living Adjustments (COLA) payments were made\
       \ at incorrect rates.\n4)\tThe Retention Incentive was paid after the end date.\n\
-      \nIn response to the errors noted about the Department corrected the employee’s\
+      \nIn response to the errors noted about the Department corrected the employee's\
       \ Standard Form 50 (SF-50) Notification of Personnel Action for the proper payment\
       \ amount.  A review of existing controls within the ODOs is being done to reduce\
       \ instances of these overpayments.  By implementing stronger internal controls\
@@ -367,7 +367,7 @@ Data_By_Year:
       \ owned property, or was \r\nphysically present in a specific location"
     Value: '0.880000'
 - Agency_Needs_Satisfied: The Department of War (DoW) asserts that the Civilian Pay
-    – ODO program possesses the requisite internal controls and human capital necessary
+    - ODO program possesses the requisite internal controls and human capital necessary
     to effectively mitigate improper and unknown payments to a level where further
     reduction expenditures would exceed the value of prevented or recovered improper
     payments. However, the Department currently lacks the necessary information system
@@ -386,7 +386,7 @@ Data_By_Year:
     to address the root cause: the lack of electronic CAC signature functionality
     in the legacy DAPS and TOPS systems. The Corrective Action Plan (CAP) acknowledges
     that payments lacking proper signatures on SF1190s and DD-1614s are technically
-    improper and contributed to the Civilian Pay – Other Defense Organizations (ODO)
+    improper and contributed to the Civilian Pay - Other Defense Organizations (ODO)
     program exceeding the statutory threshold for improper payments in FY2025. This
     led to the initial implementation of a compensating control requiring manual digital
     signing and uploading of forms. However, recognizing the unsustainability of this
@@ -410,7 +410,7 @@ Data_By_Year:
     The effectiveness of these actions in reducing improper payments is not yet fully
     realized, as the core system modernization is still underway. The ineffectiveness
     of the compensating control made a process like internal audits and the check
-    on the corrective action’s effectiveness obsolete. However, the Department anticipates
+    on the corrective action''s effectiveness obsolete. However, the Department anticipates
     a significant reduction in technically improper payments once the modernized DAPS
     and TOPS are fully operational. The interim solutions for supporting documentation
     will also contribute to reducing improper payments during the modernization period.
@@ -518,11 +518,11 @@ Data_By_Year:
   Hide_Underpayments_Failure_to_Access_Data: true
   Hide_Underpayments_Inability_to_Access_Data: true
   IP_Accountability_Description: "Pursuant to the January 20, 2025, Presidential Memorandum\
-    \ entitled “Restoring Accountability for Career Senior Executives” and consistent\
-    \ with the President’s direction U.S. Office of Personnel Management (OPM) established\
+    \ entitled \"Restoring Accountability for Career Senior Executives\" and consistent\
+    \ with the President's direction U.S. Office of Personnel Management (OPM) established\
     \ new Senior Executive Service (SES) performance plans that all agencies must\
-    \ adopt beginning with the FY 2026 performance cycle. The “Faithful Administration\
-    \ of the Law and the President’s Policies” critical performance element has the\
+    \ adopt beginning with the FY 2026 performance cycle. The \"Faithful Administration\
+    \ of the Law and the President's Policies\" critical performance element has the\
     \ highest weighted rating.  Part of implementing these new directives that DoW\
     \ mandates additional performance requirements specific to Financial Improvement\
     \ and Audit Remediation (FIAR) standards. \n\nSES members within the Secretary\
@@ -531,8 +531,8 @@ Data_By_Year:
     \ priorities in their Achieving Organizational Goals critical elements. These\
     \ requirements articulate specific, measurable, attainable, relevant and time-based\
     \ performance measures that will support each organizational performance goal.\
-    \ As an example “Supports the annual financial statement audit by accelerating\
-    \ the path to an unmodified audit opinion.” SES members with a direct role must\
+    \ As an example \"Supports the annual financial statement audit by accelerating\
+    \ the path to an unmodified audit opinion.\" SES members with a direct role must\
     \ comply with the policies and regulations, implement internal control procedures,\
     \ document transactions, submit auditor-requested materials timely, remediate\
     \ high risk/priority material weaknesses, develop/update audit roadmaps and drive\
@@ -551,7 +551,7 @@ Data_By_Year:
     \ direction and oversight, the Department of War Payment Integrity Senior Accountable\
     \ Officials Steering Committee (the Committee) was established in FY 2018. This\
     \ Committee, institutionalizes a forum of accountability designed to oversee and\
-    \ guide the Department’s actions required by Appendix C of OMB Circular A-123,\
+    \ guide the Department's actions required by Appendix C of OMB Circular A-123,\
     \ aiming for full compliance with the PIIA. The Committee is chaired by the Office\
     \ of the Under Secretary of War (Comptroller)/Deputy Chief Financial Officer and\
     \ co-chaired by the Defense Finance and Accounting Service, Deputy Director of\
@@ -647,7 +647,7 @@ Data_By_Year:
     effectively reduce improper payments to a level well below the cost of the remediation
     itself.
   Confidence_Level: 90% to <95%
-  Corrective_Actions_Adequacy_Association_Implementation: 'The DoW’s corrective actions
+  Corrective_Actions_Adequacy_Association_Implementation: 'The DoW''s corrective actions
     are strategically prioritized and implemented through a robust governance structure,
     ensuring they are directly proportional to the severity of identified payment
     errors. The Corrective Action Plan (CAP) receives high-level oversight, evidenced
@@ -665,7 +665,7 @@ Data_By_Year:
 
     The adequacy and effectiveness of these corrective actions are validated by a
     significant and continuous year-over-year reduction in improper payment rates.
-    The program’s error rate has dramatically decreased from 4.57% ($470.7M) in FY2024
+    The program''s error rate has dramatically decreased from 4.57% ($470.7M) in FY2024
     to a projected 1.64% ($189.5M) in FY2026. This sustained improvement provides
     clear evidence that the implemented strategies are working and are adequate to
     address the underlying issues. By focusing extensive system modernization efforts
@@ -715,7 +715,7 @@ Data_By_Year:
     Act (PIIA) review. To address Technically Improper Payments which represent our
     highest financial exposure at a projected $131.7 million - and Unknown Payments
     (UP), which account for an additional $48.0 million - the agency is implementing
-    a comprehensive modernization of the Department of War Education Activity’s (DoWEA)
+    a comprehensive modernization of the Department of War Education Activity''s (DoWEA)
     core processing systems. This combined $179.7 million in documentation-related
     errors is driven by invalid or missing Key Supporting Documents (KSDs), particularly
     for overseas allowances such as Foreign Living Quarters Allowance and Foreign
@@ -790,8 +790,8 @@ Data_By_Year:
     Beginning in FY 2026, all agencies must adopt the new Senior Executive Service
     (SES) performance plans established by the U.S. Office of Personnel Management
     pursuant to the January 20, 2025, Presidential Memorandum, Restoring Accountability
-    for Career Senior Executives. The highest-weighted element, “Faithful Administration
-    of the Law and the President’s Policies,” reinforces executive accountability
+    for Career Senior Executives. The highest-weighted element, "Faithful Administration
+    of the Law and the President''s Policies," reinforces executive accountability
     for achieving Department of War (DoW) priorities.
 
 

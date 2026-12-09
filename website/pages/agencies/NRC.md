@@ -216,15 +216,15 @@ Years_Available:
 detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
-detail_DNP_Discussion: 'The NRC uses Treasury’s Do Not Pay (DNP) automated tools to
-  monitor and reduce improper payments, verifying eligibility that the payment is
-  going to the correct party. Additionally, the NRC captures improper payments through
-  the agency’s internal controls. The NRC uses the DNP Death Master file, the Federal
-  Awardees Performance and Integrity Information System, other database systems such
-  as the System for Award Management (SAM), and financial reports to establish whether
-  a contractor has the integrity and business ethics to receive a federal contract
-  and is otherwise responsible. This process is consistent with applicable statutes
-  and regulations.
+detail_DNP_Discussion: 'The NRC uses Treasury''s Do Not Pay (DNP) automated tools
+  to monitor and reduce improper payments, verifying eligibility that the payment
+  is going to the correct party. Additionally, the NRC captures improper payments
+  through the agency''s internal controls. The NRC uses the DNP Death Master file,
+  the Federal Awardees Performance and Integrity Information System, other database
+  systems such as the System for Award Management (SAM), and financial reports to
+  establish whether a contractor has the integrity and business ethics to receive
+  a federal contract and is otherwise responsible. This process is consistent with
+  applicable statutes and regulations.
 
 
   For FY 2026, the NRC awarded grants only to educational institutions and other entities,
@@ -263,8 +263,8 @@ detail_Executive_Summary: "In accordance with the Payment Integrity Information 
   \ improper payments. In its most recent compliance review, issued in May 2026, the\
   \ NRC Office of the Inspector General concluded that NRC was in compliance with\
   \ the PIIA for FY 2025 (OIG-NRC-26-A-02).\nEnacted during FY 2025, Executive Order\
-  \ (EO) 14247, 'Modernizing Payments To and From America's Bank Account’, and EO\
-  \ 14249, 'Protecting America's Bank Account Against Fraud, Waste, and Abuse’, established\
+  \ (EO) 14247, 'Modernizing Payments To and From America's Bank Account', and EO\
+  \ 14249, 'Protecting America's Bank Account Against Fraud, Waste, and Abuse', established\
   \ new government-wide financial protocols intended to modernize federal payments\
   \ and reduce fraud. In response to these directives, the NRC aligned its internal\
   \ compliance operations by expanding payment integrity tracking, bringing the total\
@@ -294,7 +294,7 @@ detail_Executive_Summary: "In accordance with the Payment Integrity Information 
   \ required by PIIA. The applicable report may be accessed by navigating from the\
   \ Resources page on PaymentAccuracy.gov to the Congressional Reports page and then\
   \ selecting the relevant report from the dropdown list for the relevant agency and\
-  \ fiscal year: \nAnnual Risk Assessment Report required under 31 U.S.C. § 3352(a)(3)(C)\n"
+  \ fiscal year: \nAnnual Risk Assessment Report required under 31 U.S.C. Sec. 3352(a)(3)(C)\n"
 detail_OIG_Recommendations: null
 detail_Overpayment_Conditions_And_Methods: null
 detail_PIIA_Incentives: null

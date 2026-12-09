@@ -196,7 +196,7 @@ Risks:
       Work
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Disability Insurance (DI)
     Slug: ssa-disability-insurance-di
@@ -206,7 +206,7 @@ Risks:
     Program_Name: Interventional Cooperative Agreement Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Old-Age and Survivors Insurance (OASI)
     Slug: ssa-old-age-and-survivors-insurance-oasi
@@ -237,7 +237,7 @@ Risks:
     Program_Name: Strengthening Protections for Social Security Beneficiaries
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Supplemental Security Income (SSI)
     Slug: ssa-supplemental-security-income-ssi
@@ -260,7 +260,7 @@ detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Non-Compliant
 detail_DNP_Discussion: 'In FY 2026, we worked with the Department of the Treasury
-  (Treasury) to begin utilizing several products under Treasury’s Do Not Pay (DNP)
+  (Treasury) to begin utilizing several products under Treasury''s Do Not Pay (DNP)
   system. We use the DNP Portal web search feature on an ad hoc basis to conduct entity
   searches of vendors and beneficiaries, review match results and alerts, and perform
   research to support payment integrity and eligibility reviews. We also instituted
@@ -301,15 +301,15 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ of our programs, including minimizing improper payments. Each year, we report\
   \ improper payment findings, from our stewardship reviews of the nonmedical aspects\
   \ of OASDI and SSI programs. We conduct medical continuing disability reviews (CDR)\
-  \ to determine whether disability beneficiaries meet the programs’ criteria. Terminating\
+  \ to determine whether disability beneficiaries meet the programs' criteria. Terminating\
   \ disability benefits after a CDR does not necessarily mean that the original determination\
-  \ was incorrect; it means the beneficiary’s medical condition has improved and the\
+  \ was incorrect; it means the beneficiary's medical condition has improved and the\
   \ beneficiary no longer meets our definition of disability. Therefore, we consider\
   \ the benefits received before medical improvement to be proper.\n\nWe report as\
-  \ improper those payments that resulted from:\n•\tErrors in computing the payment;\n\
-  •\tFailure to obtain or act on available information affecting the payment;\n•\t\
-  A beneficiary/recipient/representative payee’s failure to report an event; or\n\
-  •\tA beneficiary/recipient/representative payee’s incorrect report.\n\nThe Payment\
+  \ improper those payments that resulted from:\n-\tErrors in computing the payment;\n\
+  -\tFailure to obtain or act on available information affecting the payment;\n-\t\
+  A beneficiary/recipient/representative payee's failure to report an event; or\n\
+  -\tA beneficiary/recipient/representative payee's incorrect report.\n\nThe Payment\
   \ Integrity Information Act of 2019 (PIIA) requires agencies to review and assess\
   \ all programs with annual outlays greater than $10,000,000 for improper payment\
   \ risk at least once every three years to identify those susceptible to significant\
@@ -361,7 +361,7 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ Inspector General (OIG) PIIA annual compliance audit was for fiscal year (FY)\
   \ 2025. In FY 2025, we had three programs reporting estimates above the statutory\
   \ threshold, our OASI, DI, and SSI programs. In the FY 2025 compliance audit, the\
-  \ Social Security Administration’s (SSA) OIG concluded the agency was compliant\
+  \ Social Security Administration's (SSA) OIG concluded the agency was compliant\
   \ with all 10 reporting requirements for the OASI and DI programs. OIG determined\
   \ that for the SSI program, the agency did not (1) demonstrate improvements to payment\
   \ integrity or reach a tolerable improper payment and unknown payment rate and (2)\
@@ -391,17 +391,17 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ weight, which accounted for 75 percent of the OASI underpayment projection. As\
   \ part of the agency's continuous effort to enhance our processes and methodologies,\
   \ we intend to refine our methodology in the near future.\n\nIn FY 2025, approximately\
-  \ $1.6 billion in overpayments were administrative errors within the agency’s control.\
-  \ Approximately $100 million in overpayments were outside the agency’s control,\
+  \ $1.6 billion in overpayments were administrative errors within the agency's control.\
+  \ Approximately $100 million in overpayments were outside the agency's control,\
   \ meaning they were caused by recipients or their payees.\n\nOASI Improper Payment\
   \ Causes and Corrective Actions:\nOur stewardship findings over the last 5 years\
   \ show the major causes of improper payments in the OASI program are errors in computations,\
   \ relationship and dependency, and earning history. These improper payments occur\
-  \ due to beneficiaries’ failure to report changes that may affect benefits, or our\
+  \ due to beneficiaries' failure to report changes that may affect benefits, or our\
   \ failure to update records in a timely manner.\nNext, we discuss corrective actions\
   \ for OASI improper payments.\n\nComputations:\nComputation errors account for an\
   \ annual average of $392.0 million in OASI overpayments and $970.0 million in OASI\
-  \ underpayments over the last 5 years. We determine a person’s benefit amount based\
+  \ underpayments over the last 5 years. We determine a person's benefit amount based\
   \ on several factors, including age, earnings history, and the type of benefit awarded.\
   \ Inaccurate information and administrative mistakes can cause errors in calculating\
   \ benefits. Windfall Elimination Provision (WEP) and Government Pension Offset (GPO)\
@@ -410,8 +410,8 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ Social Security retirement or disability benefits to beneficiaries and is entitled\
   \ to a pension based on non-covered work. Non-covered pensions are paid by employers\
   \ that do not withhold Social Security taxes and may be based on earnings from employment\
-  \ in the United States or another country. GPO adjusts Social Security spouse’s\
-  \ or widow(er)’s benefits for those who receive a non-covered pension from a Federal,\
+  \ in the United States or another country. GPO adjusts Social Security spouse's\
+  \ or widow(er)'s benefits for those who receive a non-covered pension from a Federal,\
   \ State, or local government in the United States. When GPO applies, the Social\
   \ Security monthly benefit amount is reduced by two-thirds of the amount of the\
   \ non-covered pension. On January 5, 2025, the Social Security Fairness Act of 2023\
@@ -432,10 +432,10 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ When a number holder (NH) dies prior to attaining age 62 and the widow(er) becomes\
   \ first eligible in 1985 or later, we must consider an alternative widow(er) insurance\
   \ benefit computation known as Windex. This method allows the widow(er) to benefit\
-  \ from the higher indexing factors that occur after the NH’s death. In June 2026,\
+  \ from the higher indexing factors that occur after the NH's death. In June 2026,\
   \ we released reminders to field office technicians on identifying when a Windex\
   \ PIA applies and properly applying the Windex PIA to compute widow(er) insurance\
-  \ benefits.\n\nRobotic Processing Automation: We create automated “robotic” programs\
+  \ benefits.\n\nRobotic Processing Automation: We create automated \"robotic\" programs\
   \ that perform routine or repetitive tasks and increase the speed and accuracy of\
   \ manual processing. Bots are available to PC technicians to assist with processing\
   \ manual awards or post-entitlement actions. In FY 2026, we developed three new\
@@ -470,14 +470,14 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ State requirements for certain paternity situations.\n\nEarnings History:\nEarnings\
   \ history errors account for an annual average of $137.0 million in OASI overpayments\
   \ and $131.6 million in OASI underpayments over the last 5 years. We compute benefits\
-  \ up to 35 years of the worker’s average indexed monthly earnings. The agency applies\
+  \ up to 35 years of the worker's average indexed monthly earnings. The agency applies\
   \ a formula to this average to compute the PIA. The PIA is the basis for the benefits\
   \ paid to the beneficiary. Inaccurate information can cause errors in calculating\
   \ benefits.\n\nIn May 2026, the agency established the Employer Reporting Specialist\
   \ Unit to strengthen oversight of earnings records and annual wage reporting. This\
   \ unit enhances the accuracy of wage data, supports large scale Master Earnings\
   \ File cleanup efforts, improves system integrity, and helps reduce improper payments\
-  \ while protecting the Trust Fund.  In addition, the Business Services’ reconciliation\
+  \ while protecting the Trust Fund.  In addition, the Business Services' reconciliation\
   \ process ensures that claimant earnings are posted to the Master Beneficiary Record\
   \ accurately and on time. Missing earnings can prevent individuals from receiving\
   \ benefits they are entitled to, while incorrect postings can result in improper\
@@ -515,13 +515,13 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ increase in estimated overpayments ($1.8 billion to $2.8 billion) and a decrease\
   \ in estimated underpayments ($505.3 million to $198.3 million) in the DI program.\n\
   \nIn FY 2025, approximately $1.5 billion in overpayments were administrative errors\
-  \ within the agency’s control.  Approximately $1.3 billion in overpayments were\
-  \ outside the agency’s control, meaning they were caused by recipients or their\
+  \ within the agency's control.  Approximately $1.3 billion in overpayments were\
+  \ outside the agency's control, meaning they were caused by recipients or their\
   \ payees.\n\nDI Improper Payment Causes and Corrective Actions:\nOur stewardship\
   \ findings over the last 5 years show the major causes of improper payments in the\
   \ DI program are substantial gainful activity (SGA), computations, and errors in\
-  \ worker’s compensation (WC) and public disability benefits (PDB). These improper\
-  \ payments occur due to beneficiaries’ failure to report changes that may affect\
+  \ worker's compensation (WC) and public disability benefits (PDB). These improper\
+  \ payments occur due to beneficiaries' failure to report changes that may affect\
   \ benefits, or our failure to update records in a timely manner.\n\nNext, we discuss\
   \ corrective actions for DI improper payments.\n\nSGA:\nSGA is continuously a leading\
   \ cause of overpayments in the DI program, accounting for an annual average of $1.2\
@@ -540,7 +540,7 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ result in more efficient use of our administrative resources because our technicians\
   \ will spend less time manually requesting this information from SSA authorized\
   \ wage verification companies and employers, manually entering data into our systems\
-  \ from an individual’s pay records, contacting individuals, and assisting individuals\
+  \ from an individual's pay records, contacting individuals, and assisting individuals\
   \ with the results of incomplete or untimely reporting.\n\nWage Reporting Responsibilities:\
   \ Section 826 of the Bipartisan Budget Act of 2015 required the Commissioner to\
   \ establish and implement a system permitting DI beneficiaries to report their wages\
@@ -582,34 +582,34 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ entitlement only). In April 2026, we added a systems alert to identify when this\
   \ situation exists to remind technicians to review all beneficiary identification\
   \ codes on the record. Additionally, as part of our robotics efforts, we released\
-  \ a “no offset” bot in June 2026. The bot processes the release of past-due DI benefits\
-  \ when no SSI offset is present.\n\nRefer to the Computations information under\
-  \ OASI for additional agency corrective actions relating to computation tools and\
-  \ robotics. These efforts also apply to the DI program.\n\nWC/PDB:\nWC and PDB errors\
-  \ have accounted for an annual average of $26.3 million in DI overpayments and $139.7\
-  \ million in DI underpayments over the last 5 years. States administer these programs\
-  \ and provide widely different coverage based on state-specific rules. Because of\
-  \ these complexities, this function is particularly error-prone.\n\nStreamlined\
-  \ Policy: In April 2026, we streamlined the policy for verification of WC/PDB proof\
-  \ in the PCs. We updated the timeframe of acceptable WC/PDB proof of periodic payments,\
-  \ specifically that WC/PDB proof/evidence is considered current if it is no more\
-  \ than one year old. We are requiring technicians to obtain proof of WC/PDB payments\
-  \ concurrently from all appropriate sources after attempting contact with the NH.\
-  \ We also updated the policy on control measures, such as establishing diaries,\
-  \ to avoid delays in the development of WC/PDB proof.\n\nFederal Employee Compensation\
-  \ Act: The Federal Employee Compensation Act (FECA) provides income and medical\
-  \ cost protection to covered Federal civilian employees injured on the job, employees\
-  \ who have incurred a work-related injury or occupational disease and beneficiaries\
-  \ of employees whose death is attributable to a job-related injury or occupational\
-  \ disease. FECA is administered by the Department of Labor (DOL), and receipt of\
-  \ FECA benefits can offset DI benefits. In December 2023, we established a Memorandum\
-  \ of Understanding with DOL for use of an employee compensation portal. Technicians\
-  \ can submit individual real-time queries in the portal to obtain FECA data and\
-  \ complete computations. We continue to explore data exchange opportunities that\
-  \ would improve efficiency and accuracy of related computations by eliminating the\
-  \ need for a manual query and transition to a batch process. We will establish a\
-  \ Computer Matching Agreement enabling DOL and SSA in FY 2027 to automate systems\
-  \ for record comparison, thereby reducing SSA’s reliance on self-reporting.\n\n\
+  \ a \"no offset\" bot in June 2026. The bot processes the release of past-due DI\
+  \ benefits when no SSI offset is present.\n\nRefer to the Computations information\
+  \ under OASI for additional agency corrective actions relating to computation tools\
+  \ and robotics. These efforts also apply to the DI program.\n\nWC/PDB:\nWC and PDB\
+  \ errors have accounted for an annual average of $26.3 million in DI overpayments\
+  \ and $139.7 million in DI underpayments over the last 5 years. States administer\
+  \ these programs and provide widely different coverage based on state-specific rules.\
+  \ Because of these complexities, this function is particularly error-prone.\n\n\
+  Streamlined Policy: In April 2026, we streamlined the policy for verification of\
+  \ WC/PDB proof in the PCs. We updated the timeframe of acceptable WC/PDB proof of\
+  \ periodic payments, specifically that WC/PDB proof/evidence is considered current\
+  \ if it is no more than one year old. We are requiring technicians to obtain proof\
+  \ of WC/PDB payments concurrently from all appropriate sources after attempting\
+  \ contact with the NH. We also updated the policy on control measures, such as establishing\
+  \ diaries, to avoid delays in the development of WC/PDB proof.\n\nFederal Employee\
+  \ Compensation Act: The Federal Employee Compensation Act (FECA) provides income\
+  \ and medical cost protection to covered Federal civilian employees injured on the\
+  \ job, employees who have incurred a work-related injury or occupational disease\
+  \ and beneficiaries of employees whose death is attributable to a job-related injury\
+  \ or occupational disease. FECA is administered by the Department of Labor (DOL),\
+  \ and receipt of FECA benefits can offset DI benefits. In December 2023, we established\
+  \ a Memorandum of Understanding with DOL for use of an employee compensation portal.\
+  \ Technicians can submit individual real-time queries in the portal to obtain FECA\
+  \ data and complete computations. We continue to explore data exchange opportunities\
+  \ that would improve efficiency and accuracy of related computations by eliminating\
+  \ the need for a manual query and transition to a batch process. We will establish\
+  \ a Computer Matching Agreement enabling DOL and SSA in FY 2027 to automate systems\
+  \ for record comparison, thereby reducing SSA's reliance on self-reporting.\n\n\
   SSI Improper Payments:\nSSI Improper Payment Experience - We paid approximately\
   \ $65.7 billion to SSI recipients. Of that total, we estimate approximately $7.0\
   \ billion were overpayments, representing approximately 10.57 percent of outlays.\
@@ -623,9 +623,9 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ to this year's reporting, there has been an increase in estimated overpayments\
   \ ($6.3 billion to $7.0 billion) and an increase in estimated underpayments ($982.4\
   \ million to $1.4 billion) in the SSI program.\n\nIn FY 2025, approximately $6.5\
-  \ billion in overpayments were outside the agency’s control, meaning they were caused\
+  \ billion in overpayments were outside the agency's control, meaning they were caused\
   \ by recipients or their payees. Approximately $441.1 million in overpayments were\
-  \ administrative errors within the agency’s control.\n\nSSI Improper Payment Causes\
+  \ administrative errors within the agency's control.\n\nSSI Improper Payment Causes\
   \ and Corrective Actions:\nOur stewardship review findings over the last 5 years\
   \ show the leading causes of improper payments in the SSI program are changes in\
   \ financial accounts, wages, and in-kind support and maintenance (ISM). Recipient\
@@ -635,16 +635,16 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ and dedicated oversight of the SSI program and to transform the service we provide\
   \ to SSI recipients. Since its inception, the team has revised and clarified a number\
   \ of SSI policies, prioritized work that will drive down improper payments, and\
-  \ improved the program’s digital footprint.\n\nRedeterminations/Limited Issues:\
+  \ improved the program's digital footprint.\n\nRedeterminations/Limited Issues:\
   \ To ensure recipients remain eligible and receive the correct SSI payment amount,\
-  \ we conduct non-medical redeterminations (RZ). RZs are a complete review of a recipient’s\
-  \ or couple’s non-medical eligibility factors (resources, income, and living arrangements).\
+  \ we conduct non-medical redeterminations (RZ). RZs are a complete review of a recipient's\
+  \ or couple's non-medical eligibility factors (resources, income, and living arrangements).\
   \ To ensure the most cost-effective investment of agency resources, we use a predictive\
   \ model to estimate the likelihood and magnitude of overpayments to select cases\
   \ for discretionary RZs. Other cases are selected for RZs outside our modeling process\
   \ based on selected case characteristics, such as manual deeming of income. The\
   \ RZ process also selects limited issue (LI) reviews, which are reviews of a specific\
-  \ issue or event related to a recipient’s or couple’s non-medical SSI eligibility\
+  \ issue or event related to a recipient's or couple's non-medical SSI eligibility\
   \ factors to determine whether the recipient or couple is still eligible for and\
   \ receiving the correct SSI payment. In FY 2026, we processed over 2.6 million RZs\
   \ and LIs, and in FY 2027, we plan to process 2.9 million RZs and LIs. We issued\
@@ -657,7 +657,7 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ SSI overpayments over the last 5 years. When a recipient or deemor has financial\
   \ accounts with values exceeding the allowable resource limits, these accounts may\
   \ result in periods of SSI ineligibility.\n\nAccess to Financial Institutions: We\
-  \ use the Access to Financial Institutions (AFI) tool, with an individual’s consent,\
+  \ use the Access to Financial Institutions (AFI) tool, with an individual's consent,\
   \ to identify and verify bank account information and detect undisclosed bank account\
   \ balances in up to 10 nearby banks based on the residential address. AFI has been\
   \ used for SSI initial claims, pre-effectuation review contacts, and RZs, and when\
@@ -708,7 +708,7 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ who sign up to receive a monthly email or text message.\n\nISM:\nISM has been\
   \ the leading cause of SSI underpayments ($325.6 million) and one of the leading\
   \ causes of SSI overpayments ($320.2 million) over the last 5 years. The law requires\
-  \ us to evaluate an individual’s income, which includes support and maintenance\
+  \ us to evaluate an individual's income, which includes support and maintenance\
   \ provided in-kind (or ISM). This type of income is difficult to accurately value\
   \ because it can fluctuate each month as household expenses, composition, and the\
   \ type of assistance provided may change. Failure to report or delays in reporting\
@@ -717,8 +717,8 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ we implemented three updates related to ISM. These changes included: (1) omitting\
   \ the value of food from our ISM calculations (which, in part, eliminated the requirement\
   \ to provide detailed information about the value of food ISM provided to an SSI\
-  \ applicant or recipient); (2) expanding the definition of a “public assistance\
-  \ household” by adding Supplemental Nutrition Assistance Program to the list of\
+  \ applicant or recipient); (2) expanding the definition of a \"public assistance\
+  \ household\" by adding Supplemental Nutrition Assistance Program to the list of\
   \ public income-maintenance (PIM) programs and by requiring the receipt of a PIM\
   \ payment for only one additional household member (other than the SSI applicant\
   \ or recipient) instead of requiring the receipt of a PIM payment for every other\
@@ -728,7 +728,7 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ used by the teleservice centers.  By using the same telephone platform, we are\
   \ able to route reports of SSI recipient address and living arrangement changes\
   \ directly to a field office representative.  Field office representatives are able\
-  \ to update the SSI recipients’ record with the change of address and develop living\
+  \ to update the SSI recipients' record with the change of address and develop living\
   \ arrangement or ISM updates that could impact their payment amounts.  Previously,\
   \ teleservice center representatives had to refer these reports to a field office\
   \ for development at a later date and in some instances, the field office would\
@@ -745,7 +745,7 @@ detail_Executive_Summary: "We take seriously our responsibility to ensure eligib
   \ during RZs and initial claims allowances, prior to the issuance of SSI payments,\
   \ in certain situations. The expansion also applies to non-U.S. citizens during\
   \ initial claims allowances, prior to the issuance of SSI payments, in all cases.\
-  \ In FY 2026, we engaged with DHS’s Customs and Border Protection to discuss expanding\
+  \ In FY 2026, we engaged with DHS's Customs and Border Protection to discuss expanding\
   \ the use of Arrival and Departure Information System to include a batch process.\
   \ We plan to implement the automation of bulk requests in FY 2027.\n\nWhile absence\
   \ from the U.S. is not a leading cause of improper payments in the SSI program,\
@@ -756,7 +756,7 @@ detail_OIG_Recommendations: 'The most recent Office of the Inspector General (OI
   fiscal year (FY) 2025. In FY 2025, we had three programs reporting estimates above
   the statutory threshold, our Old-Age and Survivors Insurance (OASI), Disability
   Insurance (DI), and Supplemental Security Income (SSI) programs. In the FY 2025
-  PIIA compliance audit, the Social Security Administration’s (SSA) OIG concluded
+  PIIA compliance audit, the Social Security Administration''s (SSA) OIG concluded
   the agency was compliant with all 10 reporting requirements for the OASI and DI
   programs. OIG determined that for the SSI program, the agency did not (1) demonstrate
   improvements to payment integrity or reach a tolerable improper payment and unknown
@@ -774,7 +774,7 @@ detail_OIG_Recommendations: 'The most recent Office of the Inspector General (OI
   SSI Non-Compliance:
 
   For the SSI program, of the estimated $7.0 billion in SSI overpayments, approximately
-  $6.5 billion were due to factors outside of the agency’s control because the data
+  $6.5 billion were due to factors outside of the agency''s control because the data
   or information to validate payment accuracy prior to making payment does not exist
   or is inaccessible to us. Failure to report changes is the primary cause of both
   overpayments and underpayments.
@@ -835,7 +835,7 @@ detail_OIG_Recommendations: 'The most recent Office of the Inspector General (OI
   and recipients. On September 30, 2024, we implemented changes that included: (1)  omitting
   the value of food from our ISM calculations (which, in part, eliminated the requirement
   to provide detailed information about the value of food ISM provided to an SSI applicant
-  or recipient); (2) expanding the definition of a “public assistance household” by
+  or recipient); (2) expanding the definition of a "public assistance household" by
   adding Supplemental Nutrition Assistance Program to the list of public income-maintenance
   (PIM) programs and by requiring the receipt of a PIM payment for only one additional
   household member (other than the SSI applicant or recipient) instead of requiring
@@ -848,7 +848,7 @@ detail_OIG_Recommendations: 'The most recent Office of the Inspector General (OI
   used by the teleservice centers. By using the same telephone platform, we are able
   to route reports of SSI recipient address and living arrangement changes directly
   to a field office representative. Field office representatives are able to update
-  the SSI recipients’ record with the change of address and develop living arrangement
+  the SSI recipients'' record with the change of address and develop living arrangement
   or ISM updates that could impact their payment amounts. Previously, teleservice
   center representatives had to refer these reports to a field office for development
   at a later date and in some instances, the field office would have to recontact
@@ -859,19 +859,19 @@ detail_OIG_Recommendations: 'The most recent Office of the Inspector General (OI
   and issued ISM and living arrangement reminders to technicians.
 
 
-  FTD - The agency suspends SSI payments to recipients— United States (U.S.) citizens
-  and non-U.S. citizens—who are outside the United States for an entire calendar month.
+  FTD - The agency suspends SSI payments to recipients- United States (U.S.) citizens
+  and non-U.S. citizens-who are outside the United States for an entire calendar month.
   Individuals outside the U.S. for 30 consecutive days become ineligible for SSI payments
   until they return and remain present in the U.S. for 30 consecutive days. Payments
   resume after this period.  FTD is an agency application with direct access to the
-  Department of Homeland Security’s (DHS) Arrival and Departure Information System
+  Department of Homeland Security''s (DHS) Arrival and Departure Information System
   (ADIS) with travel information that, if the agency maximizes its use, will further
   uncover unreported U.S. absences that affect SSI eligibility; thus, increasing the
   detection of improper payments. Effective January 2026, we expanded the use of FTD
   to U.S. citizens during RZs and initial claims allowances, prior to the issuance
   of SSI payments, in certain situations. The expansion also applies to non-U.S. citizens
   during initial claims allowances, prior to the issuance of SSI payments, in all
-  cases. In FY 2026, we engaged with DHS’s Customs and Border Protection to discuss
+  cases. In FY 2026, we engaged with DHS''s Customs and Border Protection to discuss
   expanding the use of ADIS to include a batch process. We plan to implement the automation
   of bulk requests in FY 2027.
 
@@ -884,7 +884,7 @@ detail_OIG_Recommendations: 'The most recent Office of the Inspector General (OI
   comprehensive and dedicated oversight of the SSI program and to transform the service
   we provide to SSI recipients. Since its inception, the team has revised and clarified
   a number of SSI policies, prioritized work that will drive down improper payments,
-  and improved the program’s digital footprint.
+  and improved the program''s digital footprint.
 
 
   In September 2024, we released the 21st Century PolicyNet (21CPN), which replaced
@@ -893,11 +893,11 @@ detail_OIG_Recommendations: 'The most recent Office of the Inspector General (OI
   development and refinement of the system to expand functionality and improve user
   experience. We also launched a Policy Assistant Tool (PAT). PAT is a chatbot developed
   to support policy navigation and operational efficiency including reducing improper
-  payments. PAT’s enterprise-wide release via the 21CPN platform occurred in May 2026.
-  Expansion plans are underway to broaden access to advanced retrieval capabilities,
+  payments. PAT''s enterprise-wide release via the 21CPN platform occurred in May
+  2026. Expansion plans are underway to broaden access to advanced retrieval capabilities,
   support enterprise-wide integration, and deliver targeted enhancements based on
   user feedback. Ongoing efforts prioritize user-driven enhancements to further strengthen
-  PAT’s value and support future innovation across the agency.
+  PAT''s value and support future innovation across the agency.
 
 
   We continue development of the Consolidated Claims Experience (CCE), a modernized
@@ -928,11 +928,11 @@ detail_OIG_Recommendations: 'The most recent Office of the Inspector General (OI
   to submission.'
 detail_Overpayment_Conditions_And_Methods: null
 detail_PIIA_Incentives: 'We hold managers, program officials, and senior executives
-  accountable for reducing improper payments. These employees’ annual performance
+  accountable for reducing improper payments. These employees'' annual performance
   plans reflect their responsibility to support efforts to maintain sufficient internal
   controls to prevent, detect, and recover improper payments and meet targets to reduce
   improper payments. In FY 2025, we revised the Manages Performance element to incorporate
-  “Holding Employees Accountable” as a requirement for all managers and supervisors.
+  "Holding Employees Accountable" as a requirement for all managers and supervisors.
   To achieve a successful performance rating, managers and supervisors must now meet
   this standard.
 
@@ -981,7 +981,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "We meet the recovery activiti
   \ in delinquent programmatic debt, with weekly collections continuing at a steady\
   \ pace. We will continue to maintain ongoing collection efforts through FY 2027,\
   \ supported by regular monitoring and reporting.\n\nIn March 2026, SSA began using\
-  \ the Department of the Treasury’s (Treasury) Centralized Receivables Service (CRS).\
+  \ the Department of the Treasury's (Treasury) Centralized Receivables Service (CRS).\
   \ CRS is a shared service that helps federal agency programs efficiently manage\
   \ non-tax, non-delinquent debts. CRS increases collections, reduces costs, provides\
   \ high-quality collection metrics, and ensures agencies comply with Federal Claims\
@@ -1001,7 +1001,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "We meet the recovery activiti
   \ overpayment notices by adding electronic payment options. We are removing the\
   \ option to pay by handwriting a credit card number and then mailing the stub. This\
   \ emphasis on electronic forms of payment aligns with Executive Order 14247 and\
-  \ the Administration’s goal to streamline payment processes. Since implementation\
+  \ the Administration's goal to streamline payment processes. Since implementation\
   \ in FY 2021, we have collected over $726 million through our electronic payment\
   \ options, over $695 million through Pay.gov and almost $31 million through Online\
   \ Bill Pay. These remittance channels now account for about 11.7 percent of our\
@@ -1017,7 +1017,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "We meet the recovery activiti
   \ is not entitled to the payment, became legally incapacitated, or who died before\
   \ the date of the payment(s). To recover OASI, DI, and SSI payments from U.S. financial\
   \ institutions, we must send reclamation requests within 120 days of the date we\
-  \ have actual or constructive knowledge of a beneficiary’s death or legal incapacity.\
+  \ have actual or constructive knowledge of a beneficiary's death or legal incapacity.\
   \ A financial institution may protest a recovery of funds if we did not initiate\
   \ the reclamation timely.\n\nFor administrative payments, our current recovery activities\
   \ program is a proven cost-effective means for evaluating payment accuracy and identifying\

@@ -3,7 +3,7 @@ Agency: DOW
 Agency_Name: Department of War
 Data_By_Year:
 - Agency_Needs_Satisfied: The Department of War (DoW) asserts that the Travel Pay
-    ODO – IATS program possesses the requisite internal controls, human capital, information
+    ODO - IATS program possesses the requisite internal controls, human capital, information
     systems, and infrastructure necessary to effectively mitigate improper and unknown
     payments to a level where further reduction expenditures would exceed the value
     of prevented or recovered improper payments, aligning with the Payment Integrity
@@ -17,12 +17,12 @@ Data_By_Year:
     impact of improper and unknown payments. Furthermore, the DoW is actively exploring
     the integration of Artificial Intelligence (AI) into payment review processes
     and committed to continuously strengthening existing internal controls, demonstrating
-    a proactive approach to ensuring payment integrity within the Travel Pay ODO –
+    a proactive approach to ensuring payment integrity within the Travel Pay ODO -
     IATS program.
   Confidence_Level: 90% to <95%
   Corrective_Actions_Adequacy_Association_Implementation: 'Within the Department of
     War (DoW) Payment Integrity Information Act of 2019 reporting for the Travel Pay
-    ODO – IATS program, the effective implementation and prioritization of corrective
+    ODO - IATS program, the effective implementation and prioritization of corrective
     actions are paramount. Proposed corrective action plans undergo a rigorous review
     and approval process, requiring sign-off by the DFAS Site Director responsible
     for the program''s oversight, the DFAS Enterprise Accounting & Audit Support Director,
@@ -30,7 +30,7 @@ Data_By_Year:
     Manager. This multi-level approval ensures that proposed actions are not only
     technically sound but also strategically aligned with broader DoW objectives regarding
     financial accountability and payment accuracy. Following approval, a structured
-    monitoring system is in place. The Department’s Payment Integrity Team creates
+    monitoring system is in place. The Department''s Payment Integrity Team creates
     and issues Provided-By-Client (PBC) requests in the Payment Integrity SharePoint,
     to the owner of each corrective action plan, where individual milestones for each
     corrective action plan are monitored from inception through completion, with supporting
@@ -44,7 +44,7 @@ Data_By_Year:
     challenges or deviations from expected performance.
 
 
-    Corrective actions within the Travel Pay ODO – IATS program are meticulously focused
+    Corrective actions within the Travel Pay ODO - IATS program are meticulously focused
     on addressing the root causes of Improper and Unknown Payments. A key strategy
     involves targeted training initiatives designed to reduce recurring errors. By
     focusing training on the specific causes of identified errors, the Department
@@ -78,7 +78,7 @@ Data_By_Year:
 
     '
   Corrective_Actions_Appropriateness: "In accordance with the Payment Integrity Information\
-    \ Act of 2019 (PIIA), the Department of War (DoW) Travel Pay ODO – IATS program\
+    \ Act of 2019 (PIIA), the Department of War (DoW) Travel Pay ODO - IATS program\
     \ is committed to identifying and mitigating the causes of improper and unknown\
     \ payments. This commitment necessitates a comprehensive strategy encompassing\
     \ enhanced oversight, improved training, and implementation of systemic controls.\
@@ -130,7 +130,7 @@ Data_By_Year:
     \ improperly authorized entitlements."
   Corrective_Actions_Proportion: 'In accordance with the Payment Integrity Information
     Act of 2019 reporting requirements, the corrective actions outlined within the
-    Travel Pay ODO – IATS program demonstrably address the identified causes of improper
+    Travel Pay ODO - IATS program demonstrably address the identified causes of improper
     and unknown payments and are proportional to the severity of their associated
     financial impact and occurrence rates. As Travel Pay falls under the People Pay
     Mission Area, ensuring proper payments is a paramount concern for the Department.
@@ -188,11 +188,11 @@ Data_By_Year:
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "Pursuant to the January 20, 2025, Presidential Memorandum\
-    \ entitled “Restoring Accountability for Career Senior Executives” and consistent\
-    \ with the President’s direction U.S. Office of Personnel Management (OPM) established\
+    \ entitled \"Restoring Accountability for Career Senior Executives\" and consistent\
+    \ with the President's direction U.S. Office of Personnel Management (OPM) established\
     \ new Senior Executive Service (SES) performance plans that all agencies must\
-    \ adopt beginning with the FY 2026 performance cycle. The “Faithful Administration\
-    \ of the Law and the President’s Policies” critical performance element has the\
+    \ adopt beginning with the FY 2026 performance cycle. The \"Faithful Administration\
+    \ of the Law and the President's Policies\" critical performance element has the\
     \ highest weighted rating.  Part of implementing these new directives that DoW\
     \ mandates additional performance requirements specific to Financial Improvement\
     \ and Audit Remediation (FIAR) standards. \n\nSES members within the Secretary\
@@ -201,8 +201,8 @@ Data_By_Year:
     \ priorities in their Achieving Organizational Goals critical elements. These\
     \ requirements articulate specific, measurable, attainable, relevant and time-based\
     \ performance measures that will support each organizational performance goal.\
-    \ As an example “Supports the annual financial statement audit by accelerating\
-    \ the path to an unmodified audit opinion.” SES members with a direct role must\
+    \ As an example \"Supports the annual financial statement audit by accelerating\
+    \ the path to an unmodified audit opinion.\" SES members with a direct role must\
     \ comply with the policies and regulations, implement internal control procedures,\
     \ document transactions, submit auditor-requested materials timely, remediate\
     \ high risk/priority material weaknesses, develop/update audit roadmaps and drive\
@@ -221,7 +221,7 @@ Data_By_Year:
     \ direction and oversight, the Department of War Payment Integrity Senior Accountable\
     \ Officials Steering Committee (the Committee) was established in FY 2018. This\
     \ Committee, institutionalizes a forum of accountability designed to oversee and\
-    \ guide the Department’s actions required by Appendix C of OMB Circular A-123,\
+    \ guide the Department's actions required by Appendix C of OMB Circular A-123,\
     \ aiming for full compliance with the PIIA. The Committee is chaired by the Office\
     \ of the Under Secretary of War (Comptroller)/Deputy Chief Financial Officer and\
     \ co-chaired by the Defense Finance and Accounting Service, Deputy Director of\
@@ -383,7 +383,7 @@ Data_By_Year:
 
     '
   Corrective_Actions_Appropriateness: 'To address the causes of improper and unknown
-    payments and prevent future occurrences, the DoD Travel Pay ODO – IATS program
+    payments and prevent future occurrences, the DoD Travel Pay ODO - IATS program
     has implemented robust corrective actions. The first initiatives increase accountability
     and engagement at the individual voucher examiner and auditor level while addressing
     human errors. Management successfully completed an "Audit the Auditor" process
@@ -449,7 +449,7 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: 'The DoD Travel Pay ODO – IATS Program has rigorous
+  IP_Accountability_Description: 'The DoD Travel Pay ODO - IATS Program has rigorous
     controls in place to prevent improper payments; all payments require certification
     under Certifying Officer Legislation. Certifiers may be held pecuniarily liable
     when a loss of funds occurs, and these critical certification requirements are
@@ -469,8 +469,8 @@ Data_By_Year:
     Beginning in FY 2026, all agencies must adopt the new Senior Executive Service
     (SES) performance plans established by the U.S. Office of Personnel Management
     pursuant to the January 20, 2025, Presidential Memorandum, Restoring Accountability
-    for Career Senior Executives. The highest-weighted element, “Faithful Administration
-    of the Law and the President’s Policies,” reinforces executive accountability
+    for Career Senior Executives. The highest-weighted element, "Faithful Administration
+    of the Law and the President''s Policies," reinforces executive accountability
     for achieving Department of War (DoW) priorities.
 
 

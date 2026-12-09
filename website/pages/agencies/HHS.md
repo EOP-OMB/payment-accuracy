@@ -9260,12 +9260,12 @@ Risks:
     Program_Name: 21st Century Cures Act - Precision Medicine Initiative
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: 21st Century Cures Act -Brain Research through Advancing Innovative
       Neurotechnologies
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: 21st Century Cures Act – Beau Biden Cancer Moonshot
@@ -9287,32 +9287,32 @@ Risks:
     Program_Name: 988 and Behavioral Health Crisis Services Programs
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: A Comprehensive Approach to Good Health and Wellness in Indian County
       – financed solely by Prevention and Public Health
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: ACF Acquisition of Assets
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: ACF Contractual Services and Supplies
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: ACF Other
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: ACF Personnel Compensation and Benefits
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: ACL Acquisition of Assets
@@ -9328,21 +9328,21 @@ Risks:
     Program_Name: ACL Assistive Technology State Grants for Protection and Advocacy
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: ACL Centers for Independent Living
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: ACL Contractual Services and Supplies
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: ACL Independent Living State Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: ACL National Institute on Disability, Independent Living, and Rehabilitation
@@ -9374,11 +9374,11 @@ Risks:
     Program_Name: AHRQ Other
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: AHRQ Personnel Compensation and Benefits
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: AIDS Education and Training Centers (AETC) Program
@@ -9459,16 +9459,16 @@ Risks:
     Program_Name: Adoption and Legal Guardianship Incentive Payments Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Advance Payments of the Premium Tax Credit (APTC)
     Slug: hhs-advance-payments-of-the-premium-tax-credit-aptc
     Susceptible: 'Yes'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Advanced Nursing Education Workforce Grant Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Advanced Research Projects Agency for Health (ARPA-H)
@@ -9569,11 +9569,11 @@ Risks:
     Program_Name: Antimicrobial Resistance Surveillance in Retail Food Specimens
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Area Health Education Centers
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Arthritis, Musculoskeletal and Skin Diseases Research
@@ -9609,11 +9609,11 @@ Risks:
       Institutional (TI)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Assistance Programs for Chronic Disease Prevention and Control
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Assistance for Torture Victims
@@ -9645,21 +9645,21 @@ Risks:
     Program_Name: Basic Center Grant
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Basic Health Program (Affordable Care Act)
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Behavioral Health Integration Initiative
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Behavioral Risk Factor Surveillance System
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Bioengineering, Biomedical Imaging, and Technology Development -
@@ -9696,12 +9696,12 @@ Risks:
       Training Institutional (TI)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Biomedical Advanced Research and Development Authority (BARDA),
       Biodefense Medical Countermeasure Development
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Biomedical Research - Institutional Development Award (IDeA)
@@ -9737,11 +9737,11 @@ Risks:
     Program_Name: Biomedical Research - Training, Institutional (TI)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Biomedical Research and Research Training
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Birth Defects and Developmental Disabilities - Prevention and Surveillance
@@ -9762,11 +9762,11 @@ Risks:
     Program_Name: Blood Diseases and Resources Research
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: 'Blood Disorder Program: Prevention, Surveillance, and Research'
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Brain Research through Advancing Innovative Neurotechnologies (BRAIN)
@@ -9793,16 +9793,16 @@ Risks:
     Program_Name: CDC Other
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: 'CDC Partnership: Strengthening Public Health Laboratories'
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: CDC Personnel Compensation and Benefits
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'CDC Undergraduate Public Health Scholars Program (CUPS): A Public
@@ -9835,11 +9835,11 @@ Risks:
     Program_Name: Cancer Biology Research
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Cancer Cause and Prevention Research
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Cancer Centers Support Grants
@@ -9855,12 +9855,12 @@ Risks:
     Program_Name: Cancer Detection and Diagnosis Research
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Cancer Prevention and Control Programs for State, Territorial and
       Tribal Organizations
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Cancer Research Manpower
@@ -9892,30 +9892,30 @@ Risks:
       Significance
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Center for Substance Abuse Prevention Projects of Regional and National
       Significance
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Center for Substance Abuse Treatment Projects of Regional and National
       Significance
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Centers for Disease Control and Prevention Collaboration with Academia
       to Strengthen Public Health
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Centers for Disease Control and Prevention Investigations and Technical
       Assistance
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Centers for Medicare and Medicaid Services (CMS) Research, Demonstrations
@@ -9928,16 +9928,16 @@ Risks:
       Disease Prevention
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Centers of Excellence
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Certified Community Behavioral Health Clinic Expansion Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Chafee Education and Training Vouchers Program (ETV)
@@ -9953,12 +9953,12 @@ Risks:
     Program_Name: Child Abuse and Neglect State Grants
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Child Care Disaster Relief
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2025'
+    Susceptible: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Child Care and Development Fund (CCDF)
     Slug: hhs-child-care-and-development-fund-ccdf
@@ -10017,52 +10017,52 @@ Risks:
     Program_Name: Child Support Services
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Child Support Services Research
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2023'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Child Welfare Research Training or Demonstration
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: null
+    Susceptible: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Childhood Lead Poisoning Prevention Projects, State and Local Childhood
       Lead Poisoning Prevention and Surveillance of Blood Lead Levels in Children
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Children's Health Insurance Program (CHIP)
     Slug: hhs-children-s-health-insurance-program-chip
     Susceptible: 'Yes'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Children's Hospitals Graduate Medical Education Payment Program
-    Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2023'
-    MethodologyChanged: 0
-    Program_Name: Children's Justice Grants to States
     Slug: null
     Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
-    Program_Name: 'Chronic Diseases: Research, Control, and Prevention'
+    Program_Name: Children's Justice Grants to States
     Slug: null
     Susceptible: null
+  - Fiscal_Year: '2025'
+    MethodologyChanged: 0
+    Program_Name: 'Chronic Diseases: Research, Control, and Prevention'
+    Slug: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Closing the Gap Between Standards Development and Implementation
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Coal Miners Respiratory Impairment Treatment Clinics and Services
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Collaboration With the World Health Organization and its Regional
@@ -10075,11 +10075,11 @@ Risks:
     Program_Name: Common Fund
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Community Health Workers for Public Health Response and Resilient
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Community Integrated Service Systems (CISS)
@@ -10090,11 +10090,11 @@ Risks:
     Program_Name: Community Opioid Intervention Prevention Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Community Programs to Improve Minority Health
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Community Services Block Grant
@@ -10105,7 +10105,7 @@ Risks:
     Program_Name: Community Services Block Grant Discretionary Awards
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Community-Based Child Abuse Prevention Grants
     Slug: null
@@ -10162,41 +10162,41 @@ Risks:
     Program_Name: Construction Support
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Cooperative Agreement to Support Navigators in Federally-facilitated
       Exchanges
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Cooperative Agreements for Diabetes Control Programs
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Cooperative Agreements to Promote Adolescent Health through School-Based
       Surveillance and Risk Behavior Reduction
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Cooperative Agreements to States/Territories for the Coordination
       and Development of Primary Care Offices
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Cooperative Agreements to Support State-Based Safe Motherhood and
       Infant Health Initiative Programs
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Coordinated Services and Access to Research for Women, Infants,
       Children, and Youth
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Demonstration Grants for Domestic Victims of Human Trafficking
@@ -10268,23 +10268,23 @@ Risks:
     Program_Name: Dietary Supplement Research Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Disabilities Prevention
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Disadvantaged Health Professions Faculty Loan Repayment Program
       (FLRP)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Discovery and Applied Research for Technological Innovations to
       Improve Human Health
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Drug Use and Addiction Research Programs
@@ -10320,11 +10320,11 @@ Risks:
     Program_Name: Drug Use and Addiction Research Programs - Training, Institutional
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Drug-Free Communities Support Program Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: EHB-Benchmark Plan Modernization Grant for States with a Federally-facilitated
@@ -10397,12 +10397,12 @@ Risks:
       Health Funds (PPHF)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: 'Ending the HIV Epidemic: A Plan for America — Ryan White HIV/AIDS
       Program Parts A and B'
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Engaging State and Local Emergency Management Agencies to Improve
@@ -10461,11 +10461,11 @@ Risks:
     Program_Name: Environmental Health Sciences - SBIR-STTR
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Environmental Public Health and Emergency Response
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Environmental influences on Child Health Outcomes (ECHO) Program
@@ -10478,16 +10478,16 @@ Risks:
       Groups
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Epidemiology Program
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Epidemiology and Laboratory Capacity for Infectious Diseases (ELC)
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Every Student Succeeds Act/Preschool Development Grants
@@ -10515,75 +10515,75 @@ Risks:
     Program_Name: 'Extramural Research Restoration Program: Hurricanes Fiona and Ian'
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: FDA Acquisition of Assets
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: FDA Contractual Services and Supplies
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: FDA Other
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FDA Personnel Compensation and Benefits
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Family Planning Personnel Training
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Family Planning Service Delivery Improvement Research
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Family Planning Services
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Family Smoking Prevention and Tobacco Control Act Regulatory Research
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Family Violence Prevention and Services/ Sexual Assault/Rape Crisis
       Services and Supports
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Family Violence Prevention and Services/Culturally Specific Domestic
       Violence and Sexual Violence Services
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Family Violence Prevention and Services/Discretionary
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Family Violence Prevention and Services/Domestic Violence Shelter
       and Supportive Services
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Family Violence Prevention and Services/State Domestic Violence
       Coalitions
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Family to Family Health Information Centers
@@ -10610,7 +10610,7 @@ Risks:
     Program_Name: Food and Drug Administration Research
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Foster Care Title IV-E
     Slug: hhs-foster-care-title-iv-e
@@ -10637,37 +10637,37 @@ Risks:
       and Innovative Approaches to Find, Cure, and Prevent Tuberculosis Globally'
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Good Health and Wellness in Indian Country
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Graduate Psychology Education
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Grants for Capital Development in Health Centers
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Grants for Education, Prevention, and Early Detection of Radiogenic
       Cancers and Diseases
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Grants for New and Expanded Services under the Health Center Program
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Grants to Increase Organ Donation
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Grants to Provide Outpatient Early Intervention Services with Respect
@@ -10679,56 +10679,56 @@ Risks:
     Program_Name: Grants to States for Access and Visitation Programs
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Grants to States for Loan Repayment
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Grants to States for Operation of State Offices of Rural Health
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Grants to States to Support Oral Health Workforce Activities
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Guardianship Assistance
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: HIV Care Formula Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: HIV Demonstration, Research, Public and Professional Education Projects
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: HIV Emergency Relief Project Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: HIV Prevention Activities Non-Governmental Organization Based
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: HIV Prevention and Surveillance Activities-Health Department Based
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: HIV-Related Training and Technical Assistance
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: HRSA Acquisition of Assets
@@ -10780,7 +10780,7 @@ Risks:
     Program_Name: Hazardous Waste Worker Health and Safety Training Program – SBIR
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Head Start
     Slug: hhs-head-start
@@ -10791,11 +10791,11 @@ Risks:
       Analysis Organization (ISAO)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Health Careers Opportunity Program (HCOP)
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Health Center Program
@@ -10831,12 +10831,12 @@ Risks:
     Program_Name: Health Professions Scholarship Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Health Professions Student Loans, Including Primary Care Loans and
       Loans for Disadvantaged Students
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Health Program for Toxic Substances and Disease Registry
@@ -10910,16 +10910,16 @@ Risks:
       Syndrome (AIDS) Surveillance
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: IHS Acquisition of Assets
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: IHS Contractual Services and Supplies
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: IHS Other
@@ -10935,12 +10935,12 @@ Risks:
     Program_Name: Immunization Cooperative Agreements
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Immunization Research, Demonstration, Public Information and Education
       Training and Clinical Skills Improvement Projects
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Improving Epilepsy Programs, Services, and Outcomes through National
@@ -10975,11 +10975,11 @@ Risks:
     Program_Name: Indian Health Service Behavioral Health Programs
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Health Service Community Health Aide Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Health Service Domestic Violence Forensic Healthcare Services
@@ -11000,11 +11000,11 @@ Risks:
     Program_Name: Indian Health Service Sanitation Facilities Construction Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Health Service, Health Management Development Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'Indian Health Service: Dental Preventative and Clinical Support
@@ -11026,23 +11026,23 @@ Risks:
     Program_Name: 'Indian Health Service: Produce Prescription Pilot Program'
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Indian Self-Determination
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Injury Prevention Program for American Indians and Alaskan Natives
       Cooperative Agreements
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Injury Prevention and Control Research and State and Community Based
       Programs
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Innovation In Behavioral Health
@@ -11074,11 +11074,11 @@ Risks:
       Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: International Research and Research Training
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Intramural Research Training Award
@@ -11171,7 +11171,7 @@ Risks:
       Evaluation Grants
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Medicaid
     Slug: hhs-medicaid
@@ -11186,12 +11186,12 @@ Risks:
     Program_Name: Medical Reserve Corps Small Grant Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Medical Student Education
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'No'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Medicare Advantage (Part C)
     Slug: hhs-medicare-advantage-part-c
@@ -11201,12 +11201,12 @@ Risks:
     Program_Name: Medicare Enrollment Assistance Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Medicare Fee-For-Service (FFS)
     Slug: hhs-medicare-fee-for-service-ffs
     Susceptible: 'Yes'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Medicare Prescription Drug Benefit (Part D)
     Slug: hhs-medicare-prescription-drug-benefit-part-d
@@ -11266,11 +11266,11 @@ Risks:
     Program_Name: Minority Health and Health Disparities Research
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Money Follows the Person Rebalancing Demonstration
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: NIEHS Hazardous Waste Worker Health and Safety Training
@@ -11286,11 +11286,11 @@ Risks:
     Program_Name: NIH Acquisition of Assets
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: NIH Contractual Services and Supplies
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: NIH Office of Data Science Strategy (ODSS)
@@ -11463,38 +11463,38 @@ Risks:
     Program_Name: National Ebola Training and Education Center (NETEC)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2023'
     MethodologyChanged: 0
     Program_Name: National Family Caregiver Support, Title III, Part E
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National Family Caregiver Support, Title VI, Part C, Grants To Indian
       Tribes And Native Hawaiians
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: National Harm Reduction Technical Assistance and Syringe Services
       Program (SSP) Monitoring and Evaluation Funding Opportunity
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: National Health Promotion
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National Health Service Corps Loan Repayment
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National Health Service Corps Scholarship Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: National Heart, Lung, and Blood Institute - Construction
@@ -11646,11 +11646,11 @@ Risks:
       (HEAL) Initiative
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National Institutes of Health Extramural Loan Repayment Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: National Institutes of Health Intramural Loan Repayment Program
@@ -11708,11 +11708,11 @@ Risks:
     Program_Name: National Research Service Awards Health Services Research Training
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National and State Tobacco Control Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Native American Community Research, Demonstration, and Pilot Projects
@@ -11723,11 +11723,11 @@ Risks:
     Program_Name: Native American Programs
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Native Hawaiian Health Care Systems
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Native Public Health Resilience
@@ -11781,21 +11781,21 @@ Risks:
     Program_Name: Nurse Anesthetist Traineeship
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Nurse Corps Loan Repayment Program
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Nurse Corps Scholarship
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Nurse Education, Practice Quality and Retention Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Nurse Faculty Loan Program (NFLP)
@@ -11846,16 +11846,16 @@ Risks:
     Program_Name: Nursing Student Loans
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Nursing Workforce Diversity
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2023'
     MethodologyChanged: 0
     Program_Name: Nutrition Services Incentive Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Nutrition and Physical Activity Programs
@@ -11881,11 +11881,11 @@ Risks:
     Program_Name: OS Personnel Compensation and Benefits
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Occupational Safety and Health Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Office of AIDS Research
@@ -11962,11 +11962,11 @@ Risks:
       Rural Areas
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: PPHF Geriatric Education Centers
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Packaging and Spreading Proven Pediatric Weight Management Interventions
@@ -12010,11 +12010,11 @@ Risks:
       Information Sharing
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Poison Center Support and Enhancement Grant
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Policy Research and Evaluation Grants
@@ -12042,22 +12042,22 @@ Risks:
       in the U.S. Affiliated Pacific Islands, U.S. Virgin Islands, and P. R.
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Prevention of Disease, Disability, and Death by Infectious Diseases
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Prevention of Disease, Disability, and Death through Immunization
       and Control of Respiratory and Related Diseases
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Preventive Health and Health Services Block Grant
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Preventive Medicine Residency
@@ -12074,12 +12074,12 @@ Risks:
     Program_Name: Primary Care Training and Enhancement
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Project Grants and Cooperative Agreements for Tuberculosis Control
       Programs
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Projects for Assistance in Transition from Homelessness (PATH)
@@ -12114,11 +12114,11 @@ Risks:
     Program_Name: Protection and Advocacy for Individuals with Mental Illness
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2021'
     MethodologyChanged: 0
     Program_Name: Provider Relief Fund and American Rescue Plan (ARP) Rural Distribution
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Provision of Technical Assistance and Training Activities to Assure
@@ -12130,28 +12130,28 @@ Risks:
     Program_Name: Public Awareness Campaigns on Embryo Adoption
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Public Health Emergency Preparedness
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: 'Public Health Emergency Response: Cooperative Agreement for Emergency
       Response: Public Health Crisis Response'
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Public Health Informatics & Technology Workforce Development Program
       (The PHIT Workforce Development Program)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Public Health Nursing
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Public Health Preparedness and Response Science, Research, and Practice
@@ -12168,16 +12168,16 @@ Risks:
     Program_Name: Public Health Service Evaluation Funds
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Public Health Training Centers Program
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Racial and Ethnic Approaches to Community Health
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'Rare Disorders: Research, Surveillance, Health Promotion, and Education'
@@ -12209,11 +12209,11 @@ Risks:
     Program_Name: Refugee and Entrant Assistance Wilson/Fish Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Research Infrastructure Programs
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Research Infrastructure Programs - Construction
@@ -12294,11 +12294,11 @@ Risks:
     Program_Name: Research on Healthcare Costs, Quality and Outcomes
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Research on Research Integrity
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Research, Monitoring and Outcomes Definitions for Vaccine Safety
@@ -12320,21 +12320,21 @@ Risks:
       and Northern Border Region'
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Rural Health Research Centers
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Rural Health Transformation Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Rural Healthcare Services Programs
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Rural Hospital Information Systems
@@ -12345,12 +12345,12 @@ Risks:
     Program_Name: Rural Residency Development Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Ryan White HIV/AIDS Program Dental Reimbursement and Community Based
       Dental Partnership Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: SAMHSA Acquisition of Assets
@@ -12371,12 +12371,12 @@ Risks:
     Program_Name: SAMHSA Personnel Compensation and Benefits
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Scholarships for Health Professions Students from Disadvantaged
       Backgrounds
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Screening and Treatment for Maternal Depression
@@ -12409,21 +12409,21 @@ Risks:
     Program_Name: Sexually Transmitted Diseases (STD) Prevention and Control Grants
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Sexually Transmitted Diseases (STD) Provider Education Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Sickle Cell Treatment Demonstration Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Small Rural Hospital Improvement Grant Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Social Services Block Grant
@@ -12440,41 +12440,41 @@ Risks:
       Projects
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2023'
     MethodologyChanged: 0
     Program_Name: Special Programs for the Aging, Title III, Part B, Grants for Supportive
       Services and Senior Centers
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2023'
     MethodologyChanged: 0
     Program_Name: Special Programs for the Aging, Title III, Part C, Nutrition Services
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2023'
     MethodologyChanged: 0
     Program_Name: Special Programs for the Aging, Title III, Part D, Disease Prevention
       and Health Promotion Services
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Special Programs for the Aging, Title IV, and Title II, Discretionary
       Projects
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Special Programs for the Aging, Title VI, Part A, Grants to Indian
       Tribes, Part B, Grants to Native Hawaiians
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2023'
     MethodologyChanged: 0
     Program_Name: Special Programs for the Aging, Title VII, Chapter 2, Long Term
       Care Ombudsman Services for Older Individuals
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Special Programs for the Aging, Title VII, Chapter 3, Programs for
@@ -12497,11 +12497,11 @@ Risks:
       to Improve Oral Health Outcomes
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: State Capacity Building
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: State Court Improvement Program
@@ -12533,11 +12533,11 @@ Risks:
     Program_Name: State Physical Activity and Nutrition (SPAN)
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: State Rural Hospital Flexibility Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: State Survey Certification of Health Care Providers and Suppliers
@@ -12550,11 +12550,11 @@ Risks:
       (Title XVIII) Medicare
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: State Vital Statistics Improvement Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: State and Regional Primary Care Associations (PCAs), National Technical
@@ -12572,12 +12572,12 @@ Risks:
       System through Health Information and Promotion
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Strengthening Public Health Systems and Services through National
       Partnerships to Improve and Protect the Nation's Health
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Strengthening Public Health through Surveillance, Epidemiologic
@@ -12620,13 +12620,13 @@ Risks:
     Program_Name: Substance Use Disorder Treatment and Recovery Loan Repayment Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Support for Ombudsman and Beneficiary Counseling Programs for States
       Participating in Financial Alignment Model Demonstrations for Dually Eligible
       Individuals
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Supporting and Maintaining a Surveillance System for Chronic Kidney
@@ -12638,11 +12638,11 @@ Risks:
     Program_Name: Surplus Property Utilization
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Teaching Health Center Graduate Medical Education Payment
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Technical Assistance and Provision for Foreign Hospitals and Health
@@ -12689,11 +12689,11 @@ Risks:
     Program_Name: Telehealth Training and Workforce Development
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Temporary Assistance for Needy Families (TANF)
     Slug: hhs-temporary-assistance-for-needy-families-tanf
-    Susceptible: 'Yes'
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: 'The Healthy Brain Initiative: Technical Assistance to Implement
@@ -12701,11 +12701,11 @@ Risks:
       Caregiving at the State and Local Levels'
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: The National Cardiovascular Health Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: The National Institute of Neurological Disorders and Stroke (NINDS)
@@ -12728,11 +12728,11 @@ Risks:
     Program_Name: The Undiagnosed Disease Network
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Title IV-E Kinship Navigator Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Title IV-E Prevention Program
@@ -12766,16 +12766,16 @@ Risks:
       Insights in U.S. Hospitals
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Training in General, Pediatric, and Public Health Dentistry
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Trans-NIH Research Support
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Transforming Maternal Health (TMaH) Model
@@ -12802,22 +12802,22 @@ Risks:
     Program_Name: Tribal Maternal, Infant, and Early Childhood Home Visiting
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Tribal Public Health Capacity Building and Quality Improvement Umbrella
       Cooperative Agreement
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Tribal Self-Governance Negotiation Cooperative Agreement Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: 'Tribal Self-Governance Program: IHS Compacts/Funding Agreements'
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'Tribal Self-Governance Program: Planning and Negotiation Cooperative
@@ -12867,16 +12867,16 @@ Risks:
     Program_Name: Urban Indian Health Program (Education and Research)
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Urban Indian Health Services
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: null
+    Susceptible: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Viral Hepatitis Prevention and Control
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Vision Research
@@ -12923,12 +12923,12 @@ Risks:
     Program_Name: Welfare Reform Research, Evaluations and National Studies
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Well-Integrated Screening and Evaluation for Women Across the Nation
       (WISEWOMAN)
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Youth Regional Treatment Center Aftercare Programs
@@ -12959,7 +12959,7 @@ detail_Additional_IP_Information: "HHS continues to strengthen its payment integ
   \ initiated through Treasury's Standard Payment Request, which became operational\
   \ on April 9, 2026. Between activation and September 30, 2026, this screening covered\
   \ 1.12 million payments worth $394 billion and returned 1,417 payments for deceased\
-  \ payees before disbursement — representing a meaningful expansion of HHS's pre-payment\
+  \ payees before disbursement - representing a meaningful expansion of HHS's pre-payment\
   \ controls and a step toward the Department's goal of having assurance that all\
   \ payments were screened through Do Not Pay prior to disbursement.\n\n \n\nHHS also\
   \ achieved concrete improvements in program-level payment integrity in FY 2026.\
@@ -12970,7 +12970,7 @@ detail_Additional_IP_Information: "HHS continues to strengthen its payment integ
   \ percent. In Head Start, HHS conducted a formal rereview of RY 2025 transactions\
   \ that resolved all 173 unknown payments upon receipt of additional documentation,\
   \ recalculating the reported improper payment rate from 10.29 percent to 0.84 percent\
-  \ — demonstrating that recipients can provide complete documentation with adequate\
+  \ - demonstrating that recipients can provide complete documentation with adequate\
   \ support and that the initial rate reflected documentation access challenges rather\
   \ than underlying payment inaccuracy.\n\n \n\nHHS is also advancing the coverage\
   \ and accuracy of its improper payment measurement framework. In May 2026, HHS published\
@@ -13004,9 +13004,9 @@ detail_Additional_IP_Information: "HHS continues to strengthen its payment integ
   \ Report to Congress from the current fiscal year.  \n\nThis approach ensures that\
   \ the annual confirmed fraud amount reported by HHS on paymentaccuracy.gov reflects\
   \ a complete 12-month reporting period. Using this new method, the annual confirmed\
-  \ fraud amounts in previous fiscal years are:\n\n•\tFY 2021: $2,278.6 million\n\
-  •\tFY 2022: $2,780.7 million\n•\tFY 2023: $2,043.1 million\n•\tFY 2024: $5,015.9\
-  \ million\n•\tFY 2025: $5,214.8 million"
+  \ fraud amounts in previous fiscal years are:\n\n-\tFY 2021: $2,278.6 million\n\
+  -\tFY 2022: $2,780.7 million\n-\tFY 2023: $2,043.1 million\n-\tFY 2024: $5,015.9\
+  \ million\n-\tFY 2025: $5,214.8 million"
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: '249.85000000000002'
 detail_Compliance_Status: Non-Compliant
 detail_DNP_Discussion: "HHS uses Treasury's Do Not Pay (DNP) system at multiple points\
@@ -13039,8 +13039,8 @@ detail_DNP_Discussion: "HHS uses Treasury's Do Not Pay (DNP) system at multiple 
   \nPayments Reviewed and Improper Payments Prevented or Recovered\n\nBetween January\
   \ 23, 2026 and September 30, 2026, Treasury's Payment Verification service screened\
   \ approximately 1.4M HHS payments valued at approximately $712.9B prior to certification\
-  \ and disbursement, returning 1,417 payments associated with deceased payees — valued\
-  \ at $868,831 — before payment processing was completed.\n\nAs of September 30,\
+  \ and disbursement, returning 1,417 payments associated with deceased payees - valued\
+  \ at $868,831 - before payment processing was completed.\n\nAs of September 30,\
   \ 2026, the HHS Payment Management System submitted approximately 23,428 enrolled\
   \ grantees for daily Continuous Monitoring screening.  CMS submitted approximately\
   \ 5.8M potential payees and HRSA submitted approximately 150 potential payees for\
@@ -13051,8 +13051,8 @@ detail_DNP_Discussion: "HHS uses Treasury's Do Not Pay (DNP) system at multiple 
   \ number or dollar amount of improper payments prevented or recovered through its\
   \ other DNP screening activities or calculate a comprehensive Department-wide total.\
   \ DNP activities are decentralized, matches may occur at multiple stages of the\
-  \ payment lifecycle, and certain matches — such as Treasury Offset Program matches\
-  \ — support offset or debt collection actions rather than payment prevention. DNP\
+  \ payment lifecycle, and certain matches - such as Treasury Offset Program matches\
+  \ - support offset or debt collection actions rather than payment prevention. DNP\
   \ match results therefore cannot be directly aggregated into a Department-wide prevention\
   \ or recovery total. DNP services strengthen HHS's payment integrity framework by\
   \ identifying potentially ineligible recipients and high-risk transactions before\
@@ -13069,7 +13069,7 @@ detail_DNP_Reduced: 'Yes'
 detail_DNP_Used: 'Yes'
 detail_Disposition_of_Funds: Recovered amounts are generally returned to the program
   accounts or trust funds from which the improper payments originated, ensuring the
-  funds continue to support their intended purposes in accordance with 31 U.S.C. §
+  funds continue to support their intended purposes in accordance with 31 U.S.C. Sec.
   3352(i)(2). In Medicare Fee-for-Service, a portion of recovered amounts is used
   to pay Recovery Audit Contractor contingency fees and cover program administration
   costs, with the remainder returned to the Medicare Trust Funds. For Medicaid and
@@ -13111,7 +13111,7 @@ detail_Executive_Summary: "The U.S. Department of Health and Human Services (HHS
   \ most common root causes of improper payments were insufficient documentation,\
   \ eligibility determination errors, and state compliance with federal requirements.\n\
   \nCorrective Actions\n\nHHS continued to advance corrective actions designed to\
-  \ prevent and reduce improper payments. Key efforts in FY 2026 included:\n\n• Pre-payment\
+  \ prevent and reduce improper payments. Key efforts in FY 2026 included:\n\n- Pre-payment\
   \ controls and eligibility verification: Treasury activated Payment Verification\
   \ screening for all HHS payments initiated through Treasury's Standard Payment Request\
   \ beginning April 9, 2026, screening 1.12M payments worth $393B and returning, rather\
@@ -13120,17 +13120,17 @@ detail_Executive_Summary: "The U.S. Department of Health and Human Services (HHS
   \ HHS also expanded access to the Death Master File by providing states the ability\
   \ to screen Medicaid beneficiaries through the Data Exchange System, extending use\
   \ beyond provider screening, and continued use of the Public Assistance Reporting\
-  \ Information System for cross-state eligibility verification.\n\n• Provider and\
+  \ Information System for cross-state eligibility verification.\n\n- Provider and\
   \ eligibility oversight: HHS conducted onsite visits to 43 states to assess Medicaid\
   \ provider screening and enrollment compliance, initiated Medicaid beneficiary eligibility\
   \ audits covering renewal compliance and immigration status verification, and initiated\
   \ 1,553 new Risk Adjustment Data Validation audits of Medicare Advantage contracts\
-  \ from payment years 2020, 2021, and 2024.\n\n• Fraud detection and payment suspensions:\
+  \ from payment years 2020, 2021, and 2024.\n\n- Fraud detection and payment suspensions:\
   \ Through the Fraud Defense Operations Center, HHS used advanced data analytics\
   \ and real-time investigations to identify and act on high-risk payments, suspending\
   \ $1.98B in payments. Through the Hospice Rapid Payment Suspension Project, HHS\
   \ suspended payments to 822 hospices with unusually high live discharge rates.\n\
-  \n• Training and technical assistance: HHS provided targeted training and technical\
+  \n- Training and technical assistance: HHS provided targeted training and technical\
   \ assistance to states, providers, and grantees to address root causes of improper\
   \ payments. The Medicaid Integrity Institute delivered over 80 hours of training\
   \ to approximately 3,787 state and territory Medicaid program integrity staff, covering\
@@ -13143,7 +13143,7 @@ detail_Executive_Summary: "The U.S. Department of Health and Human Services (HHS
   \ training and technical assistance on sampling, case review, and error analysis\
   \ to states reporting improper payment in RY 2026 and expanded program integrity\
   \ training through national and regional initiatives including Peer Learning Groups\
-  \ focused on oversight, risk management, and fraud prevention.\n\n• Automation and\
+  \ focused on oversight, risk management, and fraud prevention.\n\n- Automation and\
   \ system improvements: HHS implemented automation improvements in the Advance Payments\
   \ of the Premium Tax Credit program, including enhanced person matching and overlap\
   \ detection scripts that terminated or cancelled approximately 39,000 duplicate\
@@ -13153,7 +13153,7 @@ detail_Executive_Summary: "The U.S. Department of Health and Human Services (HHS
   \ period. HHS also deployed a data validation tool in the Head Start program that\
   \ reduced recipient follow-ups from an average of 3 to 5 to 1 to 2 per review, and\
   \ lengthened the improper payment review period, resulting in a reduction in extension\
-  \ requests of over 15 percent.\n\n• Demonstrated improvements: Corrective actions\
+  \ requests of over 15 percent.\n\n- Demonstrated improvements: Corrective actions\
   \ implemented in prior years produced measurable results in FY 2026. In the CCDF\
   \ program, all reporting states achieved improper payment rates below the 10 percent\
   \ threshold in RY 2026, including one state that reduced its rate from 15.89 percent\
@@ -13166,11 +13166,11 @@ detail_Executive_Summary: "The U.S. Department of Health and Human Services (HHS
   \ General (OIG) identified nine findings across ten risk-susceptible programs. HHS\
   \ is actively addressing each finding through expanded corrective actions, enhanced\
   \ internal controls, and increased coordination with states, contractors, and program\
-  \ partners. Two programs — Medicare Fee-for-Service (Parts A and B) and the Child\
-  \ Care and Development Fund — achieved full compliance with all applicable PIIA\
+  \ partners. Two programs - Medicare Fee-for-Service (Parts A and B) and the Child\
+  \ Care and Development Fund - achieved full compliance with all applicable PIIA\
   \ requirements in FY 2025, reflecting the Department's sustained progress in payment\
   \ integrity improvement.\n\nThe OIG's findings and HHS's planned corrective actions\
-  \ are summarized below.\n\n1. Risk Assessment Coverage — Agency Wide: The OIG found\
+  \ are summarized below.\n\n1. Risk Assessment Coverage - Agency Wide: The OIG found\
   \ that HHS did not complete improper payment risk assessments for all programs with\
   \ annual outlays greater than $10M at least once every three years. HHS updated\
   \ its program inventory in FY 2026 to align with the Federal Program Inventory as\
@@ -13182,21 +13182,21 @@ detail_Executive_Summary: "The U.S. Department of Health and Human Services (HHS
   \ to support this goal, including extending the risk assessment period, maintaining\
   \ a complete cycle-status inventory, streamlining the risk assessment questionnaire,\
   \ and applying a modified approach for programs with outlays between $10M and $100M.\n\
-  \n2. TANF — No Estimate Reported: HHS did not calculate or report an improper payment\
-  \ estimate for the TANF program due to statutory limitations under 42 U.S.C. § 617,\
-  \ which preclude HHS from requiring states to participate in a TANF improper payment\
-  \ measurement. HHS continues to advocate for legislative authority that would enable\
-  \ TANF improper payment measurement and will continue working with OMB and other\
-  \ stakeholders to identify viable pathways to full PIIA compliance for the TANF\
-  \ program.\n\n3. Foster Care — Incomplete State Coverage: The OIG found that the\
-  \ Foster Care improper payment estimate does not yet encompass the full population\
-  \ of states, as HHS uses a three-year review cycle to test all jurisdictions. HHS\
-  \ resumed Title IV-E reviews in FY 2024 following a COVID-19 pandemic pause, expanding\
-  \ to include 42 states in FY 2026. HHS now anticipates completing reviews covering\
-  \ all 50 states, the District of Columbia, and Puerto Rico by FY 2028. This timeline\
-  \ reflects a delay resulting from the implementation of a new information system\
-  \ that temporarily reduced the volume of Title IV-E claims available to support\
-  \ the required review sample.\n\n4. Head Start — Improper Payment Rate Above 10\
+  \n2. TANF - No Estimate Reported: HHS did not calculate or report an improper payment\
+  \ estimate for the TANF program due to statutory limitations under 42 U.S.C. Sec.\
+  \ 617, which preclude HHS from requiring states to participate in a TANF improper\
+  \ payment measurement. HHS continues to advocate for legislative authority that\
+  \ would enable TANF improper payment measurement and will continue working with\
+  \ OMB and other stakeholders to identify viable pathways to full PIIA compliance\
+  \ for the TANF program.\n\n3. Foster Care - Incomplete State Coverage: The OIG found\
+  \ that the Foster Care improper payment estimate does not yet encompass the full\
+  \ population of states, as HHS uses a three-year review cycle to test all jurisdictions.\
+  \ HHS resumed Title IV-E reviews in FY 2024 following a COVID-19 pandemic pause,\
+  \ expanding to include 42 states in FY 2026. HHS now anticipates completing reviews\
+  \ covering all 50 states, the District of Columbia, and Puerto Rico by FY 2028.\
+  \ This timeline reflects a delay resulting from the implementation of a new information\
+  \ system that temporarily reduced the volume of Title IV-E claims available to support\
+  \ the required review sample.\n\n4. Head Start - Improper Payment Rate Above 10\
   \ Percent: The Head Start program reported an improper payment and unknown payment\
   \ rate of 10.298 percent in RY 2025, above the 10 percent PIIA compliance threshold.\
   \ Following the initial measurement, HHS conducted a formal final adjudication review\
@@ -13208,39 +13208,39 @@ detail_Executive_Summary: "The U.S. Department of Health and Human Services (HHS
   \ payment inaccuracy. In FY 2026, HHS implemented process changes to address these\
   \ challenges, including lengthening the review timeline, deploying a data validation\
   \ tool that reduced recipient follow-ups, and delivering specialized documentation\
-  \ training attended by review participants.\n\n5. Medicare Part C — Recovery Audit\
+  \ training attended by review participants.\n\n5. Medicare Part C - Recovery Audit\
   \ Delays: The OIG found that recovery audit activities for Medicare Advantage (Part\
   \ C) were delayed, with Risk Adjustment Data Validation (RADV) audit recoveries\
   \ not yet made or reported for payment years 2018 and 2019. In FY 2026, HHS continued\
   \ RADV audits for payment years 2018 - 2021 and 2024 through an expanded audit methodology\
-  \ and issued audit findings for payment years 2014–2015. On September 25, 2025,\
-  \ the U.S. District Court for the Northern District of Texas vacated CMS’ 2023 RADV\
+  \ and issued audit findings for payment years 2014-2015. On September 25, 2025,\
+  \ the U.S. District Court for the Northern District of Texas vacated CMS' 2023 RADV\
   \ Final Rule, which would have allowed HHS to extrapolate audit results across an\
   \ entire contract population and recover substantial amounts. HHS appealed this\
   \ decision on November 21, 2025; nonetheless, HHS will fully comply with the district\
-  \ court’s order as long as it remains in effect, while continuing to pursue upcoming\
-  \ RADV payment year audits.\n\n6. APTC — State-based Exchange Measurement Gap: HHS\
+  \ court's order as long as it remains in effect, while continuing to pursue upcoming\
+  \ RADV payment year audits.\n\n6. APTC - State-based Exchange Measurement Gap: HHS\
   \ has not calculated or reported an improper payment estimate for State-based Exchanges,\
   \ which represents approximately 19.57 percent of total APTC payments. HHS plans\
   \ to begin sampling and estimation on January 1, 2027, and report its first improper\
-  \ payment rate in FY 2028.\n\n7. Medicare Part C — Demonstrated Improvements: The\
+  \ payment rate in FY 2028.\n\n7. Medicare Part C - Demonstrated Improvements: The\
   \ OIG found that HHS did not effectively demonstrate improvements to the Medicare\
   \ Part C payment integrity rate in FY 2025. In FY 2026, HHS conducted three national\
   \ audits of plan sponsors, with one completed audit resulting in the recovery of\
   \ $648,022, and continued outreach and education reaching approximately 1,016 Medicare\
   \ Part C and Part D contracts through Health Plan Management System memos on high-risk\
   \ drugs, audit findings, and best practices. HHS notes that at a 95 percent confidence\
-  \ level, the confidence intervals for RY 2024 (4.93–6.29 percent) and RY 2025 (5.40–6.78\
+  \ level, the confidence intervals for RY 2024 (4.93-6.29 percent) and RY 2025 (5.40-6.78\
   \ percent) overlap significantly, meaning the observed difference does not constitute\
   \ a statistically meaningful change.  HHS will continue working with plan sponsors\
   \ to improve payment accuracy and documentation practices.\n\n8. Medicare Part D\
-  \ — Demonstrated Improvements: The OIG found that HHS did not effectively demonstrate\
+  \ - Demonstrated Improvements: The OIG found that HHS did not effectively demonstrate\
   \ improvements to the Medicare Part D payment integrity rate in FY 2025. For details\
   \ on FY 2026 plan sponsor audit and outreach activities that address both Medicare\
   \ Part C and Part D, see Finding #7 above. HHS notes that the confidence intervals\
-  \ for FY 2024 (3.31–4.15 percent) and FY 2025 (3.57–4.46 percent) overlap, and the\
+  \ for FY 2024 (3.31-4.15 percent) and FY 2025 (3.57-4.46 percent) overlap, and the\
   \ difference does not constitute a statistically meaningful change. \n\n9. Medicaid\
-  \ and CHIP — Demonstrated Improvements: The OIG found that HHS did not effectively\
+  \ and CHIP - Demonstrated Improvements: The OIG found that HHS did not effectively\
   \ demonstrate improvements to the Medicaid and CHIP payment integrity rates in FY\
   \ 2025. HHS notes that rate increases are directly attributable to the unwinding\
   \ of COVID-19 public health emergency flexibilities. In FY 2026, HHS conducted onsite\
@@ -13261,7 +13261,7 @@ detail_OIG_Recommendations: "The OIG concluded that HHS was non-compliant with s
   \ PIIA requirements in FY 2025, identifying nine findings across ten risk-susceptible\
   \ programs. The following summarizes the OIG's conclusions and recommendations for\
   \ each non-compliant criterion and the actions and measurable milestones HHS has\
-  \ planned to achieve compliance.\n\nRisk Assessment Coverage — Agency-Wide (Finding\
+  \ planned to achieve compliance.\n\nRisk Assessment Coverage - Agency-Wide (Finding\
   \ #1): The OIG found that HHS did not conduct improper payment risk assessments\
   \ for all programs with annual outlays greater than $10 million at least once every\
   \ three years. The OIG recommended that HHS continue to enhance and implement policies\
@@ -13272,17 +13272,17 @@ detail_OIG_Recommendations: "The OIG concluded that HHS was non-compliant with s
   \ improvements including extending the risk assessment period, maintaining a complete\
   \ cycle-status inventory, streamlining the risk assessment questionnaire, and applying\
   \ a modified approach for programs with outlays between $10 million and $100 million.\n\
-  \nTANF — No Estimate Reported (Finding #2): The OIG found that HHS did not calculate\
+  \nTANF - No Estimate Reported (Finding #2): The OIG found that HHS did not calculate\
   \ or report an improper payment estimate for TANF due to statutory limitations under\
-  \ 42 U.S.C. § 617, which preclude HHS from requiring states to participate in a\
-  \ TANF improper payment measurement. The OIG recommended that HHS continue advocating\
+  \ 42 U.S.C. Sec. 617, which preclude HHS from requiring states to participate in\
+  \ a TANF improper payment measurement. The OIG recommended that HHS continue advocating\
   \ for legislative changes and work with OMB and other stakeholders to develop and\
   \ implement an approach to calculate and report a TANF estimate. HHS continues to\
   \ advocate for the necessary legislative authority and works with OMB and Congress\
   \ to identify viable pathways to full PIIA compliance for the TANF program. In the\
   \ absence of measurement authority, HHS supports state program integrity through\
   \ fraud risk assessments, PARIS data matching, and enforcement of the Systematic\
-  \ Alien Verification for Entitlements system.\n\nFoster Care — Incomplete State\
+  \ Alien Verification for Entitlements system.\n\nFoster Care - Incomplete State\
   \ Coverage (Finding #3): The OIG found that the Foster Care improper payment estimate\
   \ does not currently encompass the full population of states, as HHS uses a three-year\
   \ review cycle and has completed reviews in only 26 states since resuming Title\
@@ -13295,7 +13295,7 @@ detail_OIG_Recommendations: "The OIG concluded that HHS was non-compliant with s
   \ reduced the volume of Title IV-E claims available to support the required review\
   \ sample. In FY 2026, HHS expanded review coverage, conducted 16 Title IV-E reviewer\
   \ training sessions, and provided quality improvement assistance to states through\
-  \ Program Improvement Plans.\n\nHead Start — Rate Above 10 Percent (Finding #4):\
+  \ Program Improvement Plans.\n\nHead Start - Rate Above 10 Percent (Finding #4):\
   \ The OIG found that the Head Start improper payment rate of 10.298 percent in FY\
   \ 2025 exceeded the 10 percent PIIA compliance threshold and recommended that HHS\
   \ focus on root causes and evaluate critical and feasible corrective actions to\
@@ -13311,25 +13311,25 @@ detail_OIG_Recommendations: "The OIG concluded that HHS was non-compliant with s
   \ and delivering specialized documentation training attended by review participants.\
   \ HHS's measurable milestone is to bring the Head Start improper payment rate below\
   \ 10 percent and sustain that level in future reporting cycles.\n\nMedicare Part\
-  \ C — Recovery Audit Delays (Finding #5): The OIG found that RADV audit recoveries\
+  \ C - Recovery Audit Delays (Finding #5): The OIG found that RADV audit recoveries\
   \ had not yet been made or reported for payment years 2018 and 2019 and recommended\
   \ that HHS improve recovery audit efforts and explore alternative recovery vehicles\
   \ if RADV cannot effectively serve as the sole recovery audit strategy. In FY 2026,\
   \ HHS initiated 1,553 new RADV audits covering payment years 2020, 2021, and 2024\
   \ through an expanded audit methodology, and issued audit findings for payment years\
-  \ 2014–2015. On September 25, 2025, the U.S. District Court for the Northern District\
+  \ 2014-2015. On September 25, 2025, the U.S. District Court for the Northern District\
   \ of Texas vacated CMS's 2023 RADV Final Rule, which would have allowed HHS to extrapolate\
   \ audit results across an entire contract population and recover substantial amounts.\
   \ HHS appealed this decision on November 21, 2025 and will fully comply with the\
   \ district court's order as long as it remains in effect while continuing to pursue\
-  \ upcoming RADV payment year audits.\n\nAPTC — State-based Exchange Measurement\
+  \ upcoming RADV payment year audits.\n\nAPTC - State-based Exchange Measurement\
   \ Gap (Finding #6): The OIG found that HHS has not calculated or reported an improper\
   \ payment estimate for State-based Exchanges and recommended that HHS continue working\
   \ with OMB and stakeholders to implement the measurement program. \nIn May 2026,\
   \ HHS published the Notice of Benefit and Payment Parameters for 2027 final rule,\
   \ which included provisions to implement the State Exchange Improper Payment Measurement\
   \ program. HHS plans to begin sampling and estimation on January 1, 2027, and report\
-  \ its first improper payment rate in FY 2028.\n\n\nMedicare Part C — Demonstrated\
+  \ its first improper payment rate in FY 2028.\n\n\nMedicare Part C - Demonstrated\
   \ Improvements (Finding #7): The OIG found that HHS did not effectively demonstrate\
   \ improvements to the Medicare Part C payment integrity rate in FY 2025, noting\
   \ that the rate increased from 5.61 percent in FY 2024 to 6.09 percent in FY 2025.\
@@ -13341,9 +13341,9 @@ detail_OIG_Recommendations: "The OIG concluded that HHS was non-compliant with s
   \ C and Part D contracts through Health Plan Management System memos on audit findings\
   \ and best practices. For detail on FY 2026 plan sponsor audit and outreach activities,\
   \ see Finding #8 below. HHS notes that at a 95 percent confidence level the confidence\
-  \ intervals for FY 2024 (4.93–6.29 percent) and FY 2025 (5.40–6.78 percent) overlap\
+  \ intervals for FY 2024 (4.93-6.29 percent) and FY 2025 (5.40-6.78 percent) overlap\
   \ significantly, meaning the observed difference does not constitute a statistically\
-  \ meaningful change. \n\nMedicare Part D — Demonstrated Improvements (Finding #8):\
+  \ meaningful change. \n\nMedicare Part D - Demonstrated Improvements (Finding #8):\
   \ The OIG found that HHS did not effectively demonstrate improvements to the Medicare\
   \ Part D payment integrity rate in FY 2025, noting that the rate increased from\
   \ 3.70 percent in FY 2024 to 4.00 percent in FY 2025. The OIG recommended that HHS\
@@ -13353,9 +13353,9 @@ detail_OIG_Recommendations: "The OIG concluded that HHS was non-compliant with s
   \ $617,772, and continued outreach reaching approximately 1,016 Medicare Part C\
   \ and Part D contracts through Health Plan Management System memos on high-risk\
   \ drugs, audit findings, and best practices. As with Medicare Part C, HHS notes\
-  \ that the confidence intervals for FY 2024 (3.31–4.15 percent) and FY 2025 (3.75–4.46\
+  \ that the confidence intervals for FY 2024 (3.31-4.15 percent) and FY 2025 (3.75-4.46\
   \ percent) overlap, and the observed difference does not constitute a statistically\
-  \ meaningful change. \n\nMedicaid and CHIP — Demonstrated Improvements (Finding\
+  \ meaningful change. \n\nMedicaid and CHIP - Demonstrated Improvements (Finding\
   \ #9): The OIG found that HHS did not effectively demonstrate improvements to the\
   \ Medicaid and CHIP payment integrity rates in FY 2025, with Medicaid increasing\
   \ from 5.09 percent to 6.12 percent and CHIP increasing from 6.11 percent to 7.05\
@@ -13398,8 +13398,8 @@ detail_PIIA_Incentives: The performance agreements for accountable officials at 
   include expectations related to improving program integrity, reducing improper payments,
   and demonstrating measurable progress toward resolving areas of non-compliance identified
   by the OIG in its annual PIIA compliance report. For programs found non-compliant
-  in FY 2025 — including those with rates above the 10 percent threshold, incomplete
-  measurement coverage, or insufficient demonstrated improvements — accountable officials
+  in FY 2025 - including those with rates above the 10 percent threshold, incomplete
+  measurement coverage, or insufficient demonstrated improvements - accountable officials
   are expected to implement and advance the corrective actions and measurable milestones
   described in HHS's annual compliance plans submitted through the PaymentAccuracy.gov
   data call process. Successful achievement of these goals supports positive performance
@@ -13413,7 +13413,7 @@ detail_PIIA_Incentives: The performance agreements for accountable officials at 
 detail_PIIA_Official: 'TANF: David Swegle, Director, Office of Family Assistance
 
 
-  Foster Care (Title IV-E): Jennifer Haight, Deputy Associate Commissioner, Children’s
+  Foster Care (Title IV-E): Jennifer Haight, Deputy Associate Commissioner, Children''s
   Bureau
 
 
@@ -13440,10 +13440,10 @@ detail_Recovery_Not_Cost_Effective_Justification: HHS determines that recovery a
   the limited recoverable funds; instead, HHS recovers identified overpayments through
   the disallowance process and state-level recovery activities, which are better suited
   to the grant-based structure of these programs. For the Advance Payments of the
-  Premium Tax Credit program, established processes — including annual tax reconciliation
+  Premium Tax Credit program, established processes - including annual tax reconciliation
   between APTC payments and net Premium Tax Credit claims filed with the Internal
   Revenue Service, data matching with the Department of Homeland Security, and risk-based
-  monitoring of agents and brokers — already recapture overpayments and reduce the
+  monitoring of agents and brokers - already recapture overpayments and reduce the
   need for additional audit activities; HHS will reassess cost-effectiveness once
   State-based Exchange measurement is incorporated and a full program baseline is
   established. In Medicaid and the Children's Health Insurance Program, states operate

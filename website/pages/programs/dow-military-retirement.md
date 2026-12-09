@@ -17,9 +17,9 @@ Data_By_Year:
     \ \n\nHuman Capital:\nCurrently, the Department has the human capital it needs\
     \ to reduce improper payments in the Military Retirement program to the levels\
     \ the Department has targeted.  With the increased sample size for the upcoming\
-    \ fiscal year to improve reliability of estimates, R&A’s Internal Controls team\
+    \ fiscal year to improve reliability of estimates, R&A's Internal Controls team\
     \ will ensure human capital is sufficient to keep up. Increasing sample size will\
-    \ require additional reviews to validate ESS’s post review results and ensure\
+    \ require additional reviews to validate ESS's post review results and ensure\
     \ timely corrective actions made with the identification of improper payments.\n\
     \nInformation Systems and Other Infrastructure: \nThe Department has the information\
     \ systems and other infrastructure it needs to reduce improper payments in the\
@@ -44,7 +44,7 @@ Data_By_Year:
     \ adequately to recapture payments made in error. \n\nAdditionally, the Military\
     \ Retirement program team has actively engaged with Office of the Undersecretary\
     \ of Defense (Comptroller) (OUSD(C)) and DFAS Post- Pay Review team, which reviewed\
-    \ the program’s sample payments, to understand the errors identified and develop\
+    \ the program's sample payments, to understand the errors identified and develop\
     \ the correct root causes of the errors in order to target their corrective actions\
     \ appropriately. In addition to the corrective actions implemented in prior year\
     \ to address improper and unknown payments within agency control, the program\
@@ -111,7 +111,7 @@ Data_By_Year:
   Technical_IP_Causes: The technically improper payments are the result of lack of
     supporting documentation. The identified samples were deemed technically improper
     due to lack of critical details and official correspondence submitted appropriately
-    surrounding the member’s death. Documentation to verify the death of the member
+    surrounding the member's death. Documentation to verify the death of the member
     and the manner of the member's death are necessary to determine the validity of
     the payment.
   Tolerable_Rate_Not_Determined_Reason: The Department cannot establish an effective
@@ -128,7 +128,7 @@ Data_By_Year:
     teams have collaborated and have a specific formula that has been approved by
     the DoD OIG to produce more reliable estimates and sufficient sample sizes by
     testing higher and lower risk payment types accordingly. This new formula and
-    process will produce estimates that are more reliable and streamline the Department’s
+    process will produce estimates that are more reliable and streamline the Department's
     efforts to achieve Payment Integrity Information Act (PIIA) Compliance during
     the FY 2023 Payment Integrity compliance audit. Once the Department has DoD OIG
     confirmed reliable estimates, the Department will be able to establish effective
@@ -232,9 +232,9 @@ Data_By_Year:
     Description_Action_Taken: Military Retirement Operations collaborated with the
       Disbursing office on a Lean 6 project, focused on refining and enhancing the
       Reclamation Process. This was in preparation of an Internal Review audit slated
-      for June 2023 which further tested Disbursing’s reclamation process. Military
+      for June 2023 which further tested Disbursing's reclamation process. Military
       Retirement pursued efforts with Treasury and Veteran Affairs to implement the
-      use of the Treasury's Do Not Pay (DNP) database. During Military Retirement’s
+      use of the Treasury's Do Not Pay (DNP) database. During Military Retirement's
       testing it was determined that pertinent death data was missing. As a result,
       Military Retirement pursued receiving data through Experian, it has been determined
       that this source also does not contain all pertinent data and Military Retirement

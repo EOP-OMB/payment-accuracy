@@ -67,7 +67,7 @@ Data_By_Year:
   Unknown_Curent_Year_Plus_1_Amount: 0
   Unknown_Payments_Rate: 0.022737558615638087
   Unknown_Why: For instances in which the SBA was unable to determine whether a payment
-    was proper or improper, the SBA categorized these payments as “Unknown”. In FY
+    was proper or improper, the SBA categorized these payments as "Unknown". In FY
     2022, one 504 loan was identified with an unknown improper payment in the amount
     of $116,781 was categorized as an unknown payment.  SBA is awaiting real estate
     appraisal information which will confirm eligibility.
@@ -177,7 +177,7 @@ Data_By_Year:
   Program_Additional_Information: "The 504 Certified Development Loans program, made\
     \ available through Certified Development Companies (CDCs), provides small businesses\
     \ with long-term, fixed rate financing for major assets that promote business\
-    \ growth and job creation. CDCs are the SBA’s community-based partners: non-profit\
+    \ growth and job creation. CDCs are the SBA's community-based partners: non-profit\
     \ corporations certified and regulated by the Small Business Administration to\
     \ package, process, close, and service 504 loans in order to promote economic\
     \ development within their communities.  504 loans are available through Certified\
@@ -208,10 +208,10 @@ Data_By_Year:
     \ applicable statutes, the loan is considered technically improper. At the time\
     \ of loan approval, no monies are disbursed. Improper payments identified during\
     \ loan review result in no monetary loss to the government.\n\nThe primary reasons\
-    \ for 504 approval improper payments in FY 2023 included:\n•\tLender’s failure\
-    \ to determine proper amount or source of equity injection; \n•\tLender’s failure\
-    \ to adequately determine proper use of proceeds; and\n•\tLender’s failure to\
-    \ properly determine borrower’s overall eligibility given SBA Size Standards\n"
+    \ for 504 approval improper payments in FY 2023 included:\n-\tLender's failure\
+    \ to determine proper amount or source of equity injection; \n-\tLender's failure\
+    \ to adequately determine proper use of proceeds; and\n-\tLender's failure to\
+    \ properly determine borrower's overall eligibility given SBA Size Standards\n"
   Tolerable_Rate_Not_Determined_Reason: SBA anticipates establishing a Tolerable Rate
     for this program in the near future.
   Unknown_Curent_Year_Plus_1_Amount: 0
@@ -281,9 +281,9 @@ Data_By_Year:
     payments and unknown payments to the tolerable rate
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy: "In addition to training, plans to address the cause\
-    \ of improper payments include the following: \n•\tCollaborating with the Office\
+    \ of improper payments include the following: \n-\tCollaborating with the Office\
     \ of Credit Risk Management (OCRM) to recommend that specific lender deficiencies\
-    \ be monitored and incorporated into Risk Based Reviews; \n•\tCollaborating with\
+    \ be monitored and incorporated into Risk Based Reviews; \n-\tCollaborating with\
     \ the Office of Financial Assistance (OFA) to inform the office of deficiencies\
     \ identified for potential incorporation into policy, regulatory, or standard\
     \ operating procedure rewrite or update."
@@ -292,19 +292,19 @@ Data_By_Year:
     \ approval center. Specific corrective actions are determined based upon the primary\
     \ reason for the improper payment with the purpose of both remedying the improper\
     \ payment and preventing recurrence. \n\nPlans for improvement include the following:\
-    \ \n•\tCollaborating with the Office of Credit Risk Management (OCRM) to recommend\
+    \ \n-\tCollaborating with the Office of Credit Risk Management (OCRM) to recommend\
     \ that specific lender deficiencies be monitored and incorporated into Risk Based\
-    \ Reviews; \n•\tCollaborating with the Office of Financial Assistance (OFA) to\
+    \ Reviews; \n-\tCollaborating with the Office of Financial Assistance (OFA) to\
     \ inform the office of deficiencies identified for potential incorporation into\
     \ policy, regulatory, or standard operating procedure rewrite or update; and \n\
-    •\tExternal training for lenders to ensure that appropriate documentation is obtained\
+    -\tExternal training for lenders to ensure that appropriate documentation is obtained\
     \ and analyzed prior to loan approval that policy requirements are met.  \n"
   Corrective_Actions_Implementation: The corrective actions are currently in process.  SBA
     will continue to share the loan level and lender deficiencies identified during
     the reviews with the OFA and the OCRM.  SBA will also continue its efforts to
     ensure that CDC deficiencies are monitored.
   Corrective_Actions_Proportion: "The 504 CDC approval reviews were conducted to determine\
-    \ whether CDCs complied materially with the program’s origination requirements,\
+    \ whether CDCs complied materially with the program's origination requirements,\
     \ including statutory provisions, SBA regulations, any agreement the CDC executed\
     \ with the SBA, standard operating procedures, loan authorizations, and official\
     \ SBA notices and forms applicable to the 504 loan program. \n\nExternal training\
@@ -353,7 +353,7 @@ Data_By_Year:
   Insufficient_Documentation_to_Determine: 50.43
   Is_Lowest_IP_And_Unknown_Rate: 'Yes'
   Is_Tolerable_Why: Management established this tolerable rate range mindful of the
-    extent to which applying further payment controls would undercut the program’s
+    extent to which applying further payment controls would undercut the program's
     mission or resource management.
   Margin_of_Error: '2.31'
   Non_Monetary_Loss_Amount: '236.73'
@@ -363,17 +363,17 @@ Data_By_Year:
   Program_Additional_Information: "The 504 loan program provides small businesses\
     \ with long-term, fixed rate financing for major fixed assets that promote business\
     \ growth and job creation.  504 loans are available through Certified Development\
-    \ Companies (CDCs).  CDCs are the SBA’s community-based partners: nonprofit corporations\
+    \ Companies (CDCs).  CDCs are the SBA's community-based partners: nonprofit corporations\
     \ certified and regulated by the SBA to package, process, close, and service 504\
     \ loans in order to promote economic development within their communities, CDCs\
     \ are certified and regulated by SBA.\nThe 504 CDC approval reviews were conducted\
-    \ to determine whether CDCs complied materially with the program’s origination\
+    \ to determine whether CDCs complied materially with the program's origination\
     \ requirements, including statutory provisions, SBA regulations, any agreement\
     \ the CDC executed with the SBA, standard operating procedures, loan authorizations,\
     \ and official SBA notices and forms applicable to the 504 loan program. The reviews\
     \ were conducted to determine whether CDCs (1) originated the loans in a prudent\
     \ and commercially reasonable manner, (2) misrepresented or failed to disclose\
-    \ a material fact to the SBA, and/or (3) put the SBA’s financial interest at risk.\
+    \ a material fact to the SBA, and/or (3) put the SBA's financial interest at risk.\
     \   \n\n504 Loan reviews are conducted at the time of loan approval.  At the time\
     \ of loan approval, no monies are disbursed.  Improper payments identified during\
     \ loan review result in no monetary loss to the government.\n\n"
@@ -385,9 +385,9 @@ Data_By_Year:
   Technical_IP_Actions_Taken: Training
   Technical_IP_Amount: '236.73'
   Technical_IP_Causes: The predominant reasons for 504 Loan Approval improper payments
-    in FY2024 were (1) CDCs’ failure to determine borrower injection for special purpose
-    projects; (2) CDCs’ failure to ensure borrower adhered to all regulations and
-    loan authorization requirements for existing SBA loans; and, (3) CDCs’ failure
+    in FY2024 were (1) CDCs' failure to determine borrower injection for special purpose
+    projects; (2) CDCs' failure to ensure borrower adhered to all regulations and
+    loan authorization requirements for existing SBA loans; and, (3) CDCs' failure
     to adequately address all collateral concerns.
   Unknown_Curent_Year_Plus_1_Amount: 0
   Unknown_Documentation_Why: Two loans were determined to be Unknown due to (1) the
@@ -435,7 +435,7 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: It is important to note
     that all Improper Payments identified in the 504 Loan Approvals Program are classified
-    as Technical Improper Payments. The agency’s corrective action plan focuses on
+    as Technical Improper Payments. The agency's corrective action plan focuses on
     ensuring that deficiencies leading to Technical Improper Payments and Unknown
     Payments are identified, corrected, and prevented. The SOP governing 504 Loan
     Approvals was recently implemented and has updated and published all related job
@@ -444,10 +444,10 @@ Data_By_Year:
     training planned based on the findings identified through PIIA reviews. OFPO provides
     feedback to lenders and employees, obtains additional documentation from lenders
     when necessary, and will recapture funds when improper payments are confirmed.
-    Significant lender-level deficiencies—based on severity or recurring patterns—are
+    Significant lender-level deficiencies-based on severity or recurring patterns-are
     shared with the Office of Credit Risk Management (OCRM) for consideration in its
     risk-based review process and with the Office of Financial Assistance (OFA) to
-    support policy refinement. These corrective actions together ensure that the agency’s
+    support policy refinement. These corrective actions together ensure that the agency's
     response is proportional to the underlying root causes and supports measurable
     reductions in Improper Payments and Unknown Payments.
   Corrective_Actions_Appropriateness: Collaborating with the Office of Credit Risk
@@ -459,7 +459,7 @@ Data_By_Year:
     documentation is obtained and analyzed prior to loan approval that policy requirements
     are met. Corrective actions were generally completed at the loan level within
     180 days.
-  Corrective_Actions_Proportion: The agency’s corrective actions are designed to address
+  Corrective_Actions_Proportion: The agency's corrective actions are designed to address
     the causes of Improper Payments and Unknown Payments in proportion to the severity
     and frequency of the associated root causes. The Office of Financial Program Operations
     (OFPO) shares targeted loan-level deficiencies with the Office of Credit Risk
@@ -541,9 +541,9 @@ Data_By_Year:
   Unknown_Payments_Rate: 0
   Year: 2025
   detail_IP_Causes: 'The predominant reasons for 504 Loan Approval improper payments
-    in FY 2025 include: CDCs’ failure to ensure borrowers adhered to all regulations
+    in FY 2025 include: CDCs'' failure to ensure borrowers adhered to all regulations
     include confirmation of legal residency status; CDC failed to properly exercise
-    its delegated authority; CDCs’ failure to adequately address all collateral concerns.'
+    its delegated authority; CDCs'' failure to adequately address all collateral concerns.'
   detail_No_Estimates_Why: null
   detail_Overpayments_Due_To_Data_DNE: null
   detail_Overpayments_Due_To_Failure: null
@@ -582,14 +582,14 @@ Data_By_Year:
 
     Based on the technical nature of the improper payments identified and the fact
     that deficiencies are generally detected and resolved prior to disbursement, existing
-    controls are appropriate and proportionate to the program’s risk profile. The
+    controls are appropriate and proportionate to the program''s risk profile. The
     agency will continue to monitor risk trends and adjust controls as necessary to
     maintain effective oversight while ensuring that payment integrity efforts remain
     cost-effective.'
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: It is important to note
     that all Improper Payments identified in the 504 Loan Approvals Program are classified
-    as Technical Improper Payments. The agency’s corrective action plan focuses on
+    as Technical Improper Payments. The agency's corrective action plan focuses on
     ensuring that deficiencies leading to Technical Improper Payments and Unknown
     Payments are identified, corrected, and prevented. The SOP governing 504 Loan
     Approvals was recently implemented and has updated and published all related job
@@ -602,24 +602,24 @@ Data_By_Year:
     are shared with the Office of Credit Risk Management (OCRM) for consideration
     in its risk-based review process and with the Office of Financial Assistance (OFA)
     to support policy refinement. These corrective actions together ensure that the
-    agency’s response is proportional to the underlying root causes and supports measurable
+    agency's response is proportional to the underlying root causes and supports measurable
     reductions in Improper Payments and Unknown Payments.
   Corrective_Actions_Appropriateness: "QC provided feedback to the Lender/ CDCs involved\
     \ as well as to the 504 Loan approval center on all PIIA findings.   In addition,\
     \ continual training is conducted by SBA and the 504 Loan approval center to external\
     \ and internal parties involved in loan decisions.  Plans for improvement include\
-    \ the following: \n• Collaborating with the Office of Credit Risk Management (OCRM)\
+    \ the following: \n- Collaborating with the Office of Credit Risk Management (OCRM)\
     \ to recommend that specific lender deficiencies be monitored and incorporated\
-    \ into Risk Based Reviews; \n• Collaborating with the Office of Financial Assistance\
+    \ into Risk Based Reviews; \n- Collaborating with the Office of Financial Assistance\
     \ (OFA) to inform the office of deficiencies identified for potential incorporation\
     \ into policy, regulatory, or standard operating procedure rewrite or update;\
-    \ and \n• Conducting external training for lenders to ensure that appropriate\
+    \ and \n- Conducting external training for lenders to ensure that appropriate\
     \ documentation is obtained and analyzed prior to loan approval that policy requirements\
     \ are met. \nThe corrective actions are currently in process. The SBA will continue\
     \ to share the loan level and lender deficiencies identified during the reviews\
     \ with the OFA and the OCRM. The SBA will also continue its efforts to ensure\
     \ that CDC deficiencies are monitored."
-  Corrective_Actions_Proportion: The agency’s corrective actions are designed to address
+  Corrective_Actions_Proportion: The agency's corrective actions are designed to address
     the causes of Improper Payments and Unknown Payments in proportion to the severity
     and frequency of the associated root causes. The Office of Financial Program Operations
     (OFPO) shares targeted loan-level deficiencies with the Office of Credit Risk

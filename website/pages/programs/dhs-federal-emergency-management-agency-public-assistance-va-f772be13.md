@@ -52,10 +52,10 @@ Data_By_Year:
   Payment_Accuracy_Rate: 94.90592667286934
   Program_Additional_Information: "The Robert T. Stafford Disaster Relief and Emergency\
     \ Assistance Act, as Amended (Stafford Act), Title 42 of the United States Code\
-    \ (U.S.C.) § 5121 et seq., authorizes the President to provide federal assistance\
+    \ (U.S.C.) Sec. 5121 et seq., authorizes the President to provide federal assistance\
     \ when the magnitude of an incident or threatened incident exceeds the affected\
     \ State, Territorial, Indian Tribal, and local government capabilities to respond\
-    \ or recover.\n\nThe purpose of the PA Grant Program is to support communities’\
+    \ or recover.\n\nThe purpose of the PA Grant Program is to support communities'\
     \ recovery from major disasters by providing them with grant assistance for debris\
     \ removal, life-saving emergency protective measures, and restoring public infrastructure.\
     \ Local governments, states, tribes, territories and certain private nonprofit\
@@ -69,8 +69,8 @@ Data_By_Year:
     \ of VAYGo, FEMA reviews project documentation for a sample of funds as they are\
     \ drawn down by recipients and conducts testing to verify whether the project\
     \ funding was appropriately expended by the subrecipient. One goal of VAYGo is\
-    \ to identify potential problems earlier, allowing FEMA and recipients—including\
-    \ PA recipients—to correct or mitigate issues earlier in the process instead of\
+    \ to identify potential problems earlier, allowing FEMA and recipients-including\
+    \ PA recipients-to correct or mitigate issues earlier in the process instead of\
     \ waiting until grant closeout. According to FEMA officials that conduct the testing,\
     \ the primary goal of VAYGo is to test for ineligible costs, which can serve as\
     \ a gateway for the agency to be on notice of issues of fraud, waste, or abuse\
@@ -142,7 +142,7 @@ Data_By_Year:
     Completion_Date: FY2025
     Description_Action_Taken: The Federal Emergency Management Agency (FEMA) will
       continue to train staff on proper procedures for reviewing submitted package
-      documentation and making Public Assistance – Validate as You Go (VAYGo) scoped
+      documentation and making Public Assistance - Validate as You Go (VAYGo) scoped
       payments. VAYGo HQ conducts training courses via VAYGo University (VU) to support
       Regional and Recipient VAYGo stakeholders. VAYGo HQ is planning to host a workshop
       in early fiscal year (FY) 2025 with FEMA Regional VAYGo Points of Contact. This
@@ -162,13 +162,13 @@ Data_By_Year:
     Completion_Date: FY2025
     Description_Action_Taken: The Federal Emergency Management Agency (FEMA) will
       continue to train staff on proper procedures for reviewing submitted package
-      documentation and making Public Assistance – Validate as You Go (VAYGo) scoped
+      documentation and making Public Assistance - Validate as You Go (VAYGo) scoped
       payments. Areas for potential improvement and enhancement often come from FEMA
       partners. FEMA partners may submit issues, opportunities, and feedback related
-      to Public Assistance as a part of continuous improvement efforts via the “Feedback”
+      to Public Assistance as a part of continuous improvement efforts via the "Feedback"
       feature in the Public Assistance Grants Portal or by working with their FEMA
       Regional Public Assistance officer. FEMA staff may also submit issues, opportunities,
-      and feedback via the Change Control Tool on FEMA’s intranet site. FEMA’s Change
+      and feedback via the Change Control Tool on FEMA's intranet site. FEMA's Change
       Control Unit reviews and responds to requests through the Change Control Tool.
       The FEMA Office of the Chief Financial Officer (OCFO) is planning to issue an
       updated VAYGo Guide late 2024 based on feedback captured from regions and recipients
@@ -213,21 +213,21 @@ Data_By_Year:
       \ Grants Manager is the internal platform used by the Federal Emergency Management\
       \ Agency (FEMA) specialists, while the Grants Portal is the external platform\
       \ used by applicants, recipients, and subrecipients to manage their projects.\
-      \ Feedback received from one applicant stated, “I like the new format. Online\
+      \ Feedback received from one applicant stated, \"I like the new format. Online\
       \ is a lot easier with the portal. For example, especially for debris removal,\
       \ we have 100 pictures to download. We can do that in minutes now as opposed\
-      \ to a few days before. The portal is definitely streamlining things.” Feedback\
-      \ also indicates that respondents appreciated Grants Manager’s technology and\
+      \ to a few days before. The portal is definitely streamlining things.\" Feedback\
+      \ also indicates that respondents appreciated Grants Manager's technology and\
       \ user- friendliness and how it was simplified and a vast improvement over the\
       \ old delivery model. With the enhanced automation to allow for documentation\
       \ submission, FEMA is able to obtain documentation required for various points\
-      \ of the grants process:\n•\tObligation – FEMA collects and reviews documentation\
+      \ of the grants process:\n-\tObligation - FEMA collects and reviews documentation\
       \ from applicants to determine work and cost eligibility. Information may be\
-      \ based on estimates for work to be completed.\n•\tDisbursement – Recipient\
-      \ collects, reviews, and maintains documentation from the subrecipient.\n•\t\
-      Validate as You Go (VAYGo) – FEMA collects and reviews documentation from applicants\
+      \ based on estimates for work to be completed.\n-\tDisbursement - Recipient\
+      \ collects, reviews, and maintains documentation from the subrecipient.\n-\t\
+      Validate as You Go (VAYGo) - FEMA collects and reviews documentation from applicants\
       \ to determine work and cost eligibility. Information may be based on estimates\
-      \ for work to be completed.\n•\tCloseout – Recipient submits to FEMA information\
+      \ for work to be completed.\n-\tCloseout - Recipient submits to FEMA information\
       \ that certifies a project is complete, all terms and conditions have been met,\
       \ and final costs are reconciled based on actual costs. \n\nFEMA developed a\
       \ VAYGo Module within the FEMA Grants Manager / Grants Portal platform. The\
@@ -279,56 +279,57 @@ Data_By_Year:
       \ the Federal Emergency Management Agency (FEMA) reestablished the Public Assistance\
       \ Steering Committee (PASC). The committee is an advisory group of state, territorial,\
       \ tribal and local (STTL) government representatives and FEMA region representatives\
-      \ designed to help improve the Public Assistance program processes for customers–recipients\
+      \ designed to help improve the Public Assistance program processes for customers-recipients\
       \ and applicants. The committee first convened in 2017 to provide real-world\
       \ partner perspectives, inform strategic program changes and discuss overall\
-      \ program improvements. The re-established committee convened in 2022–post COVID-19.\
+      \ program improvements. The re-established committee convened in 2022-post COVID-19.\
       \ With the re-establishment of the PASC in 2022, FEMA formally set the membership\
       \ to be comprised of a SLTT representative from each region and increased engagement\
       \ with the annual Public Assistance Working Session (PAWS). FEMA continues to\
       \ work with the PASC and has leveraged the committee to complete the following:\n\
-      •\tIn March 2022, FEMA made the first changes based on recommendations to help\
-      \ speed recovery efforts and reduce applicant burdens.\n•\tIn September 2022,\
-      \ FEMA took these additional steps to streamline Public Assistance.\n•\tIn March\
-      \ 2023, FEMA released a Memo, “Simplifying the Public Assistance Program – Management\
-      \ Costs”, to further streamline Public Assistance as it relates to Management\
-      \ Costs documentation for force account labor. \n\nThe national emergency declaration\
-      \ related to the COVID-19 disaster activated FEMA’s Public Assistance program\
-      \ and created opportunities for collaboration and funding at all levels of government,\
-      \ ensuring that these resources reached individuals with the greatest needs\
-      \ requires concerted effort and advocacy at the local, state, and national levels.\
-      \ FEMA created a streamlined Public Assistance Direct Application process to\
-      \ address the COVID-19 pandemic and scale the Public Assistance Program to ensure\
-      \ eligible applicants receive funding quickly. The Direct Application process\
-      \ allowed applicants to submit a COVID-19 Streamlined Project Application directly\
-      \ through Grants Portal without a Program Delivery Manager (PDMG) assigned.\
-      \ Through the Direct Application process, applicants can claim costs for Debris\
-      \ Removal (Category A), Emergency Protective Measures (Category B), and Management\
-      \ Costs (Category Z) using a Streamlined Project Application (SPA). Stakeholder\
-      \ feedback reported that this streamlined process was effective because FEMA\
-      \ was able to scale and respond to the national emergency. \n\nValidate as You\
-      \ Go (VAYGo) was placed on a strategic pause beginning in April 2022 to conduct\
-      \ listening sessions and identify ways to improve the VAYGo testing process.\
-      \ FEMA's Office of the Chief Financial Officer conducted thirteen listening\
-      \ sessions early in fiscal year (FY) 2023 with FEMA Regions and Recipients to\
-      \ better understand the Public Assistance program and to identify common VAYGo\
-      \ issues and recommendations for improvements in the VAYGo program. The outcomes\
-      \ from the listening sessions lead to the development of the VAYGo Guide outlined\
-      \ below. The VAYGo Guide was developed in partnership with FEMA HQ Public Assistance,\
-      \ FEMA Grants Program Directorate, Regions, and Recipients. The Guide encompasses\
-      \ improvements and standardization to VAYGo testing, identifies roles/responsibilities,\
-      \ documentation requirements, and enhances communication with Regions and Recipients.\
-      \ As a result of those listening sessions, FEMA published the VAYGo Guide and\
-      \ distributed to Regions and Recipients. This guide provides implementation\
-      \ and delivery guidance for the FEMA VAYGo grant payment review process and\
-      \ includes details on documentation requirements to support recipient drawdowns\
-      \ and financial disbursements. The guidance is designed to enhance the customer\
-      \ experience for all stakeholders involved in VAYGo processes while also establishing\
-      \ a framework for implementing measures to reduce the administrative burden\
-      \ of grants management when improper payment rates meet or fall below the minimum\
-      \ threshold established by the Office of Management and Budget (OMB). On August\
-      \ 9, 2023, FEMA reinstated VAYGo, which now includes the new implementation\
-      \ guide and a new closeout benefit for qualifying recipients."
+      -\tIn March 2022, FEMA made the first changes based on recommendations to help\
+      \ speed recovery efforts and reduce applicant burdens.\n-\tIn September 2022,\
+      \ FEMA took these additional steps to streamline Public Assistance.\n-\tIn March\
+      \ 2023, FEMA released a Memo, \"Simplifying the Public Assistance Program -\
+      \ Management Costs\", to further streamline Public Assistance as it relates\
+      \ to Management Costs documentation for force account labor. \n\nThe national\
+      \ emergency declaration related to the COVID-19 disaster activated FEMA's Public\
+      \ Assistance program and created opportunities for collaboration and funding\
+      \ at all levels of government, ensuring that these resources reached individuals\
+      \ with the greatest needs requires concerted effort and advocacy at the local,\
+      \ state, and national levels. FEMA created a streamlined Public Assistance Direct\
+      \ Application process to address the COVID-19 pandemic and scale the Public\
+      \ Assistance Program to ensure eligible applicants receive funding quickly.\
+      \ The Direct Application process allowed applicants to submit a COVID-19 Streamlined\
+      \ Project Application directly through Grants Portal without a Program Delivery\
+      \ Manager (PDMG) assigned. Through the Direct Application process, applicants\
+      \ can claim costs for Debris Removal (Category A), Emergency Protective Measures\
+      \ (Category B), and Management Costs (Category Z) using a Streamlined Project\
+      \ Application (SPA). Stakeholder feedback reported that this streamlined process\
+      \ was effective because FEMA was able to scale and respond to the national emergency.\
+      \ \n\nValidate as You Go (VAYGo) was placed on a strategic pause beginning in\
+      \ April 2022 to conduct listening sessions and identify ways to improve the\
+      \ VAYGo testing process. FEMA's Office of the Chief Financial Officer conducted\
+      \ thirteen listening sessions early in fiscal year (FY) 2023 with FEMA Regions\
+      \ and Recipients to better understand the Public Assistance program and to identify\
+      \ common VAYGo issues and recommendations for improvements in the VAYGo program.\
+      \ The outcomes from the listening sessions lead to the development of the VAYGo\
+      \ Guide outlined below. The VAYGo Guide was developed in partnership with FEMA\
+      \ HQ Public Assistance, FEMA Grants Program Directorate, Regions, and Recipients.\
+      \ The Guide encompasses improvements and standardization to VAYGo testing, identifies\
+      \ roles/responsibilities, documentation requirements, and enhances communication\
+      \ with Regions and Recipients. As a result of those listening sessions, FEMA\
+      \ published the VAYGo Guide and distributed to Regions and Recipients. This\
+      \ guide provides implementation and delivery guidance for the FEMA VAYGo grant\
+      \ payment review process and includes details on documentation requirements\
+      \ to support recipient drawdowns and financial disbursements. The guidance is\
+      \ designed to enhance the customer experience for all stakeholders involved\
+      \ in VAYGo processes while also establishing a framework for implementing measures\
+      \ to reduce the administrative burden of grants management when improper payment\
+      \ rates meet or fall below the minimum threshold established by the Office of\
+      \ Management and Budget (OMB). On August 9, 2023, FEMA reinstated VAYGo, which\
+      \ now includes the new implementation guide and a new closeout benefit for qualifying\
+      \ recipients."
     Mitigation_Strategy: atp4_1
   - Action_Taken: Completed
     Action_Type: Audit
@@ -360,9 +361,10 @@ Data_By_Year:
       \ and/or independent audit reviews to include those conducted by the DHS Office\
       \ of the Inspector General (OIG) and the Government Accountability Office (GAO).\
       \ Two recent reviews by these entities include a 2024 review conducted by the\
-      \ GAO, GAO-24-106676: “Disaster Relief Fund: Lessons Learned from COVID-19 Could\
-      \ Improve FEMA’s Estimates”, and a 2022 review conducted by the OIG, OIG-22-51:\
-      \ “Assessment of FEMA’s Public Assistance Alternative Procedures Program”."
+      \ GAO, GAO-24-106676: \"Disaster Relief Fund: Lessons Learned from COVID-19\
+      \ Could Improve FEMA's Estimates\", and a 2022 review conducted by the OIG,\
+      \ OIG-22-51: \"Assessment of FEMA's Public Assistance Alternative Procedures\
+      \ Program\"."
     Mitigation_Strategy: atp6_1
   Agency_Needs_Satisfied: The Federal Emergency Management Agency (FEMA) is confident
     that resourcing is sufficient to establish and maintain internal controls, human
@@ -423,7 +425,7 @@ Data_By_Year:
     \ and effort where risk and complexity are high. That means ensuring personnel\
     \ and technical resources are made available, and administrative oversight is\
     \ more in-depth, where a disaster, Applicant, or project represents a higher risk\
-    \ in one or more of the four risk areas–Mission, Finances, Program, and Reputation.\
+    \ in one or more of the four risk areas-Mission, Finances, Program, and Reputation.\
     \ By contrast, FEMA limits level of effort, resources, and administrative oversight\
     \ where risk is low. That means assigning fewer personnel or technical resources\
     \ and decreasing requirements and level of review where an applicant or project\
@@ -463,14 +465,14 @@ Data_By_Year:
   Hide_Underpayments_Failure_to_Access_Data: true
   Hide_Underpayments_Inability_to_Access_Data: true
   IP_Accountability_Description: "Department-wide, Component managers are responsible\
-    \ for completing internal control work on payment processing as part of the Department’s\
+    \ for completing internal control work on payment processing as part of the Department's\
     \ Office of Management and Budget (OMB) Circular No. A-123 efforts. They are further\
     \ responsible for establishing and maintaining sufficient internal controls, including\
     \ a control environment that prevents improper payments from being made, effectively\
     \ managing improper payment risks, and promptly detecting and recovering any improper\
-    \ payments that may occur. Management’s efforts, to include within DHS Headquarters\
+    \ payments that may occur. Management's efforts, to include within DHS Headquarters\
     \ as well Components, around improper payments are subject to an annual compliance\
-    \ review by the DHS’s Office of Inspector General (OIG). These measures are designed\
+    \ review by the DHS's Office of Inspector General (OIG). These measures are designed\
     \ to hold the appropriate personnel accountable for meeting applicable improper\
     \ payment reduction targets and establishing and maintaining strong internal controls\
     \ around payment management. \n\nDepartment-wide, the goals and requirements for\
@@ -479,7 +481,7 @@ Data_By_Year:
     \ and procurement staff. The Department has taken extensive measures to ensure\
     \ that managers, accountable officers, to include Component Chief Financial Officers\
     \ (CFOs), programs, States, and localities are held accountable for reducing and\
-    \ recapturing improper payments. The Department’s CFO and senior staff have incorporated\
+    \ recapturing improper payments. The Department's CFO and senior staff have incorporated\
     \ improper payment expectations and performance in their annual performance plans.\
     \ \n\nThe Federal Emergency Management Agency (FEMA) regularly engages with recipients\
     \ and process owners in monthly remediation meetings to ensure that appropriate\
@@ -519,12 +521,12 @@ Data_By_Year:
     \ measures, and restoring public infrastructure. FEMA provides this assistance\
     \ based on authority in statutes, executive orders (EOs), regulations, and policies.\
     \ The four basic components of eligibility are applicant, facility, work and cost.\n\
-    •\tAn applicant must be a state, territory, tribe, local government or private\
-    \ nonprofit organization.\n•\tA facility must be a building, public works system,\
-    \ equipment or natural feature.\n•\tWork is categorized as either \"emergency\"\
+    -\tAn applicant must be a state, territory, tribe, local government or private\
+    \ nonprofit organization.\n-\tA facility must be a building, public works system,\
+    \ equipment or natural feature.\n-\tWork is categorized as either \"emergency\"\
     \ or \"permanent.\" It must be required as a result of the declared incident,\
     \ located within the designated disaster area, and is the legal responsibility\
-    \ of the applicant.\n•\tCost is the funding tied directly to eligible work, and\
+    \ of the applicant.\n-\tCost is the funding tied directly to eligible work, and\
     \ must be adequately documented, authorized, necessary and reasonable. Eligible\
     \ costs include labor, equipment, materials, contract work, as well as direct\
     \ and indirect administrative costs. \n\nIn 2019, FEMA implemented the Validate\
@@ -537,7 +539,7 @@ Data_By_Year:
     \ and emergency declarations beginning with disasters declared in fiscal year\
     \ 2020. \n\nFEMA began using information provided in FEMA Grants Manager, Grants\
     \ Portal, and Emergency Management Mission Integrated Environment (EMMIE) to review\
-    \ documentation and information provided on Public Assistance Projects. VAYGo’s\
+    \ documentation and information provided on Public Assistance Projects. VAYGo's\
     \ goal is to improve grants management internal control processes by consistently\
     \ assessing payment error rates to identify potential payment integrity issues.\
     \ VAYGo payment integrity testing results allows recipients to remediate questioned\
@@ -548,7 +550,7 @@ Data_By_Year:
     \ for both FEMA and recipients. \n\nOn March 13, 2020, the Presidential declaration\
     \ of a nationwide COVID-19 emergency increased the level of federal response from\
     \ FEMA, as well as support to State, local, tribal, and territorial (SLTT) partners\
-    \ across the nation. The agency’s response to COVID-19 was unprecedented. When\
+    \ across the nation. The agency's response to COVID-19 was unprecedented. When\
     \ the White House directed FEMA to lead operations, COVID-19 became the first\
     \ national pandemic response that FEMA has led since it was established in 1979.\
     \ It was also the first time in U.S. history the President declared a nationwide\
@@ -559,7 +561,7 @@ Data_By_Year:
     \ FEMA alone has obligated over $85 billion in COVID-19 Public Assistance. \n\n\
     In April 2022, FEMA strategically paused the VAYGo program to conduct listening\
     \ sessions and identify ways to improve the VAYGo testing process. VAYGo was reactivated\
-    \ on August 9, 2023 to enhance FEMA’s Public Assistance grants management internal\
+    \ on August 9, 2023 to enhance FEMA's Public Assistance grants management internal\
     \ controls. State, local, tribal and territorial governments now have access to\
     \ a comprehensive VAYGo guide that is key to achieving this goal. This payment\
     \ review process complies with statutory improper payment review and reporting\
@@ -607,16 +609,16 @@ Data_By_Year:
     \ where disaster operations are federally supported, State managed, and locally\
     \ executed. The FY 2025 Budget request continues investments in implementing this\
     \ framework and advances priorities established by the Administration. Additionally,\
-    \ the FEMA Administrator has identified three goals critical to the Agency’s mission\
-    \ aligned with leadership’s vision for emergency management: \n\n1.\tInstill Equity\
-    \ as a Foundation of Emergency Management\n•\tCultivate a FEMA that prioritizes\
-    \ and harnesses a diverse workforce\n•\tRemove barriers to FEMA programs through\
-    \ a people first approach\n•\tAchieve equitable outcomes for those that FEMA serves\n\
-    \n2.\tLead Whole of Community in Climate Resilience\n•\tIncrease climate literacy\
-    \ among the emergency management community\n•\tBuild a climate resilient nation\n\
-    •\tEmpower risk-informed decision making\n\n3.\tPromote and Sustain a Ready FEMA\
-    \ and Prepared Nation\n•\tStrengthen the emergency management workforce\n•\tPosture\
-    \ FEMA to meet current and emergent threats\n•\tUnify coordination and delivery\
+    \ the FEMA Administrator has identified three goals critical to the Agency's mission\
+    \ aligned with leadership's vision for emergency management: \n\n1.\tInstill Equity\
+    \ as a Foundation of Emergency Management\n-\tCultivate a FEMA that prioritizes\
+    \ and harnesses a diverse workforce\n-\tRemove barriers to FEMA programs through\
+    \ a people first approach\n-\tAchieve equitable outcomes for those that FEMA serves\n\
+    \n2.\tLead Whole of Community in Climate Resilience\n-\tIncrease climate literacy\
+    \ among the emergency management community\n-\tBuild a climate resilient nation\n\
+    -\tEmpower risk-informed decision making\n\n3.\tPromote and Sustain a Ready FEMA\
+    \ and Prepared Nation\n-\tStrengthen the emergency management workforce\n-\tPosture\
+    \ FEMA to meet current and emergent threats\n-\tUnify coordination and delivery\
     \ of federal assistance \n\nThe Disaster Relief Fund (DRF) is the appropriation\
     \ FEMA uses to direct, coordinate, manage, and fund eligible response and recovery\
     \ efforts associated with domestic major disasters and emergencies that overwhelm\
@@ -631,7 +633,7 @@ Data_By_Year:
     \ and debris removal. The DRF also funds the repair and rebuilding of eligible\
     \ disaster damaged infrastructure, eligible hazard mitigation projects, financial\
     \ assistance to eligible disaster survivors, and FMAGs for eligible large wildfires.\
-    \ In the DHS FY 2025 Budget, FEMA has requested:\n•\tA major disaster allocation\
+    \ In the DHS FY 2025 Budget, FEMA has requested:\n-\tA major disaster allocation\
     \ to address ongoing Stafford Act disasters. The FY 2025 budget request includes\
     \ funding for continued recovery efforts in support of COVID-19, Hurricanes Maria,\
     \ Fiona, and Ian, and other disaster activity. \n\nIn addition, Operations and\
@@ -643,7 +645,7 @@ Data_By_Year:
     \ essential command and control functions, mitigate long-term risks, ensure the\
     \ continuity and restoration of essential services and functions and provide leadership\
     \ to build, sustain, and improve the coordination and delivery of support to citizens\
-    \ and SLTT governments. In the DHS FY 2025 Budget, FEMA has requested:\n•\tA program\
+    \ and SLTT governments. In the DHS FY 2025 Budget, FEMA has requested:\n-\tA program\
     \ change to the O&S related to Disaster Workforce Readiness. The increase in staffing\
     \ would provide training and education enhancements for the FEMA Incident Management\
     \ Assistance Team (IMAT) and Federal Coordinating Officer (FCO) cadres. The staffing\
@@ -652,21 +654,21 @@ Data_By_Year:
     \ frequency and impacts and meet the need of survivors. Laws such as the Post\
     \ Katrina Emergency Management Reform Act, the Post Sandy Recovery Act, and the\
     \ Homeland Security Act of 2002 have set requirements for FEMA to gain and maintain\
-    \ capabilities to not only coordinate the Federal family’s ability to provide\
+    \ capabilities to not only coordinate the Federal family's ability to provide\
     \ lifesaving and life sustaining resources and activities during disasters, but\
     \ to also be the industry leader in training and education of the emergency management\
     \ field across all levels of society. Government Accountability Office (GAO) and\
     \ Office of the Inspector General (OIG) reports and findings have identified where\
     \ FEMA has experienced successes, shortcomings, and gaps in mission delivery and\
     \ have provided recommendations on how and where to apply resources to address\
-    \ shortfall. This includes FEMA’s ability to execute the requirements established\
+    \ shortfall. This includes FEMA's ability to execute the requirements established\
     \ in Section 302 (Coordinating Officers) and Section 303 (Emergency Support and\
     \ Response Teams) of the Stafford Act. Developing and maintaining professional\
-    \ development programs for FCOs and IMATs is necessary to advance the Administrator’s\
-    \ stated goals for the management and support of FEMA’s field leaders. These requirements,\
+    \ development programs for FCOs and IMATs is necessary to advance the Administrator's\
+    \ stated goals for the management and support of FEMA's field leaders. These requirements,\
     \ both new and with enhancements to existing programs, will enhance the readiness\
-    \ of FEMA’s FCO and IMAT cadres and will enable increased Field Leadership capabilities.\n\
-    •\tA program change to the O&S related to Grants Management Modernization (GMM).\
+    \ of FEMA's FCO and IMAT cadres and will enable increased Field Leadership capabilities.\n\
+    -\tA program change to the O&S related to Grants Management Modernization (GMM).\
     \ The increase in funding would allow for the sustainment of the Grants Management\
     \ Modernization (GMM) Program FEMA Grant Outcomes (FEMA GO), Preparedness Grant\
     \ Systems Portfolio (PGSP), Hazard Mitigation Grant Program (HMGP), Environmental\
@@ -675,8 +677,8 @@ Data_By_Year:
     \ able to manage risk and implement sufficient controls over the grants that it\
     \ administers as well as provide mission critical services and support to disaster\
     \ survivors, program staff, and stakeholders. Specifically, these resources will\
-    \ enable the Legacy Grant Management Systems to provide adequate system’s operation\
-    \ and maintenance capabilities to improve the cybersecurity protection for FEMA’s\
+    \ enable the Legacy Grant Management Systems to provide adequate system's operation\
+    \ and maintenance capabilities to improve the cybersecurity protection for FEMA's\
     \ intellectual property, including the FEMA GO software, and protect recipient\
     \ data and FEMA data contained in the FEMA GO system. \n\nFor additional detail\
     \ on the DHS FY 2025 Budget, please refer to the DHS.gov website."
@@ -704,9 +706,9 @@ Data_By_Year:
     \ of the grant in order to support the grantee drawdowns. Based on testing results,\
     \ necessary documentation is not always made readily available by the regional,\
     \ state, and local entities to fully support the drawdown activity. Unknown Payments\
-    \ (UPs) have been attributable to:\n•\tMissing proof of payment to subrecipient\
-    \ vendors for supplies and equipment\n•\tLabor timesheets and documentation of\
-    \ recipient salary / payroll detail\n•\tEtc."
+    \ (UPs) have been attributable to:\n-\tMissing proof of payment to subrecipient\
+    \ vendors for supplies and equipment\n-\tLabor timesheets and documentation of\
+    \ recipient salary / payroll detail\n-\tEtc."
   Unknown_Mitigations_Planned: Audit, Automation, Change Process, Training
   Unknown_Mitigations_Taken: Audit, Automation, Change Process, Training
   Unknown_Payments_Rate: 3.514596529794602
@@ -718,23 +720,23 @@ Data_By_Year:
     \ unable to discern whether the payments were proper or improper as the disbursement\
     \ could not be reconciled to the terms and conditions of the agreement. In order\
     \ to assert to the appropriateness of the payment, FEMA generally requests the\
-    \ following information from the recipients:\n•\tProof of payment documenting\
-    \ drawdown paid to correct subgrantee / disaster\n•\tPrivate nonprofit support\
+    \ following information from the recipients:\n-\tProof of payment documenting\
+    \ drawdown paid to correct subgrantee / disaster\n-\tPrivate nonprofit support\
     \ to include Facility Questionnaire, Internal Review Service (IRS) Letter confirming\
-    \ status, etc.\n•\tSupport for Private Property Debris Removal\n•\tDocumentation\
-    \ to substantiate the work as eligible and the cost estimate as reasonable\n•\t\
-    Force account labor and equipment supporting documentation\n•\tMaterial supporting\
-    \ documentation\n•\tRented equipment supporting documentation\n•\tPhotographs\
-    \ (Sites, Demonstrating Threat, Hazardous Materials)\n•\tInsurance Coverage (Policies,\
+    \ status, etc.\n-\tSupport for Private Property Debris Removal\n-\tDocumentation\
+    \ to substantiate the work as eligible and the cost estimate as reasonable\n-\t\
+    Force account labor and equipment supporting documentation\n-\tMaterial supporting\
+    \ documentation\n-\tRented equipment supporting documentation\n-\tPhotographs\
+    \ (Sites, Demonstrating Threat, Hazardous Materials)\n-\tInsurance Coverage (Policies,\
     \ Statement of Losses, Reimbursements, Other) \n\nFEMA conducted testing over\
-    \ the fiscal year (FY) 2021 disbursements covered by the Public Assistance – Validate\
+    \ the fiscal year (FY) 2021 disbursements covered by the Public Assistance - Validate\
     \ as You Go (VAYGo) program between October 2022 and September 2024. During that\
     \ review period, FEMA was unable to obtain sufficient documentation across a total\
     \ of 15 states and territories with largest contributors for the lack of supporting\
     \ documentation provided tied to Texas (Region VI), Massachusetts (Region I),\
     \ California (Region IX), Florida (Region IV), New Jersey (Region II), Louisiana\
     \ (Region VI), Minnesota (Region V), etc. FEMA also conducted testing over the\
-    \ FY 2022 disbursements covered by the Public Assistance – VAYGo program between\
+    \ FY 2022 disbursements covered by the Public Assistance - VAYGo program between\
     \ October 2023 and September 2024. During that review period, FEMA was unable\
     \ to obtain sufficient documentation across a total of 19 states and territories\
     \ with largest contributors for the lack of supporting documentation provided\
@@ -794,7 +796,7 @@ Data_By_Year:
     \ payments, FEMA is confident that the agency has what is needed with respect\
     \ to internal controls, human capital and information system and other infrastructure\
     \ to reduce Improper Payments (IPs) and Unknown Payments (UPs) to a tolerable\
-    \ rate. \n\nBased on the historical reporting of the Public Assistance – VAYGo\
+    \ rate. \n\nBased on the historical reporting of the Public Assistance - VAYGo\
     \ payment integrity results, steady improvements in the IP and UP error rates\
     \ have been realized. With the corrective actions taken thus far and planned for\
     \ ongoing implementation, FEMA is confident that existing resourcing is sufficient\
@@ -822,13 +824,13 @@ Data_By_Year:
     \ Portal is the external platform used by applicants, recipients, and subrecipients\
     \ to manage their projects. With the enhanced automation to allow for documentation\
     \ submission, FEMA can obtain documentation required for various points of the\
-    \ grants process: \n•\tObligation – FEMA collects and reviews documentation from\
+    \ grants process: \n-\tObligation - FEMA collects and reviews documentation from\
     \ applicants to determine work and cost eligibility. Information may be based\
-    \ on estimates for work to be completed. \n•\tDisbursement – Recipient collects,\
-    \ reviews, and maintains documentation from the subrecipient.\n•\tValidate as\
-    \ You Go (VAYGo) – FEMA collects and reviews documentation from applicants to\
+    \ on estimates for work to be completed. \n-\tDisbursement - Recipient collects,\
+    \ reviews, and maintains documentation from the subrecipient.\n-\tValidate as\
+    \ You Go (VAYGo) - FEMA collects and reviews documentation from applicants to\
     \ determine work and cost eligibility. Information may be based on estimates for\
-    \ work to be completed.\n•\tCloseout –Recipient submits to FEMA information that\
+    \ work to be completed.\n-\tCloseout -Recipient submits to FEMA information that\
     \ certifies a project is complete, all terms and conditions have been met, and\
     \ final costs are reconciled based on actual costs.\n\nFEMA developed a VAYGo\
     \ Module within the FEMA Grants Manager / Grants Portal platform. The module has\
@@ -877,7 +879,7 @@ Data_By_Year:
     and effort where risk and complexity are high. That means ensuring personnel and
     technical resources are made available, and administrative oversight is more in-depth,
     where a disaster, Applicant, or project represents a higher risk in one or more
-    of the four risk areas–Mission, Finances, Program, and Reputation. By contrast,
+    of the four risk areas-Mission, Finances, Program, and Reputation. By contrast,
     FEMA limits level of effort, resources, and administrative oversight where risk
     is low. That means assigning fewer personnel or technical resources and decreasing
     requirements and level of review where an applicant or project does not pose a
@@ -919,14 +921,14 @@ Data_By_Year:
   Hide_Underpayments_Failure_to_Access_Data: true
   Hide_Underpayments_Inability_to_Access_Data: true
   IP_Accountability_Description: "Department-wide, Component managers are responsible\
-    \ for completing internal control work on payment processing as part of the Department’s\
+    \ for completing internal control work on payment processing as part of the Department's\
     \ Office of Management and Budget (OMB) Circular No. A-123 efforts. They are further\
     \ responsible for establishing and maintaining sufficient internal controls, including\
     \ a control environment that prevents improper payments from being made, effectively\
     \ managing improper payment risks, and promptly detecting and recovering any improper\
-    \ payments that may occur. Management’s efforts, to include within DHS Headquarters\
+    \ payments that may occur. Management's efforts, to include within DHS Headquarters\
     \ as well Components, around improper payments are subject to an annual compliance\
-    \ review by the DHS’s Office of Inspector General (OIG). These measures are designed\
+    \ review by the DHS's Office of Inspector General (OIG). These measures are designed\
     \ to hold the appropriate personnel accountable for meeting applicable improper\
     \ payment reduction targets and establishing and maintaining strong internal controls\
     \ around payment management. \n\nThe goals and requirements for strong payment\
@@ -935,7 +937,7 @@ Data_By_Year:
     \ and procurement staff. The Department has taken extensive measures to ensure\
     \ that managers, accountable officers, to include Component Chief Financial Officers\
     \ (CFOs), programs, States, and localities are held accountable for reducing and\
-    \ recapturing improper payments. The Department’s CFO and senior staff have incorporated\
+    \ recapturing improper payments. The Department's CFO and senior staff have incorporated\
     \ improper payment expectations and performance in their annual performance plans.\
     \ \n\nThe Federal Emergency Management Agency (FEMA) regularly engages with recipients\
     \ and process owners in monthly remediation meetings to ensure that appropriate\
@@ -971,12 +973,12 @@ Data_By_Year:
     \ measures, and restoring public infrastructure. FEMA provides this assistance\
     \ based on authority in statutes, executive orders, regulations, and policies.\
     \ The four basic components of eligibility are applicant, facility, work and cost.\n\
-    •\tAn applicant must be a state, territory, tribe, local government or private\
-    \ nonprofit organization.\n•\tA facility must be a building, public works system,\
-    \ equipment or natural feature.\n•\tWork is categorized as either \"emergency\"\
+    -\tAn applicant must be a state, territory, tribe, local government or private\
+    \ nonprofit organization.\n-\tA facility must be a building, public works system,\
+    \ equipment or natural feature.\n-\tWork is categorized as either \"emergency\"\
     \ or \"permanent.\" It must be required as a result of the declared incident,\
     \ located within the designated disaster area, and is the legal responsibility\
-    \ of the applicant.\n•\tCost is the funding tied directly to eligible work, and\
+    \ of the applicant.\n-\tCost is the funding tied directly to eligible work, and\
     \ must be adequately documented, authorized, necessary and reasonable. Eligible\
     \ costs include labor, equipment, materials, contract work, as well as direct\
     \ and indirect administrative costs.\n\nIn 2019, FEMA implemented the Validate\
@@ -989,7 +991,7 @@ Data_By_Year:
     \ beginning with disasters declared in fiscal year 2020.\n\nFEMA began using information\
     \ provided in FEMA Grants Manager, Grants Portal, and Emergency Management Mission\
     \ Integrated Environment (EMMIE) to review documentation and information provided\
-    \ on Public Assistance Projects. VAYGo’s goal is to improve grants management\
+    \ on Public Assistance Projects. VAYGo's goal is to improve grants management\
     \ internal control processes by consistently assessing payment error rates to\
     \ identify potential payment integrity issues. VAYGo payment integrity testing\
     \ results allows recipients to remediate questioned costs and take appropriate\
@@ -999,7 +1001,7 @@ Data_By_Year:
     \ and burden of the grants management process for both FEMA and recipients.\n\n\
     On March 13, 2020, the Presidential declaration of a nationwide COVID-19 emergency\
     \ increased the level of federal response from FEMA, as well as support to state,\
-    \ local, tribal, and territorial partners across the nation. The agency’s response\
+    \ local, tribal, and territorial partners across the nation. The agency's response\
     \ to COVID-19 was unprecedented. When the White House directed FEMA to lead operations,\
     \ COVID-19 became the first national pandemic response that FEMA has led since\
     \ it was established in 1979. It was also the first time in U.S. history the President\
@@ -1023,7 +1025,7 @@ Data_By_Year:
     \ integrity."
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: 'No additional resources have been requested specifically
-    for the Federal Emergency Management Agency (FEMA) Public Assistance – Validate
+    for the Federal Emergency Management Agency (FEMA) Public Assistance - Validate
     as You Go (VAYGo) program in the DHS fiscal year (FY) 2026 budget as a result
     of the Payment Integrity Information Act (PIIA) assessment. The Disaster Relief
     Fund (DRF) is the appropriation FEMA uses to direct, coordinate, manage, and fund
@@ -1080,22 +1082,22 @@ Data_By_Year:
     \ supporting documentation, FEMA is unable to discern whether the payments were\
     \ proper or improper as the disbursement could not reconciled to the terms and\
     \ conditions of the agreement. To assert to the appropriateness of the payment,\
-    \ FEMA generally requests the following information from the recipients:\n•\t\
+    \ FEMA generally requests the following information from the recipients:\n-\t\
     Proof of payment documenting drawdown paid to correct subgrantee / disaster\n\
-    •\tPrivate nonprofit support to include Facility Questionnaire, Internal Review\
-    \ Service (IRS) Letter confirming status, etc.\n•\tSupport for Private Property\
-    \ Debris Removal\n•\tDocumentation to substantiate the work as eligible and the\
-    \ cost estimate as reasonable\n•\tForce account labor and equipment supporting\
-    \ documentation\n•\tMaterial supporting documentation\n•\tRented equipment supporting\
-    \ documentation\n•\tPhotographs (Sites, Demonstrating Threat, Hazardous Materials)\n\
-    •\tInsurance Coverage (Policies, Statement of Losses, Reimbursements, Other) \n\
+    -\tPrivate nonprofit support to include Facility Questionnaire, Internal Review\
+    \ Service (IRS) Letter confirming status, etc.\n-\tSupport for Private Property\
+    \ Debris Removal\n-\tDocumentation to substantiate the work as eligible and the\
+    \ cost estimate as reasonable\n-\tForce account labor and equipment supporting\
+    \ documentation\n-\tMaterial supporting documentation\n-\tRented equipment supporting\
+    \ documentation\n-\tPhotographs (Sites, Demonstrating Threat, Hazardous Materials)\n\
+    -\tInsurance Coverage (Policies, Statement of Losses, Reimbursements, Other) \n\
     \nAs part of this incremental oversight review, financial documentation is to\
     \ be reviewed throughout the lifecycle of the grant to support the grantee drawdowns.\
     \ Based on testing results, necessary documentation is not always made readily\
     \ available by the regional, state, and local entities to fully support the drawdown\
-    \ activity. UPs have been attributable to:\n•\tMissing proof of payment to subrecipient\
-    \ vendors for supplies and equipment\n•\tLabor timesheets and documentation of\
-    \ recipient salary / payroll detail\n•\tEtc.\n\nFor the FEMA conducted testing\
+    \ activity. UPs have been attributable to:\n-\tMissing proof of payment to subrecipient\
+    \ vendors for supplies and equipment\n-\tLabor timesheets and documentation of\
+    \ recipient salary / payroll detail\n-\tEtc.\n\nFor the FEMA conducted testing\
     \ over the FY 2023 disbursements conducted in 2025, FEMA was unable to obtain\
     \ sufficient documentation across a total of 11 states and territories. The largest\
     \ contributors for the lack of supporting documentation provided tied to South\
@@ -1134,7 +1136,7 @@ Data_By_Year:
     appropriate, recover improper payments while continuing to address documentation-related
     unknown payments. As such, no additional resources have been requested for the
     program in the DHS fiscal year (FY) 2027 budget as a result of the Payment Integrity
-    Information Act (PIIA) assessment. Based on the program’s historical improvement
+    Information Act (PIIA) assessment. Based on the program''s historical improvement
     in payment integrity results and the corrective actions already implemented or
     underway, FEMA has determined that additional program specific investments are
     not currently necessary for the program to achieve and sustain the tolerable error
@@ -1244,28 +1246,28 @@ Data_By_Year:
     and effort where risk and complexity are high. That means ensuring personnel and
     technical resources are made available, and administrative oversight is more in-depth,
     where a disaster, applicant, or project represents a higher risk in one or more
-    of the four risk areas–Mission, Finances, Program, and Reputation. By contrast,
+    of the four risk areas-Mission, Finances, Program, and Reputation. By contrast,
     FEMA limits level of effort, resources, and administrative oversight where risk
     is low. That means assigning fewer personnel or technical resources and decreasing
     requirements and level of review where an applicant or project does not pose a
     significant risk in one or more of the four risk areas.
 
 
-    FEMA’s corrective action plan addresses the root-cause type of documentation availability
-    and payment-validation deficiencies, which primarily result in unknown payments
-    when recipients or subrecipients do not provide sufficient records to validate
-    drawdown amounts. This root cause has historically accounted for more than 90
-    percent of the total reported payment error value. FEMA’s approach is proportionate
-    to the severity of the documentation-related error amount and rate because it
-    directs resources to the transactions most likely to affect the program’s improper-payment
-    and unknown-payment results without imposing unnecessary burden on lower-risk
-    recipients. FEMA will continue to monitor error trends and documentation results
-    through payment-integrity reviews and adjust corrective actions if the associated
-    dollar amount or error rate does not decline. FEMA remains committed to streamlining
-    and automating the Public Assistance process, training relevant parties and stakeholders,
-    ensuring that policy and process documentation is current and available, and maintaining
-    consistent and regular oversight through internal reviews and audit activity while
-    not overburdening grant recipients.
+    FEMA''s corrective action plan addresses the root-cause type of documentation
+    availability and payment-validation deficiencies, which primarily result in unknown
+    payments when recipients or subrecipients do not provide sufficient records to
+    validate drawdown amounts. This root cause has historically accounted for more
+    than 90 percent of the total reported payment error value. FEMA''s approach is
+    proportionate to the severity of the documentation-related error amount and rate
+    because it directs resources to the transactions most likely to affect the program''s
+    improper-payment and unknown-payment results without imposing unnecessary burden
+    on lower-risk recipients. FEMA will continue to monitor error trends and documentation
+    results through payment-integrity reviews and adjust corrective actions if the
+    associated dollar amount or error rate does not decline. FEMA remains committed
+    to streamlining and automating the Public Assistance process, training relevant
+    parties and stakeholders, ensuring that policy and process documentation is current
+    and available, and maintaining consistent and regular oversight through internal
+    reviews and audit activity while not overburdening grant recipients.
 
     '
   End_Date: 09/2024
@@ -1295,12 +1297,12 @@ Data_By_Year:
   Hide_Underpayments_Inability_to_Access_Data: true
   IP_Accountability_Description: 'Department-wide, Component program managers are
     responsible for completing internal control work on payment processing as part
-    of the Department’s Office of Management and Budget (OMB) Circular No. A-123 efforts.
-    They are further responsible for establishing and maintaining sufficient internal
-    controls, including a control environment that prevents improper payments from
-    being made, effectively managing improper payment risks, and promptly detecting
-    and recovering any improper payments that may occur. Management’s efforts around
-    improper payments are subject to an annual compliance review by the DHS’s Office
+    of the Department''s Office of Management and Budget (OMB) Circular No. A-123
+    efforts. They are further responsible for establishing and maintaining sufficient
+    internal controls, including a control environment that prevents improper payments
+    from being made, effectively managing improper payment risks, and promptly detecting
+    and recovering any improper payments that may occur. Management''s efforts around
+    improper payments are subject to an annual compliance review by the DHS''s Office
     of Inspector General (OIG). These measures are designed to hold the appropriate
     personnel accountable for meeting applicable improper payment reduction targets
     and establishing and maintaining strong internal controls around payment management.
@@ -1311,8 +1313,8 @@ Data_By_Year:
     and to relevant program office and procurement staff. The Department has taken
     extensive measures to ensure that managers, accountable officers, to include Component
     Senior Financial Officers, programs officials, States, and localities are held
-    accountable for reducing and recapturing improper payments. The Department’s CFO
-    and senior staff have incorporated improper payment expectations and performance
+    accountable for reducing and recapturing improper payments. The Department''s
+    CFO and senior staff have incorporated improper payment expectations and performance
     in their annual performance plans.
 
 
@@ -1357,12 +1359,12 @@ Data_By_Year:
     \ measures, and restoring public infrastructure. FEMA provides this assistance\
     \ based on authority in statutes, executive orders, regulations, and policies.\
     \ The four basic components of eligibility are applicant, facility, work and cost.\n\
-    •\tAn applicant must be a state, territory, tribe, local government or private\
-    \ nonprofit organization.\n•\tA facility must be a building, public works system,\
-    \ equipment or natural feature.\n•\tWork is categorized as either \"emergency\"\
+    -\tAn applicant must be a state, territory, tribe, local government or private\
+    \ nonprofit organization.\n-\tA facility must be a building, public works system,\
+    \ equipment or natural feature.\n-\tWork is categorized as either \"emergency\"\
     \ or \"permanent.\" It must be required as a result of the declared incident,\
     \ located within the designated disaster area, and is the legal responsibility\
-    \ of the applicant.\n•\tCost is the funding tied directly to eligible work, and\
+    \ of the applicant.\n-\tCost is the funding tied directly to eligible work, and\
     \ must be adequately documented, authorized, necessary and reasonable. Eligible\
     \ costs include labor, equipment, materials, contract work, as well as direct\
     \ and indirect administrative costs.\n\nIn 2019, FEMA implemented the Validate\
@@ -1374,7 +1376,7 @@ Data_By_Year:
     \ and Fire Management Assistance Grants major disasters and emergency declarations\
     \ beginning with disasters declared in fiscal year (FY) 2020.\n\nFEMA began using\
     \ information provided in FEMA Grants Manager / Grants Portal to review documentation\
-    \ and information provided on Public Assistance Projects. VAYGo’s goal is to improve\
+    \ and information provided on Public Assistance Projects. VAYGo's goal is to improve\
     \ grants management internal control processes by consistently assessing payment\
     \ error rates to identify potential payment integrity issues. VAYGo payment integrity\
     \ testing results allows recipients to remediate questioned costs and take appropriate\
@@ -1384,7 +1386,7 @@ Data_By_Year:
     \ and burden of the grants management process for both FEMA and recipients.\n\n\
     On March 13, 2020, the Presidential declaration of a nationwide COVID-19 emergency\
     \ increased the level of federal response from FEMA, as well as support to state,\
-    \ local, tribal, and territorial partners across the nation. The agency’s response\
+    \ local, tribal, and territorial partners across the nation. The agency's response\
     \ to COVID-19 was unprecedented. When the White House directed FEMA to lead operations,\
     \ COVID-19 became the first national pandemic response that FEMA has led since\
     \ it was established in 1979. It was also the first time in U.S. history the President\
@@ -1408,14 +1410,14 @@ Data_By_Year:
     \ integrity.\n"
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: 'No additional resources have been requested specifically
-    for the Federal Emergency Management Agency (FEMA) Public Assistance – Validate
+    for the Federal Emergency Management Agency (FEMA) Public Assistance - Validate
     as You Go (VAYGo) program in the DHS fiscal year (FY) 2027 budget. However, to
     continue to support disaster response, FEMA included proposed budget allocations
     to address ongoing Stafford Act disasters in the FY 2027 budget request which
     includes continued Disaster Relief Fund (DRF) funding for Public Assistance.
 
 
-    The FEMA Public Assistance – VAYGo program has adequate resourcing with respect
+    The FEMA Public Assistance - VAYGo program has adequate resourcing with respect
     to internal controls, human capital and information system, and other infrastructure
     to sustain the reduced Improper Payments (IPs) and Unknown Payments (UPs) rate
     at the tolerable level of 1.5 percent and therefore did not have a budget request
@@ -1436,7 +1438,7 @@ Data_By_Year:
     \ Emergency Management Agency (FEMA) is reliant on additional parties, such as\
     \ states, territories, etc., to oversee and execute payments on behalf of the\
     \ program. However, FEMA retains oversight of drawdown activity and DHS considers\
-    \ the resulting payments within the agency’s control. Improper Payments (IPs),\
+    \ the resulting payments within the agency's control. Improper Payments (IPs),\
     \ including overpayments, occurred when drawdown costs could not be reconciled\
     \ to applicable grant documentation or when the documentation demonstrated that\
     \ the claimed amount was incorrect. Specific improper-payment scenarios included\
@@ -1449,7 +1451,7 @@ Data_By_Year:
     \ IX), accounting for over 83% of the identified overpayments identified through\
     \ sample testing. For the assessed disbursement period, the COVID-19 pandemic\
     \ response was the principal disaster associated with the identified overpayments\
-    \ and extrapolated IP amount. These errors resulted when FEMA’s testing determined\
+    \ and extrapolated IP amount. These errors resulted when FEMA's testing determined\
     \ that the claimed drawdown amount did not align with the active award documentation,\
     \ applicable rates, or supported eligible costs.\n\nFEMA also identified documentation\
     \ deficiencies as the primary root-cause type for Unknown Payments (UPs). UPs\

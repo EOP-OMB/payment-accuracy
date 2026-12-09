@@ -6,7 +6,7 @@ Data_By_Year:
     information systems and other infrastructure it requires to reduce improper payments
     to the targeted levels.
   Confidence_Level: 90% to <95%
-  Corrective_Actions_Proportion: USAC’s Lifeline Program Integrity team continue to
+  Corrective_Actions_Proportion: USAC's Lifeline Program Integrity team continue to
     conduct detailed analysis of Lifeline subscribership data to identify potential
     instances of non-compliance. Based on the analysis, the Lifeline Program integrity
     team perform targeted program integrity reviews of high-risk areas. The results
@@ -103,7 +103,7 @@ Data_By_Year:
     Completion_Date: FY2024
     Description_Action_Taken: "Through USAC's Risk Management Council meetings, the\
       \ different\nUSF program teams discussed strategic initiatives and risk that\
-      \ may impact USAC’s goals. The Risk Management Council meetings will continue\
+      \ may impact USAC's goals. The Risk Management Council meetings will continue\
       \ to provide an opportunity to analyze and respond to identified changes and\
       \ related risks to maintain an effective internal control system as well as\
       \ effective enterprise systems management. \n"
@@ -111,7 +111,7 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Audit
     Completion_Date: FY2024
-    Description_Action_Taken: 'Monthly meetings are held between USAC’s Audit and
+    Description_Action_Taken: 'Monthly meetings are held between USAC''s Audit and
       Assurance Division (AAD) and USAC leadership to discuss findings identified
       by AAD. During these meetings, corrective actions are discussed to prevent similar
       findings in the future.
@@ -134,7 +134,7 @@ Data_By_Year:
     Completion_Date: FY2023 Q1
     Description_Action_Taken: "Through USAC's Risk Management Council meetings, the\
       \ different\nUSF program teams discussed strategic initiatives and risk that\
-      \ may impact USAC’s goals. The Risk Management Council meetings provide an opportunity\
+      \ may impact USAC's goals. The Risk Management Council meetings provide an opportunity\
       \ to analyze and respond to identified changes and related risks to maintain\
       \ an effective internal control system as well as effective enterprise systems\
       \ management. \n"
@@ -142,7 +142,7 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Audit
     Completion_Date: FY2023 Q1
-    Description_Action_Taken: 'Monthly meetings are held between USAC’s Audit and
+    Description_Action_Taken: 'Monthly meetings are held between USAC''s Audit and
       Assurance Division (AAD) and USAC leadership to discuss findings identified
       by AAD. During these meetings, corrective actions are discussed to prevent similar
       findings in the future.
@@ -265,9 +265,9 @@ Data_By_Year:
     Description_Action_Taken: 'Through USAC''s Risk Management Council meetings, the
 
       different USF program teams discussed strategic initiatives and risk that may
-      impact USAC’s goals. The Risk Management Council meetings will continue to provide
-      an opportunity to analyze and respond to identified changes and related risks
-      to maintain an effective internal control system as well as effective
+      impact USAC''s goals. The Risk Management Council meetings will continue to
+      provide an opportunity to analyze and respond to identified changes and related
+      risks to maintain an effective internal control system as well as effective
 
       enterprise systems management.'
     Mitigation_Strategy: app5_1
@@ -275,7 +275,7 @@ Data_By_Year:
     Action_Type: Audit
     Completion_Date: FY2025
     Description_Action_Taken: USAC will continue to hold monthly meetings between
-      USAC’s Audit and Assurance Division (AAD) and USAC leadership to discuss findings
+      USAC's Audit and Assurance Division (AAD) and USAC leadership to discuss findings
       identified by AAD. During these meetings, corrective actions are discussed to
       prevent similar findings in the future.
     Mitigation_Strategy: app6_1
@@ -295,7 +295,7 @@ Data_By_Year:
     Description_Action_Taken: 'Through USAC''s Risk Management Council meetings, the
       different
 
-      USF program teams discussed strategic initiatives and risk that may impact USAC’s
+      USF program teams discussed strategic initiatives and risk that may impact USAC''s
       goals. The Risk Management Council meetings provide an opportunity to analyze
       and respond to identified changes and related risks to maintain an effective
       internal control system as well as effective enterprise systems
@@ -305,7 +305,7 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Audit
     Completion_Date: FY2024 Q1
-    Description_Action_Taken: Monthly meetings are held between USAC’s Audit and Assurance
+    Description_Action_Taken: Monthly meetings are held between USAC's Audit and Assurance
       Division (AAD) and USAC leadership to discuss findings identified by AAD. During
       these meetings, corrective actions are discussed to prevent similar findings
       in the future.
@@ -326,13 +326,13 @@ Data_By_Year:
     to implement an Improper Payment Analysis. Through this process, USAC management
     performs an analysis of its improper payments to understand the root cause and
     to identify corrective actions to mitigate the issues. In collaboration with USAC
-    management, the USAC’s Fraud Risk Group has developed a process to evaluate common
+    management, the USAC's Fraud Risk Group has developed a process to evaluate common
     root causes in an effort to identify the true root cause to determine if additional
     corrective action is needed.
   Corrective_Actions_Implementation: During the Risk Management Council Meeting, management
     will continue to review the improper payments and prioritize the largest monetary
     impact findings accordingly. During the meetings, management has an opportunity
-    to discuss effective improper payment mitigation strategies. USAC’s Fraud Risk
+    to discuss effective improper payment mitigation strategies. USAC's Fraud Risk
     Group has developed a process to evaluate common root causes of improper payments
     in an effort to identify the true root cause to determine if additional corrective
     action is needed. This process has enabled USAC management to institutionalize
@@ -374,8 +374,8 @@ Data_By_Year:
     USAC to complete payment recapture audits known as Beneficiary and Contributor
     Audit Program (BCAP). BCAP audits are designed to identify overpayments that must
     be recaptured, assess compliance with FCC rules, and deter waste, fraud, and abuse.
-    Further, the FCC works through USAC’s improper payment testing program known as
-    Payment
+    Further, the FCC works through USAC''s improper payment testing program known
+    as Payment
 
     Quality Assurance (PQA). Through PQA, USAC utilizes a statistical sampling methodology
     to estimate the annual amount of improper payments in the USF-HC, USF-LL, USF-RHC,
@@ -419,7 +419,7 @@ Data_By_Year:
     Overpayments_Within_Control_Amount: '46.33'
     Overpayments_Within_Control_Why: USAC continues to work with states and territories
       to implement additional automated connections to eligibility databases.  Where
-      a consumer’s eligibility cannot be confirmed automatically, USAC manually reviews
+      a consumer's eligibility cannot be confirmed automatically, USAC manually reviews
       appropriate documentation to confirm that a consumer is eligible to participate
       in the Lifeline program and is not receiving duplicative support.  USAC and
       its manual review vendor have robust Quality Assurance processes and continuously
@@ -487,11 +487,11 @@ Data_By_Year:
     \ tools that they can access at their convenience.  The training is developed\
     \ on an ongoing basis throughout each fiscal year. \n\nThrough USAC's Risk Management\
     \ Council meetings, the different USF program teams discussed strategic initiatives\
-    \ and risk that may impact USAC’s goals. The Risk Management Council meetings\
+    \ and risk that may impact USAC's goals. The Risk Management Council meetings\
     \ will continue to provide an opportunity to analyze and respond to identified\
     \ changes and related risks to maintain an effective internal control system as\
     \ well as effective enterprise systems management. The meetings are completed\
-    \ on an ongoing quarterly basis. \n\nMonthly meetings are held between USAC’s\
+    \ on an ongoing quarterly basis. \n\nMonthly meetings are held between USAC's\
     \ Audit and Assurance Division (AAD) and USAC leadership to discuss findings identified\
     \ by AAD. During these meetings, corrective actions are discussed to prevent similar\
     \ findings in the future.\nThe webinars are completed on an ongoing annual basis."
@@ -533,7 +533,7 @@ Data_By_Year:
     recapture audits known as Beneficiary and Contributor Audit Program (BCAP). BCAP
     audits are designed to identify overpayments that must be recaptured, assess compliance
     with FCC rules, and deter waste, fraud, and abuse. Further, the FCC works through
-    USAC’s improper payment testing program known as Payment Quality Assurance (PQA).
+    USAC''s improper payment testing program known as Payment Quality Assurance (PQA).
     Through PQA, USAC utilizes a statistical sampling methodology to estimate the
     annual amount of improper payments in the USF-HC, USF-LL, USF-RHC, and USF-S&L
     programs. The goal of the PQA assessment plan is to estimate an improper payment
@@ -615,7 +615,7 @@ Data_By_Year:
     \ documentation related to usage. To address usage inadequate documentation, Lifeline\
     \ implemented a process to review claim and de-enroll non-usage data and perform\
     \ outreach to potentially non-compliant Eligible Telecommunication Carriers (ETCs).\
-    \ Lifeline’s Program Integrity Assurance reviews continuously evolve in response\
+    \ Lifeline's Program Integrity Assurance reviews continuously evolve in response\
     \ to suspicious document trends by implementing an Optical Character Recognition\
     \ to further identify suspicious and re-used documents.\n\nUSAC's Lifeline Program\
     \ team continues to develop multiple outreach activities,\nincluding updates to\
@@ -670,7 +670,7 @@ Data_By_Year:
     USAC to complete payment recapture audits known as Beneficiary and Contributor
     Audit Program (BCAP). BCAP audits are designed to identify overpayments that must
     be recaptured, assess compliance with FCC rules, and deter waste, fraud, and abuse.
-    Further, the FCC works through USAC’s improper payment testing program known as
+    Further, the FCC works through USAC's improper payment testing program known as
     Payment Quality Assurance (PQA). Through PQA, USAC utilizes a statistical sampling
     methodology to estimate the annual amount of improper payments in the USF-HC,
     USF-LL, USF-RHC, and USF-S&L programs. The goal of the PQA assessment plan is
@@ -694,10 +694,10 @@ Data_By_Year:
     into compliance in the future. The first major step has already been taken to
     revoke an exception provided by the Commission that allowed the California Public
     Utilities Commission (CPUC) to use its own processes for federal Lifeline eligibility
-    verifications. Other efforts worth noting, throughout 2024 and 2025, Lifeline’s
+    verifications. Other efforts worth noting, throughout 2024 and 2025, Lifeline's
     administrator (USAC) upgraded its contracts with technology vendors and signed
     new ones for services that use optical character recognition (OCR) and artificial
-    intelligence (AI) to flag suspicious documentation and verify applicants’ identities
+    intelligence (AI) to flag suspicious documentation and verify applicants' identities
     prior to enrollment.  An anti-fraud detection tool developed by Thomson Reuters
     was deployed by USAC in August 2026.  Special attention will be given to the Eligible
     Telecommunications Carrier (ETC) responsible for the vast majority of improper
@@ -722,11 +722,11 @@ Data_By_Year:
     \ can access at their convenience.  The training is developed on an ongoing basis\
     \ throughout each fiscal year. \n\nThrough USAC's Risk Management Council meetings,\
     \ the different USF program teams discussed strategic initiatives and risk that\
-    \ may impact USAC’s goals. The Risk Management Council meetings will continue\
+    \ may impact USAC's goals. The Risk Management Council meetings will continue\
     \ to provide an opportunity to analyze and respond to identified changes and related\
     \ risks to maintain an effective internal control system as well as effective\
     \ enterprise systems management. The meetings are completed on an ongoing quarterly\
-    \ basis. \n\nMonthly meetings are held between USAC’s Audit and Assurance Division\
+    \ basis. \n\nMonthly meetings are held between USAC's Audit and Assurance Division\
     \ (AAD) and USAC leadership to discuss findings identified by AAD. During these\
     \ meetings, corrective actions are discussed to prevent similar findings in the\
     \ future. The webinars are completed on an ongoing annual basis."

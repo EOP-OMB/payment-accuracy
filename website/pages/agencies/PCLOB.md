@@ -94,7 +94,7 @@ detail_DNP_Frequency_Identify: My agency did not identify any incorrect informat
 detail_DNP_Reduced: 'Yes'
 detail_DNP_Used: 'Yes'
 detail_Disposition_of_Funds: null
-detail_Executive_Summary: PCLOB's financial service provider (Treasury’s Bureau of
+detail_Executive_Summary: PCLOB's financial service provider (Treasury's Bureau of
   the Fiscal Service, Center for Financial Management, or CFM) completes a number
   of activities throughout the year. CFM runs the DNP process on a weekly basis. On
   a monthly basis, CFM prepares Prompt Pay, Discounts Lost, and Improper Payment metrics,
@@ -115,7 +115,7 @@ detail_Overpayment_Conditions_And_Methods: Invoices processed through the Invoic
   subject to a post payment audit based on a random sample of all reimbursements under
   $2,500. All payments of $2,500.00 and higher are excluded from the population. These
   payments require a 100% post payment audit review. Relocation vouchers processed
-  through the MoveLINQ system are subject to 100% pre­payment audit and review. For
+  through the MoveLINQ system are subject to 100% prepayment audit and review. For
   payment customers, once the vouchers have been pre-audited and approved for payment,
   they are interfaced to Oracle the financial system where they are paid.
 detail_PIIA_Incentives: null

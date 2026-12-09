@@ -48,11 +48,11 @@ detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: '0.00005224'
 detail_Compliance_Status: Compliant
 detail_DNP_Discussion: The Center for Financial Management (CFM) is responsible for
-  processing all the agency’s financial accounting transactions. To ensure that CSB
+  processing all the agency's financial accounting transactions. To ensure that CSB
   financial transactions are verified accurately, CFM has established a Vendor Supplier
   Group (VSG) to ensure that CSB remains compliant with Do Not Pay (DNP) guidelines.
   The VSG continuously monitors every active supplier in Oracle using the Federal
-  Reserve Bank’s Do Not Pay (DNP) system.  Daily, VSG sends a file to the Federal
+  Reserve Bank's Do Not Pay (DNP) system.  Daily, VSG sends a file to the Federal
   Reserve Bank (FRB). The file is compared to several Do Not Pay data resources in
   an overnight process and the results are available the next morning.
 detail_DNP_Frequency_Identify: null
@@ -66,9 +66,9 @@ detail_Executive_Summary: The CSB has not identified any significant risk regard
   the CSB renewed its agreement with the Bureau of the Fiscal Service (BFS) to process
   financial transactions, process administrative payments, and prepare various financial
   reports.  Consistent with this, the Interior Business Center (IBC) processes the
-  CSB’s human resource actions, which include payroll and hiring. To guarantee quality
-  control over the CSB’s human resource (HR) processes, the CSB HR staff meets with
-  the IBC’s staff regularly to discuss any payroll-related and other matters that
+  CSB's human resource actions, which include payroll and hiring. To guarantee quality
+  control over the CSB's human resource (HR) processes, the CSB HR staff meets with
+  the IBC's staff regularly to discuss any payroll-related and other matters that
   must be addressed to ensure that the agency is operating in full compliance with
   federal regulations and that the agency is reporting accurate data.
 detail_OIG_Recommendations: null

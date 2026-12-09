@@ -27,7 +27,7 @@ Data_By_Year:
       \ The study is pending publication. In addition, FNS has continued to invest\
       \ in the identification of a feasible method for assessing meal claiming error\
       \ in family daycare homes. \nChild Nutrition (CN) Program Integrity Rule \n\
-      FNS expects the rule’s provisions to strengthen the administration of CN programs,\
+      FNS expects the rule's provisions to strengthen the administration of CN programs,\
       \ at all levels, through enhanced oversight and enforcement tools designed to\
       \ help FNS and State administering agencies to reduce program error of all types,\
       \ resulting in more efficient operations and improved compliance with program\
@@ -53,7 +53,7 @@ Data_By_Year:
       \ Child and Adult Care Food Program (CACFP) and the Summer Food Service Program\
       \ (SFSP) in a Proposed Rule. After the Proposed Rule was published in February\
       \ 2024, FNS hosted webinars and presentations at conferences attended by stakeholders.\
-      \ The Proposed Rule’s public comment period ended May 21, 2024. At that point\
+      \ The Proposed Rule's public comment period ended May 21, 2024. At that point\
       \ FNS assessed the comments on the proposed rule and began drafting a Final\
       \ Rule. In addition, FNS began work on a companion application designed to help\
       \ State agency users apply the SD process when evaluating the performance of\
@@ -61,7 +61,7 @@ Data_By_Year:
       \ SD process and provide a user-friendly method for accurately implementing\
       \ the process. This will improve our method for identifying and ultimately addressing\
       \ SDs in CACFP.\nChild Nutrition (CN) Program Integrity Rule \nFNS expects the\
-      \ rule’s provisions to strengthen the administration of CN programs, at all\
+      \ rule's provisions to strengthen the administration of CN programs, at all\
       \ levels, through enhanced oversight and enforcement tools designed to help\
       \ FNS and state administering agencies to reduce program error of all types,\
       \ resulting in more efficient operations and improved compliance with program\
@@ -128,7 +128,7 @@ Data_By_Year:
     \ Improper Payment (IP) estimates in CACFP centers. The study is pending publication.\
     \ In addition, FNS has continued to invest in the identification of a feasible\
     \ method for assessing meal claiming error in family daycare homes. \n\nCN Program\
-    \ Integrity Rule \nFNS expects the rule’s provisions to strengthen the administration\
+    \ Integrity Rule \nFNS expects the rule's provisions to strengthen the administration\
     \ of CN programs, at all levels, through enhanced oversight and enforcement tools\
     \ designed to help FNS and State administering agencies to reduce program error\
     \ of all types, resulting in more efficient operations and improved compliance\
@@ -234,7 +234,7 @@ Data_By_Year:
     \ Nutrition (CN) Payment Accuracy and Training and Technical Assistance budget\
     \ lines. The next current law proposal is for $10 million and 16 staff to support\
     \ the 2024 Current Law Re-proposal: Increase Training and Technical Assistance,\
-    \ which enhances the Food and Nutrition Service’s ability to provide critical\
+    \ which enhances the Food and Nutrition Service's ability to provide critical\
     \ training, technical assistance, and oversight to ensure program integrity and\
     \ compliance with Federal law and regulations for CN in both national and regional\
     \ offices. The fourth current law proposal for $2 million is to support the 2024\
@@ -250,7 +250,7 @@ Data_By_Year:
     \ $2 million for the 2025 Current Law Proposal: Research on the U.S. Territories.\
     \ The remaining increase is due to inflation and 2025 pay cost.\n\nAn increase\
     \ of $9,248,000 and 28 FTE in CN Payment Accuracy ($12,315,000 and 72 FTE available\
-    \ in 2024).\nThis funding supports FNS’s robust Federal oversight, monitoring,\
+    \ in 2024).\nThis funding supports FNS's robust Federal oversight, monitoring,\
     \ and technical assistance, which are essential to the identification, prevention,\
     \ and resolution of erroneous payments. This includes a total of $8.2 million\
     \ for current law proposals: $4 million and 20 staff to support the 2025 Current\

@@ -154,8 +154,8 @@ detail_Disposition_of_Funds: null
 detail_Executive_Summary: DFC has designed and implemented internal controls to mitigate
   risks to payment integrity and conducts an annual payment integrity risk assessment.
   The FY 2026 payment integrity risk assessment did not identify any programs that
-  are likely to be susceptible to significant improper payments. In FY 2026, DFC’s
-  OIG assessed the Corporation’s payment integrity processes and compliance with the
+  are likely to be susceptible to significant improper payments. In FY 2026, DFC's
+  OIG assessed the Corporation's payment integrity processes and compliance with the
   Payment Integrity Information Act of 2019 and determined that DFC complied with
   the statute and OMB guidance for preventing and reducing improper payments.
 detail_OIG_Recommendations: null

@@ -12,9 +12,9 @@ ProgramSurveyData:
     Sufficiency: null
   Answers:
   - Agency: TREASURY
-    Answer: The Office of Capital Access’ (OCA) Emergency Rental Assistance (ERA)
+    Answer: The Office of Capital Access' (OCA) Emergency Rental Assistance (ERA)
       Program was determined to be susceptible to significant improper payments for
-      the fiscal year 2023 Office of Management and Budget’s (OMB) Circular A-123,
+      the fiscal year 2023 Office of Management and Budget's (OMB) Circular A-123,
       Appendix C assessment period.  However, in August 2022, Treasury determined
       that due to the short-term nature of the COVID-19 pandemic relief programs,
       quantifying the amount and rate of improper payments, assessing the root cause,
@@ -28,7 +28,7 @@ ProgramSurveyData:
       basis for improper payment estimates going forward.  OCA is, however, conducting
       Single Audit reviews, compliance testing and data analysis of recipient submitted
       data, and desk reviews. The results from these activities are reported as part
-      of Treasury’s consolidated overpayments outside of payment recapture audit amounts.
+      of Treasury's consolidated overpayments outside of payment recapture audit amounts.
     Heading: ''
     Key: rac3
     SortOrder: 0
@@ -89,7 +89,7 @@ ProgramSurveyData:
       data integration, and enhancing system uniformity to better support audit selections
       and taxpayer data validation. These modernization efforts are designed to standardize
       data across the enterprise, strengthen analytics and reporting, and accelerate
-      the delivery of digital services, which will ultimately improve the agency’s
+      the delivery of digital services, which will ultimately improve the agency''s
       ability to prevent and detect improper and unknown payments.
 
 
@@ -98,7 +98,7 @@ ProgramSurveyData:
       15,000 staff would be using ECM to reduce time and cost associated with critical
       compliance functions. Furthermore, during the 2025 filing season, the IRS used
       new identity theft filters that successfully identified and prevented issuance
-      of approximately $1 billion in fraudulent refunds across more than 84,000 tax
+      of approximately $1 billion in fraudulent refunds across more than 84,000 tax
       returns. These resource allocations reflect a strategic, data-driven approach
       to improving payment integrity while maximizing return on investment.'
     Sufficiency: 'Refundable tax credits (RTCs) present unique payment integrity challenges
@@ -334,7 +334,7 @@ ProgramSurveyData:
       data integration, and enhancing system uniformity to better support audit selections
       and taxpayer data validation. These modernization efforts are designed to standardize
       data across the enterprise, strengthen analytics and reporting, and accelerate
-      the delivery of digital services, which will ultimately improve the agency’s
+      the delivery of digital services, which will ultimately improve the agency''s
       ability to prevent and detect improper and unknown payments.
 
 
@@ -343,7 +343,7 @@ ProgramSurveyData:
       15,000 staff would be using ECM to reduce time and cost associated with critical
       compliance functions. Furthermore, during the 2025 filing season, the IRS used
       new identity theft filters that successfully identified and prevented issuance
-      of approximately $1 billion in fraudulent refunds across more than 84,000 tax
+      of approximately $1 billion in fraudulent refunds across more than 84,000 tax
       returns. These resource allocations reflect a strategic, data-driven approach
       to improving payment integrity while maximizing return on investment.'
     Sufficiency: 'Refundable tax credits (RTCs) present unique payment integrity challenges
@@ -538,11 +538,11 @@ ProgramSurveyData:
       for Tax Year (TY) 2021, under the American Rescue Plan Act of 2021 (ARPA), as
       part of theCOVID-19 pandemic assistance programs. The changes to the CDCTC were
       temporary, applying only to TY 2021. The short-term nature of this program limits
-      the IRS’s ability to calculate improper payment estimates. To generate an improper
+      the IRS's ability to calculate improper payment estimates. To generate an improper
       payment estimate, the IRS needs to conduct comprehensive audits over a large
-      sample of tax returns, requiring at least three years’ worth of data to ensure
-      accuracy. However, because ARPA’s changes to the CDCTC were limited to TY 2021,
-      there isn’t enough time or data to create an estimate before the refundable
+      sample of tax returns, requiring at least three years' worth of data to ensure
+      accuracy. However, because ARPA's changes to the CDCTC were limited to TY 2021,
+      there isn't enough time or data to create an estimate before the refundable
       nature of this program ends. Accordingly, the credit has no basis for improper
       payment estimates. In August 2022 Treasury determined that due to the short-term
       nature of these programs, quantifying the amount and rate of improper payments,
@@ -614,7 +614,7 @@ ProgramSurveyData:
       data integration, and enhancing system uniformity to better support audit selections
       and taxpayer data validation. These modernization efforts are designed to standardize
       data across the enterprise, strengthen analytics and reporting, and accelerate
-      the delivery of digital services, which will ultimately improve the agency’s
+      the delivery of digital services, which will ultimately improve the agency''s
       ability to prevent and detect improper and unknown payments.
 
 
@@ -623,7 +623,7 @@ ProgramSurveyData:
       15,000 staff would be using ECM to reduce time and cost associated with critical
       compliance functions. Furthermore, during the 2025 filing season, the IRS used
       new identity theft filters that successfully identified and prevented issuance
-      of approximately $1 billion in fraudulent refunds across more than 84,000 tax
+      of approximately $1 billion in fraudulent refunds across more than 84,000 tax
       returns. These resource allocations reflect a strategic, data-driven approach
       to improving payment integrity while maximizing return on investment.'
     Sufficiency: 'Refundable tax credits (RTCs) present unique payment integrity challenges
@@ -859,7 +859,7 @@ ProgramSurveyData:
       data integration, and enhancing system uniformity to better support audit selections
       and taxpayer data validation. These modernization efforts are designed to standardize
       data across the enterprise, strengthen analytics and reporting, and accelerate
-      the delivery of digital services, which will ultimately improve the agency’s
+      the delivery of digital services, which will ultimately improve the agency''s
       ability to prevent and detect improper and unknown payments.
 
 
@@ -868,7 +868,7 @@ ProgramSurveyData:
       15,000 staff would be using ECM to reduce time and cost associated with critical
       compliance functions. Furthermore, during the 2025 filing season, the IRS used
       new identity theft filters that successfully identified and prevented issuance
-      of approximately $1 billion in fraudulent refunds across more than 84,000 tax
+      of approximately $1 billion in fraudulent refunds across more than 84,000 tax
       returns. These resource allocations reflect a strategic, data-driven approach
       to improving payment integrity while maximizing return on investment.'
     Sufficiency: 'Refundable tax credits (RTCs) present unique payment integrity challenges
@@ -1061,7 +1061,7 @@ ProgramSurveyData:
   - Agency: TREASURY
     Answer: The Internal Revenue Service US Coronavirus Payments was determined to
       be susceptible to significant improper payments for the fiscal year 2021 Office
-      of Management and Budget’s (OMB) Circular A-123, Appendix C assessment period.
+      of Management and Budget's (OMB) Circular A-123, Appendix C assessment period.
       In August 2022 Treasury determined that due to the short-term nature of the
       COVID-19 pandemic relief programs, quantifying the amount and rate of improper
       payments, assessing the root cause, and developing corrective action plans to
@@ -1087,7 +1087,7 @@ ProgramSurveyData:
   - Agency: TREASURY
     Answer: 'The Internal Revenue Service (IRS) US Coronavirus Refundable Credits
       was determined to be susceptible to significant improper payments for the fiscal
-      year (FY) 2021 Office of Management and Budget’s (OMB) Circular A-123, Appendix
+      year (FY) 2021 Office of Management and Budget''s (OMB) Circular A-123, Appendix
       C assessment period. In August 2022 Treasury determined that due to the short-term
       nature of the COVID-19 pandemic relief programs, quantifying the amount and
       rate of improper payments, assessing the root cause, and developing corrective
