@@ -144,8 +144,8 @@ Data_By_Year:
     Beginning in FY 2026, all agencies must adopt the new Senior Executive Service
     (SES) performance plans established by the U.S. Office of Personnel Management
     pursuant to the January 20, 2025, Presidential Memorandum, Restoring Accountability
-    for Career Senior Executives. The highest-weighted element, “Faithful Administration
-    of the Law and the President’s Policies,” reinforces executive accountability
+    for Career Senior Executives. The highest-weighted element, "Faithful Administration
+    of the Law and the President''s Policies," reinforces executive accountability
     for achieving Department of War (DoW) priorities.
 
 
@@ -183,7 +183,7 @@ Data_By_Year:
   Overpayment_Combined_Mitigations_Taken: Change Process, Training
   Payment_Accuracy_Rate: 99.8905076174567
   Program_Design_or_Structural_Issue: 5.7
-  Resources_Requested_For_IP: 'The Military Retirement – Retired Pay program maintains
+  Resources_Requested_For_IP: 'The Military Retirement - Retired Pay program maintains
     the operational infrastructure, robust internal controls, and data validation
     capabilities necessary to systematically reduce improper payments and sustain
     long-term payment integrity. Current budgetary allocations fully support all planned

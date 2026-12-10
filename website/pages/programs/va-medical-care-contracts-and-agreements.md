@@ -195,12 +195,12 @@ Data_By_Year:
     Mitigation_Strategy: atp4_1
   Agency_Needs_Satisfied: 'VA has not determined a tolerable rate due to all requirements
     for establishing a tolerable rate not yet being met. In March 2023, GAO acknowledged
-    VA’s substantial reduction in improper and unknown payments using effective mitigation
+    VA''s substantial reduction in improper and unknown payments using effective mitigation
     strategies and corrective actions (GAO-23-106285, IMPROPER PAYMENTS: Fiscal Year
     2022 Estimates and Opportunities for Improvement). VA continues to prioritize
     implementing appropriate corrective actions and mitigation strategies and has
     adequate funding to implement improvements planned to internal controls, human
-    capital, information systems and other infrastructure, as needed, over VA’s payment
+    capital, information systems and other infrastructure, as needed, over VA''s payment
     processing and procurement systems to continue reducing improper and unknown payments.
     VA will establish a tolerable rate if all applicable requirements are met.'
   Confidence_Level: 95% to <100%
@@ -436,13 +436,13 @@ Data_By_Year:
     Mitigation_Strategy: atp4_1
   Agency_Needs_Satisfied: 'VA has not determined a tolerable rate due to all requirements
     for establishing a tolerable rate not yet being met. In March 2023, the Government
-    Accountability Office acknowledged VA’s substantial reduction in improper and
+    Accountability Office acknowledged VA''s substantial reduction in improper and
     unknown payments using effective mitigation strategies and corrective actions
     (GAO-23-106285, IMPROPER PAYMENTS: Fiscal Year 2022 Estimates and Opportunities
     for Improvement). VA continues to prioritize implementing appropriate corrective
     actions and mitigation strategies and has adequate funding to implement improvements
     planned to internal controls, human capital, information systems and other infrastructure,
-    as needed, over VA’s payment processing and procurement systems to continue reducing
+    as needed, over VA''s payment processing and procurement systems to continue reducing
     improper and unknown payments. VA is still actively reducing improper and unknown
     payments within its existing budget authority. VA considers the reduction of improper
     and unknown payments a critical part of its financial stewardship efforts.'
@@ -557,11 +557,11 @@ Data_By_Year:
     VA executive managers and program personnel will be focused on prevention and
     recovery of overpayments as appropriate. This will include various mitigation
     strategies such as change process. These actions address the root causes of errors
-    found in FY 2024 payment integrity testing. VA’s executive managers to include
+    found in FY 2024 payment integrity testing. VA's executive managers to include
     the Executive Director of Acquisition and program personnel will be held accountable
     through annual performance criteria contained within their performance plans.
     Performance criteria will be unique to and inclusive of all their duties. Depending
-    on each employees’ responsibilities, duties can include preventing improper and
+    on each employees' responsibilities, duties can include preventing improper and
     unknown payments through effective internal controls, recovering overpayments
     if appropriate, and implementing remediation efforts for known causes of improper
     and unknown payments. State and local governments are not involved in the execution
@@ -702,7 +702,7 @@ Data_By_Year:
     actions and mitigation strategies and has adequate funding to implement improvements
 
     planned to internal controls, human capital, information systems and other infrastructure,
-    as needed, over VA’s payment processing and procurement
+    as needed, over VA''s payment processing and procurement
 
     systems to continue reducing improper and unknown payments. VA is still actively
     reducing improper and unknown payments within its existing budget
@@ -720,10 +720,10 @@ Data_By_Year:
     cause based on a set benchmark. The annual effectiveness review process allows
     VA to create or update actions as necessary to ensure continued progress in the
     remediation of improper and unknown payments. If areas for improvement are identified,
-    VA conducts a root cause analysis to refine the program’s mitigation strategies
-    to ensure they addressed and reduced root cause(s) of error. VA’s process for
+    VA conducts a root cause analysis to refine the program's mitigation strategies
+    to ensure they addressed and reduced root cause(s) of error. VA's process for
     development of corrective actions and mitigation strategies ensures the severity
-    of the error is considered and the action is adequate. VA’s corrective actions
+    of the error is considered and the action is adequate. VA's corrective actions
     and mitigation strategies have been evaluated by the Office of Inspector General
     during their FY 2025 annual audit and determined reasonable with no recommendations
     for improvement.
@@ -767,7 +767,7 @@ Data_By_Year:
     within the agency. The results for the Medical Care Contracts and Agreements program
     indicated that of the three actions assessed, two were effective and one was ineffective.
     If improvements could be made, VA conducted a root cause analysis to refine the
-    program’s mitigation strategies to ensure they address and reduce root cause(s)
+    program's mitigation strategies to ensure they address and reduce root cause(s)
     of error. For FY 2025, the Medical Care Contracts and Agreements program errors
     increased in all cause categories and the program experienced a $96.59 million
     increase in outlays. VA has enhanced the sampling and estimation plan to gain
@@ -813,13 +813,13 @@ Data_By_Year:
     recovery of overpayments as appropriate. This will include the mitigation strategy
     change process. These actions address the root causes of errors found
 
-    in FY 2025 payment integrity testing. VA’s executive managers to include the Executive
-    Director, VHA Office of Acquisitions and program personnel will
+    in FY 2025 payment integrity testing. VA''s executive managers to include the
+    Executive Director, VHA Office of Acquisitions and program personnel will
 
     be held accountable through annual performance criteria contained within their
     performance plans. Performance criteria will be unique to and inclusive of
 
-    all their duties. Depending on each employees’ responsibilities, duties can include
+    all their duties. Depending on each employees'' responsibilities, duties can include
     preventing improper and unknown payments through effective internal
 
     controls, recovering overpayments if appropriate, and implementing remediation
@@ -920,7 +920,7 @@ Data_By_Year:
     and unknown payments. In FY 2026, VA reduced improper and unknown payments in
     the Medical Care Contracts and Agreements program by $34.36 million or 2.85%.
     VA has the systems and infrastructure to support timely notification and remediation
-    of contract‑related payment errors, helping reduce improper and unknown payments.
+    of contract-related payment errors, helping reduce improper and unknown payments.
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: 'VA updates corrective action
     plans annually based on testing results, and no less than quarterly, to ensure
@@ -933,11 +933,11 @@ Data_By_Year:
     benchmark. The annual effectiveness review process allows VA to create or update
     actions as necessary to ensure continued progress in the remediation of improper
     and unknown payments. If areas for improvement are identified, VA conducts a root
-    cause analysis to refine the program’s mitigation strategies to ensure they addressed
+    cause analysis to refine the program''s mitigation strategies to ensure they addressed
     and reduced root causes of error.
 
 
-    VA conducted a corrective action plan effectiveness review of the program’s FY
+    VA conducted a corrective action plan effectiveness review of the program''s FY
     2024 corrective action plan using FY 2025 test results. The review concluded that
     the overall FY 2024 corrective action plan was ineffective. The overall error
     rate increased from 2.28% to 6.37% in FY 2025, the program did not meet its intended
@@ -1057,7 +1057,7 @@ Data_By_Year:
     \ and maintaining internal controls or identifying and recovering overpayments.\
     \ Payment integrity functions are dispersed geographically across the continental\
     \ United States as well as outside the Continental United States and extend well\
-    \ beyond VA’s finance employees. For example, Contracting Officer Representatives\
+    \ beyond VA's finance employees. For example, Contracting Officer Representatives\
     \ responsible for validating invoices match contract prices are found throughout\
     \ VA offices and programs, with many performing these functions as other duties\
     \ as assigned.\n\nVA actively monitors the progress programs made in improving\
@@ -1072,7 +1072,7 @@ Data_By_Year:
     \ testing results and corrective actions in regularly scheduled meetings with\
     \ programs executive managers and/or staff as well as formal effectiveness reviews\
     \ in accordance with VA Financial Policy. In July 2026, the Government Accountability\
-    \ Office evaluated VA’s process of evaluating effectiveness using established\
+    \ Office evaluated VA's process of evaluating effectiveness using established\
     \ benchmarks and found no deficiencies or areas of improvement. These measures\
     \ ensure that payment integrity remains a visible and prioritized responsibility\
     \ among management and staff throughout the agency. \n\nState and local governments\

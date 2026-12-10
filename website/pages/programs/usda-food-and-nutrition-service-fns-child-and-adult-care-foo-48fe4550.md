@@ -61,7 +61,7 @@ Data_By_Year:
   Outlays_Current_Year_Plus_1_Amount: 340
   Payment_Accuracy_Rate: 99.92967133992185
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: 'Child Nutrition (CN) Training and Technical Assistance—An
+  Resources_Requested_For_IP: 'Child Nutrition (CN) Training and Technical Assistance-An
     increase of $7,284,000 for Training and Technical Assistance ($34,214,000 enacted
     in FY 2021).
 
@@ -69,11 +69,11 @@ Data_By_Year:
     States properly administer the Child Nutrition Programs and to ensure States are
     equipped to identify and prevent fraud and abuse. A change of $284,000 reflects
     increases to state and local index trends. An additional $7 million increase is
-    for three current law proposals. CN Payment Accuracy—An increase of $229,000 for
-    CN Payment Accuracy ($11,427,000 enacted in FY 2021).  This funding supports FNS’
+    for three current law proposals. CN Payment Accuracy-An increase of $229,000 for
+    CN Payment Accuracy ($11,427,000 enacted in FY 2021).  This funding supports FNS''
     robust Federal oversight, monitoring and technical assistance, which are essential
     to the identification, prevention and resolution of erroneous payments. The change
-    consists of $229,000 to match state and local index trends. CN Studies—An increase
+    consists of $229,000 to match state and local index trends. CN Studies-An increase
     of $308,000 for CN Studies ($15,299,000 enacted in FY 2021).  FNS conducts a variety
     of studies, evaluations, and related activities that respond to the needs of policy
     makers and managers and help ensure that nutrition assistance programs achieve
@@ -195,8 +195,8 @@ Data_By_Year:
     for the entire Fiscal Year (FY) 2022. During FY 2023, FNS undertook and planned
     the following activities to mitigate CACFP improper payments: 1) State agencies
     must offer training to sponsors each year prior to the annual sponsor application
-    period. The training covers the sponsoring organization’s responsibilities and
-    the site supervisor’s responsibilities. Every sponsoring organization must send
+    period. The training covers the sponsoring organization''s responsibilities and
+    the site supervisor''s responsibilities. Every sponsoring organization must send
     key staff members (including directors) to that State agency training in order
     to be eligible to participate in the program. As a condition of approval to participate,
     and as part of their program agreement with the State agency, sponsoring organizations
@@ -233,7 +233,7 @@ Data_By_Year:
     \ Child Nutrition Programs (CNPs) and to ensure States are equipped to identify\
     \ and prevent fraud and abuse. A change of $808,000 is due to pay cost and a change\
     \ of $974,000 reflects increases to state and local index trends. \nAn additional\
-    \ $10 million increase is for three current law proposals:\n• The first current\
+    \ $10 million increase is for three current law proposals:\n- The first current\
     \ law proposal increases funding by $3 million for Child Nutrition Customer Service\
     \ and Integration. While FNS provides tools, training, and resources to help state\
     \ and local operators deliver specific programs, both within and beyond FNS. Because\
@@ -241,31 +241,32 @@ Data_By_Year:
     \ with the SNAP, Special Supplemental Nutrition Program for Women, Infants, and\
     \ Children (WIC) and Nutrition Program Administration (NPA) accounts. The full\
     \ proposal can be referenced for more detail under the NPA section of this document.\
-    \ \n• The second proposal is for $6 million for FNS to restore the ability to\
+    \ \n- The second proposal is for $6 million for FNS to restore the ability to\
     \ provide timely program technical support. This proposal addresses ability to\
     \ better respond to state and local policy and operational issues and questions.\
-    \ Please refer to the “Restore FNS’ Ability to Provide Timely Program Technical\
-    \ Support” current law proposal for more details. \n• The third proposal is for\
+    \ Please refer to the \"Restore FNS' Ability to Provide Timely Program Technical\
+    \ Support\" current law proposal for more details. \n- The third proposal is for\
     \ $1 million and is for more dedicated grants management and contract resources.\
     \ Currently FNS manages 700 active CNP grants and expects to award another $100\
     \ million in new grants to States, tribes, schools and districts, non-profit organizations,\
-    \ and agricultural producers in \nFY 2023. The proposal, entitled, “Provide Dedicated\
+    \ and agricultural producers in \nFY 2023. The proposal, entitled, \"Provide Dedicated\
     \ Staff for Development, Management and Oversight of Program Specific Grant Programs\
-    \ and Procurements” addresses this need and can be referenced further within this\
-    \ document.    \n\n(15) An increase of $5,706,000 for Child Nutrition (CN) Studies\
-    \ ($15,299,000 estimated in FY 2022). FNS conducts a variety of studies, evaluations,\
-    \ and related activities that respond to the needs of policy makers and managers\
-    \ and help ensure that nutrition assistance programs achieve their goals effectively.\
-    \ This line supports the critical evaluations needed for the CNP, including the\
-    \ federal staff needed to oversee this vital work. The change consists of $87,000\
-    \ for pay costs, $619,000 to match state and local index trends, and $5 million\
-    \ for a current law proposal titled, “Feasibility study for a national system\
-    \ for State reviews of CNPs,” to complete a feasibility study for a national system\
-    \ for State reviews of CNPs. \n\n(16) An increase of $888,000 for CN Payment Accuracy\
-    \ ($11,427,000 estimated in FY 2022). This funding supports FNS’ robust Federal\
-    \ oversight, monitoring and technical assistance, which are essential to the identification,\
-    \ prevention and resolution of erroneous payments. The increase consists of $462,000\
-    \ to match state and local index trends and $426,000 due to pay cost."
+    \ and Procurements\" addresses this need and can be referenced further within\
+    \ this document.    \n\n(15) An increase of $5,706,000 for Child Nutrition (CN)\
+    \ Studies ($15,299,000 estimated in FY 2022). FNS conducts a variety of studies,\
+    \ evaluations, and related activities that respond to the needs of policy makers\
+    \ and managers and help ensure that nutrition assistance programs achieve their\
+    \ goals effectively. This line supports the critical evaluations needed for the\
+    \ CNP, including the federal staff needed to oversee this vital work. The change\
+    \ consists of $87,000 for pay costs, $619,000 to match state and local index trends,\
+    \ and $5 million for a current law proposal titled, \"Feasibility study for a\
+    \ national system for State reviews of CNPs,\" to complete a feasibility study\
+    \ for a national system for State reviews of CNPs. \n\n(16) An increase of $888,000\
+    \ for CN Payment Accuracy ($11,427,000 estimated in FY 2022). This funding supports\
+    \ FNS' robust Federal oversight, monitoring and technical assistance, which are\
+    \ essential to the identification, prevention and resolution of erroneous payments.\
+    \ The increase consists of $462,000 to match state and local index trends and\
+    \ $426,000 due to pay cost."
   Start_Date: 01/2015
   Technical_IP_Amount: '0.00'
   Tolerable_Rate_Not_Determined_Reason: Food and Nutrition Service (FNS) is committed
@@ -328,7 +329,7 @@ Data_By_Year:
       \ The study is pending publication. In addition, FNS has continued to invest\
       \ in the identification of a feasible method for assessing meal claiming error\
       \ in family daycare homes. \nChild Nutrition (CN) Program Integrity Rule \n\
-      FNS expects the rule’s provisions to strengthen the administration of CN programs,\
+      FNS expects the rule's provisions to strengthen the administration of CN programs,\
       \ at all levels, through enhanced oversight and enforcement tools designed to\
       \ help FNS and State administering agencies to reduce program error of all types,\
       \ resulting in more efficient operations and improved compliance with program\
@@ -354,7 +355,7 @@ Data_By_Year:
       \ Child and Adult Care Food Program (CACFP) and the Summer Food Service Program\
       \ (SFSP) in a Proposed Rule. After the Proposed Rule was published in February\
       \ 2024, FNS hosted webinars and presentations at conferences attended by stakeholders.\
-      \ The Proposed Rule’s public comment period ended May 21, 2024. At that point\
+      \ The Proposed Rule's public comment period ended May 21, 2024. At that point\
       \ FNS assessed the comments on the proposed rule and began drafting a Final\
       \ Rule. In addition, FNS began work on a companion application designed to help\
       \ State agency users apply the SD process when evaluating the performance of\
@@ -362,7 +363,7 @@ Data_By_Year:
       \ SD process and provide a user-friendly method for accurately implementing\
       \ the process. This will improve our method for identifying and ultimately addressing\
       \ SDs in CACFP.\n\nChild Nutrition (CN) Program Integrity Rule \nFNS expects\
-      \ the rule’s provisions to strengthen the administration of CN programs, at\
+      \ the rule's provisions to strengthen the administration of CN programs, at\
       \ all levels, through enhanced oversight and enforcement tools designed to help\
       \ FNS and state administering agencies to reduce program error of all types,\
       \ resulting in more efficient operations and improved compliance with program\
@@ -429,7 +430,7 @@ Data_By_Year:
     \ Improper Payment (IP) estimates in CACFP centers. The study is pending publication.\
     \ In addition, FNS has continued to invest in the identification of a feasible\
     \ method for assessing meal claiming error in family daycare homes. \n\nCN Program\
-    \ Integrity Rule \nFNS expects the rule’s provisions to strengthen the administration\
+    \ Integrity Rule \nFNS expects the rule's provisions to strengthen the administration\
     \ of CN programs, at all levels, through enhanced oversight and enforcement tools\
     \ designed to help FNS and State administering agencies to reduce program error\
     \ of all types, resulting in more efficient operations and improved compliance\
@@ -535,7 +536,7 @@ Data_By_Year:
     \ Nutrition (CN) Payment Accuracy and Training and Technical Assistance budget\
     \ lines. The next current law proposal is for $10 million and 16 staff to support\
     \ the 2024 Current Law Re-proposal: Increase Training and Technical Assistance,\
-    \ which enhances the Food and Nutrition Service’s ability to provide critical\
+    \ which enhances the Food and Nutrition Service's ability to provide critical\
     \ training, technical assistance, and oversight to ensure program integrity and\
     \ compliance with Federal law and regulations for CN in both national and regional\
     \ offices. The fourth current law proposal for $2 million is to support the 2024\
@@ -551,7 +552,7 @@ Data_By_Year:
     \ $2 million for the 2025 Current Law Proposal: Research on the U.S. Territories.\
     \ The remaining increase is due to inflation and 2025 pay cost.\n\nAn increase\
     \ of $9,248,000 and 28 FTE in CN Payment Accuracy ($12,315,000 and 72 FTE available\
-    \ in 2024).\nThis funding supports FNS’s robust Federal oversight, monitoring,\
+    \ in 2024).\nThis funding supports FNS's robust Federal oversight, monitoring,\
     \ and technical assistance, which are essential to the identification, prevention,\
     \ and resolution of erroneous payments. This includes a total of $8.2 million\
     \ for current law proposals: $4 million and 20 staff to support the 2025 Current\

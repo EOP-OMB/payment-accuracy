@@ -8,7 +8,7 @@ Data_By_Year:
     \ provide reasonable assurance that our internal controls over improper payments\
     \ are in place and operating effectively.\n\nAs part of our internal control environment,\
     \ we have a well-established, agency-wide management control program as required\
-    \ by the Federal Managers’ Financial Integrity Act.\n\nWe established the Improper\
+    \ by the Federal Managers' Financial Integrity Act.\n\nWe established the Improper\
     \ Payments Oversight Board, consisting of senior executive membership, to ensure\
     \ that we are focusing on improper payment prevention, formulating clear and innovative\
     \ strategies, and driving timely results agency-wide.\n\nHuman Capital:  Our program\
@@ -32,12 +32,12 @@ Data_By_Year:
     \ modernization and efforts that enable technology to provide tangible benefits\
     \ to our customers.\n\nOther Infrastructure:  Cybersecurity is vital to protecting\
     \ the personally identifiable information of everyone we serve.  Maintaining the\
-    \ public’s trust in our ability to protect sensitive data housed in our systems\
+    \ public's trust in our ability to protect sensitive data housed in our systems\
     \ requires advanced cybersecurity controls, constant assessment of the threat\
     \ landscape, and continual improvements and enhancements of our cybersecurity\
     \ program.  Our cybersecurity program uses a risk-based approach to balance protection\
     \ and productivity and focuses on continuous improvement.  We are expanding our\
-    \ cybersecurity program in support of Executive Order 14028, Improving the Nation’s\
+    \ cybersecurity program in support of Executive Order 14028, Improving the Nation's\
     \ Cybersecurity, and Office of Management and Budget (OMB) Memorandum 22-09, Moving\
     \ the U.S. Government Toward Zero Trust Cybersecurity Principles.  In addition,\
     \ we are strengthening our digital identity processes to comply with the Creating\
@@ -115,7 +115,7 @@ Data_By_Year:
   Program_Additional_Information: We have no additional program level payment integrity
     related information to provide.
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The fiscal year 2023 President’s Budget included resources
+  Resources_Requested_For_IP: The fiscal year 2023 President's Budget included resources
     for internal controls to maintain our level of improper payments.  As part of
     our stewardship responsibilities and our efforts to reduce improper payments,
     we also requested funding for program integrity activities.  Many of the tools
@@ -137,7 +137,7 @@ Data_By_Year:
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '1523.28981446'
     Overpayments_Within_Control_Why: Old-Age, Survivors, and Disability Insurance
-      overpayments within the agency’s control occur when the beneficiary or third-party
+      overpayments within the agency's control occur when the beneficiary or third-party
       provided data/information that we requested and was necessary to accurately
       compute the benefit amount, but we failed to use the data/information needed
       to validate the payment accuracy prior to making a payment.
@@ -200,8 +200,8 @@ Data_By_Year:
       To address improper payments caused by failure to access data or information
       needed, we developed the Technician Experience Dashboard (TED).  TED is our
       enterprise customer relationship management solution that will provide a single
-      location for information about our customers’ interactions with the agency to
-      make it easier for our employees to help the public and increases efficiency
+      location for information about our customers'' interactions with the agency
+      to make it easier for our employees to help the public and increases efficiency
       and accuracy, improving the overall customer experience.  In fiscal year (FY)
       2023, TED added Registration and Customer Support, Upload Document workflows,
       and made general improvements to the application.  In June 2023, TED became
@@ -211,9 +211,9 @@ Data_By_Year:
 
       To address improper payments caused by failure to access data or information
       needed, we developed processes using UIPath software.  In fiscal year (FY) 2021,
-      we pursued a contract with UIPath software, to create automated “robotic” programs
+      we pursued a contract with UIPath software, to create automated "robotic" programs
       that will perform routine or repetitive tasks.  Robotic Processing Automation
-      (RPA), or “BOTs,” are available to Processing Center technicians to assist with
+      (RPA), or "BOTs," are available to Processing Center technicians to assist with
       processing manual awards or post-entitlement actions.  Since January 2021, six
       BOTs have been created and placed into production.  Use of the BOTs reduces
       keystrokes and manual coding and detects exceptions and alerts before they occur.  In
@@ -296,7 +296,7 @@ Data_By_Year:
 
       To address improper payments caused by failure to access data or information
       needed, we developed a data exchange for the Federal Employment Compensation
-      Act Data.  The Federal Employment Compensation Act (FECA) workers’ compensation
+      Act Data.  The Federal Employment Compensation Act (FECA) workers'' compensation
       program, which is administered by the Department of Labor (DOL), provides coverage
       to three million Federal and Postal workers.  Receipt of FECA benefits can offset
       Old-Age, Survivors, and Disability Insurance benefits.  SSA and DOL have agreed
@@ -374,8 +374,8 @@ Data_By_Year:
       To address improper payments caused by failure to access data or information
       needed, we developed the Technician Experience Dashboard (TED).  TED is our
       enterprise customer relationship management solution that will provide a single
-      location for information about our customers’ interactions with the agency to
-      make it easier for our employees to help the public and increases efficiency
+      location for information about our customers'' interactions with the agency
+      to make it easier for our employees to help the public and increases efficiency
       and accuracy, improving the overall customer experience.  In fiscal year (FY)
       2023, TED added Registration and Customer Support, Upload Document workflows,
       and made general improvements to the application.  In June 2023, TED became
@@ -385,9 +385,9 @@ Data_By_Year:
 
       To address improper payments caused by failure to access data or information
       needed, we developed processes using UIPath software.  In fiscal year (FY) 2021,
-      we pursued a contract with UIPath software, to create automated “robotic” programs
+      we pursued a contract with UIPath software, to create automated "robotic" programs
       that will perform routine or repetitive tasks.  Robotic Processing Automation
-      (RPA), or “BOTs,” are available to Processing Center technicians to assist with
+      (RPA), or "BOTs," are available to Processing Center technicians to assist with
       processing manual awards or post-entitlement actions.  Since January 2021, six
       BOTs have been created and placed into production.  Use of the BOTs reduces
       keystrokes and manual coding and detects exceptions and alerts before they occur.  In
@@ -473,7 +473,7 @@ Data_By_Year:
 
       To address improper payments caused by failure to access data or information
       needed, we developed a data exchange for the Federal Employment Compensation
-      Act Data.  The Federal Employment Compensation Act (FECA) workers’ compensation
+      Act Data.  The Federal Employment Compensation Act (FECA) workers'' compensation
       program, which is administered by the Department of Labor (DOL), provides coverage
       to three million Federal and Postal workers.  Receipt of FECA benefits can offset
       Old-Age, Survivors, and Disability Insurance benefits.  SSA and DOL have agreed
@@ -529,9 +529,9 @@ Data_By_Year:
       less than the SSI federal benefit rate.  Based on these findings, we mailed
       approximately 200,000 letters to beneficiaries potentially eligible for SSI,
       with a focus on the aged and limited English proficiency population.  The preliminary
-      mailing occurred December 2020–March 2021.  We released the remaining 1.2 million
-      mailers on a staggered schedule from June 2021–November 2021, pausing to avoid
-      increased call months, and resumed the issuance of mailers from April 2022–December
+      mailing occurred December 2020-March 2021.  We released the remaining 1.2 million
+      mailers on a staggered schedule from June 2021-November 2021, pausing to avoid
+      increased call months, and resumed the issuance of mailers from April 2022-December
       2022.  Beneficiaries who had an email registered with the agency also received
       an email.  In October 2022, we mailed out more than 19,000 notices to beneficiaries
       receiving spousal benefits who may have sufficient earnings to be eligible for
@@ -541,8 +541,8 @@ Data_By_Year:
       2023, we mailed out almost 38,000 notices to surviving spouses who are potentially
       eligible for higher retirement benefits on their own records.  We issued a reminder
       on instructions regarding the potential entitlement workload concerning disabled
-      beneficiaries who are potentially eligible for widow(er)’s insurance benefits
-      or disabled widow’s benefits.
+      beneficiaries who are potentially eligible for widow(er)''s insurance benefits
+      or disabled widow''s benefits.
 
 
       To address improper payments caused by failure to access data or information
@@ -564,7 +564,7 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
@@ -593,13 +593,13 @@ Data_By_Year:
 
 
     Other Infrastructure:  Cybersecurity is vital to protecting the personally identifiable
-    information of everyone we serve.  Maintaining the public’s trust in our ability
+    information of everyone we serve.  Maintaining the public''s trust in our ability
     to protect sensitive data housed in our systems requires advanced cybersecurity
     controls, constant assessment of the threat landscape, and continual improvements
     and enhancements of our cybersecurity program.  Our cybersecurity program uses
     a risk-based approach to balance protection and productivity and focuses on continuous
     improvement.  We are expanding our cybersecurity program in support of Executive
-    Order 14028, Improving the Nation’s Cybersecurity, and Office of Management and
+    Order 14028, Improving the Nation''s Cybersecurity, and Office of Management and
     Budget (OMB) Memorandum 22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity
     Principles.  In addition, we are strengthening our digital identity processes
     to comply with the Creating Advanced Streamlined Electronic Services for Constituents
@@ -689,7 +689,7 @@ Data_By_Year:
     \ established a team to review our overpayment policies and procedures to further\
     \ improve how we serve our customers."
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The fiscal year 2024 President’s Budget included resources
+  Resources_Requested_For_IP: The fiscal year 2024 President's Budget included resources
     for internal controls to maintain our level of improper payments.  As part of
     our stewardship responsibilities and our efforts to reduce improper payments,
     we also requested funding for program integrity activities.  Many of the tools
@@ -715,7 +715,7 @@ Data_By_Year:
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '1619.78009986'
     Overpayments_Within_Control_Why: Old-Age, Survivors, and Disability Insurance
-      overpayments within the agency’s control are caused by our failure to access
+      overpayments within the agency's control are caused by our failure to access
       data or information needed.  These overpayments occur when we have access to
       the data or information we need to accurately compute the benefit amount, but
       we failed to use the data or information provided to validate the payment accuracy
@@ -874,7 +874,7 @@ Data_By_Year:
       \ payments caused by failure to access data or information needed, we developed\
       \ the Technician Experience Dashboard (TED).  TED is our enterprise customer\
       \ relationship management solution that will provide a single location for information\
-      \ about our customers’ interactions with the agency to make it easier for our\
+      \ about our customers' interactions with the agency to make it easier for our\
       \ employees to help the public and increases efficiency and accuracy, improving\
       \ the overall customer experience.  In FY 2023, TED added Registration and Customer\
       \ Support, Upload Document workflows, and made general improvements to the application.\
@@ -891,19 +891,19 @@ Data_By_Year:
       \ facing portion of Visitor Intake Process Rewrite is planned for late FY 2025.\
       \  \n\nTo address improper payments caused by failure to access data or information\
       \ needed, we developed processes using UIPath software.  In FY 2021, we pursued\
-      \ a contract with UIPath software, to create automated “robotic” programs that\
-      \ will perform routine or repetitive tasks.  Robotic Processing Automation (RPA),\
-      \ or “BOTs,” are available to Processing Center technicians to assist with processing\
-      \ manual awards or post-entitlement actions.  Since January 2021, several BOTs\
-      \ have been created and placed into production.  In FY 2024, we added a BOT\
-      \ utilized by headquarters analysts, that helped reduce stale Registration,\
-      \ Appointment and Services for Representatives (RASR) appointments.  Technicians\
-      \ are able to use the BOT to review and terminate stale appointments in the\
-      \ RASR database.  Use of BOTs reduces keystrokes and manual coding and detects\
-      \ exceptions and alerts before they occur.  In FY 2025, we plan to enhance the\
-      \ existing RPA scripts and identify opportunities to automate computations and\
-      \ inputs to reduce input errors.  We are making a long-term investment in robotics\
-      \ technology using the software to improve business processes and eliminate\
+      \ a contract with UIPath software, to create automated \"robotic\" programs\
+      \ that will perform routine or repetitive tasks.  Robotic Processing Automation\
+      \ (RPA), or \"BOTs,\" are available to Processing Center technicians to assist\
+      \ with processing manual awards or post-entitlement actions.  Since January\
+      \ 2021, several BOTs have been created and placed into production.  In FY 2024,\
+      \ we added a BOT utilized by headquarters analysts, that helped reduce stale\
+      \ Registration, Appointment and Services for Representatives (RASR) appointments.\
+      \  Technicians are able to use the BOT to review and terminate stale appointments\
+      \ in the RASR database.  Use of BOTs reduces keystrokes and manual coding and\
+      \ detects exceptions and alerts before they occur.  In FY 2025, we plan to enhance\
+      \ the existing RPA scripts and identify opportunities to automate computations\
+      \ and inputs to reduce input errors.  We are making a long-term investment in\
+      \ robotics technology using the software to improve business processes and eliminate\
       \ manual actions.  \n\nTo address improper payments caused by inability to access\
       \ data or information needed, we developed a tool to submit and sign documents\
       \ electronically.  In July 2023, we released the Upload Documents service into\
@@ -935,8 +935,8 @@ Data_By_Year:
       \ access the data or information needed, we inform Old-Age, Survivors, and Disability\
       \ Insurance beneficiaries about their reporting responsibilities.  To determine\
       \ whether a beneficiary meets the Marital Status eligibility criteria, we must\
-      \ evaluate a beneficiary’s state of being unmarried, married, divorced, or widowed.\
-      \  Entitlement to some categories of benefits is impacted by the beneficiary’s\
+      \ evaluate a beneficiary's state of being unmarried, married, divorced, or widowed.\
+      \  Entitlement to some categories of benefits is impacted by the beneficiary's\
       \ marital status, so we rely on beneficiaries to report changes in their marital\
       \ status.  Section 826 of the Bipartisan Budget Act of 2015 required the Commissioner\
       \ to establish and implement a system permitting Disability Insurance (DI) beneficiaries\
@@ -974,7 +974,7 @@ Data_By_Year:
       \ in self-reporting information that impacts benefit payments.  We are currently\
       \ updating the Work Activity Report (SSA-821), to make it more understandable\
       \ and more likely to be completed by applicants and beneficiaries.  We use form\
-      \ SSA-821 to collect information about applicant and beneficiary’s work, applicable\
+      \ SSA-821 to collect information about applicant and beneficiary's work, applicable\
       \ work incentives, and non-work-related pay.  It allows us to make accurate\
       \ decisions as to whether beneficiaries are performing Substantial Gainful Activity.\
       \  In addition, we developed a Work Incentive Notice pilot for increasing completion\
@@ -1041,7 +1041,7 @@ Data_By_Year:
       \ and completeness of our death data.  \n\nTo address improper payments caused\
       \ by inability to access the data or information needed, and failure to access\
       \ data or information needed, we developed a data exchange for the Federal Employment\
-      \ Compensation Act Data.  The Federal Employment Compensation Act (FECA) workers’\
+      \ Compensation Act Data.  The Federal Employment Compensation Act (FECA) workers'\
       \ compensation program, which is administered by the Department of Labor (DOL),\
       \ provides coverage to three million Federal and Postal workers.  Receipt of\
       \ FECA benefits can offset Old-Age, Survivors, and Disability Insurance (OASDI)\
@@ -1062,7 +1062,7 @@ Data_By_Year:
       \ payroll data providers authorized by section 824 of the Bipartisan Budget\
       \ Act of 2015, now referred to as the Payroll Information Exchange (PIE).  In\
       \ February 2024, we published a Notice of Proposed Rulemaking (NPRM) describing\
-      \ the agency’s plans for accessing and using information from payroll data providers\
+      \ the agency's plans for accessing and using information from payroll data providers\
       \ to reduce improper payments (overpayments and underpayments), which improves\
       \ service to customers.  The public comment period closed on April 15, 2024.\
       \  We are carefully considering the comments as we draft the final rule, which\
@@ -1111,15 +1111,15 @@ Data_By_Year:
       \ potentially be eligible for higher retirement benefits on their own records.\
       \  In April 2024, we issued a policy reminder to technicians to review cases\
       \ carefully to determine whether retroactivity is applicable for surviving spouse\
-      \ benefits.  We also developed a “Potential Entitlements” Tactical Plan to educate\
-      \ people who may be eligible for Social Security benefits, particularly Survivors’\
-      \ benefits and Supplemental Security Income.  It also includes targeted outreach\
-      \ by providing materials to third parties and our regional communications staffs.\
-      \  We also conducted a longitudinal study on mailers in fiscal year (FY) 2024.\
-      \  The draft is currently in the review/clearance process.  Communications tactics\
-      \ from our Tactical Plan will continue through calendar year 2024.  \n\nTo address\
-      \ improper payments caused by failure to access data or information needed,\
-      \ we look for Old-Age, Survivors, and Disability Insurance (OASDI) beneficiaries\
+      \ benefits.  We also developed a \"Potential Entitlements\" Tactical Plan to\
+      \ educate people who may be eligible for Social Security benefits, particularly\
+      \ Survivors' benefits and Supplemental Security Income.  It also includes targeted\
+      \ outreach by providing materials to third parties and our regional communications\
+      \ staffs.  We also conducted a longitudinal study on mailers in fiscal year\
+      \ (FY) 2024.  The draft is currently in the review/clearance process.  Communications\
+      \ tactics from our Tactical Plan will continue through calendar year 2024. \
+      \ \n\nTo address improper payments caused by failure to access data or information\
+      \ needed, we look for Old-Age, Survivors, and Disability Insurance (OASDI) beneficiaries\
       \ who are working and it may affect their eligibility to receive OASDI benefits.\
       \  WorkSmart is a tool that identifies Disability Insurance beneficiaries whose\
       \ earnings put them at risk for being overpaid.  We created the WorkSmart project\
@@ -1185,7 +1185,7 @@ Data_By_Year:
       \ payments caused by failure to access data or information needed, we developed\
       \ the Technician Experience Dashboard (TED).  TED is our enterprise customer\
       \ relationship management solution that will provide a single location for information\
-      \ about our customers’ interactions with the agency to make it easier for our\
+      \ about our customers' interactions with the agency to make it easier for our\
       \ employees to help the public and increases efficiency and accuracy, improving\
       \ the overall customer experience.  In FY 2023, TED added Registration and Customer\
       \ Support, Upload Document workflows, and made general improvements to the application.\
@@ -1202,19 +1202,19 @@ Data_By_Year:
       \ facing portion of Visitor Intake Process Rewrite is planned for late FY 2025.\
       \  \n\nTo address improper payments caused by failure to access data or information\
       \ needed, we developed processes using UIPath software.  In FY 2021, we pursued\
-      \ a contract with UIPath software, to create automated “robotic” programs that\
-      \ will perform routine or repetitive tasks.  Robotic Processing Automation (RPA),\
-      \ or “BOTs,” are available to Processing Center technicians to assist with processing\
-      \ manual awards or post-entitlement actions.  Since January 2021, several BOTs\
-      \ have been created and placed into production.  In FY 2024, we added a BOT\
-      \ utilized by headquarters analysts, that helped reduce stale Registration,\
-      \ Appointment and Services for Representatives (RASR) appointments.  Technicians\
-      \ are able to use the BOT to review and terminate stale appointments in the\
-      \ RASR database.  Use of BOTs reduces keystrokes and manual coding and detects\
-      \ exceptions and alerts before they occur.  In FY 2025, we plan to enhance the\
-      \ existing RPA scripts and identify opportunities to automate computations and\
-      \ inputs to reduce input errors.  We are making a long-term investment in robotics\
-      \ technology using the software to improve business processes and eliminate\
+      \ a contract with UIPath software, to create automated \"robotic\" programs\
+      \ that will perform routine or repetitive tasks.  Robotic Processing Automation\
+      \ (RPA), or \"BOTs,\" are available to Processing Center technicians to assist\
+      \ with processing manual awards or post-entitlement actions.  Since January\
+      \ 2021, several BOTs have been created and placed into production.  In FY 2024,\
+      \ we added a BOT utilized by headquarters analysts, that helped reduce stale\
+      \ Registration, Appointment and Services for Representatives (RASR) appointments.\
+      \  Technicians are able to use the BOT to review and terminate stale appointments\
+      \ in the RASR database.  Use of BOTs reduces keystrokes and manual coding and\
+      \ detects exceptions and alerts before they occur.  In FY 2025, we plan to enhance\
+      \ the existing RPA scripts and identify opportunities to automate computations\
+      \ and inputs to reduce input errors.  We are making a long-term investment in\
+      \ robotics technology using the software to improve business processes and eliminate\
       \ manual actions.  \n\nTo address improper payments caused by inability to access\
       \ data or information needed, we developed a tool to submit and sign documents\
       \ electronically.  In July 2023, we released the Upload Documents service into\
@@ -1247,8 +1247,8 @@ Data_By_Year:
       \ access the data or information needed, we inform Old-Age, Survivors, and Disability\
       \ Insurance beneficiaries about their reporting responsibilities.  To determine\
       \ whether a beneficiary meets the Marital Status eligibility criteria, we must\
-      \ evaluate a beneficiary’s state of being unmarried, married, divorced, or widowed.\
-      \  Entitlement to some categories of benefits is impacted by the beneficiary’s\
+      \ evaluate a beneficiary's state of being unmarried, married, divorced, or widowed.\
+      \  Entitlement to some categories of benefits is impacted by the beneficiary's\
       \ marital status, so we rely on beneficiaries to report changes in their marital\
       \ status.  Section 826 of the Bipartisan Budget Act of 2015 required the Commissioner\
       \ to establish and implement a system permitting Disability Insurance (DI) beneficiaries\
@@ -1286,7 +1286,7 @@ Data_By_Year:
       \ in self-reporting information that impacts benefit payments.  We are currently\
       \ updating the Work Activity Report (SSA-821), to make it more understandable\
       \ and more likely to be completed by applicants and beneficiaries.  We use form\
-      \ SSA-821 to collect information about applicant and beneficiary’s work, applicable\
+      \ SSA-821 to collect information about applicant and beneficiary's work, applicable\
       \ work incentives, and non-work-related pay.  It allows us to make accurate\
       \ decisions as to whether beneficiaries are performing Substantial Gainful Activity.\
       \  In addition, we developed a Work Incentive Notice pilot for increasing completion\
@@ -1355,7 +1355,7 @@ Data_By_Year:
       \ and completeness of our death data.  \n\nTo address improper payments caused\
       \ by inability to access the data or information needed, and failure to access\
       \ data or information needed, we developed a data exchange for the Federal Employment\
-      \ Compensation Act Data.  The Federal Employment Compensation Act (FECA) workers’\
+      \ Compensation Act Data.  The Federal Employment Compensation Act (FECA) workers'\
       \ compensation program, which is administered by the Department of Labor (DOL),\
       \ provides coverage to three million Federal and Postal workers.  Receipt of\
       \ FECA benefits can offset Old-Age, Survivors, and Disability Insurance (OASDI)\
@@ -1376,7 +1376,7 @@ Data_By_Year:
       \ payroll data providers authorized by section 824 of the Bipartisan Budget\
       \ Act of 2015, now referred to as the Payroll Information Exchange (PIE).  In\
       \ February 2024, we published a Notice of Proposed Rulemaking (NPRM) describing\
-      \ the agency’s plans for accessing and using information from payroll data providers\
+      \ the agency's plans for accessing and using information from payroll data providers\
       \ to reduce improper payments (overpayments and underpayments), which improves\
       \ service to customers.  The public comment period closed on April 15, 2024.\
       \  We are carefully considering the comments as we draft the final rule, which\
@@ -1427,15 +1427,15 @@ Data_By_Year:
       \ potentially be eligible for higher retirement benefits on their own records.\
       \  In April 2024, we issued a policy reminder to technicians to review cases\
       \ carefully to determine whether retroactivity is applicable for surviving spouse\
-      \ benefits.  We also developed a “Potential Entitlements” Tactical Plan to educate\
-      \ people who may be eligible for Social Security benefits, particularly Survivors’\
-      \ benefits and Supplemental Security Income.  It also includes targeted outreach\
-      \ by providing materials to third parties and our regional communications staffs.\
-      \  We also conducted a longitudinal study on mailers in fiscal year (FY) 2024.\
-      \  The draft is currently in the review/clearance process.  Communications tactics\
-      \ from our Tactical Plan will continue through calendar year 2024.  \n\nTo address\
-      \ improper payments caused by failure to access data or information needed,\
-      \ we look for Old-Age, Survivors, and Disability Insurance (OASDI) beneficiaries\
+      \ benefits.  We also developed a \"Potential Entitlements\" Tactical Plan to\
+      \ educate people who may be eligible for Social Security benefits, particularly\
+      \ Survivors' benefits and Supplemental Security Income.  It also includes targeted\
+      \ outreach by providing materials to third parties and our regional communications\
+      \ staffs.  We also conducted a longitudinal study on mailers in fiscal year\
+      \ (FY) 2024.  The draft is currently in the review/clearance process.  Communications\
+      \ tactics from our Tactical Plan will continue through calendar year 2024. \
+      \ \n\nTo address improper payments caused by failure to access data or information\
+      \ needed, we look for Old-Age, Survivors, and Disability Insurance (OASDI) beneficiaries\
       \ who are working and it may affect their eligibility to receive OASDI benefits.\
       \  WorkSmart is a tool that identifies Disability Insurance beneficiaries whose\
       \ earnings put them at risk for being overpaid.  We created the WorkSmart project\
@@ -1453,7 +1453,7 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
@@ -1482,13 +1482,13 @@ Data_By_Year:
 
 
     Other Infrastructure:  Cybersecurity is vital to protecting the personally identifiable
-    information of everyone we serve.  Maintaining the public’s trust in our ability
+    information of everyone we serve.  Maintaining the public''s trust in our ability
     to protect sensitive data housed in our systems requires advanced cybersecurity
     controls, constant assessment of the threat landscape, and continual improvements
     and enhancements of our cybersecurity program.  Our cybersecurity program uses
     a risk-based approach to balance protection and productivity and focuses on continuous
     improvement.  We are expanding our cybersecurity program in support of Executive
-    Order 14028, Improving the Nation’s Cybersecurity, and Office of Management and
+    Order 14028, Improving the Nation''s Cybersecurity, and Office of Management and
     Budget Memorandum 22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity
     Principles.  In addition, we are strengthening our digital identity processes
     to comply with the Creating Advanced Streamlined Electronic Services for Constituents
@@ -1502,12 +1502,12 @@ Data_By_Year:
     flow of information from the network perimeter across the enterprise.'
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy: 'The primary cause of improper payments within the
-    agency’s control is our failure to take timely and proper actions.  The primary
-    cause of improper payments outside the agency’s control occurs when we are unable
+    agency''s control is our failure to take timely and proper actions.  The primary
+    cause of improper payments outside the agency''s control occurs when we are unable
     to access data needed to calculate a payment because the beneficiary or a third-party
     either did not provide the requested information or provided inaccurate information
     necessary to compute the accurate benefit amount.  It occurs because of beneficiaries
-    or representative payees’ failure to report changes.  For this reporting period,
+    or representative payees'' failure to report changes.  For this reporting period,
     consistent with prior years, much of the overpayments continue to be attributed
     to employment.  Therefore, to address improper payments caused by inability to
     access the data or information needed, and failure to access data or information
@@ -1523,7 +1523,7 @@ Data_By_Year:
     exchange will result in more efficient use of our limited administrative resources
     because our technicians would reduce the amount of time they spend:  manually
     requesting this information from payroll data providers and employers; manually
-    entering data into our systems from an individual’s pay records; contacting individuals;
+    entering data into our systems from an individual''s pay records; contacting individuals;
     and assisting individuals with the results of incomplete or untimely reporting.'
   Corrective_Actions_Association: 'To focus our efforts, we have a team dedicated
     to monitoring and measuring the effectiveness on the progress of improper payment
@@ -1539,7 +1539,7 @@ Data_By_Year:
     a beneficiary remains eligible for benefits.
 
 
-    For the root cause of overpayments within the agency’s control due to our failure
+    For the root cause of overpayments within the agency''s control due to our failure
     to access data or information needed, our corrective actions and strategies fall
     within several high-level categories such as automation, business process improvement
     (including program and policy simplification), and training to improve accuracy.  We
@@ -1561,7 +1561,7 @@ Data_By_Year:
 
     We plan to utilize an automated information exchange with a commercial payroll
     data provider to reduce the reliance on self-reporting of wages as our corrective
-    action for the root cause of overpayments outside the agency’s control due to
+    action for the root cause of overpayments outside the agency''s control due to
     our inability to access data or information needed.  This exchange is referred
     to as the Payroll Information Exchange.  Additionally, we are promoting timely
     wage reporting and issuing reminders on reporting responsibilities.  From October
@@ -1571,9 +1571,9 @@ Data_By_Year:
 
 
     We understand that reminders will not solve all problems related to improper payments
-    caused by root cause factors outside the agency’s control.  However, we will influence
-    change where possible by simplifying communications and the way information is
-    presented as our approach to reduce cognitive burden and improve understanding
+    caused by root cause factors outside the agency''s control.  However, we will
+    influence change where possible by simplifying communications and the way information
+    is presented as our approach to reduce cognitive burden and improve understanding
     and readability.
 
 
@@ -1581,7 +1581,7 @@ Data_By_Year:
     including medical disability reviews.
 
 
-    For improper payments within the agency’s control, we will continue to invest
+    For improper payments within the agency''s control, we will continue to invest
     in information technology modernization to provide our employees with user-friendly
     systems and tools to better serve the public.  To meet the challenges of our growing
     workloads and provide the best service possible, we will streamline our procedures
@@ -1589,7 +1589,7 @@ Data_By_Year:
     to better equip our workforce.
 
 
-    For improper payments outside the agency’s control, we are addressing the challenge
+    For improper payments outside the agency''s control, we are addressing the challenge
     of reliance on self-reporting by promoting timely wage reporting and issuing reminders
     on reporting responsibilities.  We plan to utilize an automated information exchange
     with commercial payroll data providers to reduce the reliance on self-reporting
@@ -1622,19 +1622,19 @@ Data_By_Year:
     \ action or mitigation strategy.  Additionally, we will determine the most cost-effective\
     \ strategies to remediate the underlying causes of payment errors and revise the\
     \ strategies, as needed.\n\nWe will focus on efforts to address the root cause\
-    \ of improper payments.  For improper payments outside of the agency’s control,\
+    \ of improper payments.  For improper payments outside of the agency's control,\
     \ we will continue to influence change where possible.  For improper payments\
-    \ within the agency’s control, we will pursue workflow adjustments, policy and\
+    \ within the agency's control, we will pursue workflow adjustments, policy and\
     \ notice changes, training and reminders for technicians, and automation solutions\
     \ to improve accuracy."
-  Corrective_Actions_Proportion: 'For the root cause of overpayments within the agency’s
+  Corrective_Actions_Proportion: 'For the root cause of overpayments within the agency''s
     control due to our failure to access data or information needed, our corrective
     actions and strategies fall within several high-level categories such as automation,
     business process improvement (including program and policy simplification), and
     training to improve accuracy.
 
 
-    For improper payments outside the agency’s control, we are addressing the challenge
+    For improper payments outside the agency''s control, we are addressing the challenge
     of reliance on self-reporting by promoting timely wage reporting and issuing reminders
     on reporting responsibilities.  We plan to utilize an automated information exchange
     with commercial payroll data providers to reduce the reliance on self-reporting
@@ -1689,15 +1689,15 @@ Data_By_Year:
     \ dollars and ensuring the public has confidence that we manage their tax dollars\
     \ wisely.  We demonstrate a commitment to sound management practices.  To ensure\
     \ stewardship and the efficient administration of our programs, we have established\
-    \ performance measures in our Annual Performance Plan for fiscal years (FY) 2023–2024\
-    \ to track our progress.  Under Strategic Objective 3.1 – Improve the Accuracy\
+    \ performance measures in our Annual Performance Plan for fiscal years (FY) 2023-2024\
+    \ to track our progress.  Under Strategic Objective 3.1 - Improve the Accuracy\
     \ and Administration of our Programs, there are two performance measures directly\
     \ related to reduction of improper payments:\n\n3.1a - Improve the integrity of\
     \ the Supplemental Security Income program by focusing our efforts on reducing\
     \ overpayments \n\n3.1b - Maintain a high payment accuracy rate by reducing overpayments,\
     \ in the Old-Age, Survivors, and Disability Insurance (OASDI) program\n\nUnder\
     \ our annual Performance Accountability and Communication System, all agency managers\
-    \ have a critical element called “Manages Performance.”  This element includes\
+    \ have a critical element called \"Manages Performance.\"  This element includes\
     \ two performance standards related to preventing and reducing improper payments:\
     \  establishes and maintains suitable internal controls to prevent improper payments;\
     \ and uses established guidelines to reduce and recover improper payments.\n\n\
@@ -1728,9 +1728,9 @@ Data_By_Year:
     \ to provide reasonable assurance that our internal controls over improper payments\
     \ are in place and operating effectively.\n\nAs part of our internal control environment,\
     \ we have a well-established, agency-wide management control program as required\
-    \ by the Federal Managers’ Financial Integrity Act.\n\nThe effective internal\
+    \ by the Federal Managers' Financial Integrity Act.\n\nThe effective internal\
     \ controls we incorporate into our business processes and financial management\
-    \ systems, as well as the program integrity efforts, support our Commissioner’s\
+    \ systems, as well as the program integrity efforts, support our Commissioner's\
     \ annual assurance statement to the President and Congress.\n\nIn April 2019,\
     \ we established the Enterprise Fraud Risk Management (EFRM) program to systematically\
     \ assess fraud risks across our major programmatic and administrative areas. \
@@ -1739,11 +1739,11 @@ Data_By_Year:
     \ and the Representative Payee program.  After each fraud risk assessment, our\
     \ senior executives review each fraud risk and determine whether our controls\
     \ are effective or whether we need to develop additional controls to further reduce\
-    \ the risk.  For each risk designated as “reduce” by our executives, we develop\
+    \ the risk.  For each risk designated as \"reduce\" by our executives, we develop\
     \ additional mitigation strategies to further prevent or detect the fraud.  The\
     \ risk response and the designated mitigation strategies form the basis of the\
     \ fraud risk profile for each fraud area.\n\nWe completed a maintenance fraud\
-    \ risk assessment of Agency’s Administrative Services during FY 2024 and continued\
+    \ risk assessment of Agency's Administrative Services during FY 2024 and continued\
     \ the reassessment of the disability fraud risk profile, consistent with the Government\
     \ Accountability Office guidance, to reassess fraud risk profiles on a three-year\
     \ cycle.  We also finalized the Fraud Risk Profiles for the Enumeration program\
@@ -1791,7 +1791,7 @@ Data_By_Year:
     established a team to review our overpayment policies and procedures to further
     improve how we serve our customers.'
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The fiscal year 2025 President’s Budget included resources
+  Resources_Requested_For_IP: The fiscal year 2025 President's Budget included resources
     for internal controls to maintain our level of improper payments.  As part of
     our stewardship responsibilities and our efforts to reduce improper payments,
     we also requested $1.903 billion in dedicated funding for program integrity activities.  Many
@@ -1819,7 +1819,7 @@ Data_By_Year:
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '850.87608674'
     Overpayments_Within_Control_Why: Old-Age, Survivors, and Disability Insurance
-      overpayments within the agency’s control are caused by our failure to access
+      overpayments within the agency's control are caused by our failure to access
       data or information needed.  These overpayments occur when we have access to
       the data or information we need to accurately compute the benefit amount, but
       we failed to use the data or information provided to validate the payment accuracy
@@ -1931,7 +1931,7 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
@@ -1960,13 +1960,13 @@ Data_By_Year:
 
 
     Other Infrastructure:  Cybersecurity is vital to protecting the personally identifiable
-    information of everyone we serve.  Maintaining the public’s trust in our ability
+    information of everyone we serve.  Maintaining the public''s trust in our ability
     to protect sensitive data housed in our systems requires advanced cybersecurity
     controls, constant assessment of the threat landscape, and continual improvements
     and enhancements of our cybersecurity program.  Our cybersecurity program uses
     a risk-based approach to balance protection and productivity and focuses on continuous
     improvement.  We are expanding our cybersecurity program in support of Executive
-    Order 14028, Improving the Nation’s Cybersecurity, and Office of Management and
+    Order 14028, Improving the Nation''s Cybersecurity, and Office of Management and
     Budget Memorandum 22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity
     Principles.  In addition, we are strengthening our digital identity processes
     to comply with the Creating Advanced Streamlined Electronic Services for Constituents
@@ -1996,32 +1996,32 @@ Data_By_Year:
     \ of planned reduction initiatives, we effectively implemented corrective actions\
     \ that have the most impact to preventing and reducing improper payments. \n\n\
     We focus on efforts to address the root causes of improper payments.  For improper\
-    \ payments within the agency’s control, we pursue workflow adjustments, policy\
+    \ payments within the agency's control, we pursue workflow adjustments, policy\
     \ and notice changes, training and reminders for technicians, and automation solutions\
-    \ to improve accuracy.  For improper payments outside the agency’s control, we\
+    \ to improve accuracy.  For improper payments outside the agency's control, we\
     \ continue to influence change where possible.\n\nWe have a team dedicated to\
     \ monitoring and measuring the effectiveness of the progress of improper payment\
     \ mitigation strategies and corrective actions.  We evaluated completed corrective\
     \ actions to determine whether changes in the outcome could be attributed to the\
     \ implementation of the corrective actions.  We compared data before and after\
     \ the implementation of corrective actions to determine whether we need additional\
-    \ actions.\n\nImproper payments outside the agency’s control occurs when we are\
+    \ actions.\n\nImproper payments outside the agency's control occurs when we are\
     \ unable to access data needed to calculate an accurate payment.  It occurs because\
-    \ of beneficiaries or representative payees’ failure to report changes.  For example,\
+    \ of beneficiaries or representative payees' failure to report changes.  For example,\
     \ marital status and child relationship factors are material when determining\
     \ entitlement to certain auxiliary and survivor benefits.  Improper payments occur\
-    \ due to beneficiaries failing to report changes in marital status, the agency’s\
+    \ due to beneficiaries failing to report changes in marital status, the agency's\
     \ inability to automate, and difficulty expanding data exchanges to include the\
     \ exchange of marital information.  To address these issues, we have been promoting\
     \ relationship and dependency reminders on televisions in field office reception\
     \ areas.  As resources allow, we plan to explore options to expand the Internet\
-    \ Social Security Number Replacement Card’s current process and incorporate downstream\
+    \ Social Security Number Replacement Card's current process and incorporate downstream\
     \ application alerts to reduce instances of improper payments.  Additionally,\
     \ to address any errors in this area within agency control, we released a reminder\
     \ to frontline technicians on checking for program entitlement when an individual\
     \ changes their name due to marriage or divorce and verifying that all child-in-care\
     \ information is entered in the system correctly.\n\nImproper payments within\
-    \ the agency’s control can occur due to our failure to take timely and proper\
+    \ the agency's control can occur due to our failure to take timely and proper\
     \ actions.  To address these improper payments, we are investing in information\
     \ technology modernization to provide our employees with user-friendly systems\
     \ and tools to better serve the public, including a single unified process for\
@@ -2033,8 +2033,8 @@ Data_By_Year:
     \ as needed.\n\nThere are some Old-Age and Survivors Insurance program improper\
     \ payments that have historically been caused by actions both outside of and within\
     \ agency control.  For example, the Social Security Act used to include two provisions\
-    \ – the Windfall Elimination Provision (WEP) and Government Pension Offset (GPO)\
-    \ – that reduced or offset Social Security monthly benefits to beneficiaries who\
+    \ - the Windfall Elimination Provision (WEP) and Government Pension Offset (GPO)\
+    \ - that reduced or offset Social Security monthly benefits to beneficiaries who\
     \ receive a pension based on non-covered earnings.  On January 5, 2025, the Social\
     \ Security Fairness Act of 2023 was signed into law, thereby repealing WEP/GPO.\
     \  December 2023 is the last month that WEP and GPO will apply.  This means that\
@@ -2098,9 +2098,9 @@ Data_By_Year:
     \ applications and user-requested enhancements in CCE to 14 sites in the Northeast\
     \ and Mid-West/West regions.? We released these three applications nationally\
     \ in CCE in September 2025.\n\nWe developed processes using UIPath software to\
-    \ create automated “robotic” programs that perform routine or repetitive tasks\
+    \ create automated \"robotic\" programs that perform routine or repetitive tasks\
     \ and increase the speed and accuracy of manual processing.  Robotic Processing\
-    \ Automation (RPA), or “BOTs,” are available to Processing Center (PC) technicians\
+    \ Automation (RPA), or \"BOTs,\" are available to Processing Center (PC) technicians\
     \ to assist with processing manual awards or post-entitlement actions.  Since\
     \ January 2021, seven PC-specific BOTs have been created to assist with OASI and/or\
     \ Disability Insurance actions and placed into production.  In December 2024,\
@@ -2120,12 +2120,12 @@ Data_By_Year:
     \ and coding used to trigger an alert for technicians to review and ensure the\
     \ accuracy of earnings records and Primary Insurance Amounts before automatic\
     \ benefit increases.  In the May 2025 policy update, we expanded the coding to\
-    \ include “all disclaimed wages and those institutionalized.”  This action stemmed\
+    \ include \"all disclaimed wages and those institutionalized.\"  This action stemmed\
     \ from an Office of the Inspector General report on institutionalized beneficiaries\
     \ who have earnings.\n\nMarital status and child relationship factors are material\
     \ when determining entitlement to certain auxiliary and survivor benefits.  Improper\
     \ payments occur due to beneficiaries failing to report changes in marital status,\
-    \ the agency’s inability to automate, and difficulty expanding data exchanges\
+    \ the agency's inability to automate, and difficulty expanding data exchanges\
     \ to include the exchange of marital information.  To address these issues, in\
     \ FY 2025, we have been airing relationship and dependency reminders on televisions\
     \ in field office reception areas.  In April 2025, we released a reminder to frontline\
@@ -2133,7 +2133,7 @@ Data_By_Year:
     \ name due to marriage or divorce.  The guidance also included a reminder on verifying\
     \ that all child-in-care information is entered in the system correctly.  In FY\
     \ 2026, if resources allow, we will explore options to expand the Internet Social\
-    \ Security Number Replacement’s current process and incorporate downstream application\
+    \ Security Number Replacement's current process and incorporate downstream application\
     \ alerts to reduce instances of improper payments.  \n\nWe collect death data\
     \ from a variety of sources and work to improve our death data processing so that\
     \ we can effectively administer our programs.  We have a contract with every State\
@@ -2153,7 +2153,7 @@ Data_By_Year:
     \ death record present on the Numident.  These efforts resulted in over 12 million\
     \ death records being added to the Numident.  In March 2025, we also provided\
     \ the Internal Revenue Service a one-time file concerning individuals listed in\
-    \ the agency’s enumeration system who are age 120 or older based on available\
+    \ the agency's enumeration system who are age 120 or older based on available\
     \ information as recorded in that system.  Efforts are ongoing to update our Numident\
     \ records for individuals over 100 years of age with death data.  We also increased\
     \ the frequency with which the agency provides updates concerning the full file\
@@ -2213,7 +2213,7 @@ Data_By_Year:
     \ This tool will assist technicians in quickly and accurately finding and understanding\
     \ relevant information to aid in decision-making.\n\nWe developed the Technician\
     \ Experience Dashboard (TED) as an enterprise customer relationship management\
-    \ solution that will provide a single location for information about our customers’\
+    \ solution that will provide a single location for information about our customers'\
     \ interactions with the agency to make it easier for our employees to help the\
     \ public and increases efficiency and accuracy, improving the overall customer\
     \ experience.  In February 2024, we rolled TED out nationally to all field offices\
@@ -2236,7 +2236,7 @@ Data_By_Year:
     \ of older technology used to pass data from legacy systems.  In FY 2026, business\
     \ workflow development efforts will focus on a streamlined process for assisting\
     \ SSI recipients with updating address and telephone information, scheduling appointments\
-    \ and sending customers agency forms/links via their “my Social Security” account,\
+    \ and sending customers agency forms/links via their \"my Social Security\" account,\
     \ text, or email.  In addition, the product will continue to work towards CHIP\
     \ replacement by implementing the use of AI to develop high volume informational\
     \ workflows such as Medicare, Social Security Statement etc.  Lastly, we are working\
@@ -2291,7 +2291,7 @@ Data_By_Year:
     \ results in underpayments on the current record (i.e.; benefit computation error),\
     \ requiring further investigation and analysis, special outreach or handling.\n\
     \nIn October 2024, we released a Dear Colleague Letter to advocates and published\
-    \ a blog, “SSA Talks: Benefits for Children (SSI and Survivors),” to announce\
+    \ a blog, \"SSA Talks: Benefits for Children (SSI and Survivors),\" to announce\
     \ an SSA Talks episode about the types of benefits available to children.  In\
     \ October 2024 and April 2025, we sent notices to beneficiaries who are receiving\
     \ spousal benefits but may have sufficient earnings to be eligible for higher\
@@ -2313,7 +2313,7 @@ Data_By_Year:
   Corrective_Actions_Proportion: "For the root cause of overpayments due to our failure\
     \ to access data or information needed (approximately $1.1 billion), our corrective\
     \ actions and strategies fall within several high-level categories such as automation,\
-    \ training, and cross enterprise sharing.  For overpayments outside the agency’s\
+    \ training, and cross enterprise sharing.  For overpayments outside the agency's\
     \ control (approximately $67.2 million), we are addressing the challenge of reliance\
     \ on self-reporting by promoting timely reporting of changes impacting benefit\
     \ eligibility and payment amounts and issuing reminders on reporting responsibilities.\
@@ -2356,8 +2356,8 @@ Data_By_Year:
     dollars and ensuring the public has confidence that we manage their tax dollars
     wisely.  We demonstrate a commitment to sound management practices.  To ensure
     stewardship and the efficient administration of our programs, we have established
-    performance measures in our Annual Performance Plan for fiscal years (FY) 2025–2026
-    to track our progress.  Under the third focus area, “Fight Fraud and Waste,” there
+    performance measures in our Annual Performance Plan for fiscal years (FY) 2025-2026
+    to track our progress.  Under the third focus area, "Fight Fraud and Waste," there
     are two performance measures directly related to reduction of improper payments:
     Improve the integrity of the Supplemental Security Income program by focusing
     our efforts on reducing overpayments; and Maintain a high payment accuracy rate
@@ -2366,11 +2366,11 @@ Data_By_Year:
 
 
     We hold managers, program officials, and senior executives accountable for reducing
-    improper payments.  These employees’ annual performance plans reflect their responsibility
+    improper payments.  These employees'' annual performance plans reflect their responsibility
     to support efforts to maintain sufficient internal controls to prevent, detect,
     and recover improper payments and meet targets to reduce improper payments.  In
-    FY 2025, we revised the Manages Performance element to incorporate “Holding Employees
-    Accountable” as a requirement for all managers and supervisors.  To achieve a
+    FY 2025, we revised the Manages Performance element to incorporate "Holding Employees
+    Accountable" as a requirement for all managers and supervisors.  To achieve a
     successful performance rating, managers and supervisors must now meet this standard.
 
 
@@ -2414,13 +2414,13 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
     The effective internal controls we incorporate into our business processes and
     financial management systems, as well as the program integrity efforts, support
-    our Commissioner’s annual assurance statement to the President and Congress.
+    our Commissioner''s annual assurance statement to the President and Congress.
 
 
     In April 2019, we established the Enterprise Fraud Risk Management (EFRM) program
@@ -2430,13 +2430,13 @@ Data_By_Year:
     and the Representative Payee program.  After each fraud risk assessment, our senior
     executives review each fraud risk and determine whether our controls are effective
     or whether we need to develop additional controls to further reduce the risk.  For
-    each risk designated as “reduce” by our executives, we develop additional mitigation
+    each risk designated as "reduce" by our executives, we develop additional mitigation
     strategies to further prevent or detect the fraud.  The risk response and the
     designated mitigation strategies form the basis of the fraud risk profile for
     each fraud area.
 
 
-    We completed a maintenance fraud risk assessment of agency’s Administrative Services
+    We completed a maintenance fraud risk assessment of agency''s Administrative Services
     during FY 2024 and continued the reassessment of the disability fraud risk profile,
     consistent with the Government Accountability Office guidance, to reassess fraud
     risk profiles on a three-year cycle.  We also finalized the Fraud Risk Profiles
@@ -2486,7 +2486,7 @@ Data_By_Year:
     and payment accuracy efforts to ensure individuals receive the benefits for which
     they are eligible.'
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The Fiscal Year 2026 President’s Budget included resources
+  Resources_Requested_For_IP: The Fiscal Year 2026 President's Budget included resources
     for internal controls to prevent improper payments.  As part of our stewardship
     responsibilities and our efforts to reduce improper payments, we also requested
     $2.397 billion in dedicated funding for program integrity activities.  Many of
@@ -2502,7 +2502,7 @@ Data_By_Year:
     Enterprise Sharing, Predictive Analytics, Statutory Change, Training
   Unknown_Payments_Rate: 0
   Year: 2025
-  detail_IP_Causes: "Improper payments within the agency’s control are caused by our\
+  detail_IP_Causes: "Improper payments within the agency's control are caused by our\
     \ failure to access the data or information needed to make accurate payments.\
     \ These improper payments occur when we have access to the data or information\
     \ we need to accurately compute the benefit amount, but we failed to use the data\
@@ -2513,12 +2513,12 @@ Data_By_Year:
     \ typographical error, or delay in input. To prevent improper payments from occurring,\
     \ we provide training and reminders for technicians when applicable and automation\
     \ solutions to improve accuracy when possible. \n\nImproper payments outside the\
-    \ agency’s control occur when we are unable to access the data needed to calculate\
+    \ agency's control occur when we are unable to access the data needed to calculate\
     \ an accurate payment because the beneficiary or a third-party either did not\
     \ provide the requested information or provided inaccurate information necessary\
-    \ to compute the accurate benefit amount. It occurs because of beneficiaries’\
-    \ or representative payees’ failure to report changes. For this reporting period,\
-    \ the leading cause of improper payments outside the agency’s control was primarily\
+    \ to compute the accurate benefit amount. It occurs because of beneficiaries'\
+    \ or representative payees' failure to report changes. For this reporting period,\
+    \ the leading cause of improper payments outside the agency's control was primarily\
     \ our reliance on timely self-reporting of relationship and dependency matters,\
     \ such as a change in marital status, that impacts benefit eligibility."
   detail_No_Estimates_Why: null
@@ -2561,7 +2561,7 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
@@ -2643,10 +2643,10 @@ Data_By_Year:
 
 
     Through these collective efforts, we are focused on addressing the root causes
-    of improper payments. For improper payments within the agency’s control, we pursue
+    of improper payments. For improper payments within the agency''s control, we pursue
     workflow adjustments, policy and procedural changes, training and reminders for
     technicians, and automation solutions to improve accuracy. For improper payments
-    outside the agency’s control, we continue to influence change where possible.
+    outside the agency''s control, we continue to influence change where possible.
 
 
     These corrective actions are adequate because they align with identified root
@@ -2687,7 +2687,7 @@ Data_By_Year:
     reduce and eventually eliminate associated improper payments in future years.
 
 
-    To address other computational issues within the agency’s control, we developed
+    To address other computational issues within the agency''s control, we developed
     several tools. In January 2026, we released a new Payment Preview Tool for Processing
     Center (PC) users. The tool assists in previewing manual inputs prior to processing.
     In July 2026, we released the Family Portrait tool, which retrieves various data
@@ -2702,13 +2702,13 @@ Data_By_Year:
     When a number holder (NH) dies prior to attaining age 62 and the widow(er) becomes
     first eligible in 1985 or later, we must consider an alternative widow(er) insurance
     benefit computation known as Windex. This method allows the widow(er) to benefit
-    from the higher indexing factors that occur after the NH’s death. In June 2026,
+    from the higher indexing factors that occur after the NH''s death. In June 2026,
     we released reminders to field office technicians on identifying when a Windex
     PIA applies and properly applying the Windex PIA to compute widow(er) insurance
     benefits.
 
 
-    We create automated “robotic” programs that perform routine or repetitive tasks
+    We create automated "robotic" programs that perform routine or repetitive tasks
     and increase the speed and accuracy of manual processing. Bots are available to
     PC technicians to assist with processing manual awards or post-entitlement actions.
     In FY 2026, we developed three new bots with two impacting both OASI and DI. First,
@@ -2725,9 +2725,9 @@ Data_By_Year:
     with a 5-year annual average of $1.1 billion. Marital status and child relationship
     are material when determining entitlement to certain auxiliary and survivor benefits.
     Improper payments occur due to beneficiaries failing to report changes in marital
-    status, the agency’s inability to automate updates, and difficulty expanding data
-    exchanges to include the exchange of marital information. To address the lack
-    of self-reporting of marital and dependency changes impacting benefit payments,
+    status, the agency''s inability to automate updates, and difficulty expanding
+    data exchanges to include the exchange of marital information. To address the
+    lack of self-reporting of marital and dependency changes impacting benefit payments,
     we aired relationship and dependency reminders on televisions in field office
     reception areas. We will continue airing these reminders in FY 2027.
 
@@ -2754,7 +2754,7 @@ Data_By_Year:
     Reporting Specialist Unit to strengthen oversight of earnings records and annual
     wage reporting. This unit enhances the accuracy of wage data, supports large-scale
     Master Earnings File cleanup efforts, improves system integrity, and helps reduce
-    improper payments while protecting the Trust Fund. In addition, the Business Services’
+    improper payments while protecting the Trust Fund. In addition, the Business Services''
     reconciliation process ensures that claimant earnings are posted to the Master
     Beneficiary Record accurately and on time. Missing earnings can prevent individuals
     from receiving benefits they are entitled to, while incorrect postings can result
@@ -2841,11 +2841,11 @@ Data_By_Year:
     continued to refine the system to expand functionality and improve user experience.
     We also launched a Policy Assistant Tool (PAT). PAT is a chatbot developed to
     support policy navigation and operational efficiency including reducing improper
-    payments. PAT’s enterprise-wide release via the 21CPN platform occurred in May
+    payments. PAT''s enterprise-wide release via the 21CPN platform occurred in May
     2026. Expansion plans are underway to broaden access to advanced retrieval capabilities,
     support enterprise-wide integration, and deliver targeted enhancements based on
     user feedback. Ongoing efforts prioritize user-driven enhancements to further
-    strengthen PAT’s value and support future innovation across the agency. Additionally,
+    strengthen PAT''s value and support future innovation across the agency. Additionally,
     in FY 2027, we will continue to issue reminders, guidance, and policy updates
     to technicians.
 
@@ -2856,7 +2856,7 @@ Data_By_Year:
     more intuitive approach for data collection and processing of benefit claims.
     In September 2025, we released the retirement (RIB), Medicare-Only, and RIB with
     Medicare applications nationally in CCE. In March 2026, we released claims for
-    Uninsured Medicare and Medicare based on a spouse’s insured status. In FY 2027,
+    Uninsured Medicare and Medicare based on a spouse''s insured status. In FY 2027,
     we will add additional claim types for auxiliaries, survivors, lump sum death
     payment, appeals, dual entitlement, prior entitlement, and people living outside
     the U.S. and people who use work in foreign countries to receive Social Security
@@ -2865,7 +2865,7 @@ Data_By_Year:
 
     We developed the Technician Experience Dashboard (TED) as an enterprise customer
     relationship management solution that will provide a single location for information
-    about our customers’ interactions with the agency. It makes it easier for our
+    about our customers'' interactions with the agency. It makes it easier for our
     employees to help the public and increases efficiency and accuracy, improving
     the overall customer experience. In February 2024, we rolled TED out nationally
     to all field offices (FO) and workload support units. In November 2024, we expanded
@@ -2917,8 +2917,6 @@ Data_By_Year:
     and surviving spouses who are potentially eligible for higher retirement benefits
     on their own accounts. In FY 2027, we will continue to identify beneficiaries
     with potential entitlement to higher benefits and send notices to inform them.
-    We will follow policies to develop for potential benefits and explore entitlement
-    for applicants on other records and other classes of benefits where eligible.
 
 
     Lastly, to improve the accuracy of processing overpayment actions, in FY 2026,
@@ -2935,7 +2933,7 @@ Data_By_Year:
   Corrective_Actions_Proportion: 'For the root cause of overpayments due to our failure
     to access data or information needed (approximately $1.6 billion), our corrective
     actions and strategies fall within several high-level categories such as automation,
-    training, and cross enterprise sharing. For overpayments outside the agency’s
+    training, and cross enterprise sharing. For overpayments outside the agency''s
     control (approximately $100 million), we are promoting timely reporting of changes
     impacting benefit eligibility and payment amounts and issuing reminders on reporting
     responsibilities.
@@ -2983,8 +2981,8 @@ Data_By_Year:
     dollars and ensuring the public has confidence that we manage their tax dollars
     wisely. We demonstrate a commitment to sound management practices. To ensure stewardship
     and the efficient administration of our programs, we have established performance
-    measures in our Annual Performance Plan for fiscal years (FY) 2026–2027 to track
-    our progress. Under strategic goal 2, “Preserve and Protect Public Resources,”
+    measures in our Annual Performance Plan for fiscal years (FY) 2026-2027 to track
+    our progress. Under strategic goal 2, "Preserve and Protect Public Resources,"
     there are three performance measures directly related to reduction of improper
     payments: Supplemental Security Income program overpayment accuracy; Old-Age and
     Survivors Insurance program overpayment accuracy, and Disability Insurance program
@@ -2992,11 +2990,11 @@ Data_By_Year:
 
 
     We hold managers, program officials, and senior executives accountable for reducing
-    improper payments. These employees’ annual performance plans reflect their responsibility
+    improper payments. These employees'' annual performance plans reflect their responsibility
     to support efforts to maintain sufficient internal controls to prevent, detect,
     and recover improper payments and meet targets to reduce improper payments. In
-    FY 2025, we revised the Manages Performance element to incorporate “Holding Employees
-    Accountable” as a requirement for all managers and supervisors. To achieve a successful
+    FY 2025, we revised the Manages Performance element to incorporate "Holding Employees
+    Accountable" as a requirement for all managers and supervisors. To achieve a successful
     performance rating, managers and supervisors must now meet this standard.
 
 
@@ -3034,13 +3032,13 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
     The effective internal controls we incorporate into our business processes and
     financial management systems, as well as the program integrity efforts, support
-    our Commissioner’s annual assurance statement to the President and Congress.
+    our Commissioner''s annual assurance statement to the President and Congress.
 
 
     In FY 2026, the agency advanced its Enterprise Fraud Risk Management (EFRM) framework
@@ -3053,21 +3051,21 @@ Data_By_Year:
 
 
     We also supported enterprise risk activities, including targeted fraud risk analyses
-    aligned with operational changes and stakeholder needs, demonstrating the Agency’s
+    aligned with operational changes and stakeholder needs, demonstrating the Agency''s
     commitment to integrating fraud risk management across key programs. In FY 2026,
     we developed 16 Fraud Risk Positions (FRPs), including reviews, determinations,
     and opinions across digital and disability-related services. These assessments
-    strengthened SSA’s fraud mitigation efforts and informed decisions to protect
+    strengthened SSA''s fraud mitigation efforts and informed decisions to protect
     benefit integrity and public trust.
 
 
-    We also advanced readiness for SSA’s enterprise Governance, Risk, and Compliance
+    We also advanced readiness for SSA''s enterprise Governance, Risk, and Compliance
     (GRC) tool by initiating ServiceNow training, developing the disability entity
     architecture, mapping controls, preparing demos, and collaborating with MITRE
     Corporation, a Federally Funded Research and Development Center (FFRDC) that works
     collaboratively and non-competitively with vendors and the government to ensure
     analysis and recommendations are in the best interest of the agency. These efforts
-    support SSA’s digital modernization by preparing infrastructure and staff for
+    support SSA''s digital modernization by preparing infrastructure and staff for
     a unified risk platform to streamline compliance, audit, and risk reporting.
 
 
@@ -3117,7 +3115,7 @@ Data_By_Year:
 
     '
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The Fiscal Year 2027 President’s Budget included resources
+  Resources_Requested_For_IP: The Fiscal Year 2027 President's Budget included resources
     for internal controls to prevent improper payments and fraud.
   Start_Date: 10/2024
   Technical_IP_Amount: '0.0'
@@ -3127,19 +3125,19 @@ Data_By_Year:
     Cross Enterprise Sharing, Predictive Analytics, Training
   Unknown_Payments_Rate: 0
   Year: 2026
-  detail_IP_Causes: 'Improper payments within the agency’s control are caused by our
-    failure to access the data or information needed to make accurate payments, or
-    we took an incorrect action. An incorrect action could be due to incorrect policy
-    interpretation and application, mathematical error, typographical error, or delay
-    in input. To prevent improper payments from occurring, we provide training and
-    reminders for technicians and develop automation solutions to improve accuracy.
+  detail_IP_Causes: 'Improper payments within the agency''s control are caused by
+    our failure to access the data or information needed to make accurate payments,
+    or we took an incorrect action. An incorrect action could be due to incorrect
+    policy interpretation and application, mathematical error, typographical error,
+    or delay in input. To prevent improper payments from occurring, we provide training
+    and reminders for technicians and develop automation solutions to improve accuracy.
 
 
-    Improper payments outside the agency’s control occur when we are unable to access
+    Improper payments outside the agency''s control occur when we are unable to access
     the data needed to calculate an accurate payment because the beneficiary or a
     representative payee did not provide the requested information or provided inaccurate
     information necessary to compute the accurate benefit amount. It occurs because
-    of beneficiaries’ or representative payees’ failure to report changes that impact
+    of beneficiaries'' or representative payees'' failure to report changes that impact
     benefit eligibility and/or payment amounts. We explicitly inform individuals of
     their reporting requirements during the application process and again within award
     letters, pamphlets periodically sent to beneficiaries, and in standard language

@@ -23,7 +23,7 @@ Data_By_Year:
     as part of its efforts to comply with PIIA. Messaging to grantees will include
     establishing expectations by providing grantees with background on PIIA, the anticipated
     timeline, the importance of being attentive and responsive to the payment integrity
-    team’s communications and requests, and the type of documentation requested under
+    team's communications and requests, and the type of documentation requested under
     the Fiscal Year 2023 methodology to substantiate sampled payments.
   End_Date: 10/2021
   Future_Outlook_Has_Baseline: 'No'
@@ -118,7 +118,7 @@ Data_By_Year:
     tolerable rate cannot be determined.
   Confidence_Level: 90% to <95%
   Corrective_Actions_Proportion: Response not applicable because the Title I, Part
-    A program’s IP and UP estimate is below the statutory threshold.
+    A program's IP and UP estimate is below the statutory threshold.
   End_Date: 09/2022
   Future_Outlook_Has_Baseline: 'Yes'
   Future_Outlook_Reduction_Vs_Estimated: The program's reported improper and unknown
@@ -154,7 +154,7 @@ Data_By_Year:
   Outlays_Current_Year_Plus_1_Amount: 17088.5
   Payment_Accuracy_Rate: 99.99996051424995
   Program_Additional_Information: "Unknown Payments (UPs) were the primary driver\
-    \ of this program’s high estimated Improper Payment (IP) and Unknown Payment (UP)\
+    \ of this program's high estimated Improper Payment (IP) and Unknown Payment (UP)\
     \ rate reported in FY22. The UPs identified in FY22 were the result of lack of\
     \ documentation due to the delayed start of the study and the payment recipients\
     \ not understanding what type of supporting documentation to provide to satisfy\
@@ -164,7 +164,7 @@ Data_By_Year:
     \ implemented are as follows:  \n\nThe Department began the FY23 study earlier\
     \ in the fiscal year, providing sufficient time for State Education Agencies (SEAs)\
     \ to obtain and provide supporting documentation from Local Education Agencies\
-    \ (LEAs) for the program’s payments. \n\nThe Department also provided SEAs with\
+    \ (LEAs) for the program's payments. \n\nThe Department also provided SEAs with\
     \ targeted technical assistance and training. This assistance encompassed technical\
     \ assistance meetings with certain states, written guidance, and payment documentation\
     \ criteria guidance. \n\nAdditionally, The Department formally issued its policy\

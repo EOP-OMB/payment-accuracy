@@ -57,10 +57,10 @@ Data_By_Year:
     \ to the Family First Act, enacted as Title VII of the Bipartisan Budget Act of\
     \ 2018, HHS issued written guidance and conducted a series of webinars in FY 2018\
     \ and has continued to provide guidance through written responses to many questions\
-    \ in FYs 2019 – 2022. These exchanges with states helped to resolve challenging\
+    \ in FYs 2019 - 2022. These exchanges with states helped to resolve challenging\
     \ eligibility questions. They also provided opportunities to explain various aspects\
     \ of the Title IV-E requirements, clarify documentation requirements, and assist\
-    \ states’ understanding of complex policy concepts and their determination on\
+    \ states' understanding of complex policy concepts and their determination on\
     \ whether a child meets Title IV-E eligibility requirements for foster care maintenance\
     \ payments. HHS will continue using lessons learned from this process to inform\
     \ future guidance and education.  In FY 2023, HHS expects to issue an updated\
@@ -161,22 +161,22 @@ Data_By_Year:
     \ corrective action plans, which are designed to help states address the improper\
     \ payments that contribute most to Title IV-E improper payments. Targeted corrective\
     \ actions to reduce and prevent the types of payment errors that drove previous\
-    \ performance include but are not limited to:\n\n•\tEmphasizing Quality Improvement\
+    \ performance include but are not limited to:\n\n-\tEmphasizing Quality Improvement\
     \ by engaging with Title IV-E agencies to enhance the understanding of program\
-    \ compliance requirements;\n•\tCoordinated efforts with IV-E agencies to share\
-    \ successful strategies among states;\n•\tInstituting improvements that support\
-    \ systemic change and sustain improvement efforts;\n•\tConducting outreach to\
+    \ compliance requirements;\n-\tCoordinated efforts with IV-E agencies to share\
+    \ successful strategies among states;\n-\tInstituting improvements that support\
+    \ systemic change and sustain improvement efforts;\n-\tConducting outreach to\
     \ Title IV-E agencies regarding changes in federal requirements resulting from\
     \ the Family First Act, enacted as Title VII of the Bipartisan Budget Act of 2018,\
     \ which changed the federal statutory requirements for staff safety checks at\
     \ childcare institutions and placed other restrictions on use of non-family based\
-    \ foster care. \n•\tHHS issued written guidance and conducted a series of webinars,\
+    \ foster care. \n-\tHHS issued written guidance and conducted a series of webinars,\
     \ which provided opportunities to explain various aspects of the Title IV-E requirements,\
-    \ clarified documentation requirements, and assisted states’ understanding of\
+    \ clarified documentation requirements, and assisted states' understanding of\
     \ complex policy concepts and their determination on Title IV-E eligibility requirements\
-    \ for foster care maintenance payments; \n•\tProviding ongoing technical assistance\
+    \ for foster care maintenance payments; \n-\tProviding ongoing technical assistance\
     \ and training opportunities to all stakeholders as needed or requested; and\n\
-    •\tReviewing Title IV-E quarterly claims submitted by states and addressing claim\
+    -\tReviewing Title IV-E quarterly claims submitted by states and addressing claim\
     \ errors and anomalies on an ongoing basis.\n\nHHS will resume conducting Title\
     \ IV-E Reviews in FY 2024. To prepare for resuming Title IV-E Reviews, HHS conducted\
     \ two training webinars in March 2023 for HHS staff, covering the updated Review\
@@ -351,7 +351,7 @@ Data_By_Year:
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: HHS evaluates its processes and controls each year
     in accordance with the requirements of the Office of Management and Budget Circular
-    A-123, Management’s Responsibility for Enterprise Risk Management and Internal
+    A-123, Management's Responsibility for Enterprise Risk Management and Internal
     Controls, which includes Appendix C, Requirements for Payment Integrity Improvement.
     As part of this annual assessment, HHS requires its offices to complete an Internal
     Control and Risk Management Certification that is signed by a senior member of
@@ -365,7 +365,7 @@ Data_By_Year:
     Administrative Requirements, Cost Principles, and Audit Requirements for Federal
     Awards, that was in effect during FY 2023, required Single Audits for nonfederal
     entities that expend $750,000 or more in federal awards during the nonfederal
-    entity’s fiscal year. With the Office of Management and Budget's April 2024 released
+    entity's fiscal year. With the Office of Management and Budget's April 2024 released
     revisions to the Uniform Guidance, the threshold increases to $1,000,000 effective
     October 01, 2024.  In addition to the improper payment error rate calculation
     activities, overpayments are identified and recovered through Single Audits and
@@ -397,22 +397,22 @@ Data_By_Year:
     \ corrective action plans, which are designed to help states address the improper\
     \ payments that contribute most to Title IV-E improper payments. Targeted corrective\
     \ actions to reduce and prevent the types of payment errors that drove previous\
-    \ performance include but are not limited to:\n• Emphasizing Quality Improvement\
+    \ performance include but are not limited to:\n- Emphasizing Quality Improvement\
     \ by engaging with Title IV-E agencies to enhance the understanding\nof program\
-    \ compliance requirements;\n• Coordinated efforts with IV-E agencies to share\
-    \ successful strategies among states;\n• Instituting improvements that support\
-    \ systemic change and sustain improvement efforts;\n• Conducting outreach to Title\
+    \ compliance requirements;\n- Coordinated efforts with IV-E agencies to share\
+    \ successful strategies among states;\n- Instituting improvements that support\
+    \ systemic change and sustain improvement efforts;\n- Conducting outreach to Title\
     \ IV-E agencies regarding changes in federal requirements resulting from the Family\
     \ First Act, enacted as Title VII of the Bipartisan Budget Act of 2018, which\
     \ changed the federal statutory requirements for staff safety checks at childcare\
     \ institutions and placed other restrictions on use of non-family based foster\
-    \ care.\n• HHS issued written guidance and conducted a series of webinars, which\
+    \ care.\n- HHS issued written guidance and conducted a series of webinars, which\
     \ provided opportunities to explain various aspects of the Title IV-E requirements,\
-    \ clarified documentation requirements, and assisted states’ understanding of\
+    \ clarified documentation requirements, and assisted states' understanding of\
     \ complex policy concepts and their determination on Title IV-E eligibility requirements\
-    \ for foster care maintenance payments;\n• Providing ongoing technical assistance\
+    \ for foster care maintenance payments;\n- Providing ongoing technical assistance\
     \ and training opportunities to all stakeholders as needed or requested; and\n\
-    • Reviewing Title IV-E quarterly claims submitted by states and addressing claim\
+    - Reviewing Title IV-E quarterly claims submitted by states and addressing claim\
     \ errors and anomalies on an ongoing basis.\n\nHHS resumed conducting Title IV-E\
     \ Reviews in FY 2024. To prepare for resuming Title IV-E Reviews, HHS conducted\
     \ two training webinars in March 2023 for HHS staff, covering the updated Review\
@@ -503,17 +503,17 @@ Data_By_Year:
   Corrective_Actions_Adequacy_Association_Implementation: 'HHS effectively implements
     and prioritizes corrective actions for the Title IV-E Foster Care Program by continuously
     refining its strategies to address the root causes of Improper Payments and Unknown
-    Payments, even during periods when new review data are unavailable. The agency’s
+    Payments, even during periods when new review data are unavailable. The agency''s
     commitment is demonstrated by its sustained development and delivery of corrective
     actions throughout the nearly four-year suspension of onsite reviews during the
     COVID-19 pandemic. During this period, HHS relied on historical review findings,
     prior state performance, and accumulated program knowledge to update its corrective
     action plans and ensure that states continued to receive guidance tailored to
     the factors contributing most to improper payments. These actions remained focused
-    squarely on the underlying causes—such as documentation deficiencies or eligibility
-    determination errors—and were targeted to help states strengthen controls and
+    squarely on the underlying causes-such as documentation deficiencies or eligibility
+    determination errors-and were targeted to help states strengthen controls and
     improve compliance. The prioritization of these corrective actions is further
-    evidenced by the agency’s resumption of onsite Title IV-E Foster Care Eligibility
+    evidenced by the agency''s resumption of onsite Title IV-E Foster Care Eligibility
     Reviews in FY 2024, signaling a return to full oversight and a renewed emphasis
     on data-driven error reduction.
 
@@ -522,7 +522,7 @@ Data_By_Year:
     increased to 5.72% from 4.82% in FY 2024, the overall rate remains well below
     the statutory threshold of 10%, indicating that the corrective measures continue
     to exert a stabilizing effect on payment accuracy despite the lack of recent review
-    data from FY 2020–FY 2023. Because HHS did not calculate or report improper or
+    data from FY 2020-FY 2023. Because HHS did not calculate or report improper or
     unknown payment rates during those four fiscal years, it is not possible to determine
     long-term trends in effectiveness; however, the modest increase observed in FY
     2025 does not diminish the broader evidence that the corrective actions are appropriately
@@ -545,7 +545,7 @@ Data_By_Year:
 
     To further support compliance, HHS updated the Title IV-E Review section of its
     website in FY 2024. These updates included revised review guides, posted review
-    schedules for FY 2024–2026, and the publication of final state review reports.
+    schedules for FY 2024-2026, and the publication of final state review reports.
     HHS also intensified its outreach efforts by reviewing state policies, providing
     interpretation of federal requirements, and clarifying eligibility standards to
     reduce misinterpretation of complex payment rules. At the conclusion of each Title
@@ -572,7 +572,7 @@ Data_By_Year:
 
     To further support compliance, HHS updated the Title IV-E Review section of its
     website in FY 2024. These updates included revised review guides, posted review
-    schedules for FY 2024–2026, and the publication of final state review reports.
+    schedules for FY 2024-2026, and the publication of final state review reports.
     HHS also intensified its outreach efforts by reviewing state policies, providing
     interpretation of federal requirements, and clarifying eligibility standards to
     reduce misinterpretation of complex payment rules. At the conclusion of each Title
@@ -637,14 +637,14 @@ Data_By_Year:
     executive managers, program officials, and, where appropriate, state and local
     governments are held accountable for meeting improper payment reduction goals.
     Each year, HHS conducts a comprehensive assessment of internal controls in accordance
-    with OMB Circular A-123, Management’s Responsibility for Enterprise Risk Management
+    with OMB Circular A-123, Management''s Responsibility for Enterprise Risk Management
     and Internal Controls, including Appendix C, which specifically addresses payment
     integrity improvement. As part of this process, senior officials in each HHS office
     must complete and sign an Internal Control and Risk Management Certification,
     affirming their responsibility for maintaining effective controls that prevent,
     detect, and reduce improper payments. Operating Divisions also submit annual assurance
     statements, which require leadership to evaluate and attest to the adequacy of
-    internal controls over operations, financial reporting, and compliance—including
+    internal controls over operations, financial reporting, and compliance-including
     controls related to payment accuracy.
 
     Beyond federal leadership accountability, HHS ensures that states, local governments,
@@ -689,23 +689,23 @@ Data_By_Year:
     \ review data, prior state performance, lessons learned from past reviews, and\
     \ experiences to develop and update its corrective action plans. HHS emphasized\
     \ several strategic actions to reduce and prevent the types of payment errors\
-    \ that drove previous performance including but are not limited to:\n•\tQuality\
-    \ Improvement and Compliance Support\n•\tEnhanced engagement with Title IV-E agencies\
-    \ on program compliance details.\n•\tReinforcement of documentation and eligibility\
-    \ determination expectations.\n•\tSharing State Best Practices\n•\tFacilitated\
-    \ coordinated exchanges among states to highlight effective strategies.\n•\tSystemic\
-    \ and Sustainable Improvement\n•\tEncouraged structural changes that create lasting\
-    \ improvements in program operations.\n•\tFamily First Prevention Services Act\
-    \ (FFPSA) Guidance\n•\tConducted outreach on new federal requirements related\
+    \ that drove previous performance including but are not limited to:\n-\tQuality\
+    \ Improvement and Compliance Support\n-\tEnhanced engagement with Title IV-E agencies\
+    \ on program compliance details.\n-\tReinforcement of documentation and eligibility\
+    \ determination expectations.\n-\tSharing State Best Practices\n-\tFacilitated\
+    \ coordinated exchanges among states to highlight effective strategies.\n-\tSystemic\
+    \ and Sustainable Improvement\n-\tEncouraged structural changes that create lasting\
+    \ improvements in program operations.\n-\tFamily First Prevention Services Act\
+    \ (FFPSA) Guidance\n-\tConducted outreach on new federal requirements related\
     \ to:\no\tStaff safety checks for childcare institutions\no\tRestrictions on use\
-    \ of non-family-based foster care\n•\tIssued written guidance on these statutory\
-    \ changes.\n•\tWebinars and Policy Clarification\n•\tDelivered a series of webinars\
+    \ of non-family-based foster care\n-\tIssued written guidance on these statutory\
+    \ changes.\n-\tWebinars and Policy Clarification\n-\tDelivered a series of webinars\
     \ to clarify:\no\tTitle IV-E eligibility standards\no\tFederal documentation requirements\n\
-    o\tComplex policy concepts\n•\tSupported state eligibility determinations for\
-    \ foster care maintenance payments.\n•\tOngoing Technical Assistance\n•\tContinued\
-    \ training and technical support for state agencies and stakeholders.\n•\tQuarterly\
-    \ Claims Review\n•\tMaintained continuous review of state Title IV-E quarterly\
-    \ claims.\n•\tIdentified and corrected claim anomalies and potential errors.\n\
+    o\tComplex policy concepts\n-\tSupported state eligibility determinations for\
+    \ foster care maintenance payments.\n-\tOngoing Technical Assistance\n-\tContinued\
+    \ training and technical support for state agencies and stakeholders.\n-\tQuarterly\
+    \ Claims Review\n-\tMaintained continuous review of state Title IV-E quarterly\
+    \ claims.\n-\tIdentified and corrected claim anomalies and potential errors.\n\
     \n"
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: The HHS FY 2026 Justification of Estimates for Appropriations
@@ -714,7 +714,7 @@ Data_By_Year:
     Foster Care program and related activities. This funding also covers administrative
     and training costs necessary for program operations. The account is subject to
     sequestration of administrative funding under the Balanced Budget and Emergency
-    Deficit Control Act of 1985, as amended, which affects certain Foster Care–related
+    Deficit Control Act of 1985, as amended, which affects certain Foster Care-related
     activities. Aside from administrative and training resources, the budget submission
     does not request additional funding specifically dedicated to establishing or
     maintaining payment integrity.
@@ -738,7 +738,7 @@ Data_By_Year:
 
     Another significant factor contributing to improper payments was inconsistent
     adherence to state administrative protocols. Some agencies experienced delays
-    in updating case management systems following changes in a child’s placement,
+    in updating case management systems following changes in a child''s placement,
     licensing status of foster homes, or permanency goals. As a result, payments continued
     to be issued under incorrect program codes or at incorrect reimbursement rates.
     Inadequate training, staff turnover, and heavy caseloads also contributed to misinterpretation
@@ -930,13 +930,13 @@ Data_By_Year:
     for identifying compliance and claiming issues.
 
 
-    Within ACF, the Children’s Bureau (CB), in coordination with the Office of Grants
+    Within ACF, the Children''s Bureau (CB), in coordination with the Office of Grants
     Management, provides federal oversight through eligibility reviews, payment-history
     analysis, technical assistance, corrective action, and follow-up on identified
     deficiencies. This oversight structure allows ACF to monitor state compliance,
     identify improper claims, recover disallowed federal funds, and require corrective
     action when deficiencies are identified. Because states are responsible for the
-    accuracy of their Title IV-E eligibility determinations and claims, CB’s payment
+    accuracy of their Title IV-E eligibility determinations and claims, CB''s payment
     integrity role is focused on federal oversight and holding jurisdictions accountable
     for compliance with Title IV-E requirements; CB is currently establishing the
     national improper payment rate through the current review cycle and will determine
@@ -976,11 +976,11 @@ Data_By_Year:
     '
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: Title IV-E Foster Care payment integrity activities
-    are supported through existing Children’s Bureau resources and broader program
+    are supported through existing Children's Bureau resources and broader program
     infrastructure. These activities include Title IV-E eligibility reviews, technical
     assistance and corrective action activities, coordination with the Office of Grants
     Management, and technical support provided to jurisdictions by Regional Office
-    staff. Existing resources support the program’s current payment integrity activities
+    staff. Existing resources support the program's current payment integrity activities
     while CB continues to establish the national improper payment rate through the
     current Title IV-E review cycle.
   Start_Date: 06/2025

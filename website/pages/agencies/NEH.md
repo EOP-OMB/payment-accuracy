@@ -254,7 +254,7 @@ detail_Compliance_Status: Compliant
 detail_DNP_Discussion: NEH screens recipients during the pre-award process before
   obligations are created and payments made.  NEH's shared service provider. CFM-Treasury,
   performs a weekly DNP review of all vendors; additionally, all bulk payment files
-  are screened by Treasury’s Payment Automation Manager (PAM) via the DNP portal.  CFM
+  are screened by Treasury's Payment Automation Manager (PAM) via the DNP portal.  CFM
   provides screened results for agency review and subsequent action, when applicable.
 detail_DNP_Frequency_Identify: Daily
 detail_DNP_Reduced: 'Yes'
@@ -277,7 +277,7 @@ detail_Recovery_Not_Cost_Effective_Justification: "While NEH performs recovery a
   \ NEH does not perform recovery audits.  In the event NEH identifies that it has\
   \ made an improper payment, NEH takes steps to recapture 100% of the payment.  \n\
   \nIn FY2025, NEH identified it made improper payments totaling $1.36 million, due\
-  \ to a data migration and conversion issue during NEH’s financial management system\
+  \ to a data migration and conversion issue during NEH's financial management system\
   \ upgrade to the Administrative Resource Center (ARC) Shared Services Platform.\
   \  NEH recovered 100% of the $1.36 million and reported this information in its\
   \ FY2025 risk assessments and the performance and accountability report (PAR). \

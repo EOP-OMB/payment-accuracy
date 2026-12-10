@@ -177,7 +177,7 @@ detail_Executive_Summary: "The SEC assesses its payment integrity in a number of
   \ each fiscal year. During FY 2026, the agency conducted internal controls activities\
   \ to assess its financial reporting processes including assessment of the strength\
   \ and accuracy of its payment processes. Assessments during the year showed a very\
-  \ low level of improper payments and the agency’s processes for self-identification\
+  \ low level of improper payments and the agency's processes for self-identification\
   \ of these payments were well developed. In addition, during FY 2026 the agency\
   \ underwent the Office of the Inspector General (OIG) annual audit which evaluated\
   \ the SEC's FY 2025 Compliance with the Payment Integrity Information Act of 2019\
@@ -198,7 +198,7 @@ detail_Recovery_Audits_Skipped: 'No'
 detail_Recovery_Justifications_Audits: null
 detail_Recovery_Not_Cost_Effective_Justification: The benefits of recaptured amounts
   associated with implementing and overseeing the program do not exceed the costs
-  - including staff time and payments to contractors - ­of a payment recapture audit
+  - including staff time and payments to contractors - of a payment recapture audit
   program. In making this determination, the SEC considered its low improper payment
   rate based on testing conducted over several years. The SEC also considered whether
   sophisticated software and other cost efficient techniques could be used to identify

@@ -119,7 +119,7 @@ Data_By_Year:
     Overpayments_Within_Control_Why: The agency has the direct ability to prevent
       Beneficiary Travel program overpayments from occurring. As VA modernizes agency-wide
       systems of record and decommissions outdated, legacy technology, VA will gain
-      the capability to integrate transportation claims’ processing systems, improving,
+      the capability to integrate transportation claims' processing systems, improving,
       monitoring and internal controls. VA seeks to fully implement standardized payment
       processing tools to streamline claims, automate eligibility determinations,
       detect and prevent improper payments, and enhance reporting and auditing capabilities.
@@ -187,12 +187,12 @@ Data_By_Year:
     Mitigation_Strategy: atp1_1
   Agency_Needs_Satisfied: 'VA has not determined a tolerable rate due to all requirements
     for establishing a tolerable rate not yet being met. In March 2023, GAO acknowledged
-    VA’s substantial reduction in improper and unknown payments using effective mitigation
+    VA''s substantial reduction in improper and unknown payments using effective mitigation
     strategies and corrective actions (GAO-23-106285, IMPROPER PAYMENTS: Fiscal Year
     2022 Estimates and Opportunities for Improvement). VA continues to prioritize
     implementing appropriate corrective actions and mitigation strategies and has
     adequate funding to implement improvements planned to internal controls, human
-    capital, information systems and other infrastructure, as needed, over VA’s payment
+    capital, information systems and other infrastructure, as needed, over VA''s payment
     processing and procurement systems to continue reducing improper and unknown payments.
     VA will establish a tolerable rate if all applicable requirements are met.'
   Confidence_Level: 95% to <100%
@@ -314,7 +314,7 @@ Data_By_Year:
     documentation such as the non-VA care authorization or special mode travel or
     emergent ambulance document was not obtained. The missing documentation needed
     will assist VA in determining the clinical need for transport. Centralized documentation
-    retention for each claim is not currently possible within the agency’s current
+    retention for each claim is not currently possible within the agency's current
     systems of record environment. Hard copy evidence can be maintained at local VA
     Medical Centers responsible for claims processing. For this reason, we are unable
     to conclude whether the payment is proper or improper at time of payment without
@@ -337,7 +337,7 @@ Data_By_Year:
     documentation such as the non-VA care authorization or special mode travel or
     emergent ambulance document was not obtained. The missing documentation needed
     will assist VA in determining the clinical need for transport. Centralized documentation
-    retention for each claim is not currently possible within the agency’s current
+    retention for each claim is not currently possible within the agency's current
     systems of record environment. Hard copy evidence can be maintained at local VA
     Medical Centers responsible for claims processing. For this reason, we are unable
     to conclude whether the payment is proper or improper at time of payment without
@@ -484,13 +484,13 @@ Data_By_Year:
     Mitigation_Strategy: atp4_1
   Agency_Needs_Satisfied: 'VA has not determined a tolerable rate due to all requirements
     for establishing a tolerable rate not yet being met. In March 2023, the Government
-    Accountability Office acknowledged VA’s substantial reduction in improper and
+    Accountability Office acknowledged VA''s substantial reduction in improper and
     unknown payments using effective mitigation strategies and corrective actions
     (GAO-23-106285, IMPROPER PAYMENTS: Fiscal Year 2022 Estimates and Opportunities
     for Improvement). VA continues to prioritize implementing appropriate corrective
     actions and mitigation strategies and has adequate funding to implement improvements
     planned to internal controls, human capital, information systems and other infrastructure,
-    as needed, over VA’s payment processing and procurement systems to continue reducing
+    as needed, over VA''s payment processing and procurement systems to continue reducing
     improper and unknown payments. VA is still actively reducing improper and unknown
     payments within its existing budget authority. VA considers the reduction of improper
     and unknown payments a critical part of its financial stewardship efforts.'
@@ -616,11 +616,11 @@ Data_By_Year:
     VA executive managers and program personnel will be focused on prevention and
     recovery of overpayments as appropriate. This will include various mitigation
     strategies such as automation and training. These actions address the root causes
-    of errors found in FY 2024 payment integrity testing. VA’s executive managers
+    of errors found in FY 2024 payment integrity testing. VA's executive managers
     to include the Deputy Executive Director for Member Services and program personnel
     will be held accountable through annual performance criteria contained within
     their performance plans. Performance criteria will be unique to and inclusive
-    of all their duties. Depending on each employees’ responsibilities, duties can
+    of all their duties. Depending on each employees' responsibilities, duties can
     include preventing improper and unknown payments through effective internal controls,
     recovering overpayments if appropriate, and implementing remediation efforts for
     known causes of improper and unknown payments. State and local governments are
@@ -688,7 +688,7 @@ Data_By_Year:
     authorization or special mode travel or emergent ambulance document was not obtained.
     The missing documentation needed will assist VA in determining the clinical need
     for transport. Centralized documentation retention for each claim is not currently
-    possible within the agency’s current systems of record environment. Hard copy
+    possible within the agency's current systems of record environment. Hard copy
     evidence is often maintained locally for claims processing purposes. For this
     reason, we are unable to conclude whether the payment is proper or improper at
     time of payment without that documentation.
@@ -701,7 +701,7 @@ Data_By_Year:
     as the non-VA care authorization or special mode travel or emergent ambulance
     document was not obtained. The missing documentation needed will assist VA in
     determining the clinical need for transport. Centralized documentation retention
-    for each claim is not currently possible within the agency’s current systems of
+    for each claim is not currently possible within the agency's current systems of
     record environment. Hard copy evidence is often maintained locally for claims
     processing purposes. For this reason, we are unable to conclude whether the payment
     is proper or improper at time of payment without that documentation.
@@ -794,7 +794,7 @@ Data_By_Year:
 - Agency_Needs_Satisfied: VA continues to prioritize implementing appropriate corrective
     actions and mitigation strategies and has adequate funding to implement improvements
     planned to internal controls, human capital, information systems and other infrastructure,
-    as needed, over VA’s payment processing and procurement systems to continue reducing
+    as needed, over VA's payment processing and procurement systems to continue reducing
     improper and unknown payments. VA is still actively reducing improper and unknown
     payments within its existing budget authority. VA considers the reduction of improper
     and unknown payments a critical part of its financial stewardship efforts.
@@ -809,10 +809,10 @@ Data_By_Year:
     cause based on a set benchmark. The annual effectiveness review process allows
     VA to create or update actions as necessary to ensure continued progress in the
     remediation of improper and unknown payments. If areas for improvement are identified,
-    VA conducts a root cause analysis to refine the program’s mitigation strategies
-    to ensure they addressed and reduced root cause(s) of error. VA’s process for
+    VA conducts a root cause analysis to refine the program's mitigation strategies
+    to ensure they addressed and reduced root cause(s) of error. VA's process for
     development of corrective actions and mitigation strategies ensures the severity
-    of the error is considered and the action is adequate. VA’s corrective actions
+    of the error is considered and the action is adequate. VA's corrective actions
     and mitigation strategies were evaluated by the Office of Inspector General during
     their FY 2025 annual audit and determined reasonable with no recommendations for
     improvement. Through implementation of effective corrective actions and mitigation
@@ -867,7 +867,7 @@ Data_By_Year:
     agency. The results for the Beneficiary Travel program indicated that of the four
     actions assessed, two were designed effectively and two were designed ineffectively.
     If improvements could be made, VA conducted a root cause analysis to refine the
-    program’s mitigation strategies to ensure they address and reduce root cause(s)
+    program's mitigation strategies to ensure they address and reduce root cause(s)
     of error. For FY 2025, Beneficiary Travel reduced the improper and unknown payment
     rate from 8.09% in FY 2024 to 7.58% in FY 2025, or a 0.51% reduction, despite
     a $204.24 million increase in outlays. For errors tied to statutory requirements
@@ -906,11 +906,11 @@ Data_By_Year:
     VA executive managers and program personnel will be focused on prevention and
     recovery of overpayments as appropriate. This will include various mitigation
     strategies such as automation and change process. These actions address the root
-    causes of errors found in FY 2025 payment integrity testing. VA’s executive managers
+    causes of errors found in FY 2025 payment integrity testing. VA's executive managers
     to include the Deputy Executive Director for Member Services and program personnel
     will be held accountable through annual performance criteria contained within
     their performance plans. Performance criteria will be unique to and inclusive
-    of all their duties. Depending on each employees’ responsibilities, duties can
+    of all their duties. Depending on each employees' responsibilities, duties can
     include preventing improper and unknown payments through effective internal controls,
     recovering overpayments if appropriate, and implementing remediation efforts for
     known causes of improper and unknown payments. State and local governments are
@@ -1012,7 +1012,7 @@ Data_By_Year:
     testing due to a $284.11 million increase in spending, the overall error rate
     decreased by 0.73%. VA possesses the information systems and infrastructure needed
     to sustain improvements, including automated support tools, enhanced routing logic,
-    and systems that facilitate real‑time data access and error tracking to continue
+    and systems that facilitate real-time data access and error tracking to continue
     its progress in reducing improper and unknown payments.
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: "VA updates corrective action\
@@ -1026,9 +1026,9 @@ Data_By_Year:
     \ on a set benchmark. The annual effectiveness review process allows VA to create\
     \ or update actions as necessary to ensure continued progress in the remediation\
     \ of improper and unknown payments. If areas for improvement are identified, VA\
-    \ conducts a root cause analysis to refine the program’s mitigation strategies\
+    \ conducts a root cause analysis to refine the program's mitigation strategies\
     \ to ensure they addressed and reduced root causes of error. \n\nVA conducted\
-    \ a corrective action plan effectiveness review of the program’s FY 2024 corrective\
+    \ a corrective action plan effectiveness review of the program's FY 2024 corrective\
     \ action plan using FY 2025 test results. The review concluded that the overall\
     \ FY 2024 corrective action plan was partially effective. While the overall error\
     \ rate decreased from 8.09% to 7.58% in FY 2025, the program did not meet its\
@@ -1171,7 +1171,7 @@ Data_By_Year:
     \ position titles or performance metrics for establishing and maintaining internal\
     \ controls or identifying and recovering overpayments. Payment integrity functions\
     \ are dispersed geographically across the continental United States as well as\
-    \ outside the Continental United States and extend well beyond VA’s finance employees.\
+    \ outside the Continental United States and extend well beyond VA's finance employees.\
     \ For example, Contracting Officer Representatives responsible for validating\
     \ invoices match contract prices are found throughout VA offices and programs,\
     \ with many performing these functions as other duties as assigned.\n\nVA actively\
@@ -1186,7 +1186,7 @@ Data_By_Year:
     \ by discussing testing results and corrective actions in regularly scheduled\
     \ meetings with programs executive managers and/or staff as well as formal effectiveness\
     \ reviews in accordance with VA Financial Policy. In July 2026, the Government\
-    \ Accountability Office evaluated VA’s process of evaluating effectiveness using\
+    \ Accountability Office evaluated VA's process of evaluating effectiveness using\
     \ established benchmarks and found no deficiencies or areas of improvement. These\
     \ measures ensure that payment integrity remains a visible and prioritized responsibility\
     \ among management and staff throughout the agency. \n\nState and local governments\

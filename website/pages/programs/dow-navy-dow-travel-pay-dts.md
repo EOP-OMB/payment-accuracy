@@ -136,11 +136,11 @@ Data_By_Year:
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "Pursuant to the January 20, 2025, Presidential Memorandum\
-    \ entitled “Restoring Accountability for Career Senior Executives” and consistent\
-    \ with the President’s direction, U.S. Office of Personnel Management (OPM) established\
+    \ entitled \"Restoring Accountability for Career Senior Executives\" and consistent\
+    \ with the President's direction, U.S. Office of Personnel Management (OPM) established\
     \ new Senior Executive Service (SES) performance plans that all agencies must\
-    \ adopt beginning with the FY 2026 performance cycle.  The “Faithful Administration\
-    \ of the Law and the President’s Policies” critical performance element has the\
+    \ adopt beginning with the FY 2026 performance cycle.  The \"Faithful Administration\
+    \ of the Law and the President's Policies\" critical performance element has the\
     \ highest weighted rating.  Part of implementing these new directives that the\
     \ DoW mandates additional performance requirements specific to Financial Improvement\
     \ and Audit Remediation (FIAR) standards.  SES members are accountable for driving\
@@ -155,7 +155,7 @@ Data_By_Year:
     \ to provide high-level strategic direction and oversight, the DoW Payment Integrity\
     \ Senior Accountable Officials Steering Committee (the Committee) was established\
     \ in FY 2018.  This Committee institutionalizes a forum of accountability designed\
-    \ to oversee and guide the Department’s actions required by Appendix C of OMB\
+    \ to oversee and guide the Department's actions required by Appendix C of OMB\
     \ Circular A-123, aiming for full compliance with the PIIA.  The Committee is\
     \ chaired by the OUSW(C) Deputy Chief Financial Officer and co-chaired by the\
     \ DFAS Deputy Director of Operations and has SES representatives from the Military\

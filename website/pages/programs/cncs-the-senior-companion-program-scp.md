@@ -4,14 +4,14 @@ Agency_Name: Corporation for National and Community Service
 Data_By_Year:
 - Agency_Needs_Satisfied: As part of its strategic plan, AmeriCorps is prioritizing
     effective stewardship of federal resources. This goal includes the objective of
-    reducing the agency’s improper payments via five-pronged approach. Via the strategic
-    plan that agency is committing resources – human capital, internal controls, and
+    reducing the agency's improper payments via five-pronged approach. Via the strategic
+    plan that agency is committing resources - human capital, internal controls, and
     information systems, to reduce improper payments.
   Confidence_Level: 95% to <100%
   Corrective_Actions_Proportion: The improper payments reported are made that the
     grantee level. The improper payments are not made at the agency level and largely
     do not represent monetary loss to the government. The majority are unknown payments
-    for which the agency’s grantees are unable to provide sufficient support documentation
+    for which the agency's grantees are unable to provide sufficient support documentation
     to determine if the payment was proper or improper. Since the agency does not
     have direct control over the payments, it is implanting updated, comprehensive
     trainings to ensure the grantees have the requisite knowledge to appropriately
@@ -101,7 +101,7 @@ Data_By_Year:
       has a Payment Integrity Corrective Action Plan working group that includes accountable
       program officials and key agency stakeholders. The working group has created
       training and resources targeted at the root cause drivers of improper payments
-      which are available on the agency’s website or grantee training platform (LITMOS).
+      which are available on the agency's website or grantee training platform (LITMOS).
       The working group plans to analyze the FY 2023 improper payments root cause
       drivers and explore opportunities to create new resources or expand on those
       that currently exist in FY 2024.
@@ -111,7 +111,7 @@ Data_By_Year:
     Completion_Date: FY2023 Q4
     Description_Action_Taken: AmeriCorps had established a Payment Integrity Corrective
       Action Plan working group. Using improper and unknown payments information from
-      AmeriCorps’ annual Payment Integrity Assessment, the working group has identified
+      AmeriCorps' annual Payment Integrity Assessment, the working group has identified
       the root cause drivers behind the improper and unknown payments. Based on this
       information, the group has created resources and delivered training focused
       on the identified improper payment root cause drivers. Those trainings were
@@ -122,7 +122,7 @@ Data_By_Year:
     Mitigation_Strategy: atp3_1
   Agency_Needs_Satisfied: As part of its strategic plan, AmeriCorps is prioritizing
     effective stewardship of federal resources. This goal includes the objective of
-    reducing the agency’s improper payments via a five-pronged approach. The agency
+    reducing the agency's improper payments via a five-pronged approach. The agency
     is committing resources to human capital, internal controls, and information systems
     to reduce improper payments.
   Confidence_Level: 95% to <100%
@@ -132,7 +132,7 @@ Data_By_Year:
     \ strategic plan. \n\nThe improper payments reported are made at the grantee level.\
     \ The improper payments are not made at the agency level and largely do not represent\
     \ a monetary loss to the government. The majority are unknown payments for which\
-    \ the agency’s grantees are unable to provide sufficient support documentation\
+    \ the agency's grantees are unable to provide sufficient support documentation\
     \ to determine if the payment was proper or improper. Since the agency does not\
     \ have direct control over the payments, it has implemented updated training to\
     \ ensure the grantees have the requisite knowledge to appropriately support their\

@@ -4,7 +4,7 @@ Agency_Name: Department of War
 Data_By_Year:
 - Agency_Needs_Satisfied: "Internal Controls:\nDefense Health Agency (DHA) has internal\
     \ controls in place to support the reduction of improper payments in the TRICARE\
-    \ purchased health care program to the levels the Department has targeted.  DHA’s\
+    \ purchased health care program to the levels the Department has targeted.  DHA's\
     \ program and contracting offices increased oversight and monitoring of the contracts.\
     \  \n\nHuman Capital:\nDHA performed a comprehensive realignment to ensure that\
     \ sufficient Human Capital aspects are in place in order to support the path forward\
@@ -15,19 +15,19 @@ Data_By_Year:
     \ payments in the Military Health Benefits program to the levels the Department\
     \ has targeted.  The Agency Private Sector program (managed by the Contract Resource\
     \ Management (CRM) Division) includes an immense volume of healthcare claims processed\
-    \ by TRICARE private sector contractors into the Agency’s TRICARE Encounter Date\
+    \ by TRICARE private sector contractors into the Agency's TRICARE Encounter Date\
     \ (TED) Operational Data Store (ODS). To track programs, CRM utilizes: 1) the\
     \ TRICARE Encounter Data Set (TEDS), a financial feeder system through which claims\
     \ are processed to Oracle Federal Financials; 2) the E-Commerce System (ECS),\
-    \ an integrated, centralized major system that improves the Agency’s core financial,\
+    \ an integrated, centralized major system that improves the Agency's core financial,\
     \ contracting and business process by providing seamless integrated financial\
     \ and contracting systems; and 3) the Oracle Federal Financials (OFF), a financial\
-    \ subsystem of the Agency’s ECS.  The OFF system supports budget and accounting/financial\
+    \ subsystem of the Agency's ECS.  The OFF system supports budget and accounting/financial\
     \ functions and health care (TEDS) claims processing and contains TRICARE Claims\
     \ Management, Accounts Receivable, Accounts Payable, Purchase Orders and General\
     \ Ledger modules."
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Proportion: The Department’s Defense Health Agency (DHA) is developing
+  Corrective_Actions_Proportion: The Department's Defense Health Agency (DHA) is developing
     a risk-based sampling methodology to directly address the root causes of frequent
     and high dollar errors.  With this added focus on claim characteristics, DHA program
     offices, payment integrity team, Contracting Officers, and their Representatives
@@ -71,7 +71,7 @@ Data_By_Year:
   Outlays: 20762.25
   Outlays_Current_Year_Plus_1_Amount: 21613.5
   Payment_Accuracy_Rate: 99.27946152271551
-  Program_Additional_Information: The Department’s Defense Health Agency (DHA) is
+  Program_Additional_Information: The Department's Defense Health Agency (DHA) is
     responsible for the delivery of health care services for TRICARE beneficiaries.  DHA
     remains committed to reducing improper payments through improved communication
     and collaborative efforts with stakeholders and providers and through improved
@@ -113,7 +113,7 @@ Data_By_Year:
     Financial: 0.0
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '95.14'
-    Overpayments_Within_Control_Why: Overpayments within the Agency’s control are
+    Overpayments_Within_Control_Why: Overpayments within the Agency's control are
       usually the result of failing to access supporting data while the claims are
       being adjudicated.  For example, an overpayment could occur if an outdated version
       of a pricing schedule is utilized.  Refining procedures to ensure all of the

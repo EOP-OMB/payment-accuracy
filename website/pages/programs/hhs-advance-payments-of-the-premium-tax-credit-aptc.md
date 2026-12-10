@@ -57,18 +57,18 @@ Data_By_Year:
     Committees includes funding requests for the agency''s core responsibiities associated
     with the Exchanges.  These include verifying eligibility data for financial assistance
     through the Exchanges or other health insurance programs (including Medicaid and
-    the Children’s Health Insurance Program), and ensuring the proper payment of financial
-    assistance in the form of APTC to issuers where an applicant is determined eligible.  In
-    order to meet these responsibilities, CMS sought funding for the Data Services
-    Hub, which provides a query-based verification service with Federal entities and
-    private data sources for information supplied by individuals during the application
-    process. Verified data includes citizenship/immigration status, income, household
-    size, and eligibility for Medicare, veteran’s benefits, or Federal employee benefits.
-    When consumer-provided information does not match electronic data sources, data
-    match inconsistencies are generated and CMS subsequently reviews consumer-submitted
-    supporting documentation to resolve the issue.  CMS also sought funding to support
-    the back end functionality of the Federal Exchange including plan management,
-    and the eligibility and enrollment processes.
+    the Children''s Health Insurance Program), and ensuring the proper payment of
+    financial assistance in the form of APTC to issuers where an applicant is determined
+    eligible.  In order to meet these responsibilities, CMS sought funding for the
+    Data Services Hub, which provides a query-based verification service with Federal
+    entities and private data sources for information supplied by individuals during
+    the application process. Verified data includes citizenship/immigration status,
+    income, household size, and eligibility for Medicare, veteran''s benefits, or
+    Federal employee benefits. When consumer-provided information does not match electronic
+    data sources, data match inconsistencies are generated and CMS subsequently reviews
+    consumer-submitted supporting documentation to resolve the issue.  CMS also sought
+    funding to support the back end functionality of the Federal Exchange including
+    plan management, and the eligibility and enrollment processes.
 
     '
   Start_Date: 01/2020
@@ -115,7 +115,7 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Automation
     Completion_Date: FY2027+
-    Description_Action_Taken: HHS’s corrective actions include identifying and remediating
+    Description_Action_Taken: HHS's corrective actions include identifying and remediating
       system defects within the Exchanges that may impact APTC payments.  These defects
       become known through various mechanisms, including internal quality control
       activities and external reviews of APTC eligibility determinations made by the
@@ -171,7 +171,7 @@ Data_By_Year:
     Action_Type: Automation
     Completion_Date: The corrective action was not fully completed this reporting
       period
-    Description_Action_Taken: HHS’s corrective actions include identifying and remediating
+    Description_Action_Taken: HHS's corrective actions include identifying and remediating
       system defects within the Exchanges that may impact APTC payments.  These defects
       become known through various mechanisms, including internal quality control
       activities and external reviews of APTC eligibility determinations made by the
@@ -293,7 +293,7 @@ Data_By_Year:
     CMS sought funding for the Data Services Hub, which provides a query-based verification
     service with Federal entities and private data sources for information supplied
     by individuals during the application process. Verified data includes citizenship/immigration
-    status, income, household size, and eligibility for Medicare, veteran’s benefits,
+    status, income, household size, and eligibility for Medicare, veteran''s benefits,
     or Federal employee benefits. When consumer-provided information does not match
     electronic data sources, data match inconsistencies are generated and CMS subsequently
     reviews consumer-submitted supporting documentation to resolve the issue.  CMS
@@ -309,7 +309,7 @@ Data_By_Year:
     Improper Payment Measurement  (EIPM) program are the improper payments that are
     recognized when a legally applicable requirement related to payment conditions
     is not satisfied by the Exchange, however, there was no impact on the total advance
-    premium tax credit.  Per 45 CFR §155.330 (d), the Federally-facilitated Exchange
+    premium tax credit.  Per 45 CFR Sec. 155.330 (d), the Federally-facilitated Exchange
     must periodically examine available data sources to identify changes in death,
     Medicare, Medicaid, and CHIP. In this scenario, the Federally-facilitated Exchange
     conducted periodic data match checks against the Social Security Administration
@@ -373,17 +373,17 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Automation
     Completion_Date: FY2025
-    Description_Action_Taken: HHS’s corrective actions include identifying and remediating
-      system defects within the Exchanges that may impact APTC payments.  These defects
+    Description_Action_Taken: HHS's corrective actions include identifying and remediating
+      system defects within the Exchanges that may impact APTC payments.  These defects
       become known through various mechanisms, including internal quality control
       activities and external reviews of APTC eligibility determinations made by the
       Exchanges. HHS continually evaluates the policies and procedures that underlie
       the automated processes associated with APTC to identify and address weaknesses
-      that may surface as they become operationalized.  HHS also proactively improves
+      that may surface as they become operationalized.  HHS also proactively improves
       its automated processes, e.g., the Verify Lawful Presence service with the Department
       of Homeland Security was upgraded to ensure more accurate and timely lawful
       presence verifications. HHS implemented process automation to reduce human error
-      introduced during adjudication and processing of supporting documentation.  HHS
+      introduced during adjudication and processing of supporting documentation.  HHS
       will continue to encourage and require that additional tasks be automated to
       further reduce manual errors and improve the accuracy and quality of required
       adjudication tasks. HHS plans to continue these actions in FY 2025 but will
@@ -392,19 +392,19 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Training
     Completion_Date: FY2025
-    Description_Action_Taken: All personnel undergo a rigorous training when onboarded
-      to the workforce.  They also receive annual refreshers and quick training lessons
-      when program policy or operations are updated.  Ad hoc training is added as
-      additional training needs are identified.  In FY2025, HHS will conduct additional
+    Description_Action_Taken: 'All personnel undergo a rigorous training when onboarded
+      to the workforce.  They also receive annual refreshers and quick training lessons
+      when program policy or operations are updated.  Ad hoc training is added as
+      additional training needs are identified.  In FY2025, HHS will conduct additional
       training sessions related to Data Matching Issues verifications, casework, and
-      outreach. 
+      outreach. '
     Mitigation_Strategy: app3_1
   - Action_Taken: Planned
     Action_Type: Audit
     Completion_Date: FY2025
     Description_Action_Taken: Both the automated and the manual processes of the Exchanges
       are subject to rigorous annual testing of key internal controls as required
-      by Appendix C of OMB Circular A-123.  External audits by OIG and GAO are another
+      by Appendix C of OMB Circular A-123.  External audits by OIG and GAO are another
       common mechanism that help to identify potential payment integrity risks within
       the Exchanges, specifically by evaluating APTC eligibility determinations made
       by the Exchanges within the context of federal statute and regulations. HHS
@@ -416,9 +416,9 @@ Data_By_Year:
     Completion_Date: FY2025
     Description_Action_Taken: The Marketplace Program Integrity Contractor implemented
       a risk model that incorporates many risk factors that may indicate potential
-      fraud or misconduct by agents or brokers.  The result is a risk profile and
-      weighted risk score for each agent or broker.  Those that pose the highest risk,
-      based on weighted risk score, are prioritized for investigations.  The risk
+      fraud or misconduct by agents or brokers.  The result is a risk profile and
+      weighted risk score for each agent or broker.  Those that pose the highest risk,
+      based on weighted risk score, are prioritized for investigations.  The risk
       profile is also leveraged as part of a prioritized investigation and significant
       discoveries may be used to inform interview questions or as supporting evidence
       in overall case findings. HHS plans to continue these actions in FY 2025, but
@@ -427,17 +427,17 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Automation
     Completion_Date: FY2024 Q4
-    Description_Action_Taken: HHS’s corrective actions include identifying and remediating
-      system defects within the Exchanges that may impact APTC payments.  These defects
+    Description_Action_Taken: HHS's corrective actions include identifying and remediating
+      system defects within the Exchanges that may impact APTC payments.  These defects
       become known through various mechanisms, including internal quality control
       activities and external reviews of APTC eligibility determinations made by the
       Exchanges. HHS continually evaluates the policies and procedures that underlie
       the automated processes associated with APTC to identify and address weaknesses
-      that may surface as they become operationalized.  HHS also proactively improves
+      that may surface as they become operationalized.  HHS also proactively improves
       its automated processes, e.g., the Verify Lawful Presence service with the Department
       of Homeland Security was upgraded to ensure more accurate and timely lawful
       presence verifications. HHS implemented process automation to reduce human error
-      introduced during adjudication and processing of supporting documentation.  HHS
+      introduced during adjudication and processing of supporting documentation.  HHS
       will continue to encourage and require that additional tasks be automated to
       further reduce manual errors and improve the accuracy and quality of required
       adjudication tasks.
@@ -445,19 +445,19 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Training
     Completion_Date: FY2024 Q4
-    Description_Action_Taken: All personnel undergo a rigorous training when onboarded
-      to the workforce.  They also receive annual refreshers and quick training lessons
-      when program policy or operations are updated.  Ad hoc training is added as
-      additional training needs are identified.  In FY2024, HHS conducted additional
+    Description_Action_Taken: 'All personnel undergo a rigorous training when onboarded
+      to the workforce.  They also receive annual refreshers and quick training lessons
+      when program policy or operations are updated.  Ad hoc training is added as
+      additional training needs are identified.  In FY2024, HHS conducted additional
       training sessions related to Data Matching Issues verifications, casework, and
-      outreach. 
+      outreach. '
     Mitigation_Strategy: atp3_1
   - Action_Taken: Completed
     Action_Type: Audit
     Completion_Date: FY2024 Q4
     Description_Action_Taken: Both the automated and the manual processes of the Exchanges
       are subject to rigorous annual testing of key internal controls as required
-      by Appendix C of OMB Circular A-123.  External audits by OIG and GAO are another
+      by Appendix C of OMB Circular A-123.  External audits by OIG and GAO are another
       common mechanism that help to identify potential payment integrity risks within
       the Exchanges, specifically by evaluating APTC eligibility determinations made
       by the Exchanges within the context of federal statute and regulations.
@@ -465,14 +465,14 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Predictive Analytics
     Completion_Date: FY2024 Q4
-    Description_Action_Taken: The Marketplace Program Integrity Contractor implemented
+    Description_Action_Taken: 'The Marketplace Program Integrity Contractor implemented
       a risk model that incorporates many risk factors that may indicate potential
-      fraud or misconduct by agents or brokers.  The result is a risk profile and
-      weighted risk score for each agent or broker.  Those that pose the highest risk,
-      based on weighted risk score, are prioritized for investigations.  The risk
+      fraud or misconduct by agents or brokers.  The result is a risk profile and
+      weighted risk score for each agent or broker.  Those that pose the highest risk,
+      based on weighted risk score, are prioritized for investigations.  The risk
       profile is also leveraged as part of a prioritized investigation and significant
       discoveries may be used to inform interview questions or as supporting evidence
-      in overall case findings. 
+      in overall case findings. '
     Mitigation_Strategy: atp7_1
   Agency_Needs_Satisfied: A tolerable rate has not been established for this program.
     The tolerable rate will be identified when the State-based Exchange improper payment
@@ -482,7 +482,7 @@ Data_By_Year:
     infrastructure to reduce Improper Payments and Unknown Payments to the tolerable
     rate.
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy: HHS’s corrective actions largely focus on identifying
+  Corrective_Actions_Adequacy: HHS's corrective actions largely focus on identifying
     and remediating system defects within the Exchanges that may impact APTC payments.
     In FY 2024, HHS continued to remediate system defects, conduct trainings, conduct
     audits, and used risk models to address the root causes of overpayments. These
@@ -490,7 +490,7 @@ Data_By_Year:
     FY 2025 in order to further reduce the error rate.
   Corrective_Actions_Association: HHS developed effective corrective actions and mitigation
     strategies that are focused on identified root causes for improper payments and
-    plans to continue these actions in FY 2024.  The payments that fall into the overpayment
+    plans to continue these actions in FY 2024.  The payments that fall into the overpayment
     category are largely related to manual administrative errors and process errors.
     In particular the majority of overpayments occurred because of system defects
     within the Exchanges that may impact APTC payments. Corrective actions focused
@@ -530,15 +530,15 @@ Data_By_Year:
   Hide_Underpayments_Data_Needed_Does_Not_Exist: true
   Hide_Underpayments_Failure_to_Access_Data: true
   Hide_Underpayments_Inability_to_Access_Data: true
-  IP_Accountability_Description: HHS reports the agency’s improper payment targets
+  IP_Accountability_Description: 'HHS reports the agency''s improper payment targets
     annually in the AFR. In addition, HHS sets annual Government Performance and Results
     Act (GPRA) goals tied to reducing the improper payments. HHS executive officials
     are held accountable for assessing improper payment rates and taking meaningful
     steps to address the root causes of error. These efforts are reflected in each
-    executive’s performance plan, as appropriate. HHS also reports quarterly on the
+    executive''s performance plan, as appropriate. HHS also reports quarterly on the
     specific actions taken to address the improper payment rates through the quarterly
     scorecard process for high-priority programs, providing a level of public oversight
-    over these efforts. 
+    over these efforts. '
   IP_Current_Year_Plus_1_Amount: 0
   IP_Unknown_Current_Year_Plus_1_Rate: 0
   Improper_Payments_Rate: 1.01052567
@@ -667,12 +667,12 @@ Data_By_Year:
   Hide_Underpayments_Data_Needed_Does_Not_Exist: true
   Hide_Underpayments_Failure_to_Access_Data: true
   Hide_Underpayments_Inability_to_Access_Data: true
-  IP_Accountability_Description: HHS reports the agency’s improper payment targets
+  IP_Accountability_Description: HHS reports the agency's improper payment targets
     annually in the AFR. In addition, HHS sets annual Government Performance and Results
     Act (GPRA) goals tied to reducing the improper payments. HHS executive officials
     are held accountable for assessing improper payment rates and taking meaningful
     steps to address the root causes of error. These efforts are reflected in each
-    executive’s performance plan, as appropriate. HHS also reports quarterly on the
+    executive's performance plan, as appropriate. HHS also reports quarterly on the
     specific actions taken to address the improper payment rates through the quarterly
     scorecard process for high-priority programs, providing a level of public oversight
     over these efforts.
@@ -764,7 +764,7 @@ Data_By_Year:
     \ including through consumer applications on HealthCare.gov and the Marketplace\
     \ Call Center. Such applications are now required to include SSNs verified through\
     \ the Social Security Administration (SSA) for all individuals over 90 days old\
-    \ who are requesting coverage (“applicants”). Through all application channels,\
+    \ who are requesting coverage (\"applicants\"). Through all application channels,\
     \ Agents have always been required to provide SSNs for applicants who have them,\
     \ but this system update will help CMS better enforce the requirement systematically\
     \ for all channels where agents and brokers can assist with applications, including\
@@ -774,7 +774,7 @@ Data_By_Year:
     \ Security in real time will be required for application submission. Because for\
     \ an SSN to be verified by SSA it must match SSA records for the applicants name\
     \ and date of birth, we believe this change is likely to reduce the rate of duplicate\
-    \ SSNs. In addition, we’ve made some additional specific technical changes to\
+    \ SSNs. In addition, we've made some additional specific technical changes to\
     \ our process for canceling what appear to be overlapping enrollments based on\
     \ matching demographic information. We believe these changes will also reduce\
     \ the occurrence of duplicate SSNs across policies."
@@ -809,17 +809,15 @@ Data_By_Year:
   Hide_Underpayments_Data_Needed_Does_Not_Exist: true
   Hide_Underpayments_Failure_to_Access_Data: true
   Hide_Underpayments_Inability_to_Access_Data: true
-  IP_Accountability_Description: 'HHS reports the agency’s improper payment targets
-    annually in the AFR. In addition, HHS sets annual Government Performance and Results
-    Act (GPRA) goals tied to reducing the improper payments. HHS executive officials
-    are held accountable for assessing improper payment rates and taking meaningful
-    steps to address the root causes of error. These efforts are reflected in each
-    executive’s performance plan, as appropriate. HHS also reports quarterly on the
-    specific actions taken to address the improper payment rates through the quarterly
-    scorecard process for high-priority programs, providing a level of public oversight
-    over these efforts. 
-
-    '
+  IP_Accountability_Description: "HHS reports the agency's improper payment targets\
+    \ annually in the AFR. In addition, HHS sets annual Government Performance and\
+    \ Results Act (GPRA) goals tied to reducing the improper payments. HHS executive\
+    \ officials are held accountable for assessing improper payment rates and taking\
+    \ meaningful steps to address the root causes of error. These efforts are reflected\
+    \ in each executive's performance plan, as appropriate. HHS also reports quarterly\
+    \ on the specific actions taken to address the improper payment rates through\
+    \ the quarterly scorecard process for high-priority programs, providing a level\
+    \ of public oversight over these efforts. \n"
   IP_Unknown_Target_Rate: 0.0084
   Improper_Payments_Rate: 0.8379526333999999
   Insufficient_Documentation_to_Determine: 0.0

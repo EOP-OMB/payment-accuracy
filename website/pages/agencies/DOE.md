@@ -182,14 +182,14 @@ detail_DNP_Discussion: "DOE uses the Do Not Pay (DNP) portal within the Treasury
   \ DNP prevents improper payments before they occur, a quantitative amount of the\
   \ dollar or number of improper payments prevented using DNP cannot be easily determined,\
   \ at this time.\n\nFor FY 2025, there were 76,234 electronic payments screened through\
-  \ DNP totaling $12.45 billion. DOE is currently screening 42,791 “OPEN” supplier\
+  \ DNP totaling $12.45 billion. DOE is currently screening 42,791 \"OPEN\" supplier\
   \ site records which includes sites utilizing the Automated Standard Application\
   \ for Payments (ASAP) system. DOE has used DNP robustly for many years and, therefore,\
   \ did not add any new data sources due to the changes in DNP resulting from EO 14249.\n\
   \nDOE utilizes the listed data sources within DNP:\n - Dept of Defense Death Data\
   \ \n - SAM Entity Registration Records \n - Treasury Offset Program Debt Check \n\
-  \ - American InfoSource Death Data – Probate \n - Dept of State Death Data \n -\
-  \ Office of Foreign Assets Control \n - SAM Exclusion Records – Restricted \n -\
+  \ - American InfoSource Death Data - Probate \n - Dept of State Death Data \n -\
+  \ Office of Foreign Assets Control \n - SAM Exclusion Records - Restricted \n -\
   \ Social Security Administration Death Master File \n"
 detail_DNP_Frequency_Identify: My agency did not identify any incorrect information
 detail_DNP_Reduced: 'Yes'
@@ -218,7 +218,7 @@ detail_Executive_Summary: 'DOE continues to demonstrate strong oversight of its 
   status, the Department remains focused on continuous improvement. DOE will continue
   to scrutinize improper payment activity and controls through its internal control
   program by emphasizing, evaluating, and strengthening controls as needed to maintain
-  the Department’s record of low payment errors and high overpayment recapture rates.
+  the Department''s record of low payment errors and high overpayment recapture rates.
   The next on-cycle risk assessments will take place in FY 2029.
 
 
@@ -227,8 +227,9 @@ detail_Executive_Summary: 'DOE continues to demonstrate strong oversight of its 
   to prevent recurrence. Through its internal control program, DOE remains committed
   to continuously monitoring improper payment activity, evaluating the effectiveness
   of existing controls, and strengthening preventive measures as necessary. These
-  efforts support DOE’s continued record of low payment errors, reinforce accountability,
-  and demonstrate the Department’s commitment to effective stewardship of public funds.'
+  efforts support DOE''s continued record of low payment errors, reinforce accountability,
+  and demonstrate the Department''s commitment to effective stewardship of public
+  funds.'
 detail_OIG_Recommendations: null
 detail_Overpayment_Conditions_And_Methods: null
 detail_PIIA_Incentives: null

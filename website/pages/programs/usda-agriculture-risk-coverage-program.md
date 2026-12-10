@@ -22,14 +22,14 @@ Data_By_Year:
     directly address the root causes of improper payments by focusing on documentation
     accuracy, eligibility verification, and correct application of program policy.
     Evidence of effective implementation and prioritization includes full employee
-    participation opportunities, recurring refresher sessions, and the agency’s demonstrated
+    participation opportunities, recurring refresher sessions, and the agency''s demonstrated
     year over year reduction in the improper payment rate, which reflects the impact
     of training delivered three years prior.
 
 
     Corrective actions such as training mitigates root causes by improving staff understanding
     before payments are issued. Although the full effectiveness of ARC program corrective
-    actions will take three to four years to measure due to the program’s payment
+    actions will take three to four years to measure due to the program''s payment
     cycle, early results indicate that these actions are adequate and aligned with
     the issues they are meant to correct. The observed decline in improper payments
     suggests that these corrective actions are not only reducing current improper
@@ -46,14 +46,14 @@ Data_By_Year:
     \  \n\nTraining \nTraining has been provided for the following:    \n1) Bi-weekly\
     \ calls are held with State office ARC specialists providing specific policy training\
     \ and answering questions. All calls are recorded and posted on Deputy Administrator\
-    \ for Farm Program’s ARC SharePoint page. \n2) Acreage Reporting training was\
+    \ for Farm Program's ARC SharePoint page. \n2) Acreage Reporting training was\
     \ conducted during the National Training in August 2026. Each State is responsible\
     \ for taking this information and training their County Office staff. \n3) Payment\
     \ Limitation Training was provided during the National Training in August 2026.\
     \ Each State is responsible for taking this information and training their Country\
     \ Office staff. \n4) Bi-weekly calls are held with State Office PE/PL specialist\
     \ providing specific policy training and answering questions.  All calls are recorded\
-    \ and posted on DAFP’s PE/PL SharePoint page. \n\nStatutory Changes\n-The Working\
+    \ and posted on DAFP's PE/PL SharePoint page. \n\nStatutory Changes\n-The Working\
     \ Families Tax Cuts Act (WFTCA) changes were implemented beginning in December\
     \ 2025 with continuous phased trainings held through May.  ARC training on WFTCA\
     \ changes was held on September 10, 2026.  WFTCA made changes to payment eligibility.\
@@ -124,7 +124,7 @@ Data_By_Year:
     improper payments are accurate and compliant with regulatory criteria.
   Program_Design_or_Structural_Issue: 29.76
   Resources_Requested_For_IP: The Agricultural Risk Coverage program did not submit
-    a budget request for FY 2026 related to payment‑integrity needs because current
+    a budget request for FY 2026 related to payment-integrity needs because current
     internal controls and system infrastructure are sufficient to maintain improper
     payment levels within acceptable thresholds. Planned improvements are being developed
     through ongoing enterprise modernization efforts. Staff training needs have been

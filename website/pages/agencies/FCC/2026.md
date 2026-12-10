@@ -204,12 +204,12 @@ Risks:
     Program_Name: FCC Emergency Connectivity Fund (ECF)
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FCC Secured & Trusted Communications Network Reimbursement Program
       (STCNRP)
     Slug: fcc-fcc-secured-trusted-communications-network-reimbursement-eb443136
-    Susceptible: 'Yes'
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Federal Communications Commission Operating Expenses
@@ -231,7 +231,7 @@ Risks:
     Program_Name: Universal Service Fund - Connected Care Pilot Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Universal Service Fund - High Cost Legacy
     Slug: fcc-universal-service-fund-high-cost-legacy
@@ -256,7 +256,7 @@ Risks:
     Program_Name: Universal Service Fund – Cybersecurity Pilot Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Universal Service Fund – Lifeline
     Slug: fcc-universal-service-fund-lifeline
@@ -371,7 +371,7 @@ detail_OIG_Recommendations: The FY 2025 PIIA Audit Report identifies three findi
   fraudulent data and documentation and implementing technical development and process
   updates for the USAC Lifeline National Verifier (NV) Application Programming Interface
   (API) internal controls to improve application quality and reduce improper payments.
-  Finally, to implement improvements to the Commission’s IP reporting, the FCC plans
+  Finally, to implement improvements to the Commission's IP reporting, the FCC plans
   to follow the recommendation to create a correction to allow time for secondary
   reviews through an enhanced quality control process prior to submission of the OMB
   Annual Data Call.
@@ -399,12 +399,12 @@ detail_Overpayment_Conditions_And_Methods: 'There are a variety of conditions th
   credit memos, offsets, and notice of apparent liabilities (NALs).'
 detail_PIIA_Incentives: The FCC is committed to continually improving and strengthening
   the program integrity of its operations and the programs it oversees. The strategic
-  goals outlined in the FCC FY 2027 Performance Plan and its FY 2026 – 2030 Strategic
+  goals outlined in the FCC FY 2027 Performance Plan and its FY 2026 - 2030 Strategic
   Plan have measurable performance indicators to ultimately reduce the improper payment
   error rates across FCC programs. Over the last several years the FCC has made numerous
   improvements in its programs to reduce improper payment rates. Although, the improper
   payment rates for all Phase 2 programs are not under the 1.5% threshold yet, one
-  of those program’s rates did reduce this year and STCNRP’s improper payment rate
+  of those program's rates did reduce this year and STCNRP's improper payment rate
   debuted under the threshold. In addition, we continue to develop special compliance
   reviews to identify root causes to further reduce these rates in the coming years.
 detail_PIIA_Official: Daniel Daly, the FCC Managing Director, is the official accountable

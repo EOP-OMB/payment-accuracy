@@ -36,7 +36,7 @@ Data_By_Year:
       operating procedures to strengthen the insurance verification process. FEMA
       will consider insurance specifically intended only for funeral and burial costs
       a duplication of benefits and will not consider more general insurance for which
-      proceeds may be used towards funeral costs. This will continue to be program’s
+      proceeds may be used towards funeral costs. This will continue to be program's
       approach and it will be further clarified in the next version of the Individual
       Assistance Program and Policy Guide (IAPPG). In addition, FEMA is also enhancing
       the change management process as it relates to critical changes made throughout
@@ -79,11 +79,11 @@ Data_By_Year:
       \ such as addresses, and identity were conducted. This review was necessary\
       \ due to the anticipated intervention required to support a disaster declaration\
       \ limited to only COVID-19 Funeral Assistance instead of the full range of assistance\
-      \ offered under a traditional IHP declaration. \n\nFEMA’s processing system,\
+      \ offered under a traditional IHP declaration. \n\nFEMA's processing system,\
       \ NEMIS, performs automated checks on certain data elements within a funeral\
       \ assistance application to identify potential duplications. FEMA checks for\
       \ duplications in data fields such as applicant or co-applicant social security\
-      \ number; damaged dwelling address (DDA); and deceased individual’s name, and\
+      \ number; damaged dwelling address (DDA); and deceased individual's name, and\
       \ social security number. FEMA routes all these sources of potential duplication,\
       \ when identified, to the Duplicate Investigation queue for manual review. Applications\
       \ in the Duplicate Investigation queue require manual clearance of any potential\
@@ -115,11 +115,11 @@ Data_By_Year:
       \ Cadre Management and Training Branch developed an eLearning training course\
       \ and provided it to FEMA Applicant Services Section personnel on April 3, 2023,\
       \ as refresher training for staff processing COVID-19 Funeral Assistance. The\
-      \ eLearning training course covers the following topics:\n•\tCriteria used to\
-      \ identify potential sources of duplication;\n•\tPolicies related to only a\
-      \ single beneficiary for each decedent;\n•\tActions to take if multiple applicants\
-      \ apply for the same deceased individual;\n•\tCriteria not to exceed maximum\
-      \ award limit of $9,000 per decedent; and\n•\tPolicies and procedures related\
+      \ eLearning training course covers the following topics:\n-\tCriteria used to\
+      \ identify potential sources of duplication;\n-\tPolicies related to only a\
+      \ single beneficiary for each decedent;\n-\tActions to take if multiple applicants\
+      \ apply for the same deceased individual;\n-\tCriteria not to exceed maximum\
+      \ award limit of $9,000 per decedent; and\n-\tPolicies and procedures related\
       \ to applicants who receive assistance from other sources including insurance,\
       \ pre-paid arrangements, and other voluntary or government agencies."
     Mitigation_Strategy: atp3_1
@@ -133,11 +133,11 @@ Data_By_Year:
       \ performs initial case eligibility reviews, and makes outbound calls to verify\
       \ the authenticity of received documents. FEMA identified process improvements\
       \ for COVID-19 Funeral Assistance staff, including contractor support, and has\
-      \ taken the following corrective actions:\n•\tLaunched Homeland Security Information\
+      \ taken the following corrective actions:\n-\tLaunched Homeland Security Information\
       \ Network support pages and granted access to the contractor on July 26, 2022,\
       \ as a resource to improve access to outside agents, as well as enable rapid\
       \ access to current guidance, standard operating procedures, and other resources.\n\
-      •\tContinued to make progress on improving the frequency and quality of quality\
+      -\tContinued to make progress on improving the frequency and quality of quality\
       \ control (QC) reporting and calibrations between FEMA and the contractor. For\
       \ example, communication between contractors and QC teams is enhanced by assigning\
       \ FEMA staff to coordinate communication and assist with scheduling requests.\
@@ -182,14 +182,14 @@ Data_By_Year:
       \ a review over Grants Management with no material internal control issues noted.\
       \ \n\nIn addition to internal compliance and control audits and PIIA assessments\
       \ utilizing a random statistical sampling of COVID-19 Funeral Assistance disbursements,\
-      \ the following audit corrective actions have been taken: \n•\tFEMA Office of\
+      \ the following audit corrective actions have been taken: \n-\tFEMA Office of\
       \ the Chief Financial Officer conducted quarterly internal control testing for\
       \ the annual test of operating effectiveness over COVID Funeral Assistance potential\
-      \ risks.\n•\tThe Government Accountability Office (GAO) was required to conduct\
+      \ risks.\n-\tThe Government Accountability Office (GAO) was required to conduct\
       \ 60-day incremental audits in support of the Coronavirus Aid, Relief, and Economic\
       \ Security Act (CARES Act) funding inclusive of one review specific to COVID-19\
-      \ Funeral Assistance.\n•\tThe DHS Office of the Inspector General (OIG) initiated\
-      \ an audit engagement for COVID-19 Funeral Assistance. \n•\tThe quantity of\
+      \ Funeral Assistance.\n-\tThe DHS Office of the Inspector General (OIG) initiated\
+      \ an audit engagement for COVID-19 Funeral Assistance. \n-\tThe quantity of\
       \ Quality Control (QC) inspections and frequency of reporting has been addressed\
       \ through collaborative effort to streamline access and distribution of QC monitoring\
       \ reports enabling more effective real time coaching opportunities to improve\
@@ -222,7 +222,7 @@ Data_By_Year:
     provided to an individual or household on or after October 28, 2012, was distributed
     in error by FEMA or if such assistance is subject to a claim or legal action.
     Section 1216(a)(3) of the DRRA requires the DHS Office of the Inspector General
-    (OIG) to monitor FEMA’s distribution of covered assistance to individuals and
+    (OIG) to monitor FEMA's distribution of covered assistance to individuals and
     households to determine the percentage distributed based on an error. Should the
     error rate exceed 4 percent of the total amount of covered assistance distributed,
     the DRRA requires FEMA to report actions it will take to reduce the error rate
@@ -240,8 +240,8 @@ Data_By_Year:
     \ Relief Emergency Assistance Act (Stafford Act). This action appropriately balanced\
     \ the need to streamline the assistance process to account for the differences\
     \ between a nationwide emergency resulting in over one million deaths in the United\
-    \ States – simultaneously impacting every state, territory, and Tribal Nation\
-    \ – and a traditional major disaster declaration. FEMA has acknowledged that the\
+    \ States - simultaneously impacting every state, territory, and Tribal Nation\
+    \ - and a traditional major disaster declaration. FEMA has acknowledged that the\
     \ agency's guidance must be consistent with the law and applied equitably but\
     \ reiterates the agency's broad statutory and regulatory authorities related to\
     \ Funeral Assistance, providing the agency flexibility to expand current policy.\
@@ -312,7 +312,7 @@ Data_By_Year:
     \ of 2021 (ARPA; enacted March 11,2021) also required FEMA to provide Funeral\
     \ Assistance for deaths associated with the COVID-19 pandemic and did not limit\
     \ the date for expenses incurred. FEMA began accepting applications on April 12,\
-    \ 2021 and, per FEMA’s policy, the agency will reimburse for eligible funeral\
+    \ 2021 and, per FEMA's policy, the agency will reimburse for eligible funeral\
     \ expenses incurred after January 20, 2020, for deaths attributed to the COVID-19\
     \ pandemic. Although the COVID-19 incident period ended on May 11, 2023, FEMA\
     \ will continue to provide funeral assistance reimbursements until September 30,\
@@ -349,14 +349,14 @@ Data_By_Year:
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "Department-wide, Component managers are responsible\
-    \ for completing internal control work on payment processing as part of the Department’s\
+    \ for completing internal control work on payment processing as part of the Department's\
     \ Office of Management and Budget (OMB) Circular No. A-123 efforts. They are further\
     \ responsible for establishing and maintaining sufficient internal controls, including\
     \ a control environment that prevents improper payments from being made, effectively\
     \ managing improper payment risks, and promptly detecting and recovering any improper\
-    \ payments that may occur. Management’s efforts, to include within DHS Headquarters\
+    \ payments that may occur. Management's efforts, to include within DHS Headquarters\
     \ as well Components, around improper payments are subject to an annual compliance\
-    \ review by the DHS’s Office of Inspector General (OIG). These measures are designed\
+    \ review by the DHS's Office of Inspector General (OIG). These measures are designed\
     \ to hold the appropriate personnel accountable for meeting applicable improper\
     \ payment reduction targets and establishing and maintaining strong internal controls\
     \ around payment management. \n\nDepartment-wide, the goals and requirements for\
@@ -365,7 +365,7 @@ Data_By_Year:
     \ and procurement staff. The Department has taken extensive measures to ensure\
     \ that managers, accountable officers, to include Component Chief Financial Officers\
     \ (CFOs), programs, States, and localities are held accountable for reducing and\
-    \ recapturing improper payments. The Department’s CFO and senior staff have incorporated\
+    \ recapturing improper payments. The Department's CFO and senior staff have incorporated\
     \ improper payment expectations and performance in their annual performance plans.\
     \ \n\nThe Federal Emergency Management Agency (FEMA) regularly engages with recipients\
     \ and process owners in monthly remediation meetings to ensure that appropriate\
@@ -400,12 +400,12 @@ Data_By_Year:
   Program_Additional_Information: "In response to the COVID-19 pandemic, President\
     \ Donald J. Trump issued a nationwide emergency declaration under Section 501(b)\
     \ of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (Stafford\
-    \ Act; 42 U.S.C. §§5121 et seq.). Subsequently, President Trump and President\
+    \ Act; 42 U.S.C. Secs. 5121 et seq.). Subsequently, President Trump and President\
     \ Joseph R. Biden, Jr. approved major disaster declarations for 50 states, 5 territories,\
     \ the District of Columbia, and 3 tribes under Stafford Act Section 401. Funeral\
     \ Assistance is a form of Other Needs Assistance (ONA) that the Federal Emergency\
     \ Management Agency (FEMA) may provide when the President authorizes the Individuals\
-    \ and Households Program (IHP)—a type of Individual Assistance (IA)—pursuant to\
+    \ and Households Program (IHP)-a type of Individual Assistance (IA)-pursuant to\
     \ a Stafford Act declaration of emergency or major disaster. \n\nIn the case of\
     \ the COVID-19 pandemic, Congress authorized FEMA to provide Funeral Assistance\
     \ through legislation. Congress required FEMA to provide assistance for pandemic-related\
@@ -425,7 +425,7 @@ Data_By_Year:
     \ States, territories, and District of Columbia (but not the three tribes) were\
     \ then amended to reflect the authorization of IA, limited to COVID-19 Funeral\
     \ Assistance. FEMA began accepting applications on April 12, 2021 through a dedicated\
-    \ call center. \n\nPer FEMA’s policy on COVID-19 Funeral Assistance, the agency\
+    \ call center. \n\nPer FEMA's policy on COVID-19 Funeral Assistance, the agency\
     \ will reimburse up to $9,000 in eligible funeral expenses incurred on or after\
     \ January 20, 2020, at 100 percent federal cost share, for deaths attributed to\
     \ the COVID-19 pandemic and for applicants that have met the eligibility criteria\
@@ -441,9 +441,9 @@ Data_By_Year:
     \ the incident periods for all emergency and major disasters declared for the\
     \ COVID-19 pandemic under the Stafford Act. FEMA guidance reports that the end\
     \ of the incident period will not affect the application or eligibility for Funeral\
-    \ Assistance, and that “FEMA intends to continue providing COVID-19 Funeral Assistance\
+    \ Assistance, and that \"FEMA intends to continue providing COVID-19 Funeral Assistance\
     \ through September 30, 2025, which is the date identified by Congress in the\
-    \ ARPA appropriation”."
+    \ ARPA appropriation\"."
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: No additional resources have been requested specifically
     for the Federal Emergency Management Agency (FEMA) Funeral Assistance program
@@ -490,12 +490,12 @@ Data_By_Year:
       \ assistance would only be provided to applicants that had met the eligibility\
       \ and documentation requirements while also not having exceeded the funeral\
       \ assistance maximum award amounts (for each COVID-19 related funeral and/or\
-      \ annual maximum ONA award amounts by applicant):\n•\tEligibility – To include\
-      \ but not limited to requirements such as the decedent’s cause of death, incurred\
+      \ annual maximum ONA award amounts by applicant):\n-\tEligibility - To include\
+      \ but not limited to requirements such as the decedent's cause of death, incurred\
       \ funeral expenses that were not covered by other sources (such as insurance,\
       \ assistance from voluntary agencies, etc.), location of death, etc. Per program\
       \ policy requirements, FEMA will verify applicant eligibility prior to awarding\
-      \ Funeral Assistance.\n•\tRequired Documentation – To include but not limited\
+      \ Funeral Assistance.\n-\tRequired Documentation - To include but not limited\
       \ to documentation requirements such as a death certificate, proof of funeral\
       \ expenses, insurance or funeral benefits, etc. Per program policy requirements,\
       \ FEMA must receive all required documentation prior to awarding Funeral Assistance.\
@@ -551,7 +551,7 @@ Data_By_Year:
     \ if covered assistance provided to an individual or household on or after October\
     \ 28, 2012, was distributed in error by FEMA or if such assistance is subject\
     \ to a claim or legal action. Section 1216(a)(3) of the DRRA requires the DHS\
-    \ Office of Inspector General (OIG) to monitor FEMA’s distribution of covered\
+    \ Office of Inspector General (OIG) to monitor FEMA's distribution of covered\
     \ assistance to individuals and households to determine the percentage distributed\
     \ based on an error. Should the error rate exceed 4 percent of the total amount\
     \ of individuals and households covered assistance distributed, to include the\
@@ -582,7 +582,7 @@ Data_By_Year:
     \ 2026 over fiscal year (FY) 2024 program disbursement activity. As FEMA is assessing\
     \ disbursement activity for the program two years in arrears, impacts of corrective\
     \ actions taken in 2024 and prior may be seen in the 2026 assessment results.\n\
-    \nFEMA began accepting applications on April 12, 2021 and, per FEMA’s policy,\
+    \nFEMA began accepting applications on April 12, 2021 and, per FEMA's policy,\
     \ the agency will reimburse for eligible funeral expenses incurred after January\
     \ 20, 2020, for deaths attributed to the COVID-19 pandemic. Although the COVID-19\
     \ incident period ended on May 11, 2023, FEMA will continue to provide funeral\
@@ -606,9 +606,9 @@ Data_By_Year:
     \ expenses. As noted in the required documentation, applicants for Funeral Assistance\
     \ must provide FEMA with documentation demonstrating that funeral expenses had\
     \ been incurred for the decedent. The documentation, such as receipts or funeral\
-    \ home contract, must include all the following information: \n•\tThe applicant’s\
-    \ name indicated as the responsible party for the expenses; \n•\tThe total amount\
-    \ of the funeral expenses; \n•\tThe decedent’s name; and \n•\tThe date funeral\
+    \ home contract, must include all the following information: \n-\tThe applicant's\
+    \ name indicated as the responsible party for the expenses; \n-\tThe total amount\
+    \ of the funeral expenses; \n-\tThe decedent's name; and \n-\tThe date funeral\
     \ expenses were incurred.\n\nThe National Emergency Management Information System\
     \ (NEMIS) is the information technology system that houses the survivor case files\
     \ and is the master database that FEMA uses to administer its assistance programs\
@@ -616,10 +616,10 @@ Data_By_Year:
     \ the Individuals and Households Program (IHP) spectrum, which is divided into\
     \ Housing Assistance and Other Needs Assistance (ONA). Because Funeral Assistance\
     \ is a part of ONA, FEMA uses NEMIS to support funeral assistance processing.\
-    \ \n\nFEMA’s processing system, NEMIS, performs automated checks on certain data\
+    \ \n\nFEMA's processing system, NEMIS, performs automated checks on certain data\
     \ elements within a funeral assistance application to identify potential duplications.\
     \ FEMA checks for duplications in data fields such as applicant or co-applicant\
-    \ social security number; damaged dwelling address (DDA); and deceased individual’s\
+    \ social security number; damaged dwelling address (DDA); and deceased individual's\
     \ name, and social security number. FEMA routes all these sources of potential\
     \ duplication, when identified, to the Duplicate Investigation queue for manual\
     \ review. Applications in the Duplicate Investigation queue require manual clearance\
@@ -673,7 +673,7 @@ Data_By_Year:
     \ Funeral Assistance disbursements. As such, most of the FEMA corrective actions\
     \ taken have focused on policy and procedural enhancements, training, and process\
     \ improvements to reduce and prevent future IPs. \n\nFEMA began accepting applications\
-    \ on April 12, 2021 and, per FEMA’s policy, the agency will reimburse for eligible\
+    \ on April 12, 2021 and, per FEMA's policy, the agency will reimburse for eligible\
     \ funeral expenses incurred after January 20, 2020, for deaths attributed to the\
     \ COVID-19 pandemic. Although the COVID-19 incident period ended on May 11, 2023,\
     \ FEMA will continue to provide funeral assistance reimbursements for applications\
@@ -706,14 +706,14 @@ Data_By_Year:
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "Department-wide, Component managers are responsible\
-    \ for completing internal control work on payment processing as part of the Department’s\
+    \ for completing internal control work on payment processing as part of the Department's\
     \ Office of Management and Budget (OMB) Circular No. A-123 efforts. They are further\
     \ responsible for establishing and maintaining sufficient internal controls, including\
     \ a control environment that prevents improper payments from being made, effectively\
     \ managing improper payment risks, and promptly detecting and recovering any improper\
-    \ payments that may occur. Management’s efforts, to include within DHS Headquarters\
+    \ payments that may occur. Management's efforts, to include within DHS Headquarters\
     \ as well Components, around improper payments are subject to an annual compliance\
-    \ review by the DHS’s Office of Inspector General (OIG). These measures are designed\
+    \ review by the DHS's Office of Inspector General (OIG). These measures are designed\
     \ to hold the appropriate personnel accountable for meeting applicable improper\
     \ payment reduction targets and establishing and maintaining strong internal controls\
     \ around payment management. \n\nThe goals and requirements for strong payment\
@@ -722,7 +722,7 @@ Data_By_Year:
     \ and procurement staff. The Department has taken extensive measures to ensure\
     \ that managers, accountable officers, to include Component Chief Financial Officers\
     \ (CFOs), programs, States, and localities are held accountable for reducing and\
-    \ recapturing improper payments. The Department’s CFO and senior staff have incorporated\
+    \ recapturing improper payments. The Department's CFO and senior staff have incorporated\
     \ improper payment expectations and performance in their annual performance plans.\
     \ \n\nThe Federal Emergency Management Agency (FEMA) regularly engages with recipients\
     \ and process owners in monthly remediation meetings to ensure that appropriate\
@@ -752,13 +752,13 @@ Data_By_Year:
   Program_Additional_Information: "In response to the COVID-19 pandemic, President\
     \ Donald J. Trump issued a nationwide emergency declaration under Section 501(b)\
     \ of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (Stafford\
-    \ Act; 42 U.S.C. §§5121 et seq.). Subsequently, President Trump and President\
+    \ Act; 42 U.S.C. Secs. 5121 et seq.). Subsequently, President Trump and President\
     \ Joseph R. Biden, Jr. approved major disaster declarations for fifty states,\
     \ five territories, the District of Columbia, and three tribes under Stafford\
     \ Act Section 401. Funeral Assistance is a form of Other Needs Assistance (ONA)\
     \ that the Federal Emergency Management Agency (FEMA) may provide when the President\
-    \ authorizes the Individuals and Households Program (IHP)—a type of Individual\
-    \ Assistance (IA)—pursuant to a Stafford Act declaration of emergency or major\
+    \ authorizes the Individuals and Households Program (IHP)-a type of Individual\
+    \ Assistance (IA)-pursuant to a Stafford Act declaration of emergency or major\
     \ disaster. \n\nIn the case of the COVID-19 pandemic, Congress authorized FEMA\
     \ to provide Funeral Assistance through legislation. Congress required FEMA to\
     \ provide assistance for pandemic-related funeral expenses incurred on or after\
@@ -776,7 +776,7 @@ Data_By_Year:
     \ the provision of assistance under ARPA Section 4006. The Stafford Act COVID-19\
     \ pandemic declarations for the declared States, territories, and District of\
     \ Columbia (but not the three tribes) were then amended to reflect the authorization\
-    \ of IA, limited to COVID-19 Funeral Assistance. \n\nPer FEMA’s policy on COVID-19\
+    \ of IA, limited to COVID-19 Funeral Assistance. \n\nPer FEMA's policy on COVID-19\
     \ Funeral Assistance, the agency will reimburse up to $9,000 in eligible funeral\
     \ expenses incurred on or after January 20, 2020, at 100 percent federal cost\
     \ share, for deaths attributed to the COVID-19 pandemic and for applicants that\
@@ -788,9 +788,9 @@ Data_By_Year:
     \ May 11, 2023, the agency will close the incident periods for all emergency and\
     \ major disasters declared for the COVID-19 pandemic under the Stafford Act. FEMA\
     \ guidance reports that the end of the incident period will not affect the application\
-    \ or eligibility for Funeral Assistance, and that “FEMA intends to continue providing\
+    \ or eligibility for Funeral Assistance, and that \"FEMA intends to continue providing\
     \ COVID-19 Funeral Assistance through September 30, 2025, which is the date identified\
-    \ by Congress in the ARPA appropriation”. The application period was officially\
+    \ by Congress in the ARPA appropriation\". The application period was officially\
     \ closed by FEMA on September 30, 2025 and all disbursement activity is expected\
     \ to be completed by no later than March 30, 2026."
   Program_Design_or_Structural_Issue: 0.0
@@ -819,12 +819,12 @@ Data_By_Year:
     \ for the program, funeral assistance would only be provided to applicants that\
     \ had met the eligibility and documentation requirements while also not having\
     \ exceeded the funeral assistance maximum award amounts (for each COVID-19 related\
-    \ funeral and/or annual maximum ONA award amounts by applicant):\n•\tEligibility\
-    \ – To include but not limited to requirements such as the decedent’s cause of\
+    \ funeral and/or annual maximum ONA award amounts by applicant):\n-\tEligibility\
+    \ - To include but not limited to requirements such as the decedent's cause of\
     \ death, incurred funeral expenses that were not covered by other sources (such\
     \ as insurance, assistance from voluntary agencies, etc.), location of death,\
     \ etc. Per program policy requirements, FEMA will verify applicant eligibility\
-    \ prior to awarding Funeral Assistance.\n•\tRequired Documentation – To include\
+    \ prior to awarding Funeral Assistance.\n-\tRequired Documentation - To include\
     \ but not limited to documentation requirements such as a death certificate, proof\
     \ of funeral expenses, insurance or funeral benefits, etc. Per program policy\
     \ requirements, FEMA must receive all required documentation prior to awarding\
@@ -913,7 +913,7 @@ Data_By_Year:
     \ percent) shows continued improvement over the 2025 published IP and UP error\
     \ rate (~4 percent). \n\nFEMA stopped accepting COVID-19 Funeral Assistance applications\
     \ on September 30, 2025, and substantially completed program disbursements by\
-    \ March 30, 2026. Given the program’s declining disbursement volume and the limited\
+    \ March 30, 2026. Given the program's declining disbursement volume and the limited\
     \ remaining opportunity for additional payments, FEMA determined that broader\
     \ or more extensive corrective actions would not be cost-beneficial. FEMA will\
     \ continue to monitor the effectiveness of the targeted actions through the applicable\
@@ -931,9 +931,9 @@ Data_By_Year:
     \ expenses. As noted in the required documentation, applicants for Funeral Assistance\
     \ must provide FEMA with documentation demonstrating that funeral expenses had\
     \ been incurred for the decedent. The documentation, such as receipts or funeral\
-    \ home contract, must include all the following information:\n•\tThe applicant’s\
-    \ name indicated as the party responsible for the expenses;\n•\tThe total amount\
-    \ of funeral expenses;\n•\tThe decedent’s name; and\n•\tThe date funeral expenses\
+    \ home contract, must include all the following information:\n-\tThe applicant's\
+    \ name indicated as the party responsible for the expenses;\n-\tThe total amount\
+    \ of funeral expenses;\n-\tThe decedent's name; and\n-\tThe date funeral expenses\
     \ were incurred.\n\nThe National Emergency Management Information System (NEMIS)\
     \ is the information technology system that houses the survivor case files and\
     \ is the master database that FEMA uses to administer its assistance programs\
@@ -998,7 +998,7 @@ Data_By_Year:
     Most identified Improper Payments (IPs) stemmed from the required human intervention
     for manually processing COVID-19 Funeral Assistance disbursements. Manual processing
     activities, including the review of applications and related documentation, accounted
-    for all the program’s identified improper payments in prior years (~$72.46 million
+    for all the program''s identified improper payments in prior years (~$72.46 million
     in combined improper payments from FY 2022 and FY 2023 disbursement activity).
     In response, FEMA implemented targeted policy and procedural enhancements, staff
     training, and process improvements to strengthen the consistency and accuracy
@@ -1010,7 +1010,7 @@ Data_By_Year:
 
     FEMA stopped accepting COVID-19 Funeral Assistance applications on September 30,
     2025, and substantially completed program disbursements by March 30, 2026. Given
-    the program’s declining disbursement volume and the limited remaining opportunity
+    the program''s declining disbursement volume and the limited remaining opportunity
     for additional payments, FEMA determined that broader or more extensive corrective
     actions would not be cost-beneficial. FEMA will continue to monitor the effectiveness
     of the targeted actions through the applicable payment integrity review cycle
@@ -1041,12 +1041,12 @@ Data_By_Year:
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: 'Department-wide, Component program managers are
     responsible for completing internal control work on payment processing as part
-    of the Department’s Office of Management and Budget (OMB) Circular No. A-123 efforts.
-    They are further responsible for establishing and maintaining sufficient internal
-    controls, including a control environment that prevents improper payments from
-    being made, effectively managing improper payment risks, and promptly detecting
-    and recovering any improper payments that may occur. Management’s efforts around
-    improper payments are subject to an annual compliance review by the DHS’s Office
+    of the Department''s Office of Management and Budget (OMB) Circular No. A-123
+    efforts. They are further responsible for establishing and maintaining sufficient
+    internal controls, including a control environment that prevents improper payments
+    from being made, effectively managing improper payment risks, and promptly detecting
+    and recovering any improper payments that may occur. Management''s efforts around
+    improper payments are subject to an annual compliance review by the DHS''s Office
     of Inspector General (OIG). These measures are designed to hold the appropriate
     personnel accountable for meeting applicable improper payment reduction targets
     and establishing and maintaining strong internal controls around payment management.
@@ -1057,8 +1057,8 @@ Data_By_Year:
     and to relevant program office and procurement staff. The Department has taken
     extensive measures to ensure that managers, accountable officers, to include Component
     Senior Financial Officers, programs officials, States, and localities are held
-    accountable for reducing and recapturing improper payments. The Department’s CFO
-    and senior staff have incorporated improper payment expectations and performance
+    accountable for reducing and recapturing improper payments. The Department''s
+    CFO and senior staff have incorporated improper payment expectations and performance
     in their annual performance plans.
 
 
@@ -1097,13 +1097,13 @@ Data_By_Year:
   Program_Additional_Information: 'In response to the COVID-19 pandemic, President
     Donald J. Trump issued a nationwide emergency declaration under Section 501(b)
     of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (Stafford
-    Act; 42 U.S.C. §§5121 et seq.). Subsequently, President Trump and President Joseph
-    R. Biden, Jr. approved major disaster declarations for fifty states, five territories,
-    the District of Columbia, and three tribes under Stafford Act Section 401. Funeral
-    Assistance is a form of Other Needs Assistance (ONA) that the Federal Emergency
-    Management Agency (FEMA) may provide when the President authorizes the Individuals
-    and Households Program (IHP)—a type of Individual Assistance (IA)—pursuant to
-    a Stafford Act declaration of emergency or major disaster.
+    Act; 42 U.S.C. Secs. 5121 et seq.). Subsequently, President Trump and President
+    Joseph R. Biden, Jr. approved major disaster declarations for fifty states, five
+    territories, the District of Columbia, and three tribes under Stafford Act Section
+    401. Funeral Assistance is a form of Other Needs Assistance (ONA) that the Federal
+    Emergency Management Agency (FEMA) may provide when the President authorizes the
+    Individuals and Households Program (IHP)-a type of Individual Assistance (IA)-pursuant
+    to a Stafford Act declaration of emergency or major disaster.
 
 
     In the case of the COVID-19 pandemic, Congress authorized FEMA to provide Funeral
@@ -1125,7 +1125,7 @@ Data_By_Year:
     then amended to reflect the authorization of IA, limited to COVID-19 Funeral Assistance.
 
 
-    Per FEMA’s policy on COVID-19 Funeral Assistance, the agency will reimburse up
+    Per FEMA''s policy on COVID-19 Funeral Assistance, the agency will reimburse up
     to $9,000 in eligible funeral expenses incurred on or after January 20, 2020,
     at 100 percent federal cost share, for deaths attributed to the COVID-19 pandemic
     and for applicants that have met the eligibility criteria to receive COVID-19
@@ -1134,9 +1134,9 @@ Data_By_Year:
     that on May 11, 2023, the agency would close the incident periods for all emergency
     and major disasters declared for the COVID-19 pandemic under the Stafford Act.
     FEMA guidance reports that the end of the incident period would not affect the
-    application or eligibility for Funeral Assistance, and that “FEMA intends to continue
+    application or eligibility for Funeral Assistance, and that "FEMA intends to continue
     providing COVID-19 Funeral Assistance through September 30, 2025, which is the
-    date identified by Congress in the ARPA appropriation”. The application period
+    date identified by Congress in the ARPA appropriation". The application period
     was officially closed by FEMA on September 30, 2025, and disbursement activity
     was substantially completed by March 30, 2026.
 
@@ -1178,12 +1178,12 @@ Data_By_Year:
     \ eligible COVID-19-related funeral expenses at a 100 percent federal cost share.\
     \ To receive assistance, applicants must satisfy applicable eligibility and documentation\
     \ requirements, and awards must remain within the maximum assistance amounts authorized\
-    \ for each funeral and the applicable annual ONA cap for the applicant.\n•\tEligibility\
-    \ – To include but not limited to requirements such as the decedent’s cause of\
+    \ for each funeral and the applicable annual ONA cap for the applicant.\n-\tEligibility\
+    \ - To include but not limited to requirements such as the decedent's cause of\
     \ death, incurred funeral expenses that were not covered by other sources (such\
     \ as insurance, assistance from voluntary agencies, etc.), location of death,\
     \ etc. Per program policy requirements, FEMA will verify applicant eligibility\
-    \ prior to awarding Funeral Assistance.\n•\tRequired Documentation – To include\
+    \ prior to awarding Funeral Assistance.\n-\tRequired Documentation - To include\
     \ but not limited to documentation requirements such as a death certificate, proof\
     \ of funeral expenses, insurance or funeral benefits, etc. Per program policy\
     \ requirements, FEMA must receive all required documentation prior to awarding\
@@ -1195,8 +1195,8 @@ Data_By_Year:
     \ documentation may include a death certificate, proof of eligible funeral expenses,\
     \ and information showing that expenses were not covered by insurance, funeral\
     \ benefits, voluntary agencies, or other sources. These deficiencies resulted\
-    \ in payments for which FEMA could not adequately support the applicant’s eligibility\
-    \ or the amount awarded.\n\nImproper payment scenarios also resulted when FEMA’s\
+    \ in payments for which FEMA could not adequately support the applicant's eligibility\
+    \ or the amount awarded.\n\nImproper payment scenarios also resulted when FEMA's\
     \ review or calculation of the reimbursement amount was inaccurate. Specifically,\
     \ FEMA may have issued assistance that did not align with program guidance or\
     \ applicable payment caps because the review did not accurately account for documented\

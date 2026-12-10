@@ -11,12 +11,12 @@ Data_By_Year:
   Corrective_Actions_Proportion: The program is taking the following steps to ensure
     that managers, programs, and where appropriate, States and local governments are
     held accountable through annual performance appraisal criteria for meeting the
-    program’s improper payment and unknown payment reduction target. Strengthening
+    program's improper payment and unknown payment reduction target. Strengthening
     program integrity throughout HHS agencies and programs is a top priority of HHS,
     extending to each of our divisions and programs. As evidence of this focus, each
-    accountable official’s performance plan contains strategic goals that are related
+    accountable official's performance plan contains strategic goals that are related
     to strengthening program integrity, protecting taxpayer resources, and reducing
-    improper payments. The agency’s IP and UP reduction targets and progress towards
+    improper payments. The agency's IP and UP reduction targets and progress towards
     meeting those goals are reported annually in the AFR. In addition, the agency
     sets annual GPRA goals related to the improper payment rates and reports quarterly
     on specific corrective actions to address improper payment rates through the quarterly
@@ -322,23 +322,21 @@ Data_By_Year:
   Corrective_Actions_Adequacy: "As part of its efforts to ensure that the corrective\
     \ actions are adequate, HHS continues to provide direction to MAOs on appropriate\
     \ documentation and submission practices to substantiate medical diagnoses leverages\
-    \ compliance with program requirements.  These efforts will reduce medical record\
+    \ compliance with program requirements.  These efforts will reduce medical record\
     \ discrepancies. The error rate for Medicare Part C has dropped from 6.01% to\
     \ 5.61%, which demonstrates the adequacy of HHS' corrective actions. \n"
   Corrective_Actions_Association: 'Underpayments are caused by MAO noncompliance with
-    program requirements and insufficient documentation to support CMS HCCs for beneficiaries.
-     Continued direction and feedback to MAO organizations on appropriate documentation
-    practices and submission requirements leverages positive results on payment errors.
+    program requirements and insufficient documentation to support CMS HCCs for beneficiaries.  Continued
+    direction and feedback to MAO organizations on appropriate documentation practices
+    and submission requirements leverages positive results on payment errors.
 
     '
-  Corrective_Actions_Implementation: 'As part of its efforts to ensure that the corrective
-    actions are adequate, HHS continues to provide direction to MAOs on appropriate
-    documentation and submission practices to increase compliance with program requirements.
-     These efforts will reduce medical record discrepancies. The error rate for Medicare
-    Part C has dropped from 6.01% to 5.61%, which demonstrates the adequacy of HHS''
-    corrective actions. 
-
-    '
+  Corrective_Actions_Implementation: "As part of its efforts to ensure that the corrective\
+    \ actions are adequate, HHS continues to provide direction to MAOs on appropriate\
+    \ documentation and submission practices to increase compliance with program requirements.\
+    \  These efforts will reduce medical record discrepancies. The error rate for\
+    \ Medicare Part C has dropped from 6.01% to 5.61%, which demonstrates the adequacy\
+    \ of HHS' corrective actions. \n"
   Corrective_Actions_Proportion: 'HHS continues to prioritize and implement effective
     corrective actions and mitigation strategies that reduce improper payments.  The
     actions taken and planned to address the root causes of error, failure to access
@@ -378,12 +376,12 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: "HHS reports the agency’s improper payment targets\
+  IP_Accountability_Description: "HHS reports the agency's improper payment targets\
     \ annually in the AFR. In addition, HHS sets annual Government Performance and\
     \ Results Act (GPRA) goals tied to reducing the improper payments. HHS executive\
     \ officials are held accountable for assessing improper payment rates and taking\
     \ meaningful steps to address the root causes of error. These efforts are reflected\
-    \ in each executive’s performance plan, as appropriate. HHS also reports quarterly\
+    \ in each executive's performance plan, as appropriate. HHS also reports quarterly\
     \ on the specific actions taken to address the improper payment rates through\
     \ the quarterly scorecard process for high-priority programs, providing a level\
     \ of public oversight over these efforts. \n"
@@ -405,8 +403,8 @@ Data_By_Year:
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: "To establish and maintain payment integrity internal\
     \ controls in HHS included the following program integrity proposals in its FY\
-    \ 2026 Budget request:\n•\tExpand Tools to Identify and Investigate Fraud in the\
-    \ Medicare Advantage Program \n•\tImplement Targeted Risk-Adjustment Pre-payment\
+    \ 2026 Budget request:\n-\tExpand Tools to Identify and Investigate Fraud in the\
+    \ Medicare Advantage Program \n-\tImplement Targeted Risk-Adjustment Pre-payment\
     \ Review in Medicare Advantage\n"
   Start_Date: 01/2022
   Technical_IP_Amount: '0.0'
@@ -462,18 +460,18 @@ Data_By_Year:
     infrastructure to reduce Improper Payments and Unknown Payments to the tolerable
     rate.
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy_Association_Implementation: As part of its efforts to
-    ensure that the corrective actions are adequate, HHS continues to provide direction
+  Corrective_Actions_Adequacy_Association_Implementation: 'As part of its efforts
+    to ensure that the corrective actions are adequate, HHS continues to provide direction
     to MAOs on appropriate documentation and submission practices to increase compliance
-    with program requirements.  These efforts will reduce medical record discrepancies.
+    with program requirements.  These efforts will reduce medical record discrepancies.
     The error rate for Medicare Part C is 6.09%, which demonstrates the adequacy of
-    HHS' corrective actions. 
+    HHS'' corrective actions. '
   Corrective_Actions_Appropriateness: HHS is implementing corrective actions including
-    health plan training, expanded  and accelerated contract-specific Risk Adjustment
+    health plan training, expanded  and accelerated contract-specific Risk Adjustment
     Data Validation (RADV) audits, and investigations to identify potential fraud
     and recover overpayments.
   Corrective_Actions_Proportion: HHS continues to prioritize and implement effective
-    corrective actions and mitigation strategies that reduce improper payments.  The
+    corrective actions and mitigation strategies that reduce improper payments.  The
     actions taken and planned to address the root causes of error, failure to access
     data, are proportional to the amount of improper payments in the Medicare Advantage
     program. Contract-level RADV audits are HHS's primary strategy to recover Part
@@ -506,15 +504,15 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: HHS reports the agency’s improper payment targets
+  IP_Accountability_Description: 'HHS reports the agency''s improper payment targets
     annually in the AFR. In addition, HHS sets annual Government Performance and Results
     Act (GPRA) goals tied to reducing the improper payments. HHS executive officials
     are held accountable for assessing improper payment rates and taking meaningful
     steps to address the root causes of error. These efforts are reflected in each
-    executive’s performance plan, as appropriate. HHS also reports quarterly on the
+    executive''s performance plan, as appropriate. HHS also reports quarterly on the
     specific actions taken to address the improper payment rates through the quarterly
     scorecard process for high-priority programs, providing a level of public oversight
-    over these efforts. 
+    over these efforts. '
   IP_Unknown_Target_Rate: 0.0643
   Improper_Payments_Rate: 6.08801
   Insufficient_Documentation_to_Determine: 0.0
@@ -575,19 +573,19 @@ Data_By_Year:
     infrastructure to reduce Improper Payments and Unknown Payments to the tolerable
     rate.
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy_Association_Implementation: As part of its efforts to
-    ensure that the corrective actions are adequate, HHS continues to provide direction
+  Corrective_Actions_Adequacy_Association_Implementation: 'As part of its efforts
+    to ensure that the corrective actions are adequate, HHS continues to provide direction
     to MAOs on appropriate documentation and submission practices to increase compliance
-    with program requirements.  These efforts will reduce medical record discrepancies.
+    with program requirements.  These efforts will reduce medical record discrepancies.
     The error rate for Medicare Part C decreased from 6.09% to 5.68%, which demonstrates
-    the adequacy of HHS' corrective actions. 
+    the adequacy of HHS'' corrective actions. '
   Corrective_Actions_Appropriateness: 'In FY 2027, HHS will continue to implement
     corrective actions including expanded and accelerated contract-specific Risk Adjustment
     Data Validation (RADV) audits, and investigations to identify potential fraud
     and recover overpayments.  RADV audits are planned to occur on the following schedule:
     PY2023 - November 2026; PY2022 - February 2027; PY2025 - May2027'
   Corrective_Actions_Proportion: HHS continues to prioritize and implement effective
-    corrective actions and mitigation strategies that reduce improper payments.  The
+    corrective actions and mitigation strategies that reduce improper payments.  The
     actions taken and planned to address the root causes of error, failure to access
     data, are proportional to the amount of improper payments in the Medicare Advantage
     program. Contract-specific RADV audits are HHS's primary strategy to recover Part
@@ -619,15 +617,15 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: HHS reports the agency’s improper payment targets
+  IP_Accountability_Description: 'HHS reports the agency''s improper payment targets
     annually in the AFR. In addition, HHS sets annual Government Performance and Results
     Act (GPRA) goals tied to reducing the improper payments. HHS executive officials
     are held accountable for assessing improper payment rates and taking meaningful
     steps to address the root causes of error. These efforts are reflected in each
-    executive’s performance plan, as appropriate. HHS also reports quarterly on the
+    executive''s performance plan, as appropriate. HHS also reports quarterly on the
     specific actions taken to address the improper payment rates through the quarterly
     scorecard process for high-priority programs, providing a level of public oversight
-    over these efforts. 
+    over these efforts. '
   IP_Unknown_Target_Rate: 0.0607
   Improper_Payments_Rate: 5.6821690745
   Insufficient_Documentation_to_Determine: 0.0

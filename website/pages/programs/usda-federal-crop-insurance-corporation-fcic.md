@@ -55,7 +55,7 @@ Data_By_Year:
   Outlays_Current_Year_Plus_1_Amount: 10363.42
   Payment_Accuracy_Rate: 97.42356099136875
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The agency’s most recent budget request includes funding
+  Resources_Requested_For_IP: The agency's most recent budget request includes funding
     to comply with A-123 and financial statement audit requirements, higher staffing
     and hiring needs, and migrate and modernize information technology systems. The
     agency currently has enough resources to reduce improper payments; however, additional
@@ -77,7 +77,7 @@ Data_By_Year:
     Overpayments_Within_Control_Why: Risk Management Agency considers overpayment
       inside our control when the data/information needed does exist and can be accessed
       however, a breakdown in the administrative or procedural processes caused the
-      payment to become improper.  Improper payments within the agency’s control result
+      payment to become improper.  Improper payments within the agency's control result
       from errors such as inadvertent keying errors, calculation errors, administrative
       errors, or procedural errors.  Reducing overpayments within the agency control
       can be accomplished by strengthening quality control processes at the Approved
@@ -157,9 +157,9 @@ Data_By_Year:
     in larger amounts of improper payments. A continuous analysis of root causes and
     implementation of corrective actions that help remediate improper payments has
     allowed RMA to maintain a tolerable error for multiple years.  Federal Crop Insurance
-    is a multi-billion-dollar program. RMA’s ability to maintain a improper payment
+    is a multi-billion-dollar program. RMA's ability to maintain a improper payment
     error rate below three percent for the past nine years indicates the effectiveness
-    of the measures we’ve taken to reduce improper payments.
+    of the measures we've taken to reduce improper payments.
   End_Date: 06/2021
   Future_Outlook_Has_Baseline: 'Yes'
   Future_Outlook_Reduction_Vs_Estimated: Risk Management Agency's (RMA's) reduction
@@ -200,7 +200,7 @@ Data_By_Year:
   Overpayment_Mitigations_Taken: Audit
   Payment_Accuracy_Rate: 97.36349254895418
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The agency’s most recent budget request includes funding
+  Resources_Requested_For_IP: The agency's most recent budget request includes funding
     to comply with A-123 and financial statement audit requirements, higher staffing
     and hiring needs, and migrate and modernize information technology systems. The
     agency currently has enough resources to reduce improper payments; however, additional
@@ -272,20 +272,21 @@ Data_By_Year:
     Description_Action_Taken: 'To address improper payment associated with the inability
       to access/data information, RMA will conduct a program assessment of the Spot
       Check List procedures utilized and corrective actions carried out by the Approved
-      Insurance Providers (AIPs). To execute this audit, RMA’s Northern Regional Compliance
-      Office (NRCO) will obtain documentation used by the AIPs to conduct their reviews
-      and support their determinations. Once obtained, the documentation will be reviewed
-      to verify compliance with Federal Crop Insurance Corporation (FCIC) policy and
-      procedure.  The anticipated impact of this corrective action is to ensure that
-      all AIPs are conducting Spot Check List reviews according to procedure.  In
-      auditing AIP performance, RMA hopes to reduce potential program vulnerabilities,
-      improper payments, and abuse in the federal crop insurance program.
+      Insurance Providers (AIPs). To execute this audit, RMA''s Northern Regional
+      Compliance Office (NRCO) will obtain documentation used by the AIPs to conduct
+      their reviews and support their determinations. Once obtained, the documentation
+      will be reviewed to verify compliance with Federal Crop Insurance Corporation
+      (FCIC) policy and procedure.  The anticipated impact of this corrective action
+      is to ensure that all AIPs are conducting Spot Check List reviews according
+      to procedure.  In auditing AIP performance, RMA hopes to reduce potential program
+      vulnerabilities, improper payments, and abuse in the federal crop insurance
+      program.
 
 
       Improper payments associated with the failure to access data/information are
       often related to errors in which external stakeholders do not follow Federal
       Crop Insurance Corporation (FCIC)  policies and procedures.  To address these
-      types of errors RMA’s Southern Regional Compliance Office (SRCO) will be conducting
+      types of errors RMA''s Southern Regional Compliance Office (SRCO) will be conducting
       a Cotton Loss Adjustment Program Review.  This review will determine if AIPs
       are following approved FCIC loss adjustment procedures ensuring the accuracy
       of the indemnities being issued.'
@@ -317,7 +318,7 @@ Data_By_Year:
     maintain a tolerable improper payment rate.  This assumes that the program remains
     at the current size.  If the program expands, additional resources may be necessary.
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Adequacy: RMA’s root cause analysis provides the agency the ability
+  Corrective_Actions_Adequacy: RMA's root cause analysis provides the agency the ability
     to effectively identify the underlying causes of the improper payments.  Corrective
     actions are tailored to specific types of improper payments identified, whether
     they stem from procedural errors, inaccurate certification, or administrative
@@ -325,7 +326,7 @@ Data_By_Year:
     implemented, monitored, and evaluated. Results are shared with stakeholders to
     ensure accountability and foster a culture of continuous improvement helping reduce
     future improper payments.
-  Corrective_Actions_Association: Upon the completion of RMA’s improper payment review
+  Corrective_Actions_Association: Upon the completion of RMA's improper payment review
     cycle extensive results data is captured and analyzed for the purpose of determining
     root causes.  This analysis affords the agency the ability to evaluate the payment
     processes in order to pinpoint any procedural gaps or inefficiencies that led
@@ -334,7 +335,7 @@ Data_By_Year:
   Corrective_Actions_Implementation: Corrective actions are effectively implemented
     by first establishing clear objectives and assigning specific responsibilities
     to team members.  Regular monitoring and feedback meetings ensure that progress
-    is tracked and any obstacles are promptly addressed. RMA’s Payment Integrity Specialist
+    is tracked and any obstacles are promptly addressed. RMA's Payment Integrity Specialist
     communicates with stakeholders carrying out the plans in order to assure they
     are prioritized to meet all applicable deadlines.  This strategic approach fosters
     a clear understanding among team members of where to direct efforts, enhancing
@@ -348,12 +349,12 @@ Data_By_Year:
     in larger amounts of improper payments. A continuous analysis of root causes and
     implementation of corrective actions that help remediate improper payments has
     allowed RMA to maintain a tolerable error for multiple years.  Federal Crop Insurance
-    is a multi-billion-dollar program. RMA’s ability to maintain an improper payment
+    is a multi-billion-dollar program. RMA's ability to maintain an improper payment
     error rate below three percent for ten consecutive years indicates the effectiveness
-    of the measures we’ve taken to reduce improper payments.
+    of the measures we've taken to reduce improper payments.
   End_Date: 06/2022
   Future_Outlook_Has_Baseline: 'Yes'
-  Future_Outlook_Reduction_Vs_Estimated: RMA’s reduction target is set greater than
+  Future_Outlook_Reduction_Vs_Estimated: RMA's reduction target is set greater than
     the future improper payment rate to proactively address the unprecedented natural
     disasters that have occurred and the potential impact these events may will have
     on the Federal Crop Insurance program.  The urgency and large number of claims
@@ -392,9 +393,9 @@ Data_By_Year:
   Improper_Payments_Rate: 2.4274206
   Insufficient_Documentation_to_Determine: 0.0
   Is_Lowest_IP_And_Unknown_Rate: 'Yes'
-  Is_Tolerable_Why: Risk Management Agency’s tolerable error rate of 3% has been established
+  Is_Tolerable_Why: Risk Management Agency's tolerable error rate of 3% has been established
     with consideration to a balance of payment integrity risk controls that assure
-    the agency can accomplish strategic objectives and that do not impede the program’s
+    the agency can accomplish strategic objectives and that do not impede the program's
     mission.  Due to the size and complexity of the Federal Crop Insurance program
     the tolerable rate falls above the statutory threshold.
   Margin_of_Error: '2.5'
@@ -403,7 +404,7 @@ Data_By_Year:
   Outlays_Current_Year_Plus_1_Amount: 14877
   Payment_Accuracy_Rate: 97.57257939834862
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The agency’s most recent budget request includes funding
+  Resources_Requested_For_IP: The agency's most recent budget request includes funding
     to comply with A-123 and financial statement audit requirements, higher staffing
     and hiring needs, and improve programmatic compliance and oversight. The agency
     currently has enough resources to maintain a tolerable improper payment rate;
@@ -472,7 +473,7 @@ Data_By_Year:
     \ policy or procedure changes, issuing Informational Memorandums, or implementing\
     \ and carrying out other targeted initiatives.  This strategic, coordinated approach\
     \ ensures that corrective actions are both effective and aligned with broader\
-    \ compliance and program integrity goals.  \nRMA’s comprehensive analysis of improper\
+    \ compliance and program integrity goals.  \nRMA's comprehensive analysis of improper\
     \ payment root cause data enables the development of targeted corrective action\
     \ plans based on cause category, error types, crop insurance lifecycle stages,\
     \ crop types, states, insurance plans, and other key variables. From there, corrective\
@@ -482,11 +483,11 @@ Data_By_Year:
     \ integrated with ongoing internal processes such as the AIP Performance Reviews.\
     \ This approach, combined with continuous root cause analysis and aligned corrective\
     \ action efforts from other RMA initiatives has proven to be effective as exhibited\
-    \ in RMA’s ability to consistently report one of the lowest improper payment rates\
+    \ in RMA's ability to consistently report one of the lowest improper payment rates\
     \ across USDA, all while administering a multi-billion-dollar federal crop insurance\
     \ program.\n"
-  Corrective_Actions_Appropriateness: "For FY2024 RMA’s corrective action plan addressing\
-    \ improper payments reported under OMB’s cause category of Failure to Access Data/Information\
+  Corrective_Actions_Appropriateness: "For FY2024 RMA's corrective action plan addressing\
+    \ improper payments reported under OMB's cause category of Failure to Access Data/Information\
     \ included a cotton program review to determine if AIPs were following Federal\
     \ Crop Insurance Corporation loss adjustment procedures related to appraisals.\
     \  Failure to adhere to these procedures can result in improper payments. To conduct\
@@ -496,14 +497,14 @@ Data_By_Year:
     \ loss adjusters performing re-appraisals on fields where appraisals had recently\
     \ been completed as part of the claims process.   This program review concluded\
     \ in May of 2025 and resulted in findings being issued to the AIPs.   \n \nIn\
-    \ April of 2025, RMA completed the program assessment of AIP’s compliance with\
+    \ April of 2025, RMA completed the program assessment of AIP's compliance with\
     \ Spot Check List requirements.  The program assessment consisted of six AIPs,\
     \ drawing on a sample of policies that were not returned to RMA.  Of those not\
     \ returned, the results of this assessment found that the applicable Actual Production\
     \ History (APH) reviews, Growing Season Inspections (GSIs), and Preharvest Inspections\
     \ (PHIs) were not performed, or they were performed for the wrong county, year,\
     \ or policy.  These failures can lead to improper payments.  \n\nRegarding actions\
-    \ planned:  As a result of the RMA’s FY2024 program assessment of the Spot Check\
+    \ planned:  As a result of the RMA's FY2024 program assessment of the Spot Check\
     \ List procedures, the agency is implementing a Reconciliation Report, which will\
     \ be made available to Approved Insurance Providers (AIPs).  This report is designed\
     \ to support AIP compliance with Spot Check List requirements while facilitating\
@@ -512,11 +513,11 @@ Data_By_Year:
     \ AIPs are adhering to the required procedures.  Together, these initiatives aim\
     \ to increase awareness, reinforce procedural compliance, and ultimately contribute\
     \ to the reduction of improper payments.  \n\nAdditionally, to address improper\
-    \ payments associated with OMB’s cause categories of Failure to Access Data/Information\
+    \ payments associated with OMB's cause categories of Failure to Access Data/Information\
     \ and Inability to Access Data/Information RMA will conduct a results analysis\
     \ on a sample of policies that have been reviewed, specifically focusing on instances\
     \ in which the improper payments occurred as the result of: 1) calculation errors\
-    \ when determining production to count or 2) policyholder’s not being able to\
+    \ when determining production to count or 2) policyholder's not being able to\
     \ support production certifications with acceptable production evidence.  The\
     \ comprehensive analysis will consist of, in part, ascertaining and segregating\
     \ results data by root cause.  Upon completion of this compilation, RMA will implement\
@@ -575,7 +576,7 @@ Data_By_Year:
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: For the 2027 FY RMA asked for an increase to fund 2
     FTEs that were transferred from the FPAC Business Center. RMA specifically is
-    given the authority, pursuant to 7 U.S.C. § 1508 (a)(10)(D), to impose sanctions,
+    given the authority, pursuant to 7 U.S.C. Sec. 1508 (a)(10)(D), to impose sanctions,
     disqualify, or impose a civil fine for failing to comply with any FCIC requirement,
     which means only RMA employees have the delegated authority to carry out these
     functions. Initiating and completing the entire sanction process at the Agency
@@ -588,13 +589,13 @@ Data_By_Year:
   Underpayment_Mitigations_Taken: Audit
   Unknown_Payments_Rate: 0
   Year: 2025
-  detail_IP_Causes: 'RMA’s improper payments reported under OMB’s Failure to Access
+  detail_IP_Causes: 'RMA''s improper payments reported under OMB''s Failure to Access
     Data/Information category are the result of situations where the data/information
     needed to make a proper payment existed and could be accessed, however, a breakdown
     in an administrative or procedural process caused the payment to become improper.
 
 
-    RMA’s improper payments reported to OMB under the category of Inability to Access
+    RMA''s improper payments reported to OMB under the category of Inability to Access
     Data/Information consist, mostly, of errors related to the certification process.  Approved
     Insurance Providers (AIPs), through their agents, collect certifications from
     their policyholders as required by Federal Crop Insurance policies and procedures.  Certification
@@ -607,9 +608,9 @@ Data_By_Year:
   detail_Reduction_Target: '3.0'
   eligibility_aggregated:
   - Theme: Other
-    Theme_Description: "RMAâ\x80\x99s improper payments are the result of process\
-      \ or procedural errors, calculation errors, certification errors, and other\
-      \ variables applicable to the federal crop insurance program."
+    Theme_Description: RMA's improper payments are the result of process or procedural
+      errors, calculation errors, certification errors, and other variables applicable
+      to the federal crop insurance program.
   overpayments:
     Data_Needed_Does_Not_Exist: 0.0
     Failure_to_Access_Data: 190.02
@@ -645,7 +646,7 @@ Data_By_Year:
     \ policy or procedure changes, issuing Informational Memorandums, or implementing\
     \ and carrying out other targeted initiatives.  This strategic, coordinated approach\
     \ ensures that corrective actions are both effective and aligned with broader\
-    \ compliance and program integrity goals.  \n\nRMA’s comprehensive analysis of\
+    \ compliance and program integrity goals.  \n\nRMA's comprehensive analysis of\
     \ improper payment root cause data enables the development of targeted corrective\
     \ action plans based on cause category, error types, crop insurance lifecycle\
     \ stages, crop types, states, insurance plans, and other key variables. From there,\
@@ -655,7 +656,7 @@ Data_By_Year:
     \ are also closely integrated with ongoing internal processes such as the AIP\
     \ Performance Reviews. This approach, combined with continuous root cause analysis\
     \ and aligned corrective action efforts from other RMA initiatives has proven\
-    \ to be effective as exhibited in RMA’s ability to  consistently report one of\
+    \ to be effective as exhibited in RMA's ability to  consistently report one of\
     \ the lowest improper payment rate across USDA, all while administering a multi-billion-dollar\
     \ federal crop insurance program.\n"
   Corrective_Actions_Appropriateness: 'RMA conducted a comprehensive analysis of current
@@ -725,7 +726,7 @@ Data_By_Year:
     \ compliance initiatives, to maximize effectiveness and avoid duplication of effort.\
     \ This coordinated approach allows RMA to address both systemic and isolated causes\
     \ of improper payments while continuously monitoring outcomes and adjusting actions\
-    \ as needed. The use of data analytics further strengthens the agency’s ability\
+    \ as needed. The use of data analytics further strengthens the agency's ability\
     \ to target corrective measures at the specific causes and conditions contributing\
     \ to errors. By tailoring corrective actions to the magnitude and nature of each\
     \ root cause, RMA ensures that mitigation efforts are proportionate, effective,\
@@ -780,7 +781,7 @@ Data_By_Year:
   Underpayment_Mitigations_Taken: Change Process
   Unknown_Payments_Rate: 0
   Year: 2026
-  detail_IP_Causes: "A significant root cause of RMA’s reported improper payments\
+  detail_IP_Causes: "A significant root cause of RMA's reported improper payments\
     \ were associated with deficiencies in quality control processes conducted at\
     \ the Approved Insurance Provider (AIP) level. Through the Standard Reinsurance\
     \ Agreement (SRA), AIPs are required, in part, to maintain quality control programs,\

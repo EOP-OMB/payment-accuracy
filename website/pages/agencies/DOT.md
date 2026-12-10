@@ -2635,21 +2635,21 @@ Risks:
     Program_Name: FAA Aircraft Pilots Workforce Development Grant Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: FAA Airport Improvement Program (AIP)
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: FAA Airport Infrastructure Grants
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: null
+    Susceptible: 'No'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: FAA Airport Terminal Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FAA Aviation Maintenance Technical Workforce Grant Program
@@ -2680,127 +2680,127 @@ Risks:
     Program_Name: FAA Operations
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Active Transportation Infrastructure Investment Program (ATIIP)
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Advanced Transportation Technology and Innovation (ATTAIN)
       Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Appalachian Development Highway System
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Bridge Formula Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Bridge Investment Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Carbon Reduction Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Centers for Surface Transportation Excellence (504h)
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Charging and Fueling Infrastructure Grants
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Community Project Funding & Congressionally Directed Spending
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Commuter Authority Rail Safety Improvement (CARSI) Grant Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Competitive Highway Bridge Program (CHBP)
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Congestion Mitigation and Air Quality Improvement Program (CMAQ)
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Congestion Relief Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Construction of Ferry Boats and Ferry Terminal Facilities
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Disadvantaged Business Enterprises
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Emergency Relief
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Environmental Review Implementation Fund
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Exploratory Advanced Research (EAR) Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Federal Lands Access Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Federal Lands Transportation Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Garrett A. Morgan Technology and Transportation Education Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Highway Planning and Construction
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Highway Research & Development Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Highway Safety Improvement Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Highway Training & Education Local Technical Assistance (504b)
@@ -2816,108 +2816,108 @@ Risks:
     Program_Name: FHWA Highway Training and Education
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Highway Use Tax Evasion Projects
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Intelligent Transportation Systems Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Low-Carbon Transportation Materials Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Metropolitan Planning Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA National Culvert Removal, Replacement, & Restoration Grant
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA National Electric Vehicle Infrastructure
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA National Highway Freight Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: null
-    MethodologyChanged: 0
-    Program_Name: FHWA National Highway Performance Program
-    Slug: dot-fhwa-national-highway-performance-program
     Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
+    Program_Name: FHWA National Highway Performance Program
+    Slug: dot-fhwa-national-highway-performance-program
+    Susceptible: 'Yes'
+  - Fiscal_Year: null
+    MethodologyChanged: 0
     Program_Name: FHWA National Scenic Byways Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA National Summer Transportation Institute Grants (NSTI)
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Nationally Significant Federal Lands and Tribal Projects
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Nationally Significant Freight and Highway Projects (INFRA)
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA On-the-Job Training Program Supportive Services
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Pollinator-Friendly Practices on Roadsides and Highway Rights-of-Way
       Discretionary Grant Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Prioritization Process Pilot Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Promoting Resilient Operations for Transformative, Efficient,
       and Cost-Saving Transportation (PROTECT)
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Railway-Highway Crossings Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Reconnecting Communities Pilot (RCP) Discretionary Grant Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Reduction of Truck Emissions at Port Facilities
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Safety Related Activities (Set-aside)
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Salaries and Expenses
@@ -2928,11 +2928,11 @@ Risks:
     Program_Name: FHWA State, Planning and Research
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Surface Transportation Block Grant Program
     Slug: dot-fhwa-surface-transportation-block-grant-program
-    Susceptible: null
+    Susceptible: 'Yes'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Surface Transportation Workforce Development, Training, and
@@ -2944,32 +2944,32 @@ Risks:
     Program_Name: FHWA Technology & Innovation Deployment Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Territorial and Puerto Rico Highway Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Transportation Access Pilot Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FHWA Transportation Education and Training Development and Deployment
       Program (TETDDP) (504f)
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Tribal Transportation Program
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FHWA Wildlife Crossings Pilot Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FMCSA Commercial Driver's License Program Implementation (CDLPI)
@@ -3052,11 +3052,11 @@ Risks:
     Program_Name: FRA Magnetic Levitation Deployment Grants Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: FRA National Railroad Passenger Corporation Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FRA Northeast Corridor Commission
@@ -3082,11 +3082,11 @@ Risks:
     Program_Name: FRA Railroad Development
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FRA Railroad Research and Development
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FRA Railroad Safety
@@ -3167,11 +3167,11 @@ Risks:
     Program_Name: FTA Enhanced Mobility of Seniors and Individuals with Disabilities
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2023'
     MethodologyChanged: 0
     Program_Name: FTA Federal Transit Formula Grants
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FTA Formula Grants for Rural Areas (Section 5311)
@@ -3198,16 +3198,16 @@ Risks:
     Program_Name: FTA New Freedom Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2023'
     MethodologyChanged: 0
     Program_Name: FTA Passenger Ferry Program
     Slug: null
-    Susceptible: null
-  - Fiscal_Year: '2026'
+    Susceptible: 'No'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FTA Passenger Ferry Program for Rural Communities
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: FTA Passenger Rail Investment and Improvement Projects for Washington
@@ -3219,11 +3219,11 @@ Risks:
     Program_Name: FTA Paul S. Sarbanes Transit in the Parks
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FTA Public Transportation Emergency Relief Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: FTA Public Transportation Innovation (Section 5312)
@@ -3642,23 +3642,23 @@ Years_Available:
 - 2024
 - 2023
 - 2022
-detail_Additional_IP_Information: DOT’s Inspector General concluded that the agency
+detail_Additional_IP_Information: DOT's Inspector General concluded that the agency
   was compliant with PIIA requirements as prescribed by OMB in the FY 2025 audit and
   did not make any recommendations. In addition, the OIG will issue a report in FY
   2027 with a determination on whether DOT was compliant with PIIA requirements in
   FY 2026.
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: '0.18791939'
 detail_Compliance_Status: Compliant
-detail_DNP_Discussion: 'A cornerstone of the Department’s program integrity strategy
-  is the integration of the Treasury Department’s Do Not Pay (DNP) Business Center
-  into our existing financial processes. This partnership directly drives the Department’s
+detail_DNP_Discussion: 'A cornerstone of the Department''s program integrity strategy
+  is the integration of the Treasury Department''s Do Not Pay (DNP) Business Center
+  into our existing financial processes. This partnership directly drives the Department''s
   compliance with the Payment Integrity Information Act of 2019 (PIIA), Executive
   Order 14249 ("Protecting America''s Bank Account Against Fraud, Waste, and Abuse"),
   and OMB Memorandum M-25-32. In FY 2026, the Department achieved a major milestone
   by successfully completing Treasury''s onboarding steps for DNP, establishing an
   application programming interface (API) between our financial management system,
   Delphi, and DNP Connect, implementing the necessary changes within Delphi to enable
-  all DOT disbursements to be reviewed through Treasury’s Payment Verification capability,
+  all DOT disbursements to be reviewed through Treasury''s Payment Verification capability,
   and expanding access to the DNP web portal.
 
 
@@ -3684,7 +3684,7 @@ detail_DNP_Frequency_Identify: My agency did not identify any incorrect informat
 detail_DNP_Reduced: 'Yes'
 detail_DNP_Used: 'Yes'
 detail_Disposition_of_Funds: In FY 2026, recaptured overpayments resulting from DOT
-  errors were returned to the program or activity’s original purpose. Because most
+  errors were returned to the program or activity's original purpose. Because most
   DOT funds remain available until expended, the Department is able to return recovered
   funds to their intended use.
 detail_Executive_Summary: 'The Department of Transportation (DOT) prioritizes payment
@@ -3713,17 +3713,17 @@ detail_Executive_Summary: 'The Department of Transportation (DOT) prioritizes pa
   Office of the Secretary developed a comprehensive list of Federal Financial Assistance
   Programs in FY 2026. Because each Federal Program Inventory assistance listing number
   must now represent only one DOT program and align one-to-one with PIIA reporting
-  on PaymentAccuracy.gov, the Department’s reported IP programs increased significantly
+  on PaymentAccuracy.gov, the Department''s reported IP programs increased significantly
   from 41 in FY 2025 to 198 in FY 2026.
 
 
-  DOT’s Payment Integrity Center coordinates all IP reviews, reporting, and corrective
+  DOT''s Payment Integrity Center coordinates all IP reviews, reporting, and corrective
   actions in accordance with PIIA and OMB Circulars A-123 and A-136. In addition to
   monitoring program spending and estimating IPs for the two Phase 2 programs, the
   Department accomplished several key milestones in FY 2026. DOT completed more than
   100 IP and Fraud risk assessments across 10 OAs, conducted a comprehensive payment
   recovery audit, analyzed confirmed fraud cases, completed steps to onboard onto
-  to Do Not Pay, implemented Treasury’s pre-payment verification capabilities into
+  to Do Not Pay, implemented Treasury''s pre-payment verification capabilities into
   DOT''s payment processes, and monitored the ongoing progress of corrective actions.
   The DOT Office of Inspector General concluded that our FY 2025 reports fully complied
   with OMB-prescribed PIIA requirements, with the FY 2026 compliance determination
@@ -3732,7 +3732,7 @@ detail_Executive_Summary: 'The Department of Transportation (DOT) prioritizes pa
   IP estimates for susceptible FHWA programs, demonstrating DOT''s ongoing commitment
   to strengthening our payment processing controls going forward.'
 detail_OIG_Recommendations: null
-detail_Overpayment_Conditions_And_Methods: 'Federal personnel within DOT’s Payment
+detail_Overpayment_Conditions_And_Methods: 'Federal personnel within DOT''s Payment
   Integrity Center performed the recovery audit, focusing on DOT payments made from
   April 2025 through March 2026. Administrative errors occurring within the payment
   process are the primary cause of these overpayments. To resolve errors originating
@@ -3741,9 +3741,9 @@ detail_Overpayment_Conditions_And_Methods: 'Federal personnel within DOT’s Pay
 
 
   DOT considers all overpayments identified through the FY 2026 audit to be recoverable.
-  The Enterprise Service Center (ESC), DOT’s service provider, typically recoups overpayments
-  resulting from DOT errors by collecting directly from the payee, offsetting the
-  payee’s future payments, or referring the debt to the Department of the Treasury''s
+  The Enterprise Service Center (ESC), DOT''s service provider, typically recoups
+  overpayments resulting from DOT errors by collecting directly from the payee, offsetting
+  the payee''s future payments, or referring the debt to the Department of the Treasury''s
   Offset Program. In most cases, ESC successfully recovers these overpayments directly
   from the payees.'
 detail_PIIA_Incentives: null

@@ -1721,11 +1721,11 @@ Risks:
     Program_Name: Clean School Bus Grants
     Slug: null
     Susceptible: 'Yes'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Clean School Bus Rebates
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 1
     Program_Name: Clean Water State Revolving Fund
@@ -2346,7 +2346,7 @@ detail_DNP_Discussion: "EPA actively utilizes the Do Not Pay Portal to strengthe
   \ Order 14249, EPA was among eight federal agencies to successfully complete all\
   \ revised Treasury onboarding procedures for Do Not Pay ahead of schedule and utilize\
   \ the Do Not Pay Portal daily, demonstrating its commitment to proactive financial\
-  \ controls.\n \nFollowing the Treasury’s launch of enhanced payment verification\
+  \ controls.\n \nFollowing the Treasury's launch of enhanced payment verification\
   \ from June to September 2026, Treasury tested approximately 63,540 payments, with\
   \ only 32 payments flagged for potential return, resulting in a 99.9% payment clearance\
   \ rate.\n\nThe enhancement of Do Not Pay and Treasury verification processes have\
@@ -2361,8 +2361,8 @@ detail_Executive_Summary: "In FY 2026, EPA maintained strong payment integrity p
   \ in accordance with the Payment Integrity Information Act of 2019 (PIIA) and guidance\
   \ outlined in OMB Circular A-123, Appendix C, Requirements for Payment Integrity\
   \ Improvement; OMB Circular A-136, Financial Reporting Requirements; and Executive\
-  \ Order 14249, Protecting America’s Bank Account Against Fraud, Waste, and Abuse\
-  \ (E.O. 14249). The agency’s payment integrity activities are outlined in the sections\
+  \ Order 14249, Protecting America's Bank Account Against Fraud, Waste, and Abuse\
+  \ (E.O. 14249). The agency's payment integrity activities are outlined in the sections\
   \ below.\n\nTo implement E.O. 14249, EPA transitioned to reporting its grant Assistance\
   \ Listings individually rather than as a single payment stream. In addition, EPA\
   \ developed a grants-specific Qualitative Risk Assessment (QLRA) and redesigned\
@@ -2385,7 +2385,7 @@ detail_Executive_Summary: "In FY 2026, EPA maintained strong payment integrity p
   \ grants payment stream risk assessment. To address these issues, the OIG recommended\
   \ that EPA strengthen its risk assessment methodology, improve testing guidance\
   \ and training, and obtain additional support to resolve questioned costs and enhance\
-  \ future compliance.\n\nEPA acknowledges the OIG’s findings and appreciates the\
+  \ future compliance.\n\nEPA acknowledges the OIG's findings and appreciates the\
   \ shared commitment to payment integrity, while respectfully differing with the\
   \ conclusion that the Agency lacked sufficient documentation to assess susceptibility\
   \ to significant improper payments. In its September 28, 2026, audit response, EPA\
@@ -2398,29 +2398,29 @@ detail_Executive_Summary: "In FY 2026, EPA maintained strong payment integrity p
   \ of prior OIG work, and revising transaction testing guidance to better align with\
   \ 2 C.F.R. 200. The final corrective action is expected to be completed in November\
   \ 2026.\n\nIn FY 2026, EPA conducted 58 risk assessments for programs in accordance\
-  \ with E.O. 14249, Protecting America’s Bank Account Against Fraud, Waste and Abuse\
-  \ and OMB Circular A-123, Appendix C. The agency’s risk assessment cycle aligns\
+  \ with E.O. 14249, Protecting America's Bank Account Against Fraud, Waste and Abuse\
+  \ and OMB Circular A-123, Appendix C. The agency's risk assessment cycle aligns\
   \ with the federal fiscal year, October 01, 2025, through September 30, 2026. Prior\
   \ to FY 2026, EPA performed payment integrity activities for Assistance Listings\
-  \ under one “Grants” program (excluding the Clean Water State Revolving Fund, Drinking\
-  \ Water State Revolving Fund, Clean School Bus Grants Program, and the Environmental\
-  \ Justice Grants Program). Fifty-three of the risk assessments were performed on\
-  \ Assistance Listings (grant programs) meeting the reporting requirements outlined\
-  \ in Appendix C, and the remaining five non-grant programs (commercial, payroll,\
-  \ purchase cards, travel, and WIFIA) were last assessed in FY 2023.\n\nDuring EPA’s\
-  \ review of the 58 risk assessments, the agency identified two programs as likely\
-  \ to be susceptible to significant improper payments due to the programs having\
-  \ improper payments over the statutory threshold of $10 million and 1.5% of prior\
-  \ year outlays. As a result, the following programs will move to Phase 2 in FY 2027,\
-  \ and perform payment integrity activities consistent with the requirements outlined\
-  \ in OMB Circular A-123, Appendix C:\n•\t66.045 Clean School Bus; and\n•\t66.468\
-  \ Capitalization Grants for Drinking Water State Revolving Funds.\nAdditional information\
-  \ on EPA’s FY 2026 PIIA and OMB Circular A-123, Appendix C payment integrity reporting\
-  \ and compliance efforts, including Phase 1 risk assessment results, is available\
-  \ on PaymentAccuracy.gov.\n\nEPA monitors improper payments and recoveries through\
-  \ monthly improper payment data calls, post-award grant monitoring, and other ad\
-  \ hoc payment reviews and transaction testing efforts. Additionally, the agency\
-  \ performs internal control testing, as part of the FMFIA processes to identify\
+  \ under one \"Grants\" program (excluding the Clean Water State Revolving Fund,\
+  \ Drinking Water State Revolving Fund, Clean School Bus Grants Program, and the\
+  \ Environmental Justice Grants Program). Fifty-three of the risk assessments were\
+  \ performed on Assistance Listings (grant programs) meeting the reporting requirements\
+  \ outlined in Appendix C, and the remaining five non-grant programs (commercial,\
+  \ payroll, purchase cards, travel, and WIFIA) were last assessed in FY 2023.\n\n\
+  During EPA's review of the 58 risk assessments, the agency identified two programs\
+  \ as likely to be susceptible to significant improper payments due to the programs\
+  \ having improper payments over the statutory threshold of $10 million and 1.5%\
+  \ of prior year outlays. As a result, the following programs will move to Phase\
+  \ 2 in FY 2027, and perform payment integrity activities consistent with the requirements\
+  \ outlined in OMB Circular A-123, Appendix C:\n-\t66.045 Clean School Bus; and\n\
+  -\t66.468 Capitalization Grants for Drinking Water State Revolving Funds.\nAdditional\
+  \ information on EPA's FY 2026 PIIA and OMB Circular A-123, Appendix C payment integrity\
+  \ reporting and compliance efforts, including Phase 1 risk assessment results, is\
+  \ available on PaymentAccuracy.gov.\n\nEPA monitors improper payments and recoveries\
+  \ through monthly improper payment data calls, post-award grant monitoring, and\
+  \ other ad hoc payment reviews and transaction testing efforts. Additionally, the\
+  \ agency performs internal control testing, as part of the FMFIA processes to identify\
   \ any material weaknesses or significant deficiencies in the effectiveness of controls\
   \ in preventing fraud, waste, and abuse."
 detail_OIG_Recommendations: "In its August 2026 report (No. 26-P-0046), the EPA Office\
@@ -2438,7 +2438,7 @@ detail_OIG_Recommendations: "In its August 2026 report (No. 26-P-0046), the EPA 
   \ Bus grants payment stream risk assessment. To address these issues, the OIG recommended\
   \ that EPA strengthen its risk assessment methodology, improve testing guidance\
   \ and training, and obtain additional support to resolve questioned costs and enhance\
-  \ future compliance.\n\nEPA acknowledges the OIG’s findings and appreciates the\
+  \ future compliance.\n\nEPA acknowledges the OIG's findings and appreciates the\
   \ shared commitment to payment integrity, while respectfully differing with the\
   \ conclusion that the Agency lacked sufficient documentation to assess susceptibility\
   \ to significant improper payments. In its September 28, 2026, audit response, EPA\
@@ -2453,15 +2453,15 @@ detail_OIG_Recommendations: "In its August 2026 report (No. 26-P-0046), the EPA 
   \ 2026."
 detail_Overpayment_Conditions_And_Methods: null
 detail_PIIA_Incentives: 'The EPA does not include specific Payment Integrity Information
-  Act of 2019 criteria in the Controller’s performance agreements. The Controller’s
+  Act of 2019 criteria in the Controller''s performance agreements. The Controller''s
   position description, however, does outline the responsibilities as stated below:
 
 
-  Leads and manages the agency’s Management Integrity program, including A-123 internal control system process.
-  Also serves as OFA’s audit liaison and coordinates audit activities; and sets priorities,
-  policies, guidance, and strategies for the agency''s financial community, while
-  reviewing and interpreting legislative proposals and regulations for financial impact
-  and policy development needs.'
+  Leads and manages the agency''s Management Integrity program, including A-123 internal
+  control system process. Also serves as OFA''s audit liaison and coordinates audit
+  activities; and sets priorities, policies, guidance, and strategies for the agency''s
+  financial community, while reviewing and interpreting legislative proposals and
+  regulations for financial impact and policy development needs.'
 detail_PIIA_Official: Meshell Jones-Peeler, Controller, Office of Finance and Administration
   - Office of Financial Operations and Management.
 detail_Recovery_Audits_Skipped: 'No'

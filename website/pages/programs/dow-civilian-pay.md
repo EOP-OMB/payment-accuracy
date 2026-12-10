@@ -38,7 +38,7 @@ Data_By_Year:
     \ research, the Army identified that failure to follow regulation and current\
     \ standard operating procedures at a single overseas civilian pay office caused\
     \ a number of unsigned/uncertified SF-1190s and determined that this was the root\
-    \ cause of the Army’s improper civilian payments. \n\nOn June 24 2022, the U.S.\
+    \ cause of the Army's improper civilian payments. \n\nOn June 24 2022, the U.S.\
     \ Army Civilian Human Resource Agency (CHRA) provided a directive for all civilian\
     \ pay personnel offices to ensure that block 25 of SF-1190s requesting reconciliation\
     \ of expenses (TQSA and LQA) and block 26 on SF-1190 forms are signed by their\
@@ -111,7 +111,7 @@ Data_By_Year:
     that has been approved by the DoD OIG to produce more reliable estimates and sufficient
     sample sizes by testing higher and lower risk payment types accordingly. This
     new formula and process will produce estimates that are more reliable and streamline
-    the Department’s efforts to achieve Payment Integrity Information Act (PIIA) Compliance
+    the Department's efforts to achieve Payment Integrity Information Act (PIIA) Compliance
     during the FY 2023 Payment Integrity compliance audit. Once the Department has
     DoD OIG confirmed reliable estimates; the Department will be able to establish
     effective and cost beneficial tolerable rates for the Payment Integrity programs.
@@ -339,7 +339,7 @@ Data_By_Year:
     \ is then uploaded into the application. The system is not able to provide a signing\
     \ official's signature through a digital Common Access Card (CAC) signature. There\
     \ were samples that did not have signatures on the Standard Form (SF) 1190s in\
-    \ DAPS due to the transition from DoDEA’s Human Resource service providers. DoDEA\
+    \ DAPS due to the transition from DoDEA's Human Resource service providers. DoDEA\
     \ changed from the Defense Logistics Agency (DLA) to the Army Civilian Human Resources\
     \ Agency (CHRA). During the service provider transition, the signature cards were\
     \ exchanged between DLA and CHRA which produced no signatures on the SF1190s.\
@@ -399,7 +399,7 @@ Data_By_Year:
     the appropriate Key Supporting Documentation in order to determine if the sample
     was proper or improper. Additionally, Department of Defense Education Activity
     (DoDEA) high-level problems that caused the samples to be marked unknown was due
-    to DoDEA’s overseas entitlements. Many of DoDEA’s educators relocate periodically
+    to DoDEA's overseas entitlements. Many of DoDEA's educators relocate periodically
     to DoDEA schools all over the world resulting in a change in documentation. The
     locality code may be a factor in determining the valid pay code for the locality
     where they are based. The SF1190s that were submitted during testing as supporting

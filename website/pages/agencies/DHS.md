@@ -2608,12 +2608,12 @@ Risks:
       Biowatch Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Countering Weapons of Mass Destruction Office - National Nuclear
       Forensics Expertise Development Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Countering Weapons of Mass Destruction Office - Operations & Support
@@ -2646,17 +2646,17 @@ Risks:
     Program_Name: Cybersecurity and Infrastructure Security Agency - Capacity Building
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Cybersecurity and Infrastructure Security Agency - Cyber Defense
       Education and Training
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2024'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Cybersecurity and Infrastructure Security Agency - Emergency Communications
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Cybersecurity and Infrastructure Security Agency - Joint Cyber Defense
@@ -2668,11 +2668,11 @@ Risks:
     Program_Name: Cybersecurity and Infrastructure Security Agency - Payroll
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Cybersecurity and Infrastructure Security Agency - Stakeholder Engagement
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Adjustment or Receivable
@@ -2702,11 +2702,11 @@ Risks:
       and Communities Grants
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Case Management
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Chemical Stockpile Emergency
@@ -2718,12 +2718,12 @@ Risks:
     Program_Name: Federal Emergency Management Agency - Commercial Bill of Lading
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2021'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Commercial Bill of Lading
       - Disaster Supplemental Funds
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Community Assistance Program
@@ -2879,11 +2879,11 @@ Risks:
     Program_Name: Federal Emergency Management Agency - Flood Mitigation Assistance
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Funeral Assistance
     Slug: dhs-federal-emergency-management-agency-funeral-assistance
-    Susceptible: 'Yes'
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Fédération Internationale
@@ -2928,11 +2928,11 @@ Risks:
     Program_Name: Federal Emergency Management Agency - Interagency Agreements
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Intercity Bus Security Grants
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Intercity Passenger Rail Program
@@ -3038,18 +3038,18 @@ Risks:
       Directed Spending
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'Federal Emergency Management Agency - Preparedness: Tribal Cybersecurity
       Grant Program'
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: null
+    Susceptible: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: 'Federal Emergency Management Agency - Preparedness: Tribal Homeland
       Security Grant Program'
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Preparing for Emerging Threats
@@ -3067,17 +3067,17 @@ Risks:
     Program_Name: Federal Emergency Management Agency - Public Assistance
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Public Assistance - Validate
       as You Go
     Slug: dhs-federal-emergency-management-agency-public-assistance-va-f772be13
     Susceptible: 'Yes'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Purchase Card
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Regional Catastrophic Preparedness
@@ -3089,11 +3089,11 @@ Risks:
     Program_Name: Federal Emergency Management Agency - Reimbursable
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2019'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Reinsurance
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Repetitive Flood Claims
@@ -3168,12 +3168,12 @@ Risks:
     Program_Name: Federal Emergency Management Agency - Travel
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2021'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Travel - Disaster Supplemental
       Funds
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency - Urban Search and Rescue
@@ -3190,11 +3190,11 @@ Risks:
       Funds
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Federal Emergency Management Agency – United States Fire Administration
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Federal Law Enforcement Training Centers - Law Enforcement Training
@@ -3205,12 +3205,12 @@ Risks:
     Program_Name: Federal Law Enforcement Training Centers - Mission Support
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Immigration and Customs Enforcement - Coronavirus Aid, Relief, and
       Economic Security Act Funds
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Immigration and Customs Enforcement - Debit Card
@@ -3252,12 +3252,12 @@ Risks:
     Program_Name: Immigration and Customs Enforcement - Payroll
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Immigration and Customs Enforcement - Procurements, Construction,
       and Improvement - Disaster Supplemental Funds
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Immigration and Customs Enforcement - Purchase Card
@@ -3327,22 +3327,22 @@ Risks:
     Program_Name: Science and Technology Directorate - Procurement
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Science and Technology Directorate - Public Safety and Violence
       Prevention Research, Evaluation, and Implementation
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Science and Technology Directorate - Research & Development
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Science and Technology Directorate - Scientific Leadership Awards
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: 'Transportation Security Administration - Operations & Support:
@@ -3396,18 +3396,18 @@ Risks:
       Processing
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'United States Citizenship and Immigration Services - Citizenship
       and Integration: Education and Training'
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2025'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'United States Citizenship and Immigration Services - Citizenship
       and Integration: Integration Training Academy'
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Citizenship and Immigration Services - EB-5 Immigrant
@@ -3431,23 +3431,23 @@ Risks:
     Program_Name: United States Coast Guard - Aviation Logistics Command
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Coast Guard - Aviation Logistics Command - Disaster
       Supplemental Funds
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Coast Guard - Boating Safety Data Collection and Analysis
       Grant Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2020'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Coast Guard - Environmental Compliance & Restoration
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Coast Guard - Environmental Compliance & Restoration
@@ -3524,16 +3524,16 @@ Risks:
       - Disaster Supplemental Funds
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Coast Guard - Research & Development
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2025'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Coast Guard - Retired Pay
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: United States Coast Guard - State Recreational Boating Safety (RBS)
@@ -3566,22 +3566,22 @@ Risks:
     Program_Name: United States Customs and Border Protection - Air and Marine Operations
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Customs and Border Protection - Border Security Fencing
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Customs and Border Protection - Continued Dumping
       and Subsidy Offset Act & Wool
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2021'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Customs and Border Protection - Miscellaneous
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: United States Customs and Border Protection - Operations and Support
@@ -3598,11 +3598,11 @@ Risks:
       and Improvements
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Customs and Border Protection - Refund and Drawback
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: United States Secret Service - Administration
@@ -3668,10 +3668,10 @@ detail_Additional_IP_Information: "The Department performs risk assessments to d
   \ used on all programs not already reporting an improper payment estimate and that\
   \ meet the minimum disbursement threshold of $10 million. \n\nThe comprehensive\
   \ risk assessment process is required based on the preliminary risk assessment results\
-  \ and the program’s three-year risk assessment cycle. In conducting the comprehensive\
+  \ and the program's three-year risk assessment cycle. In conducting the comprehensive\
   \ risk assessments, Component personnel held meetings with program managers, key\
   \ personnel, and other stakeholders to discuss the inherent risk of improper payments.\
-  \ The Department’s comprehensive risk assessment involves evaluating attributes\
+  \ The Department's comprehensive risk assessment involves evaluating attributes\
   \ that directly or indirectly affect the likelihood of improper payments using the\
   \ Government Accountability Office (GAO) Standards for Internal Control (\"Green\
   \ Book\") framework as well as OMB Circular No. A-123, Appendix C guidance. Additionally,\
@@ -3687,19 +3687,19 @@ detail_Additional_IP_Information: "The Department performs risk assessments to d
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
 detail_DNP_Discussion: "Do Not Pay is a governmentwide tool provided by the U.S. Department\
-  \ of the Treasury’s Bureau of the Fiscal Service for federal agencies and states\
+  \ of the Treasury's Bureau of the Fiscal Service for federal agencies and states\
   \ operating federally funded programs to check data sources to verify a recipient's\
   \ identity, payment and award eligibility, and bank account information before a\
   \ payment is made. As a one-stop shop for pre-award and pre-payment verification,\
   \ Do Not Pay helps agencies streamline their business operations to effectively\
   \ fight fraud, waste, and abuse in Federal spending. The Do Not Pay program is authorized\
   \ and governed by the Payment Integrity Information Act of 2019 (PIIA), codified\
-  \ at 31 U.S.C. § 3351 et seq. Under this law, federal agencies must use Do Not Pay\
-  \ to conduct pre-award and pre-payment verifications to determine program or award\
-  \ eligibility and prevent improper payments before the release of any Federal funds.\
-  \ PIIA also authorizes states that administer federally funded programs to utilize\
-  \ Do Not Pay. Building on this foundation, Executive Order (EO) 14249, Protecting\
-  \ America’s Bank Account Against Fraud, Waste, and Abuse, strengthened protections\
+  \ at 31 U.S.C. Sec. 3351 et seq. Under this law, federal agencies must use Do Not\
+  \ Pay to conduct pre-award and pre-payment verifications to determine program or\
+  \ award eligibility and prevent improper payments before the release of any Federal\
+  \ funds. PIIA also authorizes states that administer federally funded programs to\
+  \ utilize Do Not Pay. Building on this foundation, Executive Order (EO) 14249, Protecting\
+  \ America's Bank Account Against Fraud, Waste, and Abuse, strengthened protections\
   \ against fraud, waste, and abuse by updating guidance to agencies and enhancing\
   \ Treasury systems to ensure all payments made by Treasury on behalf of agencies\
   \ are subject to pre-certification verification processes.\n\nIn accordance with\
@@ -3708,21 +3708,21 @@ detail_DNP_Discussion: "Do Not Pay is a governmentwide tool provided by the U.S.
   \ throughout fiscal year (FY) 2026 for pre-award and pre-payment reviews and collaborated\
   \ in enhanced usage related to Treasury Payment Verification screening for daily\
   \ at the time of payment reviews. From October 2025 through September 2026, DHS\
-  \ reviewed over $207 billion against Do Not Pay data sets. Note that the Department’s\
+  \ reviewed over $207 billion against Do Not Pay data sets. Note that the Department's\
   \ FY 2026 disbursement activity was significantly elevated due to the processing\
   \ of validated refunds by the U.S. Customs and Border Protection for duties imposed\
   \ by International Emergency Economic Powers Act (IEEPA) tariff collections. Over\
   \ $189.9 billion has been screened through the Treasury Payment Verification screening\
   \ since soft launch on January 23, 2026. As a result of the Death Screening specifically,\
   \ DHS had a total of 330 payments totaling just over $1 million stopped by Treasury\
-  \ in FY 2026 when definitively matched to the Social Security Administration’s death\
+  \ in FY 2026 when definitively matched to the Social Security Administration's death\
   \ records.\n\nIn recognition of the value of the Do Not Pay initiative in preventing\
   \ improper awards and payments, the Department plans to expand usage in FY 2027\
-  \ to include but not limited to:\n•\tFull usage of the Treasury Payment Verification\
+  \ to include but not limited to:\n-\tFull usage of the Treasury Payment Verification\
   \ screening to add Tax Identification Number (TIN) screening and bank account validation,\
-  \ both launched on September 30, 2026.\n•\tMigration of DHS’s legacy batch matching\
+  \ both launched on September 30, 2026.\n-\tMigration of DHS's legacy batch matching\
   \ and continuous monitoring capabilities to Do Not Pay Connect capabilities, to\
-  \ include direct system interconnections and bi-directional file transfers.\n•\t\
+  \ include direct system interconnections and bi-directional file transfers.\n-\t\
   Increased user access and usage of the Do Not Pay Web Portal to conduct single and\
   \ multiple eligibility searches for pre-award and pre-payment verification while\
   \ also enabling review and adjudication efforts for risks identified through Do\
@@ -3740,8 +3740,8 @@ detail_Executive_Summary: "In the wake of the September 11, 2001, terrorist atta
   \ to natural and man-made disasters, and advancing American prosperity and economic\
   \ security long into the future. \n\nIn the many years since the September 11th\
   \ attacks, the Department has marshaled this collective vision to face new and emerging\
-  \ threats against the Homeland. To do so, we are instilling a “culture of relentless\
-  \ resilience” across the United States to harden security for the threats on the\
+  \ threats against the Homeland. To do so, we are instilling a \"culture of relentless\
+  \ resilience\" across the United States to harden security for the threats on the\
   \ horizon, withstand attacks, and rapidly recover. We are raising security baselines\
   \ across the world, addressing systemic risks, and building redundancies for critical\
   \ lifelines that enable our prosperity and way of life. Perhaps most importantly,\
@@ -3779,21 +3779,21 @@ detail_Executive_Summary: "In the wake of the September 11, 2001, terrorist atta
   \ In addition, the FEMA DRF received over $19 billion from the Consolidated Appropriations\
   \ Act to carry out disaster relief activity, including COVID-19 related activity.\
   \ \n\nThe Office of Management and Budget (OMB) Circular No. A-123, Appendix C,\
-  \ “Requirements for Payment Integrity Improvement”, serves as the implementing guidance\
-  \ to ensure that legislative requirements within the Payment Integrity Information\
-  \ Act of 2019 (PIIA) are sufficiently addressed. Per OMB Circular No. A-123, Appendix\
-  \ C, agencies should assess all programs with annual outlays greater than $10 million\
-  \ for improper payment risk at least once every three years to determine whether\
-  \ the total annual Improper Payments (IPs) plus Unknown Payments (UPs) collectively\
-  \ for each program are likely to be above or below the statutory threshold for the\
-  \ given year. \n\nAs part of the DHS risk assessment process, all programs are subject\
-  \ to a preliminary risk assessment which serves to determine if the program has\
-  \ been subject to significant changes, fluctuations, new requirements, etc. that\
-  \ could have substantially altered the program’s susceptibility to making significant\
-  \ improper payments, even in off-cycle years. If the preliminary risk assessment\
-  \ indicates a need to reassess the risk of the program or if the program is due\
-  \ for an updated assessment due to the three-year frequency cycle, DHS will then\
-  \ move the program into the comprehensive risk assessment process. \n\nIn 2026,\
+  \ \"Requirements for Payment Integrity Improvement\", serves as the implementing\
+  \ guidance to ensure that legislative requirements within the Payment Integrity\
+  \ Information Act of 2019 (PIIA) are sufficiently addressed. Per OMB Circular No.\
+  \ A-123, Appendix C, agencies should assess all programs with annual outlays greater\
+  \ than $10 million for improper payment risk at least once every three years to\
+  \ determine whether the total annual Improper Payments (IPs) plus Unknown Payments\
+  \ (UPs) collectively for each program are likely to be above or below the statutory\
+  \ threshold for the given year. \n\nAs part of the DHS risk assessment process,\
+  \ all programs are subject to a preliminary risk assessment which serves to determine\
+  \ if the program has been subject to significant changes, fluctuations, new requirements,\
+  \ etc. that could have substantially altered the program's susceptibility to making\
+  \ significant improper payments, even in off-cycle years. If the preliminary risk\
+  \ assessment indicates a need to reassess the risk of the program or if the program\
+  \ is due for an updated assessment due to the three-year frequency cycle, DHS will\
+  \ then move the program into the comprehensive risk assessment process. \n\nIn 2026,\
   \ DHS had 192 programs applicable for tracking and reporting to OMB. A total of\
   \ 89 of the programs were not subject to the risk management process in 2026 as\
   \ the program disbursements subject to payment integrity assessment fell below the\
@@ -3805,20 +3805,20 @@ detail_Executive_Summary: "In the wake of the September 11, 2001, terrorist atta
   \ newly susceptible to significant improper payments. \n\nDue to the burden of testing\
   \ and reporting for the programs impacted heavily by disaster supplemental appropriation\
   \ disbursements, DHS is reporting statistical testing results two years in arrears.\
-  \ While supporting the mission, DHS remains strongly committed to ensuring our agency’s\
+  \ While supporting the mission, DHS remains strongly committed to ensuring our agency's\
   \ transparency and accountability to the American taxpayer and achieving the most\
   \ cost-effective strategy on the reduction of improper payments. For specifics regarding\
   \ changes in reporting for specific programs as well as program results, please\
   \ refer to the program level reporting. \n\nIn comparison to prior year reporting,\
   \ DHS has: \na)\tRemoved one program from PIIA Phase 2 reporting as the program\
   \ disbursement value fell below $10 million in outlays subject to payment integrity\
-  \ assessment. \n•\tU.S. Immigration and Customs Enforcement (ICE) Procurement, Construction,\
-  \ and Improvements (PC&I) – Disaster Supplemental Funds \nb)\tContinued PIIA Phase\
+  \ assessment. \n-\tU.S. Immigration and Customs Enforcement (ICE) Procurement, Construction,\
+  \ and Improvements (PC&I) - Disaster Supplemental Funds \nb)\tContinued PIIA Phase\
   \ 2 reporting for two programs, based on FY 2024 disbursement activity, effective\
-  \ for the 2026 reporting period. \n•\tFEMA Funeral Assistance \n•\tFEMA Public Assistance\
-  \ – Validate as You Go (VAYGo) \nc)\tRisk assessed one program as susceptible to\
+  \ for the 2026 reporting period. \n-\tFEMA Funeral Assistance \n-\tFEMA Public Assistance\
+  \ - Validate as You Go (VAYGo) \nc)\tRisk assessed one program as susceptible to\
   \ significant improper payments and is transitioning the program into PIIA Phase\
-  \ 2 reporting effective for the 2027 reporting period. \n•\tFEMA - Hermit's Peak\n\
+  \ 2 reporting effective for the 2027 reporting period. \n-\tFEMA - Hermit's Peak\n\
   \nFor the 2026 reporting of Phase 2 programs, DHS is publishing improper payment\
   \ estimates for a total of two programs using payment integrity methodologies consistent\
   \ with prior reporting periods. All programs disbursement activity subject to assessment\
@@ -3838,7 +3838,7 @@ detail_Executive_Summary: "In the wake of the September 11, 2001, terrorist atta
   \ change process corrective actions for the sunsetting program. FEMA will continue\
   \ monitoring COVID-19 Funeral Assistance and will evaluate FY 2025 disbursement\
   \ activity in the review scheduled for publication in 2027.\n\nThe FEMA Public Assistance\
-  \ – VAYGo program assessed over $19.3 billion in disbursement activity and identified\
+  \ - VAYGo program assessed over $19.3 billion in disbursement activity and identified\
   \ $83.7 million in total IPs and $142.38 million in total UPs accounting for an\
   \ error rate of 1.17 percent. As compared to 2025 reporting the program has improved\
   \ the published error rate by approximately 0.05 percent. IPs and UPs were primarily\
@@ -3854,15 +3854,15 @@ detail_Executive_Summary: "In the wake of the September 11, 2001, terrorist atta
   \ through annual payment integrity reviews and ongoing VAYGo disbursement oversight.\
   \ FEMA will continue to monitor the controls through the 2027 payment integrity\
   \ review cycle and will use the results to determine whether further corrective\
-  \ actions are needed.\n\nThe FEMA Public Assistance – VAYGo program accounts for\
+  \ actions are needed.\n\nThe FEMA Public Assistance - VAYGo program accounts for\
   \ just over 99.5 percent of the disbursement amount that was reviewed by the agency\
   \ in 2026 and contributed to over 99.6 percent of the DHS total IP and UP reported\
-  \ totals. The primary root causes for errors identified during the Department’s\
-  \ 2026 assessment and reporting period were: \n•\tUnable to Determine whether the\
+  \ totals. The primary root causes for errors identified during the Department's\
+  \ 2026 assessment and reporting period were: \n-\tUnable to Determine whether the\
   \ Payment is Proper or Improper due to Insufficient Documentation (categorized as\
-  \ Unknown Payments) – estimated error amount of over $142.38 million accounting\
-  \ for over 62 percent of the total DHS reported error rate \n•\tFailure to Access\
-  \ Data or Information (categorized as Improper Payments) – estimated error amount\
+  \ Unknown Payments) - estimated error amount of over $142.38 million accounting\
+  \ for over 62 percent of the total DHS reported error rate \n-\tFailure to Access\
+  \ Data or Information (categorized as Improper Payments) - estimated error amount\
   \ of over $84 million accounting for over 37 percent of the total DHS reported error\
   \ rate \n\nTo address the issues surrounding insufficient documentation, FEMA continues\
   \ to work with recipients and applicants on obtaining additional information and\
@@ -3871,12 +3871,12 @@ detail_Executive_Summary: "In the wake of the September 11, 2001, terrorist atta
   \ ensuring that policy and process documentation is current and available, and maintaining\
   \ consistent and regular oversight through internal reviews and audit activity while\
   \ not over-burdening grant recipients and assistance applicants. Please refer to\
-  \ the program level reporting for the FEMA Public Assistance – VAYGo program and\
+  \ the program level reporting for the FEMA Public Assistance - VAYGo program and\
   \ the FEMA Funeral Assistance program for additional detail regarding granular root\
   \ causes, corrective actions taken, corrective actions planned, and for additional\
   \ context related to the payment environment and integrity of the program.\n\nFinally,\
   \ in 2026, the DHS Office of Inspector General (OIG) completed its evaluation to\
-  \ determine the Department’s compliance with PIIA requirements based off the FY\
+  \ determine the Department's compliance with PIIA requirements based off the FY\
   \ 2025 reporting. The DHS OIG determined that DHS complied with all PIIA requirements.\
   \ \n"
 detail_OIG_Recommendations: null

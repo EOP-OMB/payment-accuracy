@@ -35,12 +35,12 @@ Data_By_Year:
   Outlays: 0
   Program_Additional_Information: "The Grants payment stream is not susceptible to\
     \ significant improper payments reaching that status during FY 2022.  For the\
-    \ Agency’s grants payment stream, overpayments principally consist of unallowable\
+    \ Agency's grants payment stream, overpayments principally consist of unallowable\
     \ costs or lack of supporting documentation. When overpayments arise, EPA seeks\
     \ to recover them either by establishing a receivable and collecting money from\
     \ the recipient or by offsetting future payment requests. The Agency follows established\
     \ debt collection procedures to recapture overpayments. \n. EPA also seeks to\
-    \ prevent improper payments. Prior to the issuance of a grant award, OGD’s Compliance\
+    \ prevent improper payments. Prior to the issuance of a grant award, OGD's Compliance\
     \ Team conduct pre-award certification of non-profit recipients that receive awards\
     \ in excess of $200K to ensure their written policies and procedures specify acceptable\
     \ internal controls for safeguarding federal funds. Re-certifications are conducted\

@@ -15,7 +15,7 @@ Data_By_Year:
     Human Capital:
 
     The Navy has the human capital it needs to reduce improper payments in the Military
-    Pay program to the levels the Department has targeted.  However, as the Navy’s
+    Pay program to the levels the Department has targeted.  However, as the Navy''s
     Military Pay program evolves and DoD operations change, additional skill sets
     and personnel resources may be needed to sustain and advance the program.
 
@@ -87,7 +87,7 @@ Data_By_Year:
     are two examples of how the system of internal controls within the Department
     of the Navy ensure that payments totaling over $30 billion annually are calculated
     and paid correctly to service members in support of their service to the Nation.  This
-    reflects the Department of the Navy’s commitment to taking care of people.  The
+    reflects the Department of the Navy's commitment to taking care of people.  The
     extremely low improper payment rates, at times 0.00%, also provides Congress and
     taxpayers assurances that funds received and used in payments to our service members
     are legal and proper.  Moreover, then errors occur, the Department of the Navy
@@ -98,7 +98,7 @@ Data_By_Year:
     requests in its recent budget submission.
   Start_Date: 10/2020
   Technical_IP_Amount: '0.59'
-  Technical_IP_Causes: The Military Pay – Navy Payment Integrity program had one Technically
+  Technical_IP_Causes: The Military Pay - Navy Payment Integrity program had one Technically
     Improper payment during the FY 2022 PIIA Compliance Audit due to missing signature.
   Tolerable_Rate_Not_Determined_Reason: The Department cannot establish an effective
     tolerable rate until the Department can produce reliable Payment Integrity estimates
@@ -114,7 +114,7 @@ Data_By_Year:
     have collaborated and have a specific formula that has been approved by the DoD
     OIG to produce more reliable estimates and sufficient sample sizes by testing
     higher and lower risk payment types accordingly. This new formula and process
-    is anticipated to produce more reliable estimates and streamline the Department’s
+    is anticipated to produce more reliable estimates and streamline the Department's
     efforts to achieve Payment Integrity Information Act (PIIA) Compliance during
     the FY 2023 Payment Integrity compliance audit. Once the Department has DoD OIG
     confirmed reliable estimates, the Department will be able to establish effective
@@ -164,7 +164,7 @@ Data_By_Year:
       payments plus unknown payments exceed the statutory threshold. In the prior
       reporting year, the
 
-      Military Pay – Navy program reported a total of $1.10 million in improper plus
+      Military Pay - Navy program reported a total of $1.10 million in improper plus
       unknown payments, which is significantly below the statutory threshold. Hence,
       no specific corrective actions were taken for this program.'
     Mitigation_Strategy: atp3_1
@@ -182,7 +182,7 @@ Data_By_Year:
     Human Capital:
 
     The Navy has the human capital it needs to reduce improper payments in the Military
-    Pay program to the levels the Department has targeted. However, as the Navy’s
+    Pay program to the levels the Department has targeted. However, as the Navy''s
     Military Pay program evolves and DoD operations change, additional skill sets
     and personnel resources may be needed to sustain and advance the program.
 
@@ -268,7 +268,7 @@ Data_By_Year:
     are two examples of how the system of internal controls within the Department
     of the Navy ensure that payments totaling over $30 billion annually are calculated
     and paid correctly to service members in support of their service to the Nation.
-    This reflects the Department of the Navy’s commitment to taking care of people.
+    This reflects the Department of the Navy's commitment to taking care of people.
     The extremely low improper payment rates, at times 0.00%, also provides Congress
     and taxpayers assurances that funds received and used in payments to our service
     members are legal and proper. Moreover, when errors occur, the Department of the
@@ -295,8 +295,8 @@ Data_By_Year:
     that the applicant failed to provide to substantiate the sampled disbursement
     were missing DD Form 2367, the copy of the lease to support Sailors overseas housing
     allowance (OHA), the split pay option form to support the split pay option (SPO).
-    The DD Form 2367 and a copy of lease would validate the member’s OHA rent amount
-    and the SPO form would validate the member’s SPO amount. Without those forms,
+    The DD Form 2367 and a copy of lease would validate the member's OHA rent amount
+    and the SPO form would validate the member's SPO amount. Without those forms,
     the program is unable to conclude whether the payment is proper or improper. Additionally,
     in a few samples, the specific documentation that the command was unable to produce
     was Hazard Duty Incentive Pay (HDIP) Letters. These letters should be maintained
@@ -310,8 +310,8 @@ Data_By_Year:
     common documents that the applicant failed to provide to substantiate the sampled
     disbursement were missing DD Form 2367, the copy of the lease to support Sailors
     overseas housing allowance (OHA), the split pay option form to support the split
-    pay option (SPO). The DD Form 2367 and a copy of lease would validate the member’s
-    OHA rent amount and the SPO form would validate the member’s SPO amount. Without
+    pay option (SPO). The DD Form 2367 and a copy of lease would validate the member's
+    OHA rent amount and the SPO form would validate the member's SPO amount. Without
     those forms, the program is unable to conclude whether the payment is proper or
     improper. Additionally, in a few samples, the specific documentation that the
     command was unable to produce was Hazard Duty Incentive Pay (HDIP) Letters. These
@@ -321,7 +321,7 @@ Data_By_Year:
   Unknown_Due_To_Vendors_Amount: '0.0000'
   Unknown_Mitigations_Taken: Training
   Unknown_Payments_Rate: 0.05520916643543833
-  Unknown_Why: An “Unknown Payment” is caused by key supporting documentation (KSD)
+  Unknown_Why: An "Unknown Payment" is caused by key supporting documentation (KSD)
     not provided timely to Defense Finance and Accounting Service - Enterprise Audit
     Support team in order to support the entitlement amounts. The KSDs were not located
     in sufficient time for the testing evolution to be completed appropriately. The

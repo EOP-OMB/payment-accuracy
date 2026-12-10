@@ -2754,7 +2754,6 @@ Agency,Program_Name,Fiscal_Year,Month_and_Year_start__date_for_data,Month_and_Ye
 "HHS","Centers for Disease Control and Prevention (CDC) Vaccines for Children","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HHS","Centers for Medicare & Medicaid Services (CMS) - Federal Exchange Operations","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HHS","Centers for Medicare & Medicaid Services (CMS) - Medicare-Medicaid Coordination","2022",,,,,,,,,,,,,,,,,,,,,,,0
-"HHS","Centers for Medicare & Medicaid Services (CMS) - Navigator Grants","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HHS","Centers for Medicare & Medicaid Services (CMS) - Primary Care First Model Options","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HHS","Centers for Medicare & Medicaid Services (CMS) - Private Insurance Risk Adjustment Program","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HHS","Centers for Medicare & Medicaid Services (CMS) Consumer Operated and Oriented Plan","2022",,,,,,,,,,,,,,,,,,,,,,,0
@@ -2825,6 +2824,7 @@ Agency,Program_Name,Fiscal_Year,Month_and_Year_start__date_for_data,Month_and_Ye
 "HHS","Community Services Block Grant","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HHS","Community Services Block Grant Discretionary Awards","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HHS","Community-Based Child Abuse Prevention Grants","2022",,,,,,,,,,,,,,,,,,,,,,,0
+"HHS","Cooperative Agreement to Support Navigators in Federally-facilitated Exchanges","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HHS","Demonstration Grants for Domestic Victims of Human Trafficking","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HHS","Education and Prevention Grants to Reduce Sexual Abuse of Runaway, Homeless and Street Youth","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HHS","Enhance Safety of Children Affected by Substance Abuse","2022",,,,,,,,,,,,,,,,,,,,,,,0
@@ -3356,6 +3356,8 @@ Agency,Program_Name,Fiscal_Year,Month_and_Year_start__date_for_data,Month_and_Ye
 "HUD","Project-Based Rental Assistance (PBRA)","2026","2024-10-01","2025-09-30","95% to <100%","4.02","16961.5940000000","930.8570000000","171.3160000000","29.4870000000","1041.7950000000","730.0540000000","0.01010022996700","0.00173845689300","0.06142081929300","0.04304159149200","0.05488027835100","1972.6520000000","0.11630109764400","0.10000000000000",,,,,0
 "HUD","Public Housing Operating Fund","2021",,,,,,,,,,,,,,,,,,,,,,,0
 "HUD","Public Housing Operating Fund","2022",,,,,,,,,,,,,,,,,,,,,,,0
+"HUD","Public and Indian Housing - Choice Neighborhoods Initiative","2021",,,,,,,,,,,,,,,,,,,,,,,0
+"HUD","Public and Indian Housing - Choice Neighborhoods Initiative","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HUD","Public and Indian Housing - Disaster - Federal Emergency Management Agency Disaster Housing Assistance Program","2021",,,,,,,,,,,,,,,,,,,,,,,0
 "HUD","Public and Indian Housing - Family Self-Sufficiency Program","2021",,,,,,,,,,,,,,,,,,,,,,,0
 "HUD","Public and Indian Housing - Family Self-Sufficiency Program","2022",,,,,,,,,,,,,,,,,,,,,,,0
@@ -3369,8 +3371,6 @@ Agency,Program_Name,Fiscal_Year,Month_and_Year_start__date_for_data,Month_and_Ye
 "HUD","Public and Indian Housing - Project-Based Rental Assistance Section 8 Moderate Rehabilitation","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HUD","Public and Indian Housing - Public Housing Capital Fund","2021",,,,,,,,,,,,,,,,,,,,,,,0
 "HUD","Public and Indian Housing - Public Housing Capital Fund","2022",,,,,,,,,,,,,,,,,,,,,,,0
-"HUD","Public and Indian Housing - Public Housing Operating Fund","2021",,,,,,,,,,,,,,,,,,,,,,,0
-"HUD","Public and Indian Housing - Public Housing Operating Fund","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "HUD","Public and Indian Housing - Rental Housing Assistance Program (RHAP) - Tenant Based Rental Assistance Section 8 - Housing Certificate Fund & Tenant Based Rental Assistance","2004",,,,,"24581.0000000000",,,,,,,,,,"0.06944387940000","1707.0000000000","0.06944387940000",,,,,,0
 "HUD","Public and Indian Housing - Rental Housing Assistance Program (RHAP) - Tenant Based Rental Assistance Section 8 - Housing Certificate Fund & Tenant Based Rental Assistance","2005",,,,,"26069.0000000000",,,,,,,,,,"0.05627373510000","1467.0000000000","0.05627373510000",,,,,,0
 "HUD","Public and Indian Housing - Rental Housing Assistance Program (RHAP) - Tenant Based Rental Assistance Section 8 - Housing Certificate Fund & Tenant Based Rental Assistance","2006",,,,,"27242.0000000000",,,,,,,,,,"0.05374054770000","1464.0000000000","0.05374054770000",,,,,,0
@@ -5480,6 +5480,8 @@ Agency,Program_Name,Fiscal_Year,Month_and_Year_start__date_for_data,Month_and_Ye
 "VA","Canteen Service","2021",,,,,,,,,,,,,,,,,,,,,,,0
 "VA","Caregiver Support","2021",,,,,,,,,,,,,,,,,,,,,,,0
 "VA","Caregiver Support","2022",,,,,,,,,,,,,,,,,,,,,,,0
+"VA","Clothing Allowance","2021",,,,,,,,,,,,,,,,,,,,,,,0
+"VA","Clothing Allowance","2022",,,,,,,,,,,,,,,,,,,,,,,0
 "VA","Communications, Utilities, and Other Rent","2012",,,,,,,,,,,,,,,,,,,,,,,0
 "VA","Communications, Utilities, and Other Rent","2013",,,,,,,,,,,,,,,,,,,,,,,0
 "VA","Communications, Utilities, and Other Rent","2014",,,,,,,,,,,,,,,,,,,,,,,0

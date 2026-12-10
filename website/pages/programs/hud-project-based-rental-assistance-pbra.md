@@ -61,7 +61,7 @@ Data_By_Year:
     \ tenants and property owners. Additionally, HUD will identify targeted training\
     \ for recipients focused on eligibility determinations, payment calculations,\
     \ documentation retention, and timely updates to tenant and recipient information.\
-    \ Together, these initiatives will support HUD’s continued efforts to produce\
+    \ Together, these initiatives will support HUD's continued efforts to produce\
     \ a compliant payment integrity estimate, improve payment accuracy, and strengthen\
     \ program administration\n"
   Corrective_Actions_Appropriateness: "HUD's corrective action strategy in fiscal\
@@ -75,7 +75,7 @@ Data_By_Year:
     \ administrators, enabling HUD to identify inconsistent data, incomplete records,\
     \ and potential eligibility concerns earlier, monitor risk indicators across programs,\
     \ and prioritize high-risk transactions for follow-up and remediation. This centralized\
-    \ view strengthens HUD’s ability to more proactively oversee recurring payment\
+    \ view strengthens HUD's ability to more proactively oversee recurring payment\
     \ integrity risks, such as payments for deceased tenants or individuals with nonconforming\
     \ social security numbers, by tracking trends over time, highlighting persistent\
     \ vulnerabilities, and providing visibility into actions taken to address them.\
@@ -92,7 +92,7 @@ Data_By_Year:
     \ assessing proposals to simplify complex policies, evaluating the viability of\
     \ technology modernizations, and providing targeted trainings. \n\nSimplification\
     \ of Complex Program Requirements: HUD will assess policies and regulations that\
-    \ contribute to the complexity and variation within HUD’s rental assistance programs\
+    \ contribute to the complexity and variation within HUD's rental assistance programs\
     \ by September 30, 2027. In collaboration with relevant program offices and the\
     \ Office of General Counsel, HUD will develop a current-state assessment of rent\
     \ payment components and authorizing policies, including tenant recertifications,\
@@ -117,7 +117,7 @@ Data_By_Year:
     \ and recipient information. The objective is to identify opportunities to reduce\
     \ areas of noncompliance.\n"
   Corrective_Actions_Proportion: "The corrective actions planned for fiscal year 2027\
-    \ are strategically designed to address the root causes of HUD’s improper and\
+    \ are strategically designed to address the root causes of HUD's improper and\
     \ unknown payments, reflecting a proportional response to the severity of these\
     \ issues. \n\nImproper Payments ($200.803M): Complex policies lead to incorrect\
     \ income, asset, and deduction information being used and ultimately improper\
@@ -156,7 +156,7 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: "In HUD’s Audit Management Systems (AMS), Headquarters’\
+  IP_Accountability_Description: "In HUD's Audit Management Systems (AMS), Headquarters'\
     \ Primary Organization Heads (HPOHs) assign Program Office Management Points of\
     \ Contact and Audit Liaison Officers to manage Single Audit Act (SAA) responsibilities.\
     \ Assigned Program staff are responsible for developing and submitting management\
@@ -169,7 +169,7 @@ Data_By_Year:
     \ which govern how federal award recipients are evaluated by independent auditors.\
     \ The submission, monitoring, and tracking of findings resulting from these audit\
     \ reports are under the direct authority and responsibility of each applicable\
-    \ HPOH and are tracked in HUD's audit tracking system's SAA module. HUD’s Departmental\
+    \ HPOH and are tracked in HUD's audit tracking system's SAA module. HUD's Departmental\
     \ Single Audit Act policy requires all program offices to use the SAA module for\
     \ documenting and tracking Single Audit reviews. SAA audits can involve more than\
     \ one program, agency, or State and local governments, etc. Entities receiving\
@@ -194,25 +194,25 @@ Data_By_Year:
     \ reporting an improper payment estimate in FY 2026. \n\nIn fiscal year (FY) 2026,\
     \ HUD targeted its estimation methodology toward transaction-level testing and\
     \ leveraged the results of the HUD's Office of the Inspector General's (OIG) independent\
-    \ audit Report: 2026-BO-0002, HUD’s Multifamily Project-Based Rental Assistance\
+    \ audit Report: 2026-BO-0002, HUD's Multifamily Project-Based Rental Assistance\
     \ Program Had Significant Improper Payments, to prepare its FY 2026 improper and\
     \ unknown payment estimate. Through this audits, HUD OIG sought to determine whether\
     \ housing assistance payments (HAP) in the PBRA programs are proper. HUD OIG selected\
     \ a sample based on a one-month population of active head of household program\
     \ participants and tested payments to verify tenant eligibility, payment amount,\
-    \ and compliance with HUD requirements. HUD’s improper and unknown payment estimate\
-    \ was developed based upon OIG’s testing results.\n\nA statistically valid one-month\
+    \ and compliance with HUD requirements. HUD's improper and unknown payment estimate\
+    \ was developed based upon OIG's testing results.\n\nA statistically valid one-month\
     \ sample estimate was annualized (i.e. multiplied by 12) to reach an estimate\
     \ for the full year. The margin of error of 4.02% is based on the statistically\
     \ valid one-month sample estimate.\n"
   Program_Design_or_Structural_Issue: 730.054
   Resources_Requested_For_IP: "The 2027 Budget includes a significant investment of\
-    \ $30 million in payment integrity efforts in alignment with this Administration’s\
+    \ $30 million in payment integrity efforts in alignment with this Administration's\
     \ objective to safeguard taxpayer dollars. To support the efforts associated with\
     \ Executive Order 14249, Protecting America's Bank Account Against Fraud, Waste,\
     \ and Abuse, HUD will strategically deploy this funding to protect against financial\
     \ fraud and prevent improper payments. This funding will enable HUD to begin to\
-    \ implement its strategy to improve the Department’s financial integrity. The\
+    \ implement its strategy to improve the Department's financial integrity. The\
     \ planned capabilities are discussed in further detail below: \nRecipient and\
     \ Sub-recipient Reporting: \n-Builds upon the sub-recipient reporting pilot started\
     \ in 2025, this effort mitigates longstanding, inherent risks in HUD program design\
@@ -227,7 +227,7 @@ Data_By_Year:
     \ HUD staff ability to perform adequate and thorough grant oversight by enabling\
     \ analytics that identify anomalies and risks and automating parts of compliance\
     \ reviews and financial monitoring. By extending this monitoring all the way to\
-    \ the sub-recipient spending level, this will also improve HUD’s payment integrity\
+    \ the sub-recipient spending level, this will also improve HUD's payment integrity\
     \ posture. \n\nProject Voucher: \n-Provides a secure, standardized mechanism for\
     \ Public Housing Authorities (PHAs) and Performance-Based Contract Administrators\
     \ to submit tenant- and household level eligibility information required to administer\
@@ -242,7 +242,7 @@ Data_By_Year:
     \ recipients and sub-recipients, supported by evidence such as check and payment\
     \ records from PHAs to landlords and recipients to sub-recipients. \n-The tool\
     \ will analyze and review data, documents, and evidence to verify eligibility\
-    \ for HUD’s programs and facilitate the mapping of relationships between tenant\
+    \ for HUD's programs and facilitate the mapping of relationships between tenant\
     \ and landlord (and recipient and sub-recipient) payments, while also analyzing\
     \ interactions between PHA leadership and landlords and tenants (and recipients\
     \ and sub-recipients). \n\nBusiness Process and Change Management: \n-Across the\
@@ -297,13 +297,13 @@ Data_By_Year:
       \ from W-2 and 1099)\n1099 reporting from the Department of the Treasury, including\
       \ legal entity name and Taxpayer Identification Number (TIN) for 1099 reporting\
       \ \nSocial Security Number (SSN) verification, including the issue date and\
-      \ the individualâ\x80\x99s name, from the Social Security Administration to\
-      \ each tenant\nSupplemental Nutrition Assistance Program (SNAP) benefits and\
-      \ other relevant data from the Department of Agriculture (USDA)\nTemporary Assistance\
-      \ for Needy Families (TANF) and Tribal TANF benefits and other relevant data\
-      \ from the Department of Health and Human Services (HHS)\nChild Support payments\
-      \ and benefits data from HHS\nVeteran benefits information from the Department\
-      \ of Veterans Affairs (VA)\nDebts due to the federal government from the Department\
+      \ the individual's name, from the Social Security Administration to each tenant\n\
+      Supplemental Nutrition Assistance Program (SNAP) benefits and other relevant\
+      \ data from the Department of Agriculture (USDA)\nTemporary Assistance for Needy\
+      \ Families (TANF) and Tribal TANF benefits and other relevant data from the\
+      \ Department of Health and Human Services (HHS)\nChild Support payments and\
+      \ benefits data from HHS\nVeteran benefits information from the Department of\
+      \ Veterans Affairs (VA)\nDebts due to the federal government from the Department\
       \ of the Treasury \nImmigration and U.S. citizenship information from the Department\
       \ of Homeland Security, U.S. Citizenship and Immigration Services (USCIS) Systematic\
       \ Alien Verification Entitlements (SAVE) \n\nWith direct access to the tenant\

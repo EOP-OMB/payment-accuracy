@@ -50,7 +50,7 @@ Data_By_Year:
     agencies have been doing.  Based on our actual experience of testing the new OIG
     recommended procedures, testing is definitely taking longer to complete.  As a
     result, the FCC determined it should use a 18-month reporting cycle for the High
-    Cost program.  We’ll see if we can reduce the testing period as we gain more experience
+    Cost program.  We'll see if we can reduce the testing period as we gain more experience
     with the new testing procedures.
   Program_Design_or_Structural_Issue: 0.0
   Year: 2022
@@ -90,7 +90,7 @@ Data_By_Year:
     Description_Action_Taken: 'Through USAC''s Risk Management Council meetings, the
       different
 
-      USF program teams discussed strategic initiatives and risk that may impact USAC’s
+      USF program teams discussed strategic initiatives and risk that may impact USAC''s
       goals. The Risk Management Council meetings will continue to provide an opportunity
       to analyze and respond to identified changes and related risks to maintain an
       effective internal control system.
@@ -100,7 +100,7 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Audit
     Completion_Date: FY2024
-    Description_Action_Taken: Monthly meetings will continue to be held between USAC’s
+    Description_Action_Taken: Monthly meetings will continue to be held between USAC's
       Audit and Assurance Division (AAD) and USAC leadership to discuss findings identified
       by AAD. During these meetings, corrective actions are discussed to prevent similar
       findings in the future.
@@ -118,7 +118,7 @@ Data_By_Year:
     Description_Action_Taken: 'Through USAC''s Risk Management Council meetings, the
       different
 
-      USF program teams discussed strategic initiatives and risk that may impact USAC’s
+      USF program teams discussed strategic initiatives and risk that may impact USAC''s
       goals. The Risk Management Council meetings will continue to provide an opportunity
       to analyze and respond to identified changes and related risks to maintain an
       effective internal control system.
@@ -128,7 +128,7 @@ Data_By_Year:
   - Action_Taken: Completed
     Action_Type: Audit
     Completion_Date: FY2023 Q1
-    Description_Action_Taken: Monthly meetings will continue to be held between USAC’s
+    Description_Action_Taken: Monthly meetings will continue to be held between USAC's
       Audit and Assurance Division (AAD) and USAC leadership to discuss findings identified
       by AAD. During these meetings, corrective actions are discussed to prevent similar
       findings in the future.
@@ -249,7 +249,7 @@ Data_By_Year:
     Description_Action_Taken: 'Through USAC''s Risk Management Council meetings, the
       different
 
-      USF program teams discussed strategic initiatives and risk that may impact USAC’s
+      USF program teams discussed strategic initiatives and risk that may impact USAC''s
       goals. The Risk Management Council meetings will continue to provide an opportunity
       to analyze and respond to identified changes and related risks to maintain an
       effective internal control system.'
@@ -257,7 +257,7 @@ Data_By_Year:
   - Action_Taken: Planned
     Action_Type: Audit
     Completion_Date: FY2025
-    Description_Action_Taken: Monthly meetings will continue to be held between USAC’s
+    Description_Action_Taken: Monthly meetings will continue to be held between USAC's
       Audit and Assurance Division (AAD) and USAC leadership to discuss findings identified
       by AAD. During these meetings, corrective actions are discussed to prevent similar
       findings in the future.
@@ -274,14 +274,14 @@ Data_By_Year:
     Completion_Date: FY2024 Q1
     Description_Action_Taken: Through USAC's Risk Management Council meetings, the
       different USF program teams discussed strategic initiatives and risk that may
-      impact USAC’s goals. The Risk Management Council meetings will continue to provide
+      impact USAC's goals. The Risk Management Council meetings will continue to provide
       an opportunity to analyze and respond to identified changes and related risks
       to maintain an effective internal control system.
     Mitigation_Strategy: atp5_1
   - Action_Taken: Completed
     Action_Type: Audit
     Completion_Date: FY2024 Q1
-    Description_Action_Taken: Monthly meetings will continue to be held between USAC’s
+    Description_Action_Taken: Monthly meetings will continue to be held between USAC's
       Audit and Assurance Division (AAD) and USAC leadership to discuss findings identified
       by AAD. During these meetings, corrective actions are discussed to prevent similar
       findings in the future.
@@ -300,13 +300,13 @@ Data_By_Year:
     to implement an Improper Payment Analysis process. Through this process, USAC
     management performs an analysis of its improper payments to understand the root
     cause and to identify corrective actions to mitigate the issues. In collaboration
-    with USAC management, the USAC’s Fraud Risk Group will continue to evaluate common
+    with USAC management, the USAC's Fraud Risk Group will continue to evaluate common
     root causes in an effort to identify the true root cause to determine if additional
     corrective action is needed.
   Corrective_Actions_Implementation: During the Risk Management Council Meeting, management
     will continue to review the improper payments and prioritize the largest monetary
     impact findings accordingly. During the meetings, management has an opportunity
-    to discuss effective improper payment mitigation strategies. USAC’s Fraud Risk
+    to discuss effective improper payment mitigation strategies. USAC's Fraud Risk
     Group has developed a process to evaluate common root causes of improper payments
     in an effort to identify the true root cause to determine if additional corrective
     action is needed. This process has enabled USAC management to institutionalize
@@ -349,10 +349,10 @@ Data_By_Year:
   Hide_Program_Results_Improper_Payments: false
   Hide_Program_Results_Tabs: false
   Hide_Program_Results_Unknown_Payments: false
-  IP_Accountability_Description: 'USAC’s payment recapture audits are the known as
+  IP_Accountability_Description: 'USAC''s payment recapture audits are the known as
     Beneficiary and Contributor Audit Program (BCAP). BCAP audits are designed to
     identify overpayments that must be recaptured, assess compliance with FCC rules,
-    and deter waste, fraud, and abuse. USAC’s improper payment testing program is
+    and deter waste, fraud, and abuse. USAC''s improper payment testing program is
     known as Payment
 
     Quality Assurance (PQA). Through PQA, USAC utilizes a statistical sampling methodology
@@ -447,14 +447,14 @@ Data_By_Year:
     \ violations.  The new compliance layer will be implemented by December 31, 2026.\n\
     \nHigh Cost continue to take the following corrective actions.  Through USAC's\
     \ Risk Management Council meetings, the different USF program teams discussed\
-    \ strategic initiatives and risk that may impact USAC’s goals. The Risk Management\
+    \ strategic initiatives and risk that may impact USAC's goals. The Risk Management\
     \ Council meetings will continue to provide an opportunity to analyze and respond\
     \ to identified changes and related risks to maintain an effective internal control\
     \ system.  The meetings are completed on an ongoing quarterly basis. \n\nHigh\
     \ Cost will conduct its annual Circle of Life webinars to address top common audit\
     \ findings. The webinar will provide common errors and best practices suggested\
     \ to avoid these findings. The webinars are completed on an ongoing annual basis.\n\
-    \nMonthly meetings will continue to be held between USAC’s Audit and Assurance\n\
+    \nMonthly meetings will continue to be held between USAC's Audit and Assurance\n\
     Division (AAD) and USAC leadership to discuss findings identified by AAD. During\n\
     these meetings, corrective actions are discussed to prevent similar findings in\
     \ the\nfuture.  The meetings occur on a monthly basis.\n"
@@ -496,7 +496,7 @@ Data_By_Year:
 
     recapture audits known as Beneficiary and Contributor Audit Program (BCAP).  BCAP
     audits are designed to identify overpayments that must be recaptured, assess compliance
-    with FCC rules, and deter waste, fraud, and abuse. USAC’s improper payment testing
+    with FCC rules, and deter waste, fraud, and abuse. USAC''s improper payment testing
     program is known as Payment Quality Assurance (PQA). Through PQA, USAC utilizes
     a statistical sampling methodology to estimate the annual amount of improper payments
     in the USF-HC, USF-LL, USF-RHC, and USF-S&L programs. The goal of the PQA assessment
@@ -612,7 +612,7 @@ Data_By_Year:
     USAC to complete payment recapture audits known as Beneficiary and Contributor
     Audit Program (BCAP).  BCAP audits are designed to identify underpayments with
     FCC rules, overpayments that must be recaptured, assess compliance with FCC rules,
-    and deter waste, fraud, and abuse. USAC’s improper payment testing program is
+    and deter waste, fraud, and abuse. USAC's improper payment testing program is
     known as Payment Quality Assurance (PQA). Through PQA, USAC utilizes a statistical
     sampling methodology to estimate the annual amount of improper payments in the
     USF-HC, USF-LL, USF-RHC, and USF-S&L programs. The goal of the PQA assessment

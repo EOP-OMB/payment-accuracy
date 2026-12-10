@@ -11,7 +11,7 @@ Data_By_Year:
     \ payments; \n  -Standardized practices for calculating payments and deductions\
     \ were developed, including leveraging pay files, systems, validating recipients\
     \ for application-based payments, and exploratory analysis for determining and\
-    \ authenticating recipients’ payment history.  Following these process changes,\
+    \ authenticating recipients' payment history.  Following these process changes,\
     \ no discrepancy was found to affect later distributions.\n\n-the revenues listed\
     \ on the application did not trace to the documentation support provided\n  -HHS\
     \ put in place a system that flags or triggers potential anomalies for further\
@@ -165,7 +165,7 @@ Data_By_Year:
       \ and expects to complete the 35 pilot audits by January 2024.  HHS continues\
       \ to resolve single and commercial audit findings associated with PRF and recover\
       \ disallowed costs.\n\nHHS plans to undergo reviews as part of the OMB Circular\
-      \ A–123 requirement in an effort to continue to establish and maintain proper\
+      \ A-123 requirement in an effort to continue to establish and maintain proper\
       \ internal controls and that requirements are met.  External audits by the GAO\
       \ and OIG are other ways risks and issues are identified and resolved."
     Mitigation_Strategy: app6_1
@@ -231,7 +231,7 @@ Data_By_Year:
       \ payments.  HHS conducted audits of PRF payments using a risk-based approach\
       \ and, to date, completed 11 audits.  HHS continued to resolve single and commercial\
       \ audit findings associated with PRF and recovered disallowed costs.\n\nHHS\
-      \ underwent reviews as part of the OMB Circular A–123 requirement in effort\
+      \ underwent reviews as part of the OMB Circular A-123 requirement in effort\
       \ to continue established and maintained proper internal control and that requirements\
       \ are met.  External audits by the GAO and OIG are other ways risks and issues\
       \ are identified and resolved."
@@ -269,7 +269,7 @@ Data_By_Year:
     \ practices for calculating payments and deductions were developed and continues\
     \ to be improved upon, including leveraging pay files, systems, validating recipients\
     \ for application-based payments, and exploratory analysis for determining and\
-    \ authenticating recipients’ payment history.  HHS employs a system that flags\
+    \ authenticating recipients' payment history.  HHS employs a system that flags\
     \ anomalies for in-depth analysis and investigation to rectify potential errors\
     \ or clarify why the anomaly is not an error. \n\nAs identified in the previous\
     \ sections, corrective actions were undertaken to strive to diminish payment calculation\
@@ -440,7 +440,7 @@ Data_By_Year:
       audits by January 2024. HHS continues to resolve single and commercial audit
       findings associated with PRF and recover disallowed costs.
 
-      HHS plans to undergo reviews as part of the OMB Circular A–123 requirement in
+      HHS plans to undergo reviews as part of the OMB Circular A-123 requirement in
       an effort to continue to establish and maintain proper internal controls and
       that requirements are met. External audits by the GAO and OIG are other ways
       risks and issues are identified and resolved.'
@@ -480,12 +480,12 @@ Data_By_Year:
     targeted to address the three root causes of error identified. In FY 2024 PRF
     improper payments were due to:
 
-    •input errors when calculating payments.
+    -input errors when calculating payments.
 
-    •Provider was paid for expenses and/or losses that were reimbursed by other sources''
+    -Provider was paid for expenses and/or losses that were reimbursed by other sources''
     could not be tested as the source documents
 
-    •incorrect calculations as a result of the utilization incorrect percentage attributable
+    -incorrect calculations as a result of the utilization incorrect percentage attributable
     to patient care revenue.'
   Corrective_Actions_Implementation: As the PRF program advanced, standardized procedures
     for calculating payments and deductions were established. These practices involved

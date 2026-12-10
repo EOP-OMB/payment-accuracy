@@ -61,7 +61,7 @@ detail_Additional_IP_Information: 'The Federal Mine Safety and Health Review Com
   controls.
 
 
-  In response to GAO’s recommendation to establish a comprehensive agencywide Enterprise
+  In response to GAO''s recommendation to establish a comprehensive agencywide Enterprise
   Risk Management (ERM) process in GAO-25-107171,   FMSHRC plans to implement an agency-wide
   ERM initiative encompassing all programs and operations beginning in the third quarter
   of FY 2027.  This initiative will include Phase 1 improper payment risk assessments,
@@ -121,7 +121,7 @@ detail_Executive_Summary: 'During Fiscal Year (FY) 2026, the Federal Mine Safety
   compliance with applicable federal financial management requirements.
 
 
-  In response to GAO’s recommendation to establish a comprehensive agencywide Enterprise
+  In response to GAO''s recommendation to establish a comprehensive agencywide Enterprise
   Risk Management (ERM) process in GAO-25-107171,   FMSHRC plans to implement an agency-wide
   ERM initiative encompassing all programs and operations beginning in the third quarter
   of FY 2027.  This initiative will incorporate Phase 1 improper payment risk assessments,

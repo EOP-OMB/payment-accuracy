@@ -102,11 +102,11 @@ Risks:
     Program_Name: Supply Chain
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Treasury
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   SubstantialChangesMade: 'No'
 Technically_Improper_Amounts: '[]'
 Underpayment_Amounts: '[]'

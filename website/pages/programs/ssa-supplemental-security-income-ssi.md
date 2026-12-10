@@ -10,7 +10,7 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
@@ -48,13 +48,13 @@ Data_By_Year:
 
 
     Other Infrastructure:  Cybersecurity is vital to protecting the personally identifiable
-    information of everyone we serve.  Maintaining the public’s trust in our ability
+    information of everyone we serve.  Maintaining the public''s trust in our ability
     to protect sensitive data housed in our systems requires advanced cybersecurity
     controls, constant assessment of the threat landscape, and continual improvements
     and enhancements of our cybersecurity program.  Our cybersecurity program uses
     a risk-based approach to balance protection and productivity and focuses on continuous
     improvement.  We are expanding our cybersecurity program in support of Executive
-    Order 14028, Improving the Nation’s Cybersecurity, and Office of Management and
+    Order 14028, Improving the Nation''s Cybersecurity, and Office of Management and
     Budget Memorandum 22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity
     Principles.  In addition, we are strengthening our digital identity processes
     to comply with the Creating Advanced Streamlined Electronic Services for Constituents
@@ -120,7 +120,7 @@ Data_By_Year:
   Program_Additional_Information: We have no additional program level payment integrity
     related information to provide.
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The fiscal year 2023 President’s Budget included resources
+  Resources_Requested_For_IP: The fiscal year 2023 President's Budget included resources
     for internal controls to maintain our level of improper payments.  As part of
     our stewardship responsibilities and our efforts to reduce improper payments,
     we also requested funding for program integrity activities.  Many of the tools
@@ -160,7 +160,7 @@ Data_By_Year:
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '265.00891425'
     Overpayments_Within_Control_Why: Supplemental Security Income overpayments within
-      the agency’s control occur when the agency was aware of information that caused
+      the agency's control occur when the agency was aware of information that caused
       an overpayment but failed to take action or took incorrect action when a recipient
       or a third party provided requested information necessary to compute the accurate
       benefit amount.  An incorrect action could be due to a mathematical error, typographical
@@ -208,8 +208,8 @@ Data_By_Year:
       To address improper payments caused by failure to access data or information
       needed, we developed the Technician Experience Dashboard (TED).  TED is our
       enterprise customer relationship management solution that will provide a single
-      location for information about our customers’ interactions with the agency to
-      make it easier for our employees to help the public and increases efficiency
+      location for information about our customers'' interactions with the agency
+      to make it easier for our employees to help the public and increases efficiency
       and accuracy, improving the overall customer experience.  In fiscal year (FY)
       2023, TED added Registration and Customer Support, Upload Document workflows,
       and made general improvements to the application.  In June 2023, TED became
@@ -278,7 +278,7 @@ Data_By_Year:
 
       Omitting food from ISM (Notice of Proposed Rule Making (NPRM) published February
       2023).  The proposed rule would remove food as a source of ISM, so that food
-      assistance received from others does not impact claimants’ benefit eligibility
+      assistance received from others does not impact claimants'' benefit eligibility
       and amounts.  We also proposed to add conforming language to our definition
       of income, excluding food from the ISM calculation.
 
@@ -392,7 +392,7 @@ Data_By_Year:
     Description_Action_Taken: 'To address improper payments caused by inability to
       access the data or information needed and failure to access data or information
       needed, we conduct non-medical Supplemental Security Income (SSI) redeterminations
-      (RZ).  A non-medical SSI RZ is a complete review of a recipient’s or couple’s
+      (RZ).  A non-medical SSI RZ is a complete review of a recipient''s or couple''s
       non-medical eligibility factors (resources, income, and living arrangements)
       to determine whether the recipient or couple has remained eligible since the
       time of the previous decision, is still eligible for SSI, and has been receiving
@@ -402,7 +402,7 @@ Data_By_Year:
       discretionary RZs.  Other cases are selected for RZs outside our modeling process
       based on selected case characteristics, such as manual deeming of income.  The
       RZ process also selects limited issue (LI) reviews, which are reviews of a specific
-      issue or event related to a recipient’s or couple’s non-medical eligibility
+      issue or event related to a recipient''s or couple''s non-medical eligibility
       factors to determine whether the recipient or couple is still eligible for and
       receiving the correct SSI payment.  In December 2022, we issued guidance on
       achieving fiscal year (FY) 2023 RZ and LI workload goals, with reminders to
@@ -458,8 +458,8 @@ Data_By_Year:
       To address improper payments caused by failure to access data or information
       needed, we developed the Technician Experience Dashboard (TED).  TED is our
       enterprise customer relationship management solution that will provide a single
-      location for information about our customers’ interactions with the agency to
-      make it easier for our employees to help the public and increases efficiency
+      location for information about our customers'' interactions with the agency
+      to make it easier for our employees to help the public and increases efficiency
       and accuracy, improving the overall customer experience.  In fiscal year (FY)
       2023, TED added Registration and Customer Support, Upload Document workflows,
       and made general improvements to the application.  In June 2023, TED became
@@ -541,7 +541,7 @@ Data_By_Year:
 
       Omitting food from ISM (Notice of Proposed Rule Making (NPRM) published February
       2023).  The proposed rule would remove food as a source of ISM, so that food
-      assistance received from others does not impact claimants’ benefit eligibility
+      assistance received from others does not impact claimants'' benefit eligibility
       and amounts.  We also proposed to add conforming language to our definition
       of income, excluding food from the ISM calculation.
 
@@ -582,7 +582,7 @@ Data_By_Year:
       access the data or information needed, we created a new form, SSA-186, Temporary
       Institutionalization Statement to Maintain Household and Physician Certification.  This
       form allows recipients to report their statement of need to maintain household
-      expenses and to obtain the physician’s certification.  This meets two of the
+      expenses and to obtain the physician''s certification.  This meets two of the
       five requirements needed for a recipient to be eligible for temporary institutionalization
       benefits.  We have been informed by advocates that both requirements can be
       challenging for recipients to report and obtain.  In an effort to simplify the
@@ -691,9 +691,9 @@ Data_By_Year:
       less than the SSI federal benefit rate.  Based on these findings, we mailed
       approximately 200,000 letters to beneficiaries potentially eligible for SSI,
       with a focus on the aged and limited English proficiency populations.  The preliminary
-      mailing occurred December 2020–March 2021.  We released the remaining 1.2 million
-      mailers on a staggered schedule from June 2021–November 2021, pausing to avoid
-      increased call months, and resumed the issuance of mailers from April 2022–December
+      mailing occurred December 2020-March 2021.  We released the remaining 1.2 million
+      mailers on a staggered schedule from June 2021-November 2021, pausing to avoid
+      increased call months, and resumed the issuance of mailers from April 2022-December
       2022.  Beneficiaries who had an email registered with the agency also received
       an email.  In March 2023, we began releasing mailers targeted to households
       within underserved zip codes.  The mailers were sent weekly through September
@@ -703,7 +703,7 @@ Data_By_Year:
       To address improper payments caused by inability to access the data or information
       needed and failure to access data or information needed, we conduct non-medical
       Supplemental Security Income (SSI) redeterminations (RZ).  A non-medical SSI
-      RZ is a complete review of a recipient’s or couple’s non-medical eligibility
+      RZ is a complete review of a recipient''s or couple''s non-medical eligibility
       factors (resources, income, and living arrangements) to determine whether the
       recipient or couple has remained eligible since the time of the previous decision,
       is still eligible for SSI, and has been receiving and will continue to receive
@@ -712,8 +712,8 @@ Data_By_Year:
       magnitude of overpayments to select cases for discretionary RZs.  Other cases
       are selected for RZs outside our modeling process based on selected case characteristics,
       such as manual deeming of income.  The RZ process also selects limited issue
-      (LI) reviews, which are reviews of a specific issue or event related to a recipient’s
-      or couple’s non-medical eligibility factors to determine whether the recipient
+      (LI) reviews, which are reviews of a specific issue or event related to a recipient''s
+      or couple''s non-medical eligibility factors to determine whether the recipient
       or couple is still eligible for and receiving the correct SSI payment.  In December
       2022, we issued guidance on achieving fiscal year (FY) 2023 RZ and LI workload
       goals, with reminders to field offices about best practices and following the
@@ -729,7 +729,7 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
@@ -758,13 +758,13 @@ Data_By_Year:
 
 
     Other Infrastructure:  Cybersecurity is vital to protecting the personally identifiable
-    information of everyone we serve.  Maintaining the public’s trust in our ability
+    information of everyone we serve.  Maintaining the public''s trust in our ability
     to protect sensitive data housed in our systems requires advanced cybersecurity
     controls, constant assessment of the threat landscape, and continual improvements
     and enhancements of our cybersecurity program.  Our cybersecurity program uses
     a risk-based approach to balance protection and productivity and focuses on continuous
     improvement.  We are expanding our cybersecurity program in support of Executive
-    Order 14028, Improving the Nation’s Cybersecurity, and Office of Management and
+    Order 14028, Improving the Nation''s Cybersecurity, and Office of Management and
     Budget Memorandum 22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity
     Principles.  In addition, we are strengthening our digital identity processes
     to comply with the Creating Advanced Streamlined Electronic Services for Constituents
@@ -841,7 +841,7 @@ Data_By_Year:
   Program_Additional_Information: We paid over $57 billion in Supplemental Security
     Income (SSI) Federal and State supplementary payments throughout fiscal year 2022.  The
     total SSI improper payment amount was approximately $5.3 billion.  Of that total,
-    $4.3 billion was attributed to overpayments outside of the agency’s control.  The
+    $4.3 billion was attributed to overpayments outside of the agency's control.  The
     SSI program has been our greatest improper payment challenge because of the inherent
     nature of the program.  Administering the SSI program is complicated by the statutory
     requirement for us to determine SSI eligibility and calculate SSI payments monthly.  We
@@ -853,7 +853,7 @@ Data_By_Year:
     payments within the constraints of statutory and regulatory requirements and available
     resources.
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The fiscal year 2024 President’s Budget included resources
+  Resources_Requested_For_IP: The fiscal year 2024 President's Budget included resources
     for internal controls to maintain our level of improper payments.  As part of
     our stewardship responsibilities and our efforts to reduce improper payments,
     we also requested funding for program integrity activities.  Many of the tools
@@ -880,7 +880,7 @@ Data_By_Year:
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '286.56602122'
     Overpayments_Within_Control_Why: Supplemental Security Income overpayments within
-      the agency’s control are caused by our failure to access data or information
+      the agency's control are caused by our failure to access data or information
       needed.  These overpayments occur when the agency was aware of information that
       caused an overpayment but failed to take action or took incorrect action when
       a recipient or a third party provided requested information necessary to compute
@@ -1029,8 +1029,8 @@ Data_By_Year:
       To address improper payments caused by failure to access data or information
       needed, we developed the Technician Experience Dashboard (TED).  TED is our
       enterprise customer relationship management solution that will provide a single
-      location for information about our customers’ interactions with the agency to
-      make it easier for our employees to help the public and increases efficiency
+      location for information about our customers'' interactions with the agency
+      to make it easier for our employees to help the public and increases efficiency
       and accuracy, improving the overall customer experience.  In fiscal year (FY)
       2023, TED added Registration and Customer Support, Upload Document workflows,
       and made general improvements to the application.  In June 2023, TED became
@@ -1096,7 +1096,7 @@ Data_By_Year:
       explains to SSI recipients the importance of reporting their financial accounts.  The
       blog provides examples of financial accounts and informs the reader about Achieving
       a Better Life Experience accounts.  In July 2024, we published a blog about
-      the agency’s commitment to improve timely delivery of payments to SSI recipients
+      the agency''s commitment to improve timely delivery of payments to SSI recipients
       and our progress addressing underpayments.  In August 2024, we published a blog
       that explains to SSI recipients the importance of reporting life changes to
       Social Security.  The blog provides examples of life changes that need to be
@@ -1116,8 +1116,8 @@ Data_By_Year:
       needed, we are working to simplify our notices and communications.  Some of
       our notices and communications can be complex, lengthy, and difficult to comprehend.  The
       difficulty can sometimes result from the complexity of our programs and legal
-      requirements to communicate certain information.  We updated a blog for “Social
-      Security Matters” that focuses on the importance of Supplemental Security Income
+      requirements to communicate certain information.  We updated a blog for "Social
+      Security Matters" that focuses on the importance of Supplemental Security Income
       recipients reporting their financial accounts and any changes related to financial
       accounts to us.  In an effort to increase responsiveness of beneficiaries and
       recipients in self-reporting information that impacts payments, we used behavioral
@@ -1165,11 +1165,11 @@ Data_By_Year:
       the complexity of our paper SSI application form, SSA-8000.  The workgroup,
       consisting of cross-component subject matter experts, is a collaborative effort
       to shorten and simplify the SSI application process in a three-phased approach:  Phase
-      I – Focuses on an expansion of the current internet claim (iClaim) with added
-      SSI questions; Phase II – Focuses on technician supported modalities, which
+      I - Focuses on an expansion of the current internet claim (iClaim) with added
+      SSI questions; Phase II - Focuses on technician supported modalities, which
       will encompass adult, aged, child, married, and third-party applications through
       the service delivery channels of in-person, telephone, and forms; and Phase
-      III – This will establish an online, mobile-first, and public-facing system
+      III - This will establish an online, mobile-first, and public-facing system
       for the SSI and Old-Age, Survivors, and Disability Insurance programs and other
       applications, replicating the telephone, in-person, and paper service delivery
       channels.  Human-centered design testing will be employed to shape the mobile-first
@@ -1268,7 +1268,7 @@ Data_By_Year:
       such as an automated information exchange with commercial payroll data providers
       authorized by section 824 of the Bipartisan Budget Act of 2015, now referred
       to as the Payroll Information Exchange (PIE).  In February 2024, we published
-      a Notice of Proposed Rulemaking (NPRM) describing the agency’s plans for accessing
+      a Notice of Proposed Rulemaking (NPRM) describing the agency''s plans for accessing
       and using information from payroll data providers to reduce improper payments
       (overpayments and underpayments), which improves service to customers.  The
       public comment period closed on April 15, 2024.  We are carefully considering
@@ -1288,11 +1288,11 @@ Data_By_Year:
       access the data or information needed, we looked for Old-Age, Survivors, and
       Disability Insurance (OASDI) beneficiaries who are potentially entitled for
       higher Supplemental Security Income (SSI) payments than their OASDI benefit.  We
-      developed a “Potential Entitlements” Tactical Plan to educate people who may
-      be eligible for Social Security benefits, particularly Survivors’ benefits and
-      SSI.  It also includes targeted outreach by providing materials to third parties
-      and our regional communications staffs.  We also conducted a longitudinal study
-      on mailers in fiscal year (FY) 2024.  The draft is currently in the review/clearance
+      developed a "Potential Entitlements" Tactical Plan to educate people who may
+      be eligible for Social Security benefits, particularly Survivors'' benefits
+      and SSI.  It also includes targeted outreach by providing materials to third
+      parties and our regional communications staffs.  We also conducted a longitudinal
+      study on mailers in fiscal year (FY) 2024.  The draft is currently in the review/clearance
       process.  Communications tactics from our Tactical Plan will continue through
       calendar year 2024.
 
@@ -1300,7 +1300,7 @@ Data_By_Year:
       To address improper payments caused by inability to access the data or information
       needed and failure to access data or information needed, we conduct non-medical
       Supplemental Security Income (SSI) redeterminations (RZ).  A non-medical SSI
-      RZ is a complete review of a recipient’s or couple’s non-medical eligibility
+      RZ is a complete review of a recipient''s or couple''s non-medical eligibility
       factors (resources, income, and living arrangements) to determine whether the
       recipient or couple has remained eligible since the time of the previous decision,
       is still eligible for SSI, and has been receiving and will continue to receive
@@ -1309,8 +1309,8 @@ Data_By_Year:
       magnitude of overpayments to select cases for discretionary RZs.  Other cases
       are selected for RZs outside our modeling process based on selected case characteristics,
       such as manual deeming of income.  The RZ process also selects limited issue
-      (LI) reviews, which are reviews of a specific issue or event related to a recipient’s
-      or couple’s non-medical eligibility factors to determine whether the recipient
+      (LI) reviews, which are reviews of a specific issue or event related to a recipient''s
+      or couple''s non-medical eligibility factors to determine whether the recipient
       or couple is still eligible for and receiving the correct SSI payment.  In December
       2023, we issued guidance on achieving FY 2024 RZ and LI workload goals, with
       reminders to field offices about best practices and following the order of priority
@@ -1367,8 +1367,8 @@ Data_By_Year:
       To address improper payments caused by failure to access data or information
       needed, we developed the Technician Experience Dashboard (TED).  TED is our
       enterprise customer relationship management solution that will provide a single
-      location for information about our customers’ interactions with the agency to
-      make it easier for our employees to help the public and increases efficiency
+      location for information about our customers'' interactions with the agency
+      to make it easier for our employees to help the public and increases efficiency
       and accuracy, improving the overall customer experience.  In FY 2023, TED added
       Registration and Customer Support, Upload Document workflows, and made general
       improvements to the application.  In June 2023, TED became available for use
@@ -1435,7 +1435,7 @@ Data_By_Year:
       explains to SSI recipients the importance of reporting their financial accounts.  The
       blog provides examples of financial accounts and informs the reader about Achieving
       a Better Life Experience accounts.  In July 2024, we published a blog about
-      the agency’s commitment to improve timely delivery of payments to SSI recipients
+      the agency''s commitment to improve timely delivery of payments to SSI recipients
       and our progress addressing underpayments.  In August 2024, we published a blog
       that explains to SSI recipients the importance of reporting life changes to
       Social Security.  The blog provides examples of life changes that need to be
@@ -1455,8 +1455,8 @@ Data_By_Year:
       needed, we are working to simplify our notices and communications.  Some of
       our notices and communications can be complex, lengthy, and difficult to comprehend.  The
       difficulty can sometimes result from the complexity of our programs and legal
-      requirements to communicate certain information.  We updated a blog for “Social
-      Security Matters” that focuses on the importance of Supplemental Security Income
+      requirements to communicate certain information.  We updated a blog for "Social
+      Security Matters" that focuses on the importance of Supplemental Security Income
       recipients reporting their financial accounts and any changes related to financial
       accounts to us.  In an effort to increase responsiveness of beneficiaries and
       recipients in self-reporting information that impacts payments, we used behavioral
@@ -1514,7 +1514,7 @@ Data_By_Year:
       (ISM) is calculated.  We are working on three regulatory changes to help simplify
       ISM policies.  Beginning September 30, 2024, we are no longer counting food
       as income when we figure Supplemental Security Income (SSI) payments, so that
-      food assistance received from others does not impact claimants’ benefit eligibility
+      food assistance received from others does not impact claimants'' benefit eligibility
       and amounts.  This new rule removes a critical barrier for SSI eligibility due
       to informal food assistance from friends, family, and community networks of
       support.  Also beginning September 30, 2024, the agency expanded its SSI rental
@@ -1526,7 +1526,7 @@ Data_By_Year:
       household to include households receiving Supplemental Nutrition Assistance
       Program payments and households where at least one household member other than
       the recipient or applicant receives public assistance.  The expanded definition
-      allows more people to qualify for SSI, increases some SSI recipients’ payment
+      allows more people to qualify for SSI, increases some SSI recipients'' payment
       amounts, and reduces reporting burdens for individuals living in public assistance
       households.
 
@@ -1537,11 +1537,11 @@ Data_By_Year:
       concerns regarding the complexity of our paper SSI application form, SSA-8000.  The
       workgroup, consisting of cross-component subject matter experts, is a collaborative
       effort to shorten and simplify the SSI application process in a three-phased
-      approach:  Phase I – Focuses on an expansion of the current internet claim (iClaim)
-      with added SSI questions; Phase II – Focuses on technician supported modalities,
+      approach:  Phase I - Focuses on an expansion of the current internet claim (iClaim)
+      with added SSI questions; Phase II - Focuses on technician supported modalities,
       which will  encompass adult, aged, child, married, and third-party applications
       through the service delivery channels of in-person, telephone, and forms; and
-      Phase III – This will establish an online, mobile-first, and public-facing system
+      Phase III - This will establish an online, mobile-first, and public-facing system
       for the SSI and Old-Age, Survivors, and Disability Insurance programs and other
       applications, replicating the telephone, in-person, and paper service delivery
       channels.  Human-centered design testing will be employed to shape the mobile-first
@@ -1641,7 +1641,7 @@ Data_By_Year:
       such as an automated information exchange with commercial payroll data providers
       authorized by section 824 of the Bipartisan Budget Act of 2015, now referred
       to as the Payroll Information Exchange (PIE).  In February 2024, we published
-      a Notice of Proposed Rulemaking (NPRM) describing the agency’s plans for accessing
+      a Notice of Proposed Rulemaking (NPRM) describing the agency''s plans for accessing
       and using information from payroll data providers to reduce improper payments
       (overpayments and underpayments), which improves service to customers.  The
       public comment period closed on April 15, 2024.  We are carefully considering
@@ -1680,11 +1680,11 @@ Data_By_Year:
       access the data or information needed, we looked for Old-Age, Survivors, and
       Disability Insurance (OASDI) beneficiaries who are potentially entitled for
       higher Supplemental Security Income (SSI) payments than their OASDI benefit.  We
-      developed a “Potential Entitlements” Tactical Plan to educate people who may
-      be eligible for Social Security benefits, particularly Survivors’ benefits and
-      SSI.  It also includes targeted outreach by providing materials to third parties
-      and our regional communications staffs.  We also conducted a longitudinal study
-      on mailers in fiscal year (FY) 2024.  The draft is currently in the review/clearance
+      developed a "Potential Entitlements" Tactical Plan to educate people who may
+      be eligible for Social Security benefits, particularly Survivors'' benefits
+      and SSI.  It also includes targeted outreach by providing materials to third
+      parties and our regional communications staffs.  We also conducted a longitudinal
+      study on mailers in fiscal year (FY) 2024.  The draft is currently in the review/clearance
       process.  Communications tactics from our Tactical Plan will continue through
       calendar year 2024.
 
@@ -1692,7 +1692,7 @@ Data_By_Year:
       To address improper payments caused by inability to access the data or information
       needed and failure to access data or information needed, we conduct non-medical
       Supplemental Security Income (SSI) redeterminations (RZ).  A non-medical SSI
-      RZ is a complete review of a recipient’s or couple’s non-medical eligibility
+      RZ is a complete review of a recipient''s or couple''s non-medical eligibility
       factors (resources, income, and living arrangements) to determine whether the
       recipient or couple has remained eligible since the time of the previous decision,
       is still eligible for SSI, and has been receiving and will continue to receive
@@ -1701,8 +1701,8 @@ Data_By_Year:
       magnitude of overpayments to select cases for discretionary RZs.  Other cases
       are selected for RZs outside our modeling process based on selected case characteristics,
       such as manual deeming of income.  The RZ process also selects limited issue
-      (LI) reviews, which are reviews of a specific issue or event related to a recipient’s
-      or couple’s non-medical eligibility factors to determine whether the recipient
+      (LI) reviews, which are reviews of a specific issue or event related to a recipient''s
+      or couple''s non-medical eligibility factors to determine whether the recipient
       or couple is still eligible for and receiving the correct SSI payment.  In December
       2023, we issued guidance on achieving FY 2024 RZ and LI workload goals, with
       reminders to field offices about best practices and following the order of priority
@@ -1718,7 +1718,7 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
@@ -1747,13 +1747,13 @@ Data_By_Year:
 
 
     Other Infrastructure:  Cybersecurity is vital to protecting the personally identifiable
-    information of everyone we serve.  Maintaining the public’s trust in our ability
+    information of everyone we serve.  Maintaining the public''s trust in our ability
     to protect sensitive data housed in our systems requires advanced cybersecurity
     controls, constant assessment of the threat landscape, and continual improvements
     and enhancements of our cybersecurity program.  Our cybersecurity program uses
     a risk-based approach to balance protection and productivity and focuses on continuous
     improvement.  We are expanding our cybersecurity program in support of Executive
-    Order 14028, Improving the Nation’s Cybersecurity, and Office of Management and
+    Order 14028, Improving the Nation''s Cybersecurity, and Office of Management and
     Budget Memorandum 22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity
     Principles.  In addition, we are strengthening our digital identity processes
     to comply with the Creating Advanced Streamlined Electronic Services for Constituents
@@ -1770,7 +1770,7 @@ Data_By_Year:
     \ agency control data or information needed does not exist is because there is\
     \ no database or dataset that currently exists where we can validate eligibility\
     \ prior to making the payment.  For example, the law requires us to evaluate an\
-    \ individual’s income, which includes support and maintenance provided in-kind.\
+    \ individual's income, which includes support and maintenance provided in-kind.\
     \  This type of income is difficult to accurately value because it can fluctuate\
     \ each month as household expenses, composition, and the type of assistance provided\
     \ may change.  Additionally, there is no database or data source we can use to\
@@ -1779,7 +1779,7 @@ Data_By_Year:
     \ of September 30, 2024, we made three updates as part of Supplemental Security\
     \ Income (SSI) regulation simplification:\n\nOmitting food from in-kind support\
     \ and maintenance (ISM) calculations - The rule removes a critical barrier for\
-    \ SSI eligibility due to an applicant’s or recipient’s receipt of informal food\
+    \ SSI eligibility due to an applicant's or recipient's receipt of informal food\
     \ assistance from friends, family, and community networks of support.  The new\
     \ policy further helps in several important ways:  the change is easier to understand\
     \ and use by applicants, recipients, and agency employees; applicants and recipients\
@@ -1791,7 +1791,7 @@ Data_By_Year:
     \ policy, which due to judicial decisions is currently only in place for SSI applicants\
     \ and recipients residing in seven States (Connecticut, Illinois, Indiana, New\
     \ York, Texas, Vermont, and Wisconsin).  Under the rule, rental assistance, such\
-    \ as renting at a discounted rate, is less likely to affect a person’s SSI eligibility\
+    \ as renting at a discounted rate, is less likely to affect a person's SSI eligibility\
     \ or payment amount.  This new rule extends the same advantageous policy to all\
     \ SSI applicants and recipients nationwide.  This may increase the benefit amount\
     \ some people are eligible to receive and will allow more people to qualify for\
@@ -1799,11 +1799,11 @@ Data_By_Year:
     \ - This expands the definition of a public assistance household to include households\
     \ receiving Supplemental Nutrition Assistance Program payments and households\
     \ where not all members receive public assistance.  The expanded definition will\
-    \ allow more people to qualify for SSI, increase some SSI recipients’ payment\
+    \ allow more people to qualify for SSI, increase some SSI recipients' payment\
     \ amounts, and reduce reporting burdens for individuals living in public assistance\
-    \ households.\n\nThe primary cause of improper payments within the agency’s control\
+    \ households.\n\nThe primary cause of improper payments within the agency's control\
     \ is our failure to take timely and proper action.  The primary cause of improper\
-    \ payments outside the agency’s control is recipients’ or representatives’ failure\
+    \ payments outside the agency's control is recipients' or representatives' failure\
     \ to report changes.  By identifying and analyzing the root causes of the improper\
     \ payments, we channel our efforts in the most efficient manner so that the corrective\
     \ actions taken are adequate.  \n"
@@ -1821,7 +1821,7 @@ Data_By_Year:
     ensure individuals receive the payments for which they are eligible.
 
 
-    For the root cause of overpayments within the agency’s control due to our failure
+    For the root cause of overpayments within the agency''s control due to our failure
     to access data, our corrective actions and strategies fall within several high-level
     categories such as automation, business process improvement (including program
     and policy simplification), and training to improve accuracy.  We also evaluated
@@ -1852,7 +1852,7 @@ Data_By_Year:
     are addressing these root causes, by establishing alternate sources of information
     to administer the SSI program.  For example, we conducted 22 computer-matching
     agreements with various Federal partners to obtain benefit payment data, wage
-    data, unemployment data, fugitive felon identification data, workers’ information,
+    data, unemployment data, fugitive felon identification data, workers'' information,
     residency information, nursing facility admission data, and other data to help
     us determine eligibility and offset benefits for our programs.  The total annual
     savings attributed to these computer-matching agreements is approximately $11
@@ -1872,9 +1872,9 @@ Data_By_Year:
 
 
     We understand that reminders will not solve all problems related to improper payments
-    caused by root cause factors outside the agency’s control.  However, we will influence
-    change where possible by simplifying communications and the way information is
-    presented as our approach to reduce cognitive burden and improve understanding
+    caused by root cause factors outside the agency''s control.  However, we will
+    influence change where possible by simplifying communications and the way information
+    is presented as our approach to reduce cognitive burden and improve understanding
     and readability.
 
 
@@ -1882,7 +1882,7 @@ Data_By_Year:
     including medical disability reviews and SSI non-medical redeterminations.
 
 
-    For improper payments within the agency’s control, we will continue to invest
+    For improper payments within the agency''s control, we will continue to invest
     in information technology modernization to provide our employees with user-friendly
     systems and tools to better service the public.  To meet the challenges of our
     growing workloads and provide the best service possible, we will streamline our
@@ -1890,7 +1890,7 @@ Data_By_Year:
     continue to issue periodic reminders and policy clarifications, as needed.
 
 
-    For improper payments outside the agency’s control, we will continue to influence
+    For improper payments outside the agency''s control, we will continue to influence
     change where possible by utilizing behavioral insight.  We will continue to promote
     timely reporting and reminders on reporting responsibilities.  We plan to continue
     current computer-matching agreements (CMA) that yield a positive cost-benefit
@@ -1930,16 +1930,16 @@ Data_By_Year:
 
 
     We will focus on efforts to address the root causes of improper payments.  For
-    improper payments within the agency’s control, we will pursue workflow adjustments,
+    improper payments within the agency''s control, we will pursue workflow adjustments,
     policy and notice changes, training and reminders for technicians, and automation
-    solutions to improve accuracy.  For improper payments outside the agency’s control,
+    solutions to improve accuracy.  For improper payments outside the agency''s control,
     we will continue to influence change where possible.
 
     '
   Corrective_Actions_Proportion: 'For the root cause data or information needed does
     not exist, overpayments occur because there is no database or dataset that currently
     exists where we can check eligibility prior to making the payment.  For example,
-    the law requires us to evaluate an individual’s income, which includes support
+    the law requires us to evaluate an individual''s income, which includes support
     and maintenance provided in kind.  This type of income is difficult to accurately
     value because it can fluctuate each month as household expenses, composition,
     and the type of assistance provided may change.  Additionally, there is no database
@@ -1961,7 +1961,7 @@ Data_By_Year:
     overpayments and underpayments.
 
 
-    For the root cause of overpayments within the agency’s control due to our failure
+    For the root cause of overpayments within the agency''s control due to our failure
     to access data, our corrective actions and strategies fall within several high-level
     categories such as automation, business process improvement (including program
     and policy simplification), and training to improve accuracy.
@@ -2016,15 +2016,15 @@ Data_By_Year:
     \ dollars and ensuring the public has confidence that we manage their tax dollars\
     \ wisely.  We demonstrate a commitment to sound management practices.  To ensure\
     \ stewardship and the efficient administration of our programs, we have established\
-    \ performance measures in our Annual Performance Plan for fiscal years (FY) 2023–2024\
-    \ to track our progress.  Under Strategic Objective 3.1 – Improve the Accuracy\
+    \ performance measures in our Annual Performance Plan for fiscal years (FY) 2023-2024\
+    \ to track our progress.  Under Strategic Objective 3.1 - Improve the Accuracy\
     \ and Administration of our Programs, there are two performance measures directly\
     \ related to reduction of improper payments:  \n\n3.1a - Improve the integrity\
     \ of the Supplemental Security Income program by focusing our efforts on reducing\
     \ overpayments.  \n\n3.1b - Maintain a high payment accuracy rate by reducing\
     \ overpayments, in the Old-Age, Survivors, and Disability Insurance (OASDI) program.\n\
     \nUnder our annual Performance Accountability and Communication System, all agency\
-    \ managers have a critical element called “Manages Performance.”  This element\
+    \ managers have a critical element called \"Manages Performance.\"  This element\
     \ includes two performance standards related to preventing and reducing improper\
     \ payments:  establishes and maintains suitable internal controls to prevent improper\
     \ payments; and uses established guidelines to reduce and recover improper payments.\n\
@@ -2055,9 +2055,9 @@ Data_By_Year:
     \ to provide reasonable assurance that our internal controls over improper payments\
     \ are in place and operating effectively.  \n\nAs part of our internal control\
     \ environment, we have a well-established, agency-wide management control program\
-    \ as required by the Federal Managers’ Financial Integrity Act.  \n\nThe effective\
+    \ as required by the Federal Managers' Financial Integrity Act.  \n\nThe effective\
     \ internal controls we incorporate into our business processes and financial management\
-    \ systems, as well as the program integrity efforts, support our Commissioner’s\
+    \ systems, as well as the program integrity efforts, support our Commissioner's\
     \ annual assurance statement to the President and Congress.\n\nIn April 2019,\
     \ we established the Enterprise Fraud Risk Management (EFRM) program to systematically\
     \ assess fraud risks across our major programmatic and administrative areas. \
@@ -2066,11 +2066,11 @@ Data_By_Year:
     \ and the Representative Payee program.  After each fraud risk assessment, our\
     \ senior executives review each fraud risk and determine whether our controls\
     \ are effective or whether we need to develop additional controls to further reduce\
-    \ the risk.  For each risk designated as “reduce” by our executives, we develop\
+    \ the risk.  For each risk designated as \"reduce\" by our executives, we develop\
     \ additional mitigation strategies to further prevent or detect the fraud.  The\
     \ risk response and the designated mitigation strategies form the basis of the\
     \ fraud risk profile for each fraud area.\n\nWe completed a maintenance fraud\
-    \ risk assessment of the Agency’s Administrative Services during FY 2024 and continued\
+    \ risk assessment of the Agency's Administrative Services during FY 2024 and continued\
     \ the reassessment of the disability fraud risk profile, consistent with the Government\
     \ Accountability Office guidance, to reassess fraud risk profiles on a three-year\
     \ cycle.  We also finalized the Fraud Risk Profiles for the Enumeration program\
@@ -2097,7 +2097,7 @@ Data_By_Year:
   Program_Additional_Information: We paid over $61 billion in Supplemental Security
     Income (SSI) Federal and State supplementary payments throughout fiscal year 2023.  The
     total SSI improper payment amount was approximately $6.5 billion.  Of that total,
-    approximately $5.3 billion was attributed to overpayments outside of the agency’s
+    approximately $5.3 billion was attributed to overpayments outside of the agency's
     control.  The SSI program has been our greatest improper payment challenge because
     of the inherent nature of the program.  Administering the SSI program is complicated
     by the statutory requirement for us to determine SSI eligibility and calculate
@@ -2109,7 +2109,7 @@ Data_By_Year:
     to reduce SSI improper payments within the constraints of statutory and regulatory
     requirements and available resources.
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The fiscal year 2025 President’s Budget included resources
+  Resources_Requested_For_IP: The fiscal year 2025 President's Budget included resources
     for internal controls to maintain our level of improper payments.  As part of
     our stewardship responsibilities and our efforts to reduce improper payments,
     we also requested $1.903 billion in dedicated funding for program integrity activities.  Many
@@ -2137,7 +2137,7 @@ Data_By_Year:
     Inability_to_Access_Data: 0.0
     Overpayments_Within_Control_Amount: '346.69211669'
     Overpayments_Within_Control_Why: Supplemental Security Income overpayments within
-      the agency’s control are caused by our failure to access data or information
+      the agency's control are caused by our failure to access data or information
       needed.  These overpayments occur when the agency was aware of information that
       caused an overpayment but failed to take action or took incorrect action when
       a recipient or a third party provided requested information necessary to compute
@@ -2268,7 +2268,7 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
@@ -2297,13 +2297,13 @@ Data_By_Year:
 
 
     Other Infrastructure:  Cybersecurity is vital to protecting the personally identifiable
-    information of everyone we serve.  Maintaining the public’s trust in our ability
+    information of everyone we serve.  Maintaining the public''s trust in our ability
     to protect sensitive data housed in our systems requires advanced cybersecurity
     controls, constant assessment of the threat landscape, and continual improvements
     and enhancements of our cybersecurity program.  Our cybersecurity program uses
     a risk-based approach to balance protection and productivity and focuses on continuous
     improvement.  We are expanding our cybersecurity program in support of Executive
-    Order 14028, Improving the Nation’s Cybersecurity, and Office of Management and
+    Order 14028, Improving the Nation''s Cybersecurity, and Office of Management and
     Budget Memorandum 22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity
     Principles.  In addition, we are strengthening our digital identity processes
     to comply with the Creating Advanced Streamlined Electronic Services for Constituents
@@ -2333,9 +2333,9 @@ Data_By_Year:
     \ of planned reduction initiatives, we effectively implemented corrective actions\
     \ that have the most impact on preventing and reducing improper payments. \n\n\
     We focus on efforts to address the root causes of improper payments.  For improper\
-    \ payments within the agency’s control, we pursue workflow adjustments, policy\
+    \ payments within the agency's control, we pursue workflow adjustments, policy\
     \ and notice changes, training and reminders for technicians, and automation solutions\
-    \ to improve accuracy.  For improper payments outside the agency’s control, we\
+    \ to improve accuracy.  For improper payments outside the agency's control, we\
     \ continue to influence change where possible.\n\nWe have a team dedicated to\
     \ monitoring and measuring the effectiveness of the progress of improper payment\
     \ mitigation strategies and corrective actions.  We evaluated completed corrective\
@@ -2370,7 +2370,7 @@ Data_By_Year:
     \ anticipate that implementation will result in more efficient use of our limited\
     \ administrative resources because it would reduce the amount of time our technicians\
     \ spend manually requesting this information from payroll data providers and employers;\
-    \ manually entering data into our systems from an individual’s pay records; contacting\
+    \ manually entering data into our systems from an individual's pay records; contacting\
     \ individuals; and assisting individuals with the results of incomplete or untimely\
     \ reporting.  Additionally, we are promoting timely wage reporting and issuing\
     \ reminders on reporting responsibilities.  We will influence change where possible\
@@ -2379,7 +2379,7 @@ Data_By_Year:
     For certain improper payments outside of agency control, data or information needed\
     \ does not exist because there is no database or dataset that currently exists\
     \ where we can validate eligibility prior to making the payment.  For example,\
-    \ the law requires us to evaluate an individual’s income, which includes support\
+    \ the law requires us to evaluate an individual's income, which includes support\
     \ and maintenance provided in-kind (or ISM).  This type of income is difficult\
     \ to accurately value because it can fluctuate each month as household expenses,\
     \ composition, and the type of assistance provided may change.  We rely on recipients\
@@ -2387,19 +2387,19 @@ Data_By_Year:
     \ and timely.  In FY 2025, we fully implemented three updates as part of SSI regulation\
     \ simplification related to ISM.  These changes include: (1)  eliminating the\
     \ requirement to provide detailed information about the value of food assistance\
-    \ received; (2) expanding the definition of a “public assistance household” by\
-    \ adding Supplemental Nutrition Assistance Program benefits to the list of public\
-    \ income-maintenance (PIM) programs and by requiring the receipt of a PIM payment\
-    \ for just one additional household member (other than the SSI applicant or recipient)\
-    \ instead of requiring the receipt of a PIM payment for every other member of\
-    \ the household; and (3) expanding the rental subsidy exception nationwide to\
-    \ simplify our ISM rules and ensure uniform application of the policy.  For item\
-    \ (2), a draft Notice of Proposed Rulemaking to rescind changes to the definition\
+    \ received; (2) expanding the definition of a \"public assistance household\"\
+    \ by adding Supplemental Nutrition Assistance Program benefits to the list of\
+    \ public income-maintenance (PIM) programs and by requiring the receipt of a PIM\
+    \ payment for just one additional household member (other than the SSI applicant\
+    \ or recipient) instead of requiring the receipt of a PIM payment for every other\
+    \ member of the household; and (3) expanding the rental subsidy exception nationwide\
+    \ to simplify our ISM rules and ensure uniform application of the policy.  For\
+    \ item (2), a draft Notice of Proposed Rulemaking to rescind changes to the definition\
     \ of a Public Assistance Household is pending review with the Office of Information\
     \ and Regulatory Affairs\n\nWe will continue our quality reviews and cost-effective\
     \ program integrity work including medical continuing disability reviews and SSI\
     \ non-medical redeterminations, to ensure individuals receive the payments for\
-    \ which they are eligible.\n\nFor improper payments within the agency’s control,\
+    \ which they are eligible.\n\nFor improper payments within the agency's control,\
     \ we will continue to invest in information technology modernization to provide\
     \ our employees with user-friendly systems and tools to better service the public.\
     \  To meet the challenges of our growing workloads and provide the best service\
@@ -2430,14 +2430,14 @@ Data_By_Year:
     \ continue to examine and propose legislative and regulatory changes to simplify\
     \ the administration of the SSI program.\n\nTo ensure recipients remain eligible\
     \ and receive the correct SSI payment amount, we conduct non-medical redeterminations\
-    \ (RZ).  RZs are a complete review of a recipient’s or couple’s non-medical eligibility\
+    \ (RZ).  RZs are a complete review of a recipient's or couple's non-medical eligibility\
     \ factors (resources, income, and living arrangements).  To ensure the most cost-effective\
     \  investment of agency resources, we use a predictive model to estimate the likelihood\
     \ and magnitude of overpayments to select cases for discretionary RZs.  Other\
     \ cases are selected for RZs outside our modeling process based on selected case\
     \ characteristics, such as manual deeming of income.  The RZ process also selects\
     \ limited issue (LI) reviews, which are reviews of a specific issue or event related\
-    \ to a recipient’s or couple’s non-medical eligibility factors to determine whether\
+    \ to a recipient's or couple's non-medical eligibility factors to determine whether\
     \ the recipient or couple is still eligible for and receiving the correct SSI\
     \ payment.  In FY 2025, we completed more than 2.4 million SSI nonmedical RZs\
     \ and LIs.  In November 2024 and March 2025, we issued guidance to assist with\
@@ -2467,7 +2467,7 @@ Data_By_Year:
     \ balances exceed the resource limit.  We use a tool, known as Access to Financial\
     \ Institutions (AFI), to identify and verify financial account resources.  AFI\
     \ verifies bank account information and detects undisclosed bank account balances\
-    \ with participating financial institutions and with the individual’s consent.\
+    \ with participating financial institutions and with the individual's consent.\
     \  We use AFI for SSI initial claims, pre-effectuation review contacts, and RZs\
     \ when SSI applicants/recipients allege total liquid resources of $400 or more.\
     \  When there is a resource-related diary present on an RZ or LI, we use AFI regardless\
@@ -2521,7 +2521,7 @@ Data_By_Year:
     \ implementation will result in more efficient use of our limited administrative\
     \ resources because our technicians would reduce the amount of time they spend\
     \ manually requesting this information from payroll data providers and employers;\
-    \ manually entering data into our systems from an individual’s pay records; contacting\
+    \ manually entering data into our systems from an individual's pay records; contacting\
     \ individuals; and assisting individuals with the results of incomplete or untimely\
     \ reporting.\n\nFor individuals or employers not participating in PIE, we continue\
     \ to offer multiple reporting options such as the myWageReport (myWR) online tool,\
@@ -2532,7 +2532,7 @@ Data_By_Year:
     \ on Facebook and X sharing a link to our YouTube video to help recipients learn\
     \ why it is important to report wages and the automated electronic options for\
     \ wage reporting.  This included instructional videos with step-by-step instructions\
-    \ on how to use the agency’s self-reporting wage applications.  In FY 2026, we\
+    \ on how to use the agency's self-reporting wage applications.  In FY 2026, we\
     \ continue to use our social media channels to post reminders for our recipients\
     \ about the importance of promptly reporting changes that impact their eligibility\
     \ and payment amounts.  These posts will inform recipients how we are required\
@@ -2550,7 +2550,7 @@ Data_By_Year:
     \ improper payments outside of agency control, data or information needed does\
     \ not exist because there is no database or dataset that currently exists where\
     \ we can validate eligibility prior to making the payment.  For example, the law\
-    \ requires us to evaluate an individual’s income, which includes support and maintenance\
+    \ requires us to evaluate an individual's income, which includes support and maintenance\
     \ provided in-kind (or ISM).  This type of income is difficult to accurately value\
     \ because it can fluctuate each month as household expenses, composition, and\
     \ the type of assistance provided may change.  We rely on recipients to report\
@@ -2558,8 +2558,8 @@ Data_By_Year:
     \ timely.  In FY 2025, we fully implemented three updates as part of SSI regulation\
     \ simplification related to ISM.  These changes include: (1)  eliminating the\
     \ requirement to provide detailed information about the value of food assistance\
-    \ received; (2) expanding the definition of a “public assistance household” by\
-    \ adding SNAP benefits to the list of public income-maintenance (PIM) programs\
+    \ received; (2) expanding the definition of a \"public assistance household\"\
+    \ by adding SNAP benefits to the list of public income-maintenance (PIM) programs\
     \ and by requiring the receipt of a PIM payment for only one additional household\
     \ member (other than the SSI applicant or recipient) instead of requiring the\
     \ receipt of a PIM payment for every other member of the household; and (3) expanding\
@@ -2571,7 +2571,7 @@ Data_By_Year:
     \ platform used by the teleservice centers.  By using the same telephone platform,\
     \ we are able to route reports of SSI recipient change of address and living arrangement\
     \ changes directly to a field office representative.  Field office representatives\
-    \ are able to update the SSI recipients’ record with the change of address and\
+    \ are able to update the SSI recipients' record with the change of address and\
     \ develop living arrangement or in-kind support and maintenance updates that could\
     \ impact their payment amounts.  Previously, teleservice center representatives\
     \ had to refer these reports to a field office for development at a later date\
@@ -2596,7 +2596,7 @@ Data_By_Year:
     \ death record present on the Numident.  These efforts resulted in over 12 million\
     \ death records being added to the Numident.  In March 2025, we also provided\
     \ the Internal Revenue Service a one-time file concerning individuals listed in\
-    \ the agency’s enumeration system who are age 120 or older based on available\
+    \ the agency's enumeration system who are age 120 or older based on available\
     \ information as recorded in that system.  Efforts are ongoing to update our Numident\
     \ records for individuals over 100 years of age with death data.  We also increased\
     \ the frequency with which the agency provides updates concerning the full file\
@@ -2619,17 +2619,17 @@ Data_By_Year:
     \ of Practice meetings.  In FY 2026, we are working to reestablish the relationships\
     \ with the current agency contacts, update the invitation list, and determine\
     \ future topics for the meetings as resources allow. \n\nIn the Office of the\
-    \ Inspector General’s report on agency compliance with the Payment Integrity Information\
+    \ Inspector General's report on agency compliance with the Payment Integrity Information\
     \ Act in FY 2024, they included a recommendation that the agency complete the\
     \ Foreign Travel Data (FTD) project.  FTD is an agency application with direct\
-    \ access to the Department of Homeland Security’s (DHS) Arrival and Departure\
+    \ access to the Department of Homeland Security's (DHS) Arrival and Departure\
     \ Information System with travel information that if the agency maximizes its\
     \ use, will further uncover unreported U.S. absences that affect SSI eligibility;\
     \ thus, increasing the detection of improper payments.  Effective January 2026,\
     \ we are expanding the use of FTD to citizens for redeterminations and during\
     \ initial claims, before SSI payments are made in certain situations, and non-citizens\
     \ during initial claims, before SSI payments are made, in all cases.  We are engaging\
-    \ with DHS’s Customs and Border Protection (CBP) to discuss the viability of establishing\
+    \ with DHS's Customs and Border Protection (CBP) to discuss the viability of establishing\
     \ an automated data exchange to receive FTD and finish the exchange project in\
     \ early FY 2027.\n\nWe have several broad-based initiatives in place or underway\
     \ that are designed to ensure technician compliance with policy and improve payment\
@@ -2637,7 +2637,7 @@ Data_By_Year:
     \ basis to assist in assessing operational quality.  STAR focuses the accuracy\
     \ of non-medical adjudicative decisions in initial claims redeterminations, and\
     \ limited issues and exclusively on field office compliance with documentation\
-    \ and developmental requirements found in the agency’s policies and procedures.\
+    \ and developmental requirements found in the agency's policies and procedures.\
     \  STAR findings enhance our understanding of those improper payments that result\
     \ directly from technician error and help identify potential recommendations for\
     \ improvement.  In December 2025, we will publish the review of FY 2024 case samples\
@@ -2694,7 +2694,7 @@ Data_By_Year:
     \ ensure correct/timely payments and reduce reliance on regionally developed appeals\
     \ application. \n\n \n\nWe developed the Technician Experience Dashboard (TED)\
     \ as an enterprise customer relationship management solution that will provide\
-    \ a single location for information about our customers’ interactions with the\
+    \ a single location for information about our customers' interactions with the\
     \ agency to make it easier for our employees to help the public and increases\
     \ efficiency and accuracy, improving the overall customer experience.  In February\
     \ 2024, we rolled TED out nationally to all field offices (FO) and workload support\
@@ -2717,8 +2717,8 @@ Data_By_Year:
     \ used to pass data from legacy systems.  In FY 2026, business workflow development\
     \ efforts will focus on a streamlined process for assisting SSI recipients with\
     \ updating address and telephone information, scheduling appointments and sending\
-    \ customers agency forms/links via their “my Social Security” account, text, or\
-    \ email.  In addition, the product will continue to work towards CHIP replacement\
+    \ customers agency forms/links via their \"my Social Security\" account, text,\
+    \ or email.  In addition, the product will continue to work towards CHIP replacement\
     \ by implementing the use of artificial intelligence to develop high volume informational\
     \ workflows such as Medicare, Social Security Statement etc.  Lastly, we are working\
     \ to implement the first iteration of Customer Intake in TED in FY 2026.  This\
@@ -2753,8 +2753,8 @@ Data_By_Year:
     \ as a lead to explore additional entitlement, there is some intersection between\
     \ these issues.  In FY 2025, we took several actions to alert individuals of a\
     \ potential entitlement to SSI.  In October 2024, we released Dear Colleague Letter\
-    \ to advocates and published a blog, “SSA Talks: Benefits for Children (SSI and\
-    \ Survivors),” to announce an SSA Talks episode about the types of benefits and\
+    \ to advocates and published a blog, \"SSA Talks: Benefits for Children (SSI and\
+    \ Survivors),\" to announce an SSA Talks episode about the types of benefits and\
     \ payments available to children.  In January 2025, we released a blog sharing\
     \ information that individuals may be able to receive SSI payments even if they\
     \ already receive Social Security benefits.  In FY 2026, we will continue to identify\
@@ -2790,7 +2790,7 @@ Data_By_Year:
     \ value because in-kind assistance can fluctuate each month as household expenses,\
     \ composition, and the type of assistance provided to a recipient may change.\
     \  We rely on recipients to report changes in household expenses, composition,\
-    \ and contributions accurately and timely.  \n\nFor overpayments outside the agency’s\
+    \ and contributions accurately and timely.  \n\nFor overpayments outside the agency's\
     \ control (approximately $5.7 billion), we are addressing the challenge of reliance\
     \ on self-reporting by promoting timely wage reporting and issuing reminders on\
     \ reporting responsibilities.  We also began utilizing an automated information\
@@ -2835,8 +2835,8 @@ Data_By_Year:
     dollars and ensuring the public has confidence that we manage their tax dollars
     wisely.  We demonstrate a commitment to sound management practices.  To ensure
     stewardship and the efficient administration of our programs, we have established
-    performance measures in our Annual Performance Plan for fiscal years (FY) 2025–2026
-    to track our progress.  Under the third focus area, “Fight Fraud and Waste,” there
+    performance measures in our Annual Performance Plan for fiscal years (FY) 2025-2026
+    to track our progress.  Under the third focus area, "Fight Fraud and Waste," there
     are two performance measures directly related to reduction of improper payments:
     Improve the integrity of the Supplemental Security Income program by focusing
     our efforts on reducing overpayments; and Maintain a high payment accuracy rate
@@ -2845,11 +2845,11 @@ Data_By_Year:
 
 
     We hold managers, program officials, and senior executives accountable for reducing
-    improper payments.  These employees’ annual performance plans reflect their responsibility
+    improper payments.  These employees'' annual performance plans reflect their responsibility
     to support efforts to maintain sufficient internal controls to prevent, detect,
     and recover improper payments and meet targets to reduce improper payments.  In
-    FY 2025, we revised the Manages Performance element to incorporate “Holding Employees
-    Accountable” as a requirement for all managers and supervisors.  To achieve a
+    FY 2025, we revised the Manages Performance element to incorporate "Holding Employees
+    Accountable" as a requirement for all managers and supervisors.  To achieve a
     successful performance rating, managers and supervisors must now meet this standard.
 
 
@@ -2893,13 +2893,13 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
     The effective internal controls we incorporate into our business processes and
     financial management systems, as well as the program integrity efforts, support
-    our Commissioner’s annual assurance statement to the President and Congress.
+    our Commissioner''s annual assurance statement to the President and Congress.
 
 
     In April 2019, we established the Enterprise Fraud Risk Management (EFRM) program
@@ -2909,13 +2909,13 @@ Data_By_Year:
     and the Representative Payee program.  After each fraud risk assessment, our senior
     executives review each fraud risk and determine whether our controls are effective
     or whether we need to develop additional controls to further reduce the risk.  For
-    each risk designated as “reduce” by our executives, we develop additional mitigation
+    each risk designated as "reduce" by our executives, we develop additional mitigation
     strategies to further prevent or detect the fraud.  The risk response and the
     designated mitigation strategies form the basis of the fraud risk profile for
     each fraud area.
 
 
-    We completed a maintenance fraud risk assessment of agency’s Administrative Services
+    We completed a maintenance fraud risk assessment of agency''s Administrative Services
     during FY 2024 and continued the reassessment of the disability fraud risk profile,
     consistent with the Government Accountability Office guidance, to reassess fraud
     risk profiles on a three-year cycle.  We also finalized the Fraud Risk Profiles
@@ -2961,19 +2961,19 @@ Data_By_Year:
     We paid over $63.3 billion in Supplemental Security Income (SSI) Federal and State
     supplementary payments throughout FY 2024.  The total SSI improper payment amount
     was approximately $7.3 billion.  Of that total, approximately $5.7 billion was
-    attributed to overpayments outside of the agency’s control.  The SSI program has
-    been our greatest improper payment challenge because of the inherent nature of
-    the program.  Administering the SSI program is complicated by the statutory requirement
-    for us to determine SSI eligibility and calculate SSI payments monthly.  We generally
-    make SSI payments on the first day of the month for eligibility in that month,
-    and many factors influence SSI payment accuracy.  Even if a payment was correct
-    when paid, subsequent changes in that month can affect the payment due, resulting
-    in either an overpayment or underpayment.  Thus, the program requirements themselves
-    sometimes cause improper payments.  We strive to reduce SSI improper payments
-    within the constraints of statutory and regulatory requirements and available
+    attributed to overpayments outside of the agency''s control.  The SSI program
+    has been our greatest improper payment challenge because of the inherent nature
+    of the program.  Administering the SSI program is complicated by the statutory
+    requirement for us to determine SSI eligibility and calculate SSI payments monthly.  We
+    generally make SSI payments on the first day of the month for eligibility in that
+    month, and many factors influence SSI payment accuracy.  Even if a payment was
+    correct when paid, subsequent changes in that month can affect the payment due,
+    resulting in either an overpayment or underpayment.  Thus, the program requirements
+    themselves sometimes cause improper payments.  We strive to reduce SSI improper
+    payments within the constraints of statutory and regulatory requirements and available
     resources.'
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The Fiscal Year 2026 President’s Budget included resources
+  Resources_Requested_For_IP: The Fiscal Year 2026 President's Budget included resources
     for internal controls to prevent improper payments.  As part of our stewardship
     responsibilities and our efforts to reduce improper payments, we also requested
     $2.397 billion in dedicated funding for program integrity activities.  Many of
@@ -2989,8 +2989,8 @@ Data_By_Year:
     Process, Cross Enterprise Sharing, Predictive Analytics, Training
   Unknown_Payments_Rate: 0
   Year: 2025
-  detail_IP_Causes: 'Improper payments within the agency’s control are caused by our
-    failure to access the data or information needed to make accurate payments.  These
+  detail_IP_Causes: 'Improper payments within the agency''s control are caused by
+    our failure to access the data or information needed to make accurate payments.  These
     improper payments occur when the agency was aware of information that caused an
     improper payment but failed to take action or took incorrect action when a recipient
     or a third-party provided requested information necessary to compute the accurate
@@ -3002,12 +3002,12 @@ Data_By_Year:
     to improve accuracy when possible.
 
 
-    Improper payments outside the agency’s control occur when the data or information
+    Improper payments outside the agency''s control occur when the data or information
     needed does not exist or because of our inability to access the data or information
     needed.  These improper payments occur because there is no database or dataset
     that currently exists where we can check eligibility prior to making the Supplemental
     Security Income (SSI) payment.  For example, the law requires us to evaluate an
-    individual’s income, which includes support and maintenance provided in-kind.  “In-kind”
+    individual''s income, which includes support and maintenance provided in-kind.  "In-kind"
     income is difficult to accurately value because it can fluctuate each month as
     household expenses, composition, and the type of assistance provided may change.  Additionally,
     there is no database or data source we can use to verify these factors.  We rely
@@ -3020,7 +3020,7 @@ Data_By_Year:
     nationwide policy and reducing the development burden by comparing the monthly
     rent in most cases to a standard dollar amount (the presumed maximum value or
     PMV) instead of developing for the current market rental value (CMRV) for each
-    individual’s rental unit.  Finally, we have expanded the definition of a public
+    individual''s rental unit.  Finally, we have expanded the definition of a public
     assistance household by adding SNAP benefits to the list of public income-maintenance
     (PIM) programs and by the receipt of a PIM payment to only one additional household
     member (other than the SSI applicant or recipient) instead of requiring the receipt
@@ -3100,7 +3100,7 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
@@ -3184,10 +3184,10 @@ Data_By_Year:
 
 
     Through these collective efforts, we are focused on addressing the root causes
-    of improper payments. For improper payments within the agency’s control, we pursue
+    of improper payments. For improper payments within the agency''s control, we pursue
     workflow adjustments, policy and procedural changes, training and reminders for
     technicians, and automation solutions to improve accuracy. For improper payments
-    outside the agency’s control, we continue to influence change where possible.
+    outside the agency''s control, we continue to influence change where possible.
 
 
     These corrective actions are adequate because they align with identified root
@@ -3200,24 +3200,24 @@ Data_By_Year:
     and regular IPOB review.'
   Corrective_Actions_Appropriateness: 'In September 2025, the Commissioner established
     a new Supplemental Security Income (SSI) Improvement team to ensure comprehensive
-    and dedicated oversight of the SSI program and to advance key reforms in policies,
-    processes, and automation. Since its inception, the team has revised and clarified
-    a number of SSI policies, prioritized work that will drive down improper payments,
-    and improved the program’s digital footprint. The SSI Improvement team provides
-    recurring progress updates during monthly meetings with the Improper Payments
-    Oversight Board (IPOB). The IPOB is responsible for driving agency-wide improper
-    payment initiatives.
+    and dedicated oversight of the SSI program and to transform the service we provide
+    to SSI recipients. Since its inception, the team has revised and clarified a number
+    of SSI policies, prioritized work that will drive down improper payments, and
+    improved the program''s digital footprint. The SSI Improvement team provides recurring
+    progress updates during monthly meetings with the Improper Payments Oversight
+    Board (IPOB). The IPOB is responsible for driving agency-wide improper payment
+    initiatives.
 
 
     To ensure recipients remain eligible and receive the correct SSI payment amount,
-    we conduct non-medical redeterminations (RZ). RZs are a complete review of a recipient’s
-    or couple’s non-medical eligibility factors (resources, income, and living arrangements).
+    we conduct non-medical redeterminations (RZ). RZs are a complete review of a recipient''s
+    or couple''s non-medical eligibility factors (resources, income, and living arrangements).
     To ensure the most cost-effective investment of agency resources, we use a predictive
     model to estimate the likelihood and magnitude of improper payments to select
     cases for discretionary RZs. In addition to our modeling process, we also select
     cases for RZs based on selected case characteristics. The RZ process also selects
     limited issue (LI) reviews, which are reviews of a specific issue or event related
-    to a recipient’s or couple’s non-medical SSI eligibility factors. In FY 2026,
+    to a recipient''s or couple''s non-medical SSI eligibility factors. In FY 2026,
     we processed over 2.6 million RZs and LIs, and in FY 2027, we plan to process
     2.9 million RZs and LIs. We issued guidance and reminders to technicians to assist
     with RZ/LI processing throughout the fiscal year. We also placed greater emphasis
@@ -3306,7 +3306,7 @@ Data_By_Year:
     and we receive it. Implementation of PIE will result in more efficient use of
     our administrative resources because our technicians will spend less time manually
     requesting this information from SSA authorized wage verification companies and
-    employers, manually entering data into our systems from an individual’s pay records,
+    employers, manually entering data into our systems from an individual''s pay records,
     contacting individuals, and assisting individuals with the results of incomplete
     or untimely reporting.
 
@@ -3333,7 +3333,7 @@ Data_By_Year:
     For certain improper payments outside of agency control, data or information needed
     does not exist because there is no database or dataset that currently exists where
     we can validate eligibility prior to making the payment. For example, the law
-    requires us to evaluate an individual’s income, which includes support and maintenance
+    requires us to evaluate an individual''s income, which includes support and maintenance
     provided in-kind (or ISM). This type of income is difficult to accurately value
     because it can fluctuate each month as household expenses, composition, and the
     type of assistance provided may change. We rely on recipients to report changes
@@ -3346,7 +3346,7 @@ Data_By_Year:
     related to ISM. These changes included: (1) omitting the value of food from our
     ISM calculations (which, in part, eliminated the requirement to provide detailed
     information about the value of food ISM provided to an SSI applicant or recipient);
-    (2) expanding the definition of a “public assistance household” by adding Supplemental
+    (2) expanding the definition of a "public assistance household" by adding Supplemental
     Nutrition Assistance Program to the list of public income-maintenance (PIM) programs
     and by requiring the receipt of a PIM payment for only one additional household
     member (other than the SSI applicant or recipient) instead of requiring the receipt
@@ -3359,7 +3359,7 @@ Data_By_Year:
     used by the teleservice centers. By using the same telephone platform, we are
     able to route reports of SSI recipient address and living arrangement changes
     directly to a field office representative. Field office representatives are able
-    to update the SSI recipients’ record with the change of address and develop living
+    to update the SSI recipients'' record with the change of address and develop living
     arrangement or ISM updates that could impact their payment amounts. Previously,
     teleservice center representatives had to refer these reports to a field office
     for development at a later date and in some instances, the field office would
@@ -3386,15 +3386,15 @@ Data_By_Year:
 
     We continue working to complete the Foreign Travel Data (FTD) project. FTD is
     an agency application that provides direct access to the Department of Homeland
-    Security’s (DHS) Arrival and Departure Information System (ADIS) with travel information
-    that uncovers unreported U.S. absences that affect SSI eligibility; thus, increasing
-    the detection of improper payments. Effective January 2026, we expanded the use
-    of FTD to U.S. citizens during redeterminations and during initial claims allowances,
-    prior to the issuance of SSI payments, in certain situations. The expansion also
-    applies to non-citizens during initial claims allowances, prior to the issuance
-    of SSI payments, in all cases. In FY 2026, we engaged with DHS’s Customs and Border
-    Protection to discuss expanding the use of ADIS to include a batch process. We
-    plan to implement the automation of bulk requests in FY 2027.
+    Security''s (DHS) Arrival and Departure Information System (ADIS) with travel
+    information that uncovers unreported U.S. absences that affect SSI eligibility;
+    thus, increasing the detection of improper payments. Effective January 2026, we
+    expanded the use of FTD to U.S. citizens during redeterminations and during initial
+    claims allowances, prior to the issuance of SSI payments, in certain situations.
+    The expansion also applies to non-citizens during initial claims allowances, prior
+    to the issuance of SSI payments, in all cases. In FY 2026, we engaged with DHS''s
+    Customs and Border Protection to discuss expanding the use of ADIS to include
+    a batch process. We plan to implement the automation of bulk requests in FY 2027.
 
 
     We collect death data from a variety of sources and work to improve our death
@@ -3437,7 +3437,7 @@ Data_By_Year:
     in assessing operational quality. STAR focuses the accuracy of non-medical adjudicative
     decisions in initial claims redeterminations, and limited issues and exclusively
     on field office compliance with documentation and developmental requirements found
-    in the agency’s policies and procedures. STAR findings enhance our understanding
+    in the agency''s policies and procedures. STAR findings enhance our understanding
     of those improper payments that result directly from technician error and help
     identify potential recommendations for improvement. In December 2025, we published
     the review of FY 2024 case samples in the STAR report. We paused STAR in FY 2025
@@ -3453,11 +3453,11 @@ Data_By_Year:
     continued to refine the system to expand functionality and improve user experience.
     We also launched a Policy Assistant Tool (PAT). PAT is a chatbot developed to
     support policy navigation and operational efficiency including reducing improper
-    payments. PAT’s enterprise-wide release via the 21CPN platform occurred in May
+    payments. PAT''s enterprise-wide release via the 21CPN platform occurred in May
     2026. Expansion plans are underway to broaden access to advanced retrieval capabilities,
     support enterprise-wide integration, and deliver targeted enhancements based on
     user feedback. Ongoing efforts prioritize user-driven enhancements to further
-    strengthen PAT’s value and support future innovation across the agency. Additionally,
+    strengthen PAT''s value and support future innovation across the agency. Additionally,
     in FY 2027, we will continue to issue reminders, guidance, and policy updates
     to technicians.
 
@@ -3472,7 +3472,7 @@ Data_By_Year:
 
     We developed the Technician Experience Dashboard (TED) as an enterprise customer
     relationship management solution that will provide a single location for information
-    about our customers’ interactions with the agency. It makes it easier for our
+    about our customers'' interactions with the agency. It makes it easier for our
     employees to help the public and increases efficiency and accuracy, improving
     the overall customer experience. In February 2024, we rolled TED out nationally
     to all field offices (FO) and workload support units. In November 2024, we expanded
@@ -3523,7 +3523,7 @@ Data_By_Year:
     and timely.
 
 
-    For overpayments outside the agency’s control (approximately $6.5 billion), we
+    For overpayments outside the agency''s control (approximately $6.5 billion), we
     are addressing the challenge of reliance on self-reporting by promoting timely
     wage reporting and issuing reminders on reporting responsibilities. We also began
     utilizing an automated information exchange with commercial payroll data providers
@@ -3575,8 +3575,8 @@ Data_By_Year:
     dollars and ensuring the public has confidence that we manage their tax dollars
     wisely. We demonstrate a commitment to sound management practices. To ensure stewardship
     and the efficient administration of our programs, we have established performance
-    measures in our Annual Performance Plan for fiscal years (FY) 2026–2027 to track
-    our progress. Under strategic goal 2, “Preserve and Protect Public Resources,”
+    measures in our Annual Performance Plan for fiscal years (FY) 2026-2027 to track
+    our progress. Under strategic goal 2, "Preserve and Protect Public Resources,"
     there are three performance measures directly related to reduction of improper
     payments: Supplemental Security Income program overpayment accuracy; Old-Age and
     Survivors Insurance program overpayment accuracy, and Disability Insurance program
@@ -3584,11 +3584,11 @@ Data_By_Year:
 
 
     We hold managers, program officials, and senior executives accountable for reducing
-    improper payments. These employees’ annual performance plans reflect their responsibility
+    improper payments. These employees'' annual performance plans reflect their responsibility
     to support efforts to maintain sufficient internal controls to prevent, detect,
     and recover improper payments and meet targets to reduce improper payments. In
-    FY 2025, we revised the Manages Performance element to incorporate “Holding Employees
-    Accountable” as a requirement for all managers and supervisors. To achieve a successful
+    FY 2025, we revised the Manages Performance element to incorporate "Holding Employees
+    Accountable" as a requirement for all managers and supervisors. To achieve a successful
     performance rating, managers and supervisors must now meet this standard.
 
 
@@ -3626,13 +3626,13 @@ Data_By_Year:
 
 
     As part of our internal control environment, we have a well-established, agency-wide
-    management control program as required by the Federal Managers’ Financial Integrity
+    management control program as required by the Federal Managers'' Financial Integrity
     Act.
 
 
     The effective internal controls we incorporate into our business processes and
     financial management systems, as well as the program integrity efforts, support
-    our Commissioner’s annual assurance statement to the President and Congress.
+    our Commissioner''s annual assurance statement to the President and Congress.
 
 
     In FY 2026, the agency advanced its Enterprise Fraud Risk Management (EFRM) framework
@@ -3645,21 +3645,21 @@ Data_By_Year:
 
 
     We also supported enterprise risk activities, including targeted fraud risk analyses
-    aligned with operational changes and stakeholder needs, demonstrating the Agency’s
+    aligned with operational changes and stakeholder needs, demonstrating the Agency''s
     commitment to integrating fraud risk management across key programs. In FY 2026,
     we developed 16 Fraud Risk Positions (FRPs), including reviews, determinations,
     and opinions across digital and disability-related services. These assessments
-    strengthened SSA’s fraud mitigation efforts and informed decisions to protect
+    strengthened SSA''s fraud mitigation efforts and informed decisions to protect
     benefit integrity and public trust.
 
 
-    We also advanced readiness for SSA’s enterprise Governance, Risk, and Compliance
+    We also advanced readiness for SSA''s enterprise Governance, Risk, and Compliance
     (GRC) tool by initiating ServiceNow training, developing the disability entity
     architecture, mapping controls, preparing demos, and collaborating with MITRE
     Corporation, a Federally Funded Research and Development Center (FFRDC) that works
     collaboratively and non-competitively with vendors and the government to ensure
     analysis and recommendations are in the best interest of the agency. These efforts
-    support SSA’s digital modernization by preparing infrastructure and staff for
+    support SSA''s digital modernization by preparing infrastructure and staff for
     a unified risk platform to streamline compliance, audit, and risk reporting.
 
 
@@ -3702,7 +3702,7 @@ Data_By_Year:
     We paid over $65.7 billion in Supplemental Security Income (SSI) Federal and State
     supplementary payments throughout FY 2025. The total SSI improper payment amount
     was approximately $8.3 billion. Of that total, approximately $6.5 billion was
-    attributed to overpayments outside of the agency’s control. The SSI program has
+    attributed to overpayments outside of the agency''s control. The SSI program has
     been our greatest improper payment challenge because of the inherent nature of
     the program. Administering the SSI program is complicated by the statutory requirement
     for us to determine SSI eligibility and calculate SSI payments monthly. We generally
@@ -3713,7 +3713,7 @@ Data_By_Year:
     sometimes cause improper payments. We strive to reduce SSI improper payments within
     the constraints of statutory and regulatory requirements and available resources.'
   Program_Design_or_Structural_Issue: 0.0
-  Resources_Requested_For_IP: The Fiscal Year 2027 President’s Budget included resources
+  Resources_Requested_For_IP: The Fiscal Year 2027 President's Budget included resources
     for internal controls to prevent improper payments. As part of our stewardship
     responsibilities and our efforts to reduce improper payments, we also requested
     $2.397 billion in dedicated funding for program integrity activities. Many of
@@ -3729,32 +3729,32 @@ Data_By_Year:
     Process, Cross Enterprise Sharing, Predictive Analytics, Training
   Unknown_Payments_Rate: 0
   Year: 2026
-  detail_IP_Causes: 'Improper payments within the agency’s control are caused by our
-    failure to access the data or information needed to make accurate payments, or
-    we took an incorrect action. An incorrect action could be due to incorrect policy
-    interpretation and application, mathematical error, typographical error, or delay
-    in input. To prevent improper payments from occurring, we provide training and
-    reminders for technicians and develop automation solutions to improve accuracy.
+  detail_IP_Causes: 'Improper payments within the agency''s control are caused by
+    our failure to access the data or information needed to make accurate payments,
+    or we took an incorrect action. An incorrect action could be due to incorrect
+    policy interpretation and application, mathematical error, typographical error,
+    or delay in input. To prevent improper payments from occurring, we provide training
+    and reminders for technicians and develop automation solutions to improve accuracy.
 
 
-    Improper payments outside the agency’s control occur when the data or information
+    Improper payments outside the agency''s control occur when the data or information
     needed does not exist or because of our inability to access the data or information
     needed. These improper payments occur because there is no database or dataset
     that currently exists where we can check eligibility prior to making the Supplemental
     Security Income (SSI) payment. For example, the law requires us to evaluate an
-    individual’s income, which includes support and maintenance provided in-kind.
-    “In-kind” income is difficult to accurately value because it can fluctuate each
+    individual''s income, which includes support and maintenance provided in-kind.
+    "In-kind" income is difficult to accurately value because it can fluctuate each
     month as household expenses, composition, and the type of assistance provided
     may change. Additionally, there is no database or data source we can use to verify
     these factors. We rely on recipients to report changes in household expenses,
     composition, and contributions accurately and timely.
 
 
-    Improper payments outside the agency’s control also occur when we are unable to
-    access the data needed to calculate an accurate payment because the recipient
+    Improper payments outside the agency''s control also occur when we are unable
+    to access the data needed to calculate an accurate payment because the recipient
     or a representative payee did not provide the requested information or provided
     inaccurate information necessary to compute the accurate benefit amount. It occurs
-    because of recipients’ or representative payees’ failure to report changes in
+    because of recipients'' or representative payees'' failure to report changes in
     any of their eligibility factors (e.g., an increase in the value of their resources
     or a change in their wages). Failure to report changes is the primary cause of
     both overpayments and underpayments. We explicitly inform all individuals of their

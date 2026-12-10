@@ -162,7 +162,7 @@ Data_By_Year:
   detail_IP_Causes: null
   detail_No_Estimates_Why: The Internal Revenue Service US Coronavirus Payments was
     determined to be susceptible to significant improper payments for the fiscal year
-    2021 Office of Management and Budget’s (OMB) Circular A-123, Appendix C assessment
+    2021 Office of Management and Budget's (OMB) Circular A-123, Appendix C assessment
     period. In August 2022 Treasury determined that due to the short-term nature of
     the COVID-19 pandemic relief programs, quantifying the amount and rate of improper
     payments, assessing the root cause, and developing corrective action plans to
@@ -209,7 +209,7 @@ Data_By_Year:
   detail_IP_Causes: null
   detail_No_Estimates_Why: The Internal Revenue Service US Coronavirus Payments was
     determined to be susceptible to significant improper payments for the fiscal year
-    2021 Office of Management and Budget’s (OMB) Circular A-123, Appendix C assessment
+    2021 Office of Management and Budget's (OMB) Circular A-123, Appendix C assessment
     period. In August 2022 Treasury determined that due to the short-term nature of
     the COVID-19 pandemic relief programs, quantifying the amount and rate of improper
     payments, assessing the root cause, and developing corrective action plans to

@@ -1653,7 +1653,7 @@ Risks:
     Program_Name: Army - Commerical Pay - CAPS-W
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Army - DoW Travel Pay - DTS
     Slug: dow-army-dow-travel-pay-dts
@@ -1713,7 +1713,7 @@ Risks:
     Program_Name: CYBERCOM - Non-Commercial Pay - DAI
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Commercial Pay – Mechanization of Contract Administration Services
       (MOCAS)
@@ -1754,7 +1754,7 @@ Risks:
     Program_Name: DAF - Commercial Pay - IAPS
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: DAF - DoW Travel Pay - DTS
     Slug: dow-daf-dow-travel-pay-dts
@@ -1849,16 +1849,16 @@ Risks:
     Program_Name: DOT&E - Commercial Pay - DAI
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: DOW - Military Retirement - Annuitant Pay
     Slug: dow-dow-military-retirement-annuitant-pay
     Susceptible: 'Yes'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: DOW - Military Retirement - Retired Pay
     Slug: dow-dow-military-retirement-retired-pay
-    Susceptible: 'Yes'
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: DPAA - Commercial Pay - DAI
@@ -1931,12 +1931,12 @@ Risks:
       Eligible Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Defense Health Agency - Military Health Benefits - TRICARE Overseas
       Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Defense Health Agency - Military Health Benefits - TRICARE Pharmacy
@@ -2024,12 +2024,12 @@ Risks:
     Program_Name: Marine Corps - Commercial Pay - DAI
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Marine Corps - DoW Travel Pay - DTS
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Marine Corps - DoW Travel Pay - IATS
     Slug: null
@@ -2089,11 +2089,11 @@ Risks:
     Program_Name: Navy - Commercial Pay - ONEPAY
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2024'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Navy - DoW Travel Pay - DTS
     Slug: dow-navy-dow-travel-pay-dts
-    Susceptible: 'No'
+    Susceptible: 'Yes'
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Navy - DoW Travel Pay - IATS
@@ -2109,17 +2109,17 @@ Risks:
     Program_Name: Navy - Reserve Military Pay
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: ODO - Civilian Pay
     Slug: dow-odo-civilian-pay
     Susceptible: 'Yes'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: ODO - DoW Travel Pay - DTS
     Slug: dow-odo-dow-travel-pay-dts
-    Susceptible: null
-  - Fiscal_Year: '2025'
+    Susceptible: 'Yes'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: ODO - DoW Travel Pay - IATS
     Slug: dow-odo-dow-travel-pay-iats
@@ -2263,13 +2263,13 @@ detail_DNP_Discussion: 'Within the Department of War (DoW) in fiscal year 2026, 
   match results from the rest of the DNP databases (e.g., System for Award Management).
   The Department researches all payments that are identified to be potentially improper.
   Research has determined that the majority of these match results are false positives(e.g.,
-  a vendor’s tax identification number is matched to a deceased individual’s social
+  a vendor''s tax identification number is matched to a deceased individual''s social
   security number, and the payment is erroneously flagged). The remaining matches
   are almost always deemed proper based on established business rules related to contracts
   terms and vendor performance (as payments cannot be stopped to vendors who performed
   properly under contractual agreements). The Department has historically adjudicated
   and deemed proper the vast majority potential improper payments identified using
-  the DNP Portal. To date, the DNP initiative has not noticeably reduced the Department’s
+  the DNP Portal. To date, the DNP initiative has not noticeably reduced the Department''s
   improper payments. Moving into FY 2027 the Department is anticipating to take advantage
   of the suite of tools offered by Treasury by exploring technological connections
   through Do Not Pay Connect. This automated data transmission is expected to minimize
@@ -2349,41 +2349,41 @@ detail_Executive_Summary: "Executive Summary: Department of War Payment Integrit
   \ of corrective actions will strengthen risk assessment and estimation processes,\
   \ improve the reliability and transparency of reported results, reduce improper\
   \ and unknown payments, and position the DoW to achieve full PIIA compliance.\n\n\
-  \ 3. Summary of Actions Planned to Achieve Compliance\n\nDoW’s planned actions focus\
+  \ 3. Summary of Actions Planned to Achieve Compliance\n\nDoW's planned actions focus\
   \ on strengthening program ownership and oversight, improving risk assessments and\
   \ payment-data reliability, reducing high travel-payment error rates through targeted\
-  \ controls, and submitting required remediation plans to the OMB.\n\n•\tStrengthen\
+  \ controls, and submitting required remediation plans to the OMB.\n\n-\tStrengthen\
   \ portfolio governance and accountability. The DoW is continuing to manage its Payment\
   \ Integrity portfolio as smaller, more defined payment populations, enabling components\
   \ to assume clearer responsibility for risk assessments, corrective actions, and\
   \ results. The Under Secretary of War (Comptroller)/Chief Financial Officer has\
   \ also established measurable compliance milestones, assigned senior executive ownership,\
   \ and implemented accountability mechanisms for affected programs by September 2027.\n\
-  \n•\tComplete and improve risk assessments. Planned work includes documenting program-specific\
+  \n-\tComplete and improve risk assessments. Planned work includes documenting program-specific\
   \ risks and the internal controls used to mitigate them; refining risk-assessment\
-  \ methodologies; and completing overdue assessments for the DoW Travel Pay Army–Integrated\
+  \ methodologies; and completing overdue assessments for the DoW Travel Pay Army-Integrated\
   \ Automated Travel System (IATS) during the FY 2026 audit cycle, and for Commercial\
-  \ Pay–Defense Agencies Initiative and Commercial Pay–Computerized Accounts Payable\
-  \ System during the FY 2027 audit cycle. \n\n•\tImprove the reliability of improper\
+  \ Pay-Defense Agencies Initiative and Commercial Pay-Computerized Accounts Payable\
+  \ System during the FY 2027 audit cycle. \n\n-\tImprove the reliability of improper\
   \ and unknown payment estimates. The DoW plans to implement a Department-wide methodology\
   \ to identify all outlays, associate them with the correct programs, and verify\
-  \ that each program’s payment universe is complete. This includes moving toward\
+  \ that each program's payment universe is complete. This includes moving toward\
   \ transaction-level reconciliations and establishing a process to analyze variances\
   \ in payment-universe data. The reported target for completing this work is June\
-  \ 2027. \n\n•\tReduce travel-payment error rates below 10 percent. The DoW is implementing\
+  \ 2027. \n\n-\tReduce travel-payment error rates below 10 percent. The DoW is implementing\
   \ targeted corrective actions across its travel-payment programs to reduce improper\
   \ and unknown payment rates below the 10 percent threshold. These efforts emphasize\
   \ strengthened internal controls, clearer accountability, improved documentation,\
   \ enhanced training, automated validation capabilities, and recurring management\
   \ oversight.\n\nCollectively, these actions are intended to improve payment accuracy,\
   \ strengthen compliance, and support sustained reductions in improper and unknown\
-  \ payments by September 2027.\n\n•\tMeet external reporting and remediation requirements.\
+  \ payments by September 2027.\n\n-\tMeet external reporting and remediation requirements.\
   \ By November 30, 2026, the DoW plans to submit OMB-required compliance actions\
   \ for identified Commercial Pay and Travel Pay programs; submit additional program-integrity\
-  \ proposals if applicable for Civilian Pay–ODO, Commercial Pay–Mechanization of\
-  \ Contract Administration Services, and Army–DTS; and identify the related statutory\
+  \ proposals if applicable for Civilian Pay-ODO, Commercial Pay-Mechanization of\
+  \ Contract Administration Services, and Army-DTS; and identify the related statutory\
   \ mitigation reports in the AFR and on PaymentAccuracy.gov. \n\n4. Summary of Payment\
-  \ Integrity Risk Assessments conducted in the current reporting period.\n\nDoW’s\
+  \ Integrity Risk Assessments conducted in the current reporting period.\n\nDoW's\
   \ robust, comprehensive, and targeted risk assessments conducted during the FY 2026\
   \ reporting period are essential to identifying payment vulnerabilities, validating\
   \ the effectiveness of internal controls, prioritizing corrective actions, and preventing\
@@ -2396,7 +2396,7 @@ detail_Executive_Summary: "Executive Summary: Department of War Payment Integrit
   \ \n\nThe DoW is reinforcing its commitment to sound financial stewardship by maintaining\
   \ compliant Payment Integrity Phase 1 programs across its Components. These programs\
   \ enable the Department to identify and quantify payment streams determined to be\
-  \ at low susceptibility to significant improper payments, thereby supporting management’s\
+  \ at low susceptibility to significant improper payments, thereby supporting management's\
   \ confidence in the effectiveness of internal controls and the proper use of public\
   \ funds. As part of the FY 2026 Agency Financial Report process, DoW is directing\
   \ Components to validate the continued applicability of their Phase 1 determinations;\
@@ -2406,19 +2406,19 @@ detail_Executive_Summary: "Executive Summary: Department of War Payment Integrit
   \ risk-informed, and compliant with Payment Integrity requirements while providing\
   \ leadership with reliable assurance that low-risk payment activities are appropriately\
   \ monitored and managed.\n\nThe risk assessments performed in the FY 2026 reportable\
-  \ period are listed below,\n\tMilitary Pay Army – National Guard\n\tCivilian Pay\
-  \ Army\n\tDoW Travel Pay Army - IATS \n\tMilitary Health Benefits – TRICARE East\
-  \ Region \n\tMilitary Health Benefits – TRICARE West Region \n\tMilitary Health\
-  \ Benefits – TRICARE Medicare Eligible\n\tMilitary Health Benefits – Administrative\
-  \ \n\tCommercial Pay U.S. Army Corps of Engineers (USACE)\n\tTravel Pay – USACE\n\
-  \tNSA Grants\n\tCommercial Pay – Standard Automated Voucher Examination System\
-  \ (SAVES)\n\tCommercial Pay – Financial Accounting and Budgeting System (FABS)\n\
+  \ period are listed below,\n-\tMilitary Pay Army - National Guard\n-\tCivilian Pay\
+  \ Army\n-\tDoW Travel Pay Army - IATS \n-\tMilitary Health Benefits - TRICARE East\
+  \ Region \n-\tMilitary Health Benefits - TRICARE West Region \n-\tMilitary Health\
+  \ Benefits - TRICARE Medicare Eligible\n-\tMilitary Health Benefits - Administrative\
+  \ \n-\tCommercial Pay U.S. Army Corps of Engineers (USACE)\n-\tTravel Pay - USACE\n\
+  -\tNSA Grants\n-\tCommercial Pay - Standard Automated Voucher Examination System\
+  \ (SAVES)\n-\tCommercial Pay - Financial Accounting and Budgeting System (FABS)\n\
   \n 5. Improper and Unknown Payment Phase 2 Program Results\n\nIn FY 2026, the DoW\
   \ reported improper payment estimates for nine programs, a strategic expansion from\
   \ the six programs that were reported in FY 2025. This change reflects a significant\
-  \ shift in the DoW's payment integrity methodology, moving three programs—Military\
+  \ shift in the DoW's payment integrity methodology, moving three programs-Military\
   \ Retirement-Retired Pay, Military Retirement-Annuitant Pay, and DoW Travel Pay\
-  \ Navy-DTS—from a lower-risk assessment phase (Phase 1) to the more stringent estimation\
+  \ Navy-DTS-from a lower-risk assessment phase (Phase 1) to the more stringent estimation\
   \ and reporting phase (Phase 2) due to a determined high susceptibility to improper\
   \ payments in FY 2025. For FY 2026, the DoW reported a total estimated improper\
   \ and unknown payment amount of approximately $1,384.7 million across the nine programs.\
@@ -2500,9 +2500,9 @@ detail_Executive_Summary: "Executive Summary: Department of War Payment Integrit
   \ rate. This status triggers a higher level of scrutiny and more rigorous reporting\
   \ requirements.\n\nOnce designated as high-priority, the program must provide detailed\
   \ information to OMB on a quarterly basis for publication on PaymentAccuracy.gov.\
-  \ This includes:\n\n•\tA summary of overpayment causes and barriers to prevention.\n\
-  \n•\tDetailed descriptions of actions taken and planned to prevent overpayments.\n\
-  \n•\tSpecific goals and recent accomplishments in reducing overpayments.\n\nThe\
+  \ This includes:\n\n-\tA summary of overpayment causes and barriers to prevention.\n\
+  \n-\tDetailed descriptions of actions taken and planned to prevent overpayments.\n\
+  \n-\tSpecific goals and recent accomplishments in reducing overpayments.\n\nThe\
   \ purpose of this heightened oversight is to provide greater transparency to both\
   \ Congress and the public, demonstrating the progress being made to reduce improper\
   \ payments in the programs with the most significant monetary loss. A program retains\
@@ -2513,21 +2513,22 @@ detail_Executive_Summary: "Executive Summary: Department of War Payment Integrit
   \ payment amounts.\n\nPreventing and recovering improper payments are among the\
   \ top financial management priorities of the Department. See the Other Information\
   \ section in the AFR and the PaymentAccuracy.gov website for additional information\
-  \ on the results of the Department’s payment recovery audit program.\n\n8. OMB Reports\n\
+  \ on the results of the Department's payment recovery audit program.\n\n8. OMB Reports\n\
   \nThe reports listed below are available for the agency and can be accessed by navigating\
   \ from the Resources page on PaymentAccuracy.gov to the Congressional Reports page\
   \ and then selecting the relevant report from the dropdown list for the relevant\
   \ agency and fiscal year.\n\n(i) the Annual Risk Assessment Report required under\
-  \ 31 U.S.C. § 3352(a)(3)(C);\n(ii) the Agency Annual High-Priority Program Report\
-  \ required under 31 U.S.C. § 3352(b)(2)(A)-(D);\n(iii) the Annual Improper Payment\
-  \ Estimation Report required as accompanying materials under 31 U.S.C. § 3352(c)\
+  \ 31 U.S.C. Sec. 3352(a)(3)(C);\n(ii) the Agency Annual High-Priority Program Report\
+  \ required under 31 U.S.C. Sec. 3352(b)(2)(A)-(D);\n(iii) the Annual Improper Payment\
+  \ Estimation Report required as accompanying materials under 31 U.S.C. Sec. 3352(c)\
   \ incorporated by reference in the ABC AFR;\n(iv) the Annual Report on Actions to\
-  \ Reduce Improper Payments required as accompanying materials under 31 U.S.C. §\
+  \ Reduce Improper Payments required as accompanying materials under 31 U.S.C. Sec.\
   \ 3352(d) incorporated by reference in the ABC AFR;\n(v) the Annual Report on Actions\
   \ to Recover Improper Payments Identified in a Recovery Audit required as accompanying\
-  \ materials under 31 U.S.C. § 3352(e) incorporated by reference in the ABC AFR;\n\
-  (vi) the Agency Compliance Plan required under 31 U.S.C. § 3353(b)(1); and\n(vii)\
-  \ the Agency Noncompliance Report required under 31 U.S.C. § 3353(b)(5).\n\n"
+  \ materials under 31 U.S.C. Sec. 3352(e) incorporated by reference in the ABC AFR;\n\
+  (vi) the Agency Compliance Plan required under 31 U.S.C. Sec. 3353(b)(1); and\n\
+  (vii) the Agency Noncompliance Report required under 31 U.S.C. Sec. 3353(b)(5).\n\
+  \n"
 detail_OIG_Recommendations: "Summary of DoW OIG Non-Compliance Findings\n\nThe DoW\
   \ was noncompliant with the PIIA in its FY 2025 reporting of improper and unknown\
   \ payments. Although the DoW met three requirements, it did not:\n\n1.\tConduct\
@@ -2544,42 +2545,42 @@ detail_OIG_Recommendations: "Summary of DoW OIG Non-Compliance Findings\n\nThe D
   \ of corrective actions will strengthen risk assessment and estimation processes,\
   \ improve the reliability and transparency of reported results, reduce improper\
   \ and unknown payments, and position the DoW to achieve full PIIA compliance.\n\n\
-  Summary of Actions Planned to Achieve Compliance\n\nDoW’s planned actions focus\
+  Summary of Actions Planned to Achieve Compliance\n\nDoW's planned actions focus\
   \ on strengthening program ownership and oversight, improving risk assessments and\
   \ payment-data reliability, reducing high travel-payment error rates through targeted\
-  \ controls, and submitting required remediation plans to the OMB.\n\n•\tStrengthen\
+  \ controls, and submitting required remediation plans to the OMB.\n\n-\tStrengthen\
   \ portfolio governance and accountability. The DoW is continuing to manage its Payment\
   \ Integrity portfolio as smaller, more defined payment populations, enabling components\
   \ to assume clearer responsibility for risk assessments, corrective actions, and\
   \ results. The Under Secretary of War (Comptroller)/Chief Financial Officer has\
   \ also established measurable compliance milestones, assigned senior executive ownership,\
   \ and implemented accountability mechanisms for affected programs by September 2027.\n\
-  \n•\tComplete and improve risk assessments. Planned work includes documenting program-specific\
+  \n-\tComplete and improve risk assessments. Planned work includes documenting program-specific\
   \ risks and the internal controls used to mitigate them; refining risk-assessment\
-  \ methodologies; and completing overdue assessments for the DoW Travel Pay Army–Integrated\
+  \ methodologies; and completing overdue assessments for the DoW Travel Pay Army-Integrated\
   \ Automated Travel System (IATS) during the FY 2026 audit cycle, and for Commercial\
-  \ Pay–Defense Agencies Initiative and Commercial Pay–Computerized Accounts Payable\
-  \ System during the FY 2027 audit cycle. \n\n•\tImprove the reliability of improper\
+  \ Pay-Defense Agencies Initiative and Commercial Pay-Computerized Accounts Payable\
+  \ System during the FY 2027 audit cycle. \n\n-\tImprove the reliability of improper\
   \ and unknown payment estimates. The DoW plans to implement a Department-wide methodology\
   \ to identify all outlays, associate them with the correct programs, and verify\
-  \ that each program’s payment universe is complete. This includes moving toward\
+  \ that each program's payment universe is complete. This includes moving toward\
   \ transaction-level reconciliations and establishing a process to analyze variances\
   \ in payment-universe data. The reported target for completing this work is June\
-  \ 2027. \n\n•\tReduce travel-payment error rates below 10 percent. The DoW is implementing\
+  \ 2027. \n\n-\tReduce travel-payment error rates below 10 percent. The DoW is implementing\
   \ targeted corrective actions across its travel-payment programs to reduce improper\
   \ and unknown payment rates below the 10 percent threshold. These efforts emphasize\
   \ strengthened internal controls, clearer accountability, improved documentation,\
   \ enhanced training, automated validation capabilities, and recurring management\
   \ oversight.\n\nCollectively, these actions are intended to improve payment accuracy,\
   \ strengthen compliance, and support sustained reductions in improper and unknown\
-  \ payments by September 2027.\n\n•\tMeet external reporting and remediation requirements.\
+  \ payments by September 2027.\n\n-\tMeet external reporting and remediation requirements.\
   \ By November 30, 2026, the DoW plans to submit OMB-required compliance actions\
   \ for identified Commercial Pay and Travel Pay programs; submit additional program-integrity\
-  \ proposals if applicable for Civilian Pay–ODO, Commercial Pay–Mechanization of\
-  \ Contract Administration Services, and Army–DTS; and identify the related statutory\
+  \ proposals if applicable for Civilian Pay-ODO, Commercial Pay-Mechanization of\
+  \ Contract Administration Services, and Army-DTS; and identify the related statutory\
   \ mitigation reports in the AFR and on PaymentAccuracy.gov.\n"
 detail_Overpayment_Conditions_And_Methods: The DoW Payment Recovery Audit (PRA) program
-  is the Department’s overall plan for risk analysis and the performance of payment
+  is the Department's overall plan for risk analysis and the performance of payment
   recovery audits. PRAs are reviews and analyses of program accounting and financial
   records, supporting documentation, and other pertinent information supporting its
   payments; and it is designed specifically, to identify overpayments. It is through
@@ -2591,8 +2592,8 @@ detail_Overpayment_Conditions_And_Methods: The DoW Payment Recovery Audit (PRA) 
 detail_PIIA_Incentives: 'Beginning in FY 2026, all agencies must adopt the new Senior
   Executive Service (SES) performance plans established by the U.S. Office of Personnel
   Management pursuant to the January 20, 2025, Presidential Memorandum, Restoring
-  Accountability for Career Senior Executives. The highest-weighted element, “Faithful
-  Administration of the Law and the President’s Policies,” reinforces executive accountability
+  Accountability for Career Senior Executives. The highest-weighted element, "Faithful
+  Administration of the Law and the President''s Policies," reinforces executive accountability
   for achieving Department of War (DoW) priorities.
 
 

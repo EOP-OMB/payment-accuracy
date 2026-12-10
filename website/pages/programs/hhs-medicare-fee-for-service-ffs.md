@@ -51,7 +51,7 @@ Data_By_Year:
     \ has been below the 10% threshold for compliance established in the Payment Integrity\
     \ Information Act of 2019.\nAlthough the FFS estimated improper payment rate increased\
     \ slightly from 2021, CMS has seen continued success in its efforts to combat\
-    \ improper payments in durable medical equipment claims. Due to CMS’ corrective\
+    \ improper payments in durable medical equipment claims. Due to CMS' corrective\
     \ actions, durable medical equipment claims saw a $193 million reduction in estimated\
     \ improper payments since 2021. \n"
   Program_Design_or_Structural_Issue: 0.0
@@ -578,18 +578,18 @@ Data_By_Year:
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: "To establish and maintain payment integrity internal\
     \ controls in HHS included the following program integrity proposals in its FY\
-    \ 2026 Budget request:\n\n•\tShare Information on Providers Subject to a Medicare\
+    \ 2026 Budget request:\n\n-\tShare Information on Providers Subject to a Medicare\
     \ Payment Suspension with Supplemental Payers and Hold Beneficiaries Harmless\n\
-    •\tEstablish an Access-to-Care Exceptions Process for Future Enrollment Moratoria\
+    -\tEstablish an Access-to-Care Exceptions Process for Future Enrollment Moratoria\
     \ Provide the Secretary with the authority to establish an exceptions process\
-    \ for any future enrollment moratoria based on access-to-care concerns. \n•\t\
+    \ for any future enrollment moratoria based on access-to-care concerns. \n-\t\
     Expand Prior Authorization to Medicare Fee-for-Service Home Health Services \n\
-    •\tAllow More Flexibility for Early Termination/Cancellation of Medicare Practitioner\
-    \ Opt-Out \n•\tIncrease Ownership Transparency and Require Skilled Nursing Facility\
+    -\tAllow More Flexibility for Early Termination/Cancellation of Medicare Practitioner\
+    \ Opt-Out \n-\tIncrease Ownership Transparency and Require Skilled Nursing Facility\
     \ Private Equity or Real Estate Investment Trust Ownership to Provide Additional\
-    \ Disclosures\n•\tEnsure Providers that Violate Medicare Safety Requirements and\
-    \ Have Harmed Patients Cannot Quickly Reenter the Program \n•\tProhibit Unsolicited\
-    \ Medicare Beneficiary Contacts\n•\tBolster Medicare & Medicaid Affiliations Provision\
+    \ Disclosures\n-\tEnsure Providers that Violate Medicare Safety Requirements and\
+    \ Have Harmed Patients Cannot Quickly Reenter the Program \n-\tProhibit Unsolicited\
+    \ Medicare Beneficiary Contacts\n-\tBolster Medicare & Medicaid Affiliations Provision\
     \ by Targeting Problematic Nursing Home Owners and Decreasing Provider Affiliations\
     \ Reporting Burden \n"
   Start_Date: 07/2022
@@ -663,13 +663,13 @@ Data_By_Year:
   Corrective_Actions_Adequacy_Association_Implementation: HHS will prioritize corrective
     actions based upon specific service areas that were driving the error rate. Based
     on the error rate data, HHS will develop corrective action plans to drive down
-    the error  rate. These action plans led to an ninth consecutive year of HHS exceeding
+    the error  rate. These action plans led to an ninth consecutive year of HHS exceeding
     (reporting below) the 10% threshold for compliance.
   Corrective_Actions_Appropriateness: "To correct the causes of improper payments\
-    \ and to prevent future improper payments,  HHS is implementing corrective actions\
+    \ and to prevent future improper payments,  HHS is implementing corrective actions\
     \ including, provider education, automated system edits, enhanced prior authorization,\
     \ medical reviews, and predictive data analytics to reduce and prevent improper\
-    \ payments.   \n\nIn FY 2025, HHS launched the five-year Ambulatory Surgical Center\
+    \ payments.   \n\nIn FY 2025, HHS launched the five-year Ambulatory Surgical Center\
     \ Prior Authorization demonstration in 10 states to verify compliance with coverage,\
     \ coding, and payment rules before services are rendered and claims are paid to\
     \ prevent improper payments."
@@ -684,7 +684,7 @@ Data_By_Year:
     To drive down the improper payment rate, HHS continues nationwide prior authorization
     for hospital outpatient claims. Medicare review contractors continue to identify
     and prevent improper payments due to documentation errors in error-prone claim
-    types, including SNF, hospital outpatient and IRF.  HHS will continue to develop
+    types, including SNF, hospital outpatient and IRF.  HHS will continue to develop
     and prioritize additional CAPs in FY 2026 based on the FY 2025 improper payment
     rate data.
   End_Date: 06/2024
@@ -729,11 +729,11 @@ Data_By_Year:
   Program_Design_or_Structural_Issue: 0.0
   Resources_Requested_For_IP: "To establish and maintain payment integrity internal\
     \ controls in HHS included the following program integrity proposals in its FY\
-    \ 2027 Budget request:\n• Share Information on Providers Subject to a Medicare\
-    \ Payment Suspension with • Supplemental Payers and Hold Beneficiaries Harmless\
-    \ \n• Expand PA for Excessively Ordered Services\n• Expand Prior Authorization\
-    \ to Medicare FFS Home Health Services\n• Allow ordering providers to submit PA\
-    \ requests for FFS\n• Established Authority to Reject a DME Supplier Surety Bond\
+    \ 2027 Budget request:\n- Share Information on Providers Subject to a Medicare\
+    \ Payment Suspension with - Supplemental Payers and Hold Beneficiaries Harmless\
+    \ \n- Expand PA for Excessively Ordered Services\n- Expand Prior Authorization\
+    \ to Medicare FFS Home Health Services\n- Allow ordering providers to submit PA\
+    \ requests for FFS\n- Established Authority to Reject a DME Supplier Surety Bond\
     \ if the Surety Failed to Make a Prior Required Payment(s) to CMS\n"
   Start_Date: 07/2023
   Technical_IP_Amount: '0.0'
@@ -962,17 +962,17 @@ Data_By_Year:
 
     HHS included the following program integrity proposals in its FY 2028 Budget
 
-    request: •Expanding Beneficiary Liability Protections Under SSA §1879
+    request: -Expanding Beneficiary Liability Protections Under SSA Sec. 1879
 
-    •Ensure Providers that Violate Medicare Safety Requirements Cannot Quickly
+    -Ensure Providers that Violate Medicare Safety Requirements Cannot Quickly
 
-    Reenter the Program •Eliminate DMEPOS AO Framework; Move to CMS
+    Reenter the Program -Eliminate DMEPOS AO Framework; Move to CMS
 
-    Contractors for DME Quality Standards •Prohibit Unsolicited Medicare
+    Contractors for DME Quality Standards -Prohibit Unsolicited Medicare
 
-    Beneficiary Contacts •Share Info on Providers Subject to a Medicare Payment
+    Beneficiary Contacts -Share Info on Providers Subject to a Medicare Payment
 
-    Suspension with Supplemental Payers •Expand Prior Authorization/Pre-Claim
+    Suspension with Supplemental Payers -Expand Prior Authorization/Pre-Claim
 
     Review to Medicare FFS Home Health Services'
   Start_Date: 07/2024

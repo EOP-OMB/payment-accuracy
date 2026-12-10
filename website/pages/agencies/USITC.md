@@ -97,7 +97,7 @@ detail_Executive_Summary: USITC maintains payment integrity with well establishe
   USITC did not conduct an improper payment risk assessment in FY 2026, but continued
   monitoring activities through payment reviews, internal tracking of improper payments,
   review of post payment audit reports and use of the Do Not Pay system. Based on
-  the FY 2025 risk assessment, the OIG’s FY 2025 PIIA compliance determination, and
+  the FY 2025 risk assessment, the OIG's FY 2025 PIIA compliance determination, and
   FY 2026 ongoing monitoring, the OCFO continues to believe that the Commission's
   program activities are not susceptible to significant improper payments. The next
   formal risk assessment is planned to occur no later than FY 2028 unless significant

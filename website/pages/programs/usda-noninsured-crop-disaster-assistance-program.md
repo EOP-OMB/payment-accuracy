@@ -5,13 +5,13 @@ Data_By_Year:
 - Agency_Needs_Satisfied: "Farm Service Agency continues to strategically take the\
     \ necessary steps to strengthen internal controls measures, establish uniform\
     \ consistency for compliance processes, and improve accountability. Farm Service\
-    \ Agency’s aim is to not only make these improvements at the program specific\
+    \ Agency's aim is to not only make these improvements at the program specific\
     \ level but to initiate transformation at the overall arching and broader Agency\
     \ level. \n\nFarm Service Agency will require key resources to continue its progression\
     \ towards strengthening internal controls and addressing the inconsistencies with\
     \ certain programs reporting more than the statutory improper payment threshold\
     \ in fiscal year 2022.   \n\nHuman Capital Needs: National and State Office Compliance\
-    \ Resources - To resolve the Agency’s noncompliance issues in a timely manner,\
+    \ Resources - To resolve the Agency's noncompliance issues in a timely manner,\
     \ strengthen program integrity and accountability and maintain an ongoing compliance\
     \ oversight strategy, additional compliance staff will be crucial for Farm Service\
     \ Agency to build a comprehensive and robust compliance program.  \n\nFarm Service\
@@ -21,19 +21,19 @@ Data_By_Year:
     \ year 2019 from Farm Service Agency to the Farm Production and Conservation Business\
     \ Center, Performance, Accountability and Risk Division during the Farm Production\
     \ and Conservation Business Center reorganization.  This transfer caused a hardship\
-    \ on Farm Service Agency’s internal controls program and significant resource\
+    \ on Farm Service Agency's internal controls program and significant resource\
     \ and specialized knowledge gaps are still prevalent today, which is contributing\
-    \ to Farm Service Agency’s capacity to timely and adequately address various compliance\
+    \ to Farm Service Agency's capacity to timely and adequately address various compliance\
     \ issues and requirements.  Farm Service Agency and Performance, Accountability\
     \ and Risk Division are evaluating the current set up to seek improvements as\
     \ it relates to Farm Service Agency program compliance.  In addition, Farm Service\
-    \ Agency’s existing staff continues to be stretched with the responsibilities\
+    \ Agency's existing staff continues to be stretched with the responsibilities\
     \ of training new staff, administering Farm Service Agency programs, performing\
     \ existing County Operations Reviewers duties, and addressing new compliance requirements,\
     \ all as collateral duties. Farm Service Agency and Performance, Accountability\
     \ and Risk Division are developing a new work plan to better address this issue\
     \ and goal by first quarter fiscal year 2023 to define an improved workplan to\
-    \ support compliance review.\n\nInformation Systems’ Needs – Farm Service Agency\
+    \ support compliance review.\n\nInformation Systems' Needs - Farm Service Agency\
     \ is positioning itself to take preventive measures through automated processes\
     \ that are built into business systems to reduce errors.  Automation improves\
     \ productivity and enforces procedural compliance; therefore, Farm Service Agency\
@@ -44,7 +44,7 @@ Data_By_Year:
     \ meet the implementation demands of pandemic, emergency, and disaster programs\
     \ and 2) interface systems to allow data sharing and eliminate manual/duplicative\
     \ entries and processes. \n\nSeveral transactional program systems and software\
-    \ “work arounds” and manual processes still exist that are contributing to the\
+    \ \"work arounds\" and manual processes still exist that are contributing to the\
     \ increase of program improper payments. Funding is needed to resolve current\
     \ deficiencies and build internal controls requirements within these systems.\
     \ \n\nFrom an internal controls oversight perspective, Farm Service Agency has\
@@ -54,11 +54,11 @@ Data_By_Year:
     \ and Tracking System are to improve oversight capabilities to State and National\
     \ program managers, supplement data mining efforts and formally document review\
     \ results for program analysis and enrichment. This effort is ongoing and is planned\
-    \ through fiscal year 2024. \n\nOther Infrastructures Needs - As part of the Agency’s\
+    \ through fiscal year 2024. \n\nOther Infrastructures Needs - As part of the Agency's\
     \ new integrated compliance plan, the design will incorporate further actions\
     \ to address meeting program reduction targets, including but not limited to:\
     \ 1) changing the current sampling methodology to using better sound statistical,\
-    \ survey, and data collection methodologies that elevate past issues of  “oversampling”\
+    \ survey, and data collection methodologies that elevate past issues of  \"oversampling\"\
     \ and inefficient use of resources, while also ensuring the program dollars are\
     \ delivered to all producers who are legally entitled to them; 2) utilizing a\
     \ risk-based approach, where program risks and risk tolerances are identified\
@@ -90,7 +90,7 @@ Data_By_Year:
     \ and the geographic servicing areas for Farm Service Agency leadership and managerial\
     \ staff have also been developed throughout fiscal year 2022.\n \n"
   Confidence_Level: 95% to <100%
-  Corrective_Actions_Proportion: Noninsured Crop Disaster Assistance Program’s historical
+  Corrective_Actions_Proportion: Noninsured Crop Disaster Assistance Program's historical
     top errors are related to acreage reporting and production records. The errors
     typically occur when county office employees fail to access data, fail to enter
     data, or enter it incorrectly, such as data from the National Crop Table, or data
@@ -160,7 +160,7 @@ Data_By_Year:
       \ have increased by establishing monthly teleconferences with State Offices\
       \ with the purpose of focusing on program deficiencies for improving improper\
       \ payment percentages, providing policy updates and ad-hoc trainings. These\
-      \ trainings are posted on the Agency’s Deputy Administrator for Farm Programs\
+      \ trainings are posted on the Agency's Deputy Administrator for Farm Programs\
       \ internal training website and available to all Farm Service Agency employees.\
       \ \nAn Acreage reporting review is currently underway for fiscal year 2022 to\
       \ help determine the root cause(s) for administrative errors, including late-filed\
@@ -215,16 +215,16 @@ Data_By_Year:
       to grazing acres. Many factors determine animal units and if determined incorrectly,
       or data is erroneously entered in the worksheet or payment software, the payment
       amount will be incorrect.  To mitigate future occurrences, specific training
-      was conducted during agency’s call with State Noninsured Crop Disaster Assistance
+      was conducted during agency''s call with State Noninsured Crop Disaster Assistance
       Program specialists to instruct them on accurately converting animal units into
       payment acres in the Grass for Grazing worksheet.
 
-      Determining a crop’s production can be complex. Production may include, or be
-      a combination of, harvested, appraised, and assigned production of a crop within
-      a county, which may also include production from multiple farms with multiple
-      fields. If one of the three types are determined incorrectly, the sum of the
-      three will be incorrect, leading to an improper payment.  Training on how to
-      determine production was provided in January 2023 in Dallas TX.'
+      Determining a crop''s production can be complex. Production may include, or
+      be a combination of, harvested, appraised, and assigned production of a crop
+      within a county, which may also include production from multiple farms with
+      multiple fields. If one of the three types are determined incorrectly, the sum
+      of the three will be incorrect, leading to an improper payment.  Training on
+      how to determine production was provided in January 2023 in Dallas TX.'
     Mitigation_Strategy: atp3_1
   Agency_Needs_Satisfied: Noninsured Crop Disaster Assistance Program does not have
     sufficient resources to add needed internal controls, human resources, and information
@@ -237,24 +237,24 @@ Data_By_Year:
   Confidence_Level: 95% to <100%
   Corrective_Actions_Proportion: "The overwhelming majority of incorrect acreage findings\
     \ were related to grazing acres.  Therefore, specific training will be conducted\
-    \ July 2023 during agency’s program call with State program specialists to instruct\
+    \ July 2023 during agency's program call with State program specialists to instruct\
     \ them on accurately converting animal units into payment acres in the Grass for\
     \ Grazing worksheet.  States will then be required to ensure county offices take\
-    \ the training, which will be recorded and posted on agency’s Deputy Administrator\
+    \ the training, which will be recorded and posted on agency's Deputy Administrator\
     \ for Farm Program Training page.\n\nTraining on how to determine production was\
     \ provided in January 2023 in Dallas TX, which would be after these findings were\
     \ discovered but before most 2023 crops produce a yield or suffer a loss. The\
     \ Noninsured Crop Disaster Assistance program team meets with state office specialists\
     \ monthly to provide ongoing training and to address outstanding questions.  These\
     \ meetings are recorded and posted to the Noninsured Crop Disaster Assistance\
-    \ program training Page.  The presentation is posted on agency’s Deputy Administrator\
+    \ program training Page.  The presentation is posted on agency's Deputy Administrator\
     \ for Farm Program Training page and is always available for state and counties\
     \ to utilize as refresher training as needed, or to train newly hired staff. \
     \ \n"
   End_Date: 09/2022
   Future_Outlook_Has_Baseline: 'Yes'
   Future_Outlook_Reduction_Vs_Estimated: 'With the implementation of the current corrective
-    actions and the planned corrective actions for the program, it is the agency’s
+    actions and the planned corrective actions for the program, it is the agency''s
     anticipation that the projected reduction target will be less than the estimated
     future improper payment rate.
 
@@ -292,13 +292,13 @@ Data_By_Year:
   Payment_Accuracy_Rate: 89.53556241140666
   Program_Additional_Information: The Safety Net Division within Farm Service Agency
     has historically communicated to field employees, improper payment percentages
-    and findings which influence the program’s annual proper payment percentage. National
+    and findings which influence the program's annual proper payment percentage. National
     training and monthly calls are provided for field staff covering program policies
     and payment errors. Online training materials such as PowerPoint presentations,
     recorded trainings, worksheets, videos, forms, and specialized third-party crop
     resources are made available for field staff.
   Program_Design_or_Structural_Issue: 15.3
-  Resources_Requested_For_IP: The fiscal year 2024 President’s Budget and the fiscal
+  Resources_Requested_For_IP: The fiscal year 2024 President's Budget and the fiscal
     year 2025 Department Estimates submitted to Office of Management and Budget does
     not include funding levels to support the required software enhancements to increase
     application controls.  Due to budget constraints for the agency approved funding
@@ -344,7 +344,7 @@ Data_By_Year:
       \ acres. Many factors determine animal units and if determined incorrectly,\
       \ or data is erroneously entered in the worksheet or payment software, the payment\
       \ amount will be incorrect. To mitigate future occurrences, specific training\
-      \ was conducted during agency’s call with State Noninsured Crop Disaster Assistance\
+      \ was conducted during agency's call with State Noninsured Crop Disaster Assistance\
       \ Program specialists to instruct them on accurately converting animal units\
       \ into payment acres in the Grass for Grazing worksheet."
   overpayments_eligibility:
@@ -383,7 +383,7 @@ Data_By_Year:
     Completion_Date: FY2025
     Description_Action_Taken: The root cause of these improper payments was failure
       to access data. Noninsured Crop Disaster Assistance Program is currently part
-      of Farm Service Agency’s Internal Control roadmap to improve program processes.  1.
+      of Farm Service Agency's Internal Control roadmap to improve program processes.  1.
       Currently in development is an improper payment trend analysis tool that has
       Fiscal Year 2019-2023 improper payment data.  The tool will identify staff,
       county offices and states with continued improper payment findings.  The tool
@@ -403,16 +403,16 @@ Data_By_Year:
       \ policy was provided November 14, 2023, during a Noninsured Crop Disaster Assistance\
       \ Program monthly call with State office Noninsured Crop Disaster Assistance\
       \ Program specialists. The training was recorded and is available on Deputy\
-      \ Administrator for Farm Program’s Noninsured Crop Disaster Assistance Program\
+      \ Administrator for Farm Program's Noninsured Crop Disaster Assistance Program\
       \ Training SharePoint page, 2) An acreage reporting task force was formed to\
       \ develop solutions.  Based on the findings, 2-CP amendment 28 was issued on\
       \ April 12, 2024, 3) National training was provided the week of July 15, 2024.\
       \ The training was recorded and is available on Deputy Administrator for Farm\
-      \ Program’s Noninsured Crop Disaster Assistance Program Training SharePoint\
+      \ Program's Noninsured Crop Disaster Assistance Program Training SharePoint\
       \ page.  4) Monthly calls are held with State office Noninsured Crop Disaster\
       \ Assistance Program specialists providing specific policy training and answering\
       \ questions. All calls are recorded and posted on Deputy Administrator for Farm\
-      \ Program’s Noninsured Crop Disaster Assistance Program Training SharePoint\
+      \ Program's Noninsured Crop Disaster Assistance Program Training SharePoint\
       \ page.\n"
     Mitigation_Strategy: atp3_1
   Agency_Needs_Satisfied: A tolerable rate for Noninsured Crop Disaster Assistance
@@ -428,9 +428,9 @@ Data_By_Year:
   Corrective_Actions_Adequacy: "The root cause of these improper payments was statutory\
     \ requirements of program not met.  Proof that corrective actions such as training\
     \ and awareness have had a positive impact is that Noninsured Crop Disaster Assistance\
-    \ Program’s Statutory Requirements Not Being Met category was reduced in Fiscal\
+    \ Program's Statutory Requirements Not Being Met category was reduced in Fiscal\
     \ Year 2024 by 42% percent compared to Fiscal Year 2023. \n\nOverall, Noninsured\
-    \ Crop Disaster Assistance Program’s improper payment percentage has remained\
+    \ Crop Disaster Assistance Program's improper payment percentage has remained\
     \ between 9-11 percent for the last three years which included many pandemic related\
     \ ad hoc programs which were being administered during this time by the same people\
     \ administering Noninsured Crop Disaster Assistance Program. The above corrective\
@@ -440,7 +440,7 @@ Data_By_Year:
     \ established a Noninsured Crop Disaster Assistance Program task force in 2024\
     \ primarily consisting of State and county office Noninsured Crop Disaster Assistance\
     \ Program specialists for comments and to discuss Noninsured Crop Disaster Assistance\
-    \ Program’s findings and policy challenges and suggest possible policy improvements.\
+    \ Program's findings and policy challenges and suggest possible policy improvements.\
     \ The task force met in Kansas City from February 5-9, 2024, and virtually throughout\
     \ the spring of 2024. Based on their findings, amendments to policy were presented\
     \ at national training during the week of July 15, 2024. \n\nAt the same time,\
@@ -450,15 +450,15 @@ Data_By_Year:
     \ The outcome was 2-CP amendment 28 issued on April 12, 2024. The above corrective\
     \ actions are focused on the cause of the improper payments. \n"
   Corrective_Actions_Implementation: 'Actions taken to reduce Noninsured Crop Disaster
-    Assistance Program’s improper payment percentage has been effective. The 2014
+    Assistance Program''s improper payment percentage has been effective. The 2014
     Farm Bill had policy changes for Noninsured Crop Disaster Assistance Program including
     multiple coverage levels. Policy, forms, and program automation had to be developed
     to accommodate the new legislation. In Fiscal Year 2019, Noninsured Crop Disaster
-    Assistance Program’s improper payment percentage increased to 23 percent. Safety
+    Assistance Program''s improper payment percentage increased to 23 percent. Safety
     Net Division began a concentrated effort to reduce Noninsured Crop Disaster Assistance
-    Program’s improper percentage and in Fiscal Year 2022, Noninsured Crop Disaster
-    Assistance Program’s improper payment percentage was reduced to 9.47 percent.
-    Noninsured Crop Disaster Assistance Program’s improper payment percentage has
+    Program''s improper percentage and in Fiscal Year 2022, Noninsured Crop Disaster
+    Assistance Program''s improper payment percentage was reduced to 9.47 percent.
+    Noninsured Crop Disaster Assistance Program''s improper payment percentage has
     increased one percent in each of the last two fiscal years in part due to increased
     participation in Noninsured Crop Disaster Assistance Program, and a lack of funding
     for software enhancements.
@@ -469,7 +469,7 @@ Data_By_Year:
     a second party review prior to a payment being disbursed became a policy requirement.
     Also, Noninsured Crop Disaster Assistance Program monthly calls were established,
     and improper payment awareness was increased. All contributed to reducing Noninsured
-    Crop Disaster Assistance Program’s improper payment percentage. These corrective
+    Crop Disaster Assistance Program''s improper payment percentage. These corrective
     actions will be effectively implemented and prioritized within the agency to reduce
     improper payments.
 
@@ -484,18 +484,18 @@ Data_By_Year:
     software has hard stops or warning boxes to alert users when data is missing,
     or procedures are not being followed. Specific national training has been given
     as recently as July 15-19, 2024. All trainings are recorded and posted on Deputy
-    Administrator for Farm Program’s Noninsured Crop Disaster Assistance Program Training
+    Administrator for Farm Program's Noninsured Crop Disaster Assistance Program Training
     page. Further, Safety Net Division holds monthly Noninsured Crop Disaster Assistance
     Program calls with State Office Noninsured Crop Disaster Assistance Program specialists
     to discuss findings and answer questions. All calls are recorded and posted on
-    Deputy Administrator for Farm Program’s Noninsured Crop Disaster Assistance Program
+    Deputy Administrator for Farm Program's Noninsured Crop Disaster Assistance Program
     Training page. These corrective actions are sufficient to mitigate Noninsured
-    Crop Disaster Assistance Program’s improper dollars of $8.85 million related to
+    Crop Disaster Assistance Program's improper dollars of $8.85 million related to
     statutory requirements not met.
   End_Date: 09/2023
   Future_Outlook_Has_Baseline: 'Yes'
   Future_Outlook_Reduction_Vs_Estimated: With the implementation of the current corrective
-    actions and the planned corrective actions for the program, it is the agency’s
+    actions and the planned corrective actions for the program, it is the agency's
     anticipation that the projected reduction target will be less than the estimated
     future improper payment rate.
   Hide_Improper_Payment_Estimates_Doughnut_Chart: false
@@ -518,22 +518,22 @@ Data_By_Year:
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "Farm Service Agency has incorporated an accountability\
     \ mechanism into the performance plans applicable to supervisory positions, as\
-    \ specified in Notice PM-3065 “Fiscal Year 2023 Performance Plans” (published\
+    \ specified in Notice PM-3065 \"Fiscal Year 2023 Performance Plans\" (published\
     \ December 5, 2022), to ensure adequate internal controls compliance for all programs\
     \ are in place to improve future program delivery and reduce improper payments.\
-    \ The standards require supervisors to:\n \n·\tTimely address any Payment Integrity\
+    \ The standards require supervisors to:\n \n-\tTimely address any Payment Integrity\
     \ Information Act findings and that training is provided to employees to improve\
-    \ future program delivery and reduce improper payments.\n·\tEnsure automation\
-    \ specialists include program integrity in software.\n·\tWork collaboratively\
+    \ future program delivery and reduce improper payments.\n-\tEnsure automation\
+    \ specialists include program integrity in software.\n-\tWork collaboratively\
     \ to proactively include processes for program integrity and proper audit trail\
-    \ in software.\n·\tProactively includes processes for program integrity in procedure,\
+    \ in software.\n-\tProactively includes processes for program integrity in procedure,\
     \ provides timely monitoring of program administration, alerts supervisor immediately\
-    \ as issues of potential concern arise.\n·\tAlert supervisor at once as issues\
+    \ as issues of potential concern arise.\n-\tAlert supervisor at once as issues\
     \ of potential concern arise.\n\nSenior Agency Officials will be accountable for\
     \ the compliance progress for Noninsured Crop Disaster Assistance Program, engaging\
     \ field staff when applicable, and oversight support of the Office of Management\
-    \ and Strategy follow up activities:\n\n·\t John J. Berge, Acting Deputy Administrator\
-    \ for Farm Programs\n·\tMarcus Graham, Deputy Administrator for Field Operations\
+    \ and Strategy follow up activities:\n\n-\t John J. Berge, Acting Deputy Administrator\
+    \ for Farm Programs\n-\tMarcus Graham, Deputy Administrator for Field Operations\
     \ \n"
   IP_Current_Year_Plus_1_Amount: 40.9
   IP_Unknown_Current_Year_Plus_1_Rate: 0.1046035806
@@ -551,8 +551,8 @@ Data_By_Year:
   Payment_Accuracy_Rate: 88.39166613733087
   Program_Design_or_Structural_Issue: 8.85
   Resources_Requested_For_IP: In order to reduce Noninsured Crop Disaster Assistance
-    Program’s improper payments, system enhancements and training for staff is required
-    however, Farm Service Agency’s information technology budget is not adequately
+    Program's improper payments, system enhancements and training for staff is required
+    however, Farm Service Agency's information technology budget is not adequately
     funded to implement the requested enhancements.  Farm Service Agency will request
     Commodity Credit Corporation Section 4 and 11 funding during the Fiscal Year 2025
     Commodity Credit Corporation budget request and Working Capital Fund request drills.  Estimated
@@ -579,12 +579,12 @@ Data_By_Year:
     \ with calculating production. One example is removing the requirement that all\
     \ production must be verifiable or reliable. Policy has been amended to give the\
     \ County Office Committee the authority to determine if production submitted is\
-    \ reasonable. \n\n7 U.S. Code §7333 (d) specifies acres and yield, and (e) production,\
-    \ are part of the calculation for Noninsured Crop Disaster Assistance payments\
-    \ for yield-based crops.\n"
-  Tolerable_Rate_Not_Determined_Reason: The agency’s target rate for Noninsured Crop
+    \ reasonable. \n\n7 U.S. Code Sec. 7333 (d) specifies acres and yield, and (e)\
+    \ production, are part of the calculation for Noninsured Crop Disaster Assistance\
+    \ payments for yield-based crops.\n"
+  Tolerable_Rate_Not_Determined_Reason: The agency's target rate for Noninsured Crop
     Disaster Assistance Program is to have an improper payment percentage below 10
-    percent, however this may not represent the definition of a “tolerable rate”.  All
+    percent, however this may not represent the definition of a "tolerable rate".  All
     corrective actions taken by the agency have been implemented with the goal to
     be within the 10 percent threshold.
   Underpayment_Mitigations_Planned: Audit
@@ -607,11 +607,11 @@ Data_By_Year:
       \ (program administered by the Farm Service Agency). \n\nThrough training, awareness,\
       \ and policy amendments of acreage reporting provisions, the occurrence of these\
       \ findings should reduce, thus lowering Noninsured Crop Disaster Assistance\
-      \ Program ‘s overall improper payment dollars and percentage. There were examples\
+      \ Program 's overall improper payment dollars and percentage. There were examples\
       \ of lessor experienced county office workers accepting a late filed acreage\
       \ report without realizing it was late filed. \n\nHowever, in order to effectively\
       \ reduce the improper payments, system enhancements are required.  Farm Service\
-      \ Agency’s information technology budget is not adequately funded to improve\
+      \ Agency's information technology budget is not adequately funded to improve\
       \ acreage reporting to identify late-filed reports and alert County office staff\
       \ of special processing. Farm Service Agency will request Commodity Credit Corporation\
       \ Section 4 and 11 funding during the Fiscal Year 2025 Commodity Credit Corporation\
@@ -652,10 +652,10 @@ Data_By_Year:
     to reduce improper payments and unknown payments to a level below which further
     expenditures to reduce improper payments would cost more than the amount those
     expenditures would save in prevented or recovered improper payments. Due to reductions
-    in FSA’s budget, staffing losses and recent retirements, FSA has found it challenging
+    in FSA's budget, staffing losses and recent retirements, FSA has found it challenging
     to sustain a consistent internal control effort and maintain the capacity required
     to further decrease improper payment risks. These resource constraints limit the
-    Agency’s ability to fully implement and sustain systems and oversight mechanisms
+    Agency's ability to fully implement and sustain systems and oversight mechanisms
     necessary to bring improper payments to their lowest achievable level.
   Confidence_Level: 95% to <100%
   Corrective_Actions_Adequacy_Association_Implementation: "Based on the scope and\
@@ -663,7 +663,7 @@ Data_By_Year:
     \ mining for programmatic anomalies, recommending policy or procedure changes,\
     \ and issuing or implementing other targeted initiatives.  This strategic, coordinated\
     \ approach ensures that corrective actions are both effective and aligned with\
-    \ broader compliance and program integrity goals.  \nFSA’s comprehensive analysis\
+    \ broader compliance and program integrity goals.  \nFSA's comprehensive analysis\
     \ of improper payment finding types enables the development of targeted corrective\
     \ action plans based on cause category, error types, locations, and other key\
     \ variables. From there, corrective action plans are designed to influence or\
@@ -672,9 +672,9 @@ Data_By_Year:
     \ data analytics.  They are also closely integrated with ongoing internal processes\
     \ such as internal control plans and risk matrices. This approach, combined with\
     \ continuous finding analysis and aligned corrective action efforts from other\
-    \ FSA initiatives has proven to be effective as exhibited in NAP’s 1.1% decrease\
+    \ FSA initiatives has proven to be effective as exhibited in NAP's 1.1% decrease\
     \ in the improper payment rate as compared to 2024. \n"
-  Corrective_Actions_Appropriateness: "FSA’s corrective actions efforts for the NAP\
+  Corrective_Actions_Appropriateness: "FSA's corrective actions efforts for the NAP\
     \ program focused on addressing these (5) improper payment issues: \n1)\tIncorrect\
     \ values entered or applied for payment factors not correctly applied; incorrect\
     \ number of acres/colonies/taps, carrying capacity, harvested production, Animal\
@@ -693,64 +693,64 @@ Data_By_Year:
     \ filed or not properly late-filed. \n5)\tPayment eligibility for Compliance with\
     \ Adjusted Gross Income (AGI) was not met. \n\nTo correct these deficiencies and\
     \ strengthen overall program integrity, FSA implemented a comprehensive set of\
-    \ corrective actions across (4) major areas – Policy, Software Enhancements, Training,\
+    \ corrective actions across (4) major areas - Policy, Software Enhancements, Training,\
     \ and Internal Control Processes. The paragraphs below describe the actions taken\
     \ or planned within each of these categories to mitigate and reduce improper payments\
-    \ and improve program compliance. \n\nPolicy:\n•\tAn acreage reporting task force\
+    \ and improve program compliance. \n\nPolicy:\n-\tAn acreage reporting task force\
     \ was formed in the fall of fiscal year 2023 to discuss options for improving\
     \ late-filed acreage report policy. Policy changes (2-CP Handbook, Amendment 28)\
     \ were implemented April 2024, eliminating fees or a register if the producer\
     \ can provide evidence of existence or disposition of the crop, for example seed,\
     \ input, or production records. The full impact of these changes will not be realized\
     \ until fiscal year 2026 payments are tested during fiscal year 2027 payment integrity\
-    \ testing.\n•\tNotice NAP-242 was issued April 2025 and provided policy for late-planted\
+    \ testing.\n-\tNotice NAP-242 was issued April 2025 and provided policy for late-planted\
     \ annual forage acreage intended for grazing. An assigned Animal Unit Daily (AUD)\
     \ Calculator worksheet was introduced for determining assigned AUDs for late planted\
-    \ acreage intended for grazing and to reduce staff calculation errors. \n•\tIn\
+    \ acreage intended for grazing and to reduce staff calculation errors. \n-\tIn\
     \ response to recurring documentation deficiencies, FSA issued Handbook 2-CP Amendments\
     \ 28 issued April 12, 2024, to strengthen acreage reporting requirements and improve\
     \ consistency across county offices. These amendments establish clear and consistent\
     \ procedures for late-filed acreage reports, including acceptable non-physical\
     \ evidence of crop existence/ disposition of crops when inspections are not performed.\n\
-    •\tFSA annually issues an internal directive for field staff that identifies common/program\
+    -\tFSA annually issues an internal directive for field staff that identifies common/program\
     \ specific error findings, the applicable policy references, and instructions\
     \ for resolving errors identified through the National Payment Integrity Review.\
     \ The Agency anticipates releasing a notice for the fiscal year 2025 National\
     \ Payment Integrity Review findings, with a planned completion date of January\
-    \ 2026. \n•\tAdditionally, FSA’s Administrator issued an internal compliance memo\
+    \ 2026. \n-\tAdditionally, FSA's Administrator issued an internal compliance memo\
     \ to all FSA employees on April18, 2025, which reinforced the importance of program\
     \ integrity, set expectations for staff to proactively address internal and external\
     \ compliance findings and corrective actions and announced planned and reiterated\
     \ existing compliance activities to strengthen FSA programs through risk management\
-    \ and accountability.\n\nSoftware Enhancements:\n•\tBeginning in 2026 and subsequent\
-    \ years, FSA’s Crop Acreage Reporting System (CARS) will automatically determine\
+    \ and accountability.\n\nSoftware Enhancements:\n-\tBeginning in 2026 and subsequent\
+    \ years, FSA's Crop Acreage Reporting System (CARS) will automatically determine\
     \ whether an acreage report for a crop has been timely certified by the applicable\
-    \ reporting deadline and whether it remains timely under the Agency’s Handbook\
+    \ reporting deadline and whether it remains timely under the Agency's Handbook\
     \ 2-CP policy.  This enhancement was completed March 2025 (be effective for program\
     \ year 2026) and will help mitigate FSA-578 (Acreage Reporting) errors.\n\nTraining:\n\
-    •\tIn addition, a series of FSA acreage reporting training courses were developed\
-    \ on USDA’s training platform, AgLearn, for employees. New employees are required\
+    -\tIn addition, a series of FSA acreage reporting training courses were developed\
+    \ on USDA's training platform, AgLearn, for employees. New employees are required\
     \ to take these courses, while all current employees have access to the training.\
     \ This action was completed November 2024 and continues to strengthen staff knowledge\
     \ of acreage-reporting requirements, increase awareness of policy expectations,\
     \ and is designed to reduce documentation errors that contribute to improper payments.\n\
-    •\tOngoing monthly NAP training calls with State Office Specialists will continue\
+    -\tOngoing monthly NAP training calls with State Office Specialists will continue\
     \ to focus on policy and comprehensive reviews of all improper payment findings\
     \ to bring awareness and reduce findings. All training recordings are available\
-    \ for County Offices reference. \n\nInternal Control Process:\n•\tCompleted March\
+    \ for County Offices reference. \n\nInternal Control Process:\n-\tCompleted March\
     \ 2025, FSA published the Payment Integrity Information Act Dashboard that includes\
     \ all high risk tested programs (including NAP) and based on improper payment\
     \ findings from fiscal year 2021-2024. This dashboard adds another data source\
     \ for FSA, providing the ability to identify targeted training needs across States\
     \ and County Offices and helps to assess if current root causes are new or perennially\
-    \ repeated. \n•\tSpot checks/data mining activities to detect anomalies are being\
+    \ repeated. \n-\tSpot checks/data mining activities to detect anomalies are being\
     \ conducted to ensure training is provided at critical times and prior to deadlines.\
-    \ These actions are ongoing. \n•\tFSA has required all identified high risk programs\
+    \ These actions are ongoing. \n-\tFSA has required all identified high risk programs\
     \ to have a Program Internal Control Plan (ICP) that outlines program risks, their\
     \ risk levels and a Risk Matrix that identifies internal control actions taken\
-    \ to mitigate risks.  NAP’s ICP has been amended, and a Risk Matrix was developed\
+    \ to mitigate risks.  NAP's ICP has been amended, and a Risk Matrix was developed\
     \ in September 2025 to assist in improving program integrity. \nAs evidenced by\
-    \ the 1.1% decrease in the NAP improper payment rate since fiscal year 2024, FSA’s\
+    \ the 1.1% decrease in the NAP improper payment rate since fiscal year 2024, FSA's\
     \ corrective actions have been effective in addressing the root causes of improper\
     \ payments.\n"
   Corrective_Actions_Proportion: "Corrective actions taken and planned to reduce improper\
@@ -769,7 +769,7 @@ Data_By_Year:
     \ or Rancher Certification) does not support service fee waiver. (estimated $6.1M)\n\
     3)\tApplication/Contract/Agreement for CCC-576 (Application for Payment) was missing\
     \ producer signature, was not approved or was incomplete. (estimated $1.9M)\n\
-    4)\tAcreage reporting – FSA-578 (Report of Acreage) was not on file, not timely\
+    4)\tAcreage reporting - FSA-578 (Report of Acreage) was not on file, not timely\
     \ filed or not properly late-filed. (estimated $1.7M)\n5)\tPayment eligibility\
     \ for Compliance with Adjusted Gross Income (AGI) was not met. (estimated $280K)\n\
     \nFSA, in coordination with the Performance, Accountability and Risk Division\
@@ -781,7 +781,7 @@ Data_By_Year:
     \ of the associated improper payments all while being cognitive of available resources\
     \ and burdens. These efforts help ensure corrective actions are directly linked\
     \ to specific findings and are carried out with the intent of reducing future\
-    \ improper payments. FSA’s corrective actions related to policy, software enhancements,\
+    \ improper payments. FSA's corrective actions related to policy, software enhancements,\
     \ training and internal control process improvements address the causes of improper\
     \ payments and are proportional to the severity of improper payments. \n \n"
   End_Date: 09/2024
@@ -808,15 +808,15 @@ Data_By_Year:
   Hide_Program_Results_Unknown_Payments: false
   IP_Accountability_Description: "In fiscal year 2022, to address program integrity\
     \ and accountability deficiencies, FSA incorporated internal control accountability\
-    \ requirements into annual performance plans beginning with FSA Notice PM – 3051.\
+    \ requirements into annual performance plans beginning with FSA Notice PM - 3051.\
     \ These added criteria require supervisors to establish, document and maintain\
     \ adequate internal controls to support compliant program delivery and reduce\
-    \ improper payments.\nIn FSA Notice PM – 3068, issued in fiscal year 2023, FSA\
+    \ improper payments.\nIn FSA Notice PM - 3068, issued in fiscal year 2023, FSA\
     \ expanded these accountability standards to both supervisory and non-supervisory\
-    \ headquarter positions, modifying the “Mission Results” element to include explicit\
-    \ expectations for internal control compliance, monitoring and corrective action\
-    \ implementation. These performance expectations have been carried forward and\
-    \ are now included in performance plans every fiscal year for all supervisory\
+    \ headquarter positions, modifying the \"Mission Results\" element to include\
+    \ explicit expectations for internal control compliance, monitoring and corrective\
+    \ action implementation. These performance expectations have been carried forward\
+    \ and are now included in performance plans every fiscal year for all supervisory\
     \ and non-supervisory positions.\nAnnual performance plan criteria require personnel,\
     \ especially supervisors, to ensure improper payments are prevented through control\
     \ activities and overpayments are promptly detected, documented, reported and\
@@ -824,28 +824,28 @@ Data_By_Year:
     \ ability to make sure staff follow required review procedures, maintain accuracy\
     \ in program certifications and take timely corrective actions when errors or\
     \ deficiencies are identified.\nInternal control accountability applies to:\n\
-    •\tsupervisors at all levels, who must establish and maintain an effective control\
+    -\tsupervisors at all levels, who must establish and maintain an effective control\
     \ environment, conduct oversight and ensure corrective actions are implemented;\n\
-    •\tnon-supervisory program and operational staff, who must follow established\
+    -\tnon-supervisory program and operational staff, who must follow established\
     \ internal control procedures, maintain accurate documentation and support integrity\
-    \ reviews; and \n•\theadquarter program managers, who must implement internal\
+    \ reviews; and \n-\theadquarter program managers, who must implement internal\
     \ control guidance and ensure National policies support proper payment and error\
     \ reduction.\n\nPer FSA Notice PM 3088 supervisors are specifically responsible\
-    \ for:\n•\tensuring internal controls are implemented and functioning as intended;\n\
-    •\tmonitoring compliance with program policy;\n•\tsupporting internal and external\
-    \ audit activities; and \n•\tensuring timely corrective action and resolving deficiencies\
+    \ for:\n-\tensuring internal controls are implemented and functioning as intended;\n\
+    -\tmonitoring compliance with program policy;\n-\tsupporting internal and external\
+    \ audit activities; and \n-\tensuring timely corrective action and resolving deficiencies\
     \ identified through reviews.\n\nSteps taken to hold personnel accountable are:\n\
-    •\tinternal control expectations are embedded in annual performance plans for\
+    -\tinternal control expectations are embedded in annual performance plans for\
     \ supervisors and staff forming part of their formal performance evaluation;\n\
-    •\tquarterly progress performance reviews assess whether personnel are meeting\
-    \ internal control requirements supporting timely course correction; and\n•\t\
+    -\tquarterly progress performance reviews assess whether personnel are meeting\
+    \ internal control requirements supporting timely course correction; and\n-\t\
     supervisors must document actions taken to strengthen controls, address program\
     \ errors and ensure payment accuracy.\n\nActions taken to monitor progress include:\n\
-    •\tFSA conducts monitoring through quarterly performance discussions, internal\
-    \ control reviews and spot checks and quality control findings; \n•\tsupervisors\
+    -\tFSA conducts monitoring through quarterly performance discussions, internal\
+    \ control reviews and spot checks and quality control findings; \n-\tsupervisors\
     \ are required to provide oversight of program internal controls implementation,\
     \ verify staff compliance and report progress of completing corrective actions;\
-    \ and\n•\tnational spot checks and reviews, including external payment integrity\
+    \ and\n-\tnational spot checks and reviews, including external payment integrity\
     \ reviews by FPAC-PAR, serve as validation checkpoints to measure whether the\
     \ control environment is preventing improper payments and correcting deficiencies.\n"
   IP_Unknown_Target_Rate: 0.0996
@@ -945,7 +945,7 @@ Data_By_Year:
     Improper Payments by focusing on documentation accuracy, eligibility verification,
     and correct application of program policy. Evidence of effective implementation
     and prioritization includes full employee participation opportunities, recurring
-    refresher sessions, and the agency’s demonstrated year over year reduction in
+    refresher sessions, and the agency''s demonstrated year over year reduction in
     the PIIA rate, which reflects the impact of training delivered.
 
 
@@ -972,7 +972,7 @@ Data_By_Year:
     \ determinations and payment approvals. The notice served as a foundational training\
     \ resource for State and County Offices and was used to increase awareness of\
     \ payment integrity requirements and strengthen compliance with program policies.\n\
-    -Amendment 25 (Mar. 2026) – policy enhancements for mechanically harvested and\
+    -Amendment 25 (Mar. 2026) - policy enhancements for mechanically harvested and\
     \ grazed forage.\n\nAudit:\n-District Director (DD) Reviews: Pursuant to FSA 1-NAP\
     \ (Rev.2) par. 12 (NAP for 2015 and Subsequent Years), FSA strengthened internal\
     \ controls by implementing the CCC-770 NAP review and reporting process. DDs or\
@@ -1018,7 +1018,7 @@ Data_By_Year:
     \ payment accuracy, and reduce the risk of future improper payments.\n\n"
   Corrective_Actions_Proportion: 'The level of planned and completed corrective actions
     appropriately aligns with the severity of the Noninsured Crop Disaster Assistance
-    Program’s (NAP’s) FY2026 improper payment rate of 7.18 percent and the associated
+    Program''s (NAP''s) FY2026 improper payment rate of 7.18 percent and the associated
     improper payment amount of $20.37M of $283.78M in outlays. These actions directly
     target the three major cause categories identified through payment integrity testing:
     Failure to Access Data/Overpayment ($6.42M), Failure to Access Data/Underpayment

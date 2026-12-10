@@ -1009,11 +1009,11 @@ Risks:
     Program_Name: Census Bureau - State Children's Health Insurance Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2022'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Census Bureau - Survey of Program Dynamics
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Census Bureau - Working Capital Fund
@@ -1238,12 +1238,12 @@ Risks:
       - Middle Mile Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: National Telecommunications and Information Administration (NTIA)
       - Public Telecommunications Facilities Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: National Telecommunications and Information Administration (NTIA)
@@ -1256,12 +1256,12 @@ Risks:
       - Special Projects
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2023'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: National Telecommunications and Information Administration (NTIA)
       - State and Local Grant Implementation Program
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Office of Inspector General (OIG) - Department of Commerce
@@ -1312,7 +1312,7 @@ detail_DNP_Used: 'Yes'
 detail_Disposition_of_Funds: null
 detail_Executive_Summary: 'The Payment Integrity Information Act of 2019 (PIIA) was
   signed into law on March 2, 2020 with one intention being to serve as a more comprehensive
-  Public Law for payment integrity legislation. OMB Circular A-123 Revised, Management’s
+  Public Law for payment integrity legislation. OMB Circular A-123 Revised, Management''s
   Responsibility for Internal Control (March 10, 2026), Appendix C, Requirements for
   Payment Integrity Improvement (March 5, 2021) contains guidance to federal agencies
   related to PIIA. Agencies are required to periodically (at least once every three
@@ -1321,67 +1321,67 @@ detail_Executive_Summary: 'The Payment Integrity Information Act of 2019 (PIIA) 
   take multiple actions when programs and activities are identified as susceptible
   to significant improper payments, and annually report information on their improper
   payments monitoring and minimization efforts. The Department recognizes the importance
-  of maintaining adequate internal controls to ensure proper payments, and the Department’s
+  of maintaining adequate internal controls to ensure proper payments, and the Department''s
   commitment to continuous improvement in the overall disbursement management process
-  remains high. Each of the Department’s payment offices have implemented policies
+  remains high. Each of the Department''s payment offices have implemented policies
   and procedures to detect and prevent improper payments. The Department continually
   works to ensure the integrity of its disbursements.
 
 
-  The Department’s annual Agency Financial Report, Other Information (Unaudited) section,
-  Payment Integrity refers readers to Departmental Payment Integrity information included
-  at PaymentAccuracy.gov. The U.S. Department of the Treasury, in coordination with
-  the U.S. Department of Justice and OMB, established the PaymentAccuracy.gov website,
-  located at https://paymentaccuracy.gov, to create a centralized location to publish
-  information about U.S. government improper payments. The website provides a centralized
-  place where suspected incidents of fraud, waste, and abuse can be reported, and
-  contains information about (1) current and historical rates and amounts of improper
-  payments; (2) why improper payments occur; and (3) what agencies are doing to reduce
-  and recapture improper payments. PaymentAccuracy.gov also contains the Department’s
-  data for overpayments identified in FY 2026 and overpayments verified as recaptured
-  in FY 2026, as discussed above.
+  The Department''s annual Agency Financial Report, Other Information (Unaudited)
+  section, Payment Integrity refers readers to Departmental Payment Integrity information
+  included at PaymentAccuracy.gov. The U.S. Department of the Treasury, in coordination
+  with the U.S. Department of Justice and OMB, established the PaymentAccuracy.gov
+  website, located at https://paymentaccuracy.gov, to create a centralized location
+  to publish information about U.S. government improper payments. The website provides
+  a centralized place where suspected incidents of fraud, waste, and abuse can be
+  reported, and contains information about (1) current and historical rates and amounts
+  of improper payments; (2) why improper payments occur; and (3) what agencies are
+  doing to reduce and recapture improper payments. PaymentAccuracy.gov also contains
+  the Department''s data for overpayments identified in FY 2026 and overpayments verified
+  as recaptured in FY 2026, as discussed above.
 
 
-  Each of the Department’s bureaus/reporting entities periodically completes or updates,
+  Each of the Department''s bureaus/reporting entities periodically completes or updates,
   over a one to three-year period (depending on the size of the entity), improper
   payments risk assessments covering all of its programs/activities as required by
   OMB Circular A-123 Revised, Appendix C. These improper payments risk assessments
-  of the entity’s programs/activities also incorporate improper payments risk assessments
+  of the entity''s programs/activities also incorporate improper payments risk assessments
   of the control environment related to improper payments, and the procurement and
   grants management environments.
 
 
   The Department has extensive payment integrity monitoring, minimization, recapturing,
   and corrective actions efforts in place, including the identification of improper
-  payments through bureau post-payment reviews, the Department’s Office of Inspector
+  payments through bureau post-payment reviews, the Department''s Office of Inspector
   General (OIG) audits or reviews, Single Audit Act audits of grants/cooperative agreements,
   other grants/cooperative agreements audits or reviews, contract closeout reviews,
   grants/cooperative agreements closeout reviews, other audits or reviews, and sample
   reviews of Department-wide sustained disallowed costs.
 
 
-  The Department’s bureaus report improper payments and related recaptures information
-  (recaptures information for improper payments of $10 thousand or more) to the Department’s
+  The Department''s bureaus report improper payments and related recaptures information
+  (recaptures information for improper payments of $10 thousand or more) to the Department''s
   Office of Financial Management (OFM) on a quarterly basis. OFM then tracks the improper
   payments of $10 thousand or more that have not been fully recaptured, and periodically
   throughout the fiscal year requests updates from the responsible bureaus.
 
 
-  The Department’s Office of Inspector General (OIG) concluded in its most recent
+  The Department''s Office of Inspector General (OIG) concluded in its most recent
   PIIA review that the Department complied with PIIA criteria for FY 2025. OIG did
-  not identify any significant actions needed to further improve the Department’s
+  not identify any significant actions needed to further improve the Department''s
   measures for preventing and reducing improper payments and unknown payments.
 
 
   In FY 2026, the Department and its bureaus completed 25 program/activity improper
   payment risk assessments. None of the risk assessments indicated that the programs/activities
   were likely to be susceptible to significant improper payments. Currently, none
-  of the Department’s most recently performed program/activity improper payments risk
-  assessments indicate that the programs/activities were likely to be susceptible
+  of the Department''s most recently performed program/activity improper payments
+  risk assessments indicate that the programs/activities were likely to be susceptible
   to significant improper payments.
 
 
-  In FY 2026, the Department’s programs/activities reported $24.0 million in overpayments
+  In FY 2026, the Department''s programs/activities reported $24.0 million in overpayments
   and $20.6 million in recaptures of overpayments. $20.0 million, $2.6 million, and
   $1.4 million of the overpayments stemmed from grants/cooperative agreements, payroll,
   and vendors, respectively.
@@ -1403,7 +1403,7 @@ detail_Recovery_Not_Cost_Effective_Justification: OMB Circular A-123, Appendix C
   guidance for agencies to determine if cost-effective payment recapture audits can
   be performed. The Department had been performing, from 2005 through June 2017, primarily
   with contractor assistance, annual payment recapture audits of contracts/obligations
-  for many of the Department’s bureaus/ reporting entities on a rotational basis.
+  for many of the Department's bureaus/ reporting entities on a rotational basis.
   Annual payment recapture auditing was additionally performed by a contractor, effective
   2011, for Department-wide grants and other cooperative agreements (i.e., financial
   assistance). In March 2018, the Department completed a cost/benefit analysis for

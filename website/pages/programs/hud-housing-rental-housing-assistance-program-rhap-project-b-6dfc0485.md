@@ -33,15 +33,15 @@ Data_By_Year:
   Improper_Payments_Rate: 0
   Insufficient_Documentation_to_Determine: 0.0
   Outlays: 0
-  Program_Additional_Information: "Rental Assistance Story\n•\tPayment Integrity requires\
+  Program_Additional_Information: "Rental Assistance Story\n-\tPayment Integrity requires\
     \ comprehensive testing of the full payment life cycle.  (i.e., HUD, recipient,\
-    \ & tenant levels) \n             •\tCompliance is dependent on being able to\
+    \ & tenant levels) \n             -\tCompliance is dependent on being able to\
     \ access, collect, and store data \n             from internal and external sources\
-    \ that is covered by privacy requirements\n             •\tSpecifically, supporting\
+    \ that is covered by privacy requirements\n             -\tSpecifically, supporting\
     \ documentation necessary to complete testing of \n             the full payment\
     \ life cycle for the rental assistance program includes \n             Personally\
     \ Identifiable Information (PII) and Protected Health Information \n         \
-    \   (PHI)\n•\tHUD is developing an IT solution to electronically collect, store,\
+    \   (PHI)\n-\tHUD is developing an IT solution to electronically collect, store,\
     \ disseminate, review, analyze, and safeguard payment evidence from internal and\
     \ external sources that contains PII and PHI.  \n"
   Program_Design_or_Structural_Issue: 0.0
@@ -148,7 +148,7 @@ Data_By_Year:
       \ in retrieving evidence from the contract administrators to timely support\
       \ tenant eligibility and any error rate estimation would be misleading based\
       \ on a lack of precision in an extrapolating error rate. As corrective actions,\
-      \ HUD continued its training efforts to improve contract administrators’ timely\
+      \ HUD continued its training efforts to improve contract administrators' timely\
       \ evidence organization, retention, collection, and submission through training\
       \ and outreach. The identified corrective actions will provide knowledge to\
       \ the Owners/Agents on their role in the testing process. Due to the absence\
@@ -253,13 +253,13 @@ Data_By_Year:
     \ with auditees to ensure reports are submitted timely and findings are resolved.\
     \  Audit Liaison Officers are responsible for approving the closure of findings\
     \ where applicable.   \nAudits performed in accordance with the SAA. Of 1984 (31\
-    \ USC 7501-7505) and OMB Circular A-133, “Audits of States, Local Governments,\
-    \ and Non-Profit Organizations” are usually prepared by Independent Auditors (IAs).\
-    \ The submission, monitoring, and tracking of findings resulting from these audit\
-    \ reports are under the direct authority and responsibility of each applicable\
-    \ HPOH and are tracked in HUD’s audit tracking system’s SAA module. HUD adopted\
+    \ USC 7501-7505) and OMB Circular A-133, \"Audits of States, Local Governments,\
+    \ and Non-Profit Organizations\" are usually prepared by Independent Auditors\
+    \ (IAs). The submission, monitoring, and tracking of findings resulting from these\
+    \ audit reports are under the direct authority and responsibility of each applicable\
+    \ HPOH and are tracked in HUD's audit tracking system's SAA module. HUD adopted\
     \ a Departmental Single Audit Policy that requires the use of the SAA module for\
-    \ all HUD program documentation of Single Audit reviews as of March 2024.   SAA\
+    \ all HUD program documentation of Single Audit reviews as of March 2024.   SAA\
     \ audits can involve more than one program, agency, or State and local governments,\
     \ etc. Entities receiving federal financial assistance may be required to have\
     \ an audit performed in accordance with the SAA of 1984 as amended and the OMB\
@@ -420,7 +420,7 @@ Data_By_Year:
   Confidence_Level: There is no confidence level associated with the estimate
   Corrective_Actions_Adequacy_Association_Implementation: "Optimizing the use of its\
     \ resources to effectively prioritize and implement corrective actions reflects\
-    \ a critical part of HUD’s payment integrity progress. In fiscal year (FY) 2025\
+    \ a critical part of HUD's payment integrity progress. In fiscal year (FY) 2025\
     \ HUD introduced innovative methods and advanced analytics to evaluate tenant\
     \ and recipient records. This approach allowed HUD to analyze millions of payment\
     \ records from FY 2024, rather than relying on traditional sampling of just a\
@@ -473,7 +473,7 @@ Data_By_Year:
     \ funds were not paid to ineligible entities. HUD also reestablished its Computer\
     \ Matching Agreement with the Department of the Treasury as of May 1, 2025, and\
     \ is working to enable near-real-time eligibility verification through the Treasury\
-    \ Do Not Pay verification portal. HUD already realized the benefits of Treasury’s\
+    \ Do Not Pay verification portal. HUD already realized the benefits of Treasury's\
     \ Do Not Pay databases, referencing the databases to flag over $7 million in payments\
     \ made on behalf of deceased tenants in FY 2024 under the PBRA program. Further,\
     \ the Office of Multifamily Housing is actively investigating the rest of the\
@@ -503,8 +503,8 @@ Data_By_Year:
     \ prior to processing payments, HUD aims to further reduce the risk of payments\
     \ being made to ineligible entities. Additionally, performing near-real-time eligibility\
     \ verification through the Treasury Do Not Pay verification portal will enhance\
-    \ HUD’s ability to reduce fraud and prevent improper payments. With Project Voucher\
-    \ and HUD’s research efforts, HUD is paving the way for a more accountable and\
+    \ HUD's ability to reduce fraud and prevent improper payments. With Project Voucher\
+    \ and HUD's research efforts, HUD is paving the way for a more accountable and\
     \ transparent rental assistance system. Ultimately, the greater visibility into\
     \ the unknown payments has enabled HUD to begin to design technology, process,\
     \ and policy improvements that will strengthen its payment integrity programs\
@@ -516,10 +516,10 @@ Data_By_Year:
     \ strengthened controls with pre-award verifications to improve SAM.gov registration\
     \ status, ensuring that funds were not paid to ineligible entities. Additionally,\
     \ performing near-real-time eligibility verification through the Treasury Do Not\
-    \ Pay verification portal will enhance HUD’s ability to reduce fraud and prevent\
+    \ Pay verification portal will enhance HUD's ability to reduce fraud and prevent\
     \ improper payments. For example, the insights gained from Do Not Pay have enabled\
     \ HUD to investigate $7 million of unknown payments made on behalf of deceased\
-    \ tenants. The agency’s Project Voucher transformation effort also aims to bring\
+    \ tenants. The agency's Project Voucher transformation effort also aims to bring\
     \ greater visibility and traceability in rental assistance payments. \n\nOverall,\
     \ greater collaboration and visibility into payment and tenant data enables HUD\
     \ to comprehensively identify unknown payments and generate targeted remediation\
@@ -552,7 +552,7 @@ Data_By_Year:
   Hide_Underpayments_Data_Needed_Does_Not_Exist: true
   Hide_Underpayments_Failure_to_Access_Data: true
   Hide_Underpayments_Inability_to_Access_Data: true
-  IP_Accountability_Description: "In HUD’s Audit Management Systems (AMS), Headquarters’\
+  IP_Accountability_Description: "In HUD's Audit Management Systems (AMS), Headquarters'\
     \ Primary Organization Heads (HPOHs) assign Program Office Management Points of\
     \ Contact and Audit Liaison Officers to manage Single Audit Act (SAA) responsibilities.\
     \ Assigned Program staff are responsible for developing and submitting management\
@@ -565,7 +565,7 @@ Data_By_Year:
     \ which govern how federal award recipients are evaluated by independent auditors.\
     \ The submission, monitoring, and tracking of findings resulting from these audit\
     \ reports are under the direct authority and responsibility of each applicable\
-    \ HPOH and are tracked in HUD's audit tracking system's SAA module. HUD’s Departmental\
+    \ HPOH and are tracked in HUD's audit tracking system's SAA module. HUD's Departmental\
     \ Single Audit Act policy requires all program offices to use the SAA module for\
     \ documenting and tracking Single Audit reviews. SAA audits can involve more than\
     \ one program, agency, or State and local governments, etc. Entities receiving\
@@ -586,7 +586,7 @@ Data_By_Year:
   Payment_Accuracy_Rate: 73.588868804399
   Program_Additional_Information: "In fiscal year (FY) 2025, HUD made significant\
     \ strides in enhancing the integrity of rental assistance. The disbursement of\
-    \ funding structure of HUD’s payment process, combined with complex eligibility\
+    \ funding structure of HUD's payment process, combined with complex eligibility\
     \ and program requirements, increases the risk of payment errors that may not\
     \ be adequately assessed through a limited sample size. To address this, the Office\
     \ of the Chief Financial Officer (OCFO) introduced innovative methods and advanced\
@@ -631,7 +631,7 @@ Data_By_Year:
   detail_IP_Causes: "In fiscal year (FY) 2025, HUD analyzed the full population of\
     \ payments made in FY 2024 on behalf of 1.5 million households under its Project-Based\
     \ Rental Assistance (PBRA) high risk program. This analysis revealed over $4.3\
-    \ billion in unknown payments. \n\nThis year, HUD’s approach to using existing\
+    \ billion in unknown payments. \n\nThis year, HUD's approach to using existing\
     \ available data provided a comprehensive evaluation of certain aspects of PBRA\
     \ payments and tenant and recipient records. For example, HUD flagged payments\
     \ made to entities with an inactive SAM.gov registration at the time of payment.\
@@ -648,7 +648,7 @@ Data_By_Year:
     \ to the evidence necessary to verify whether these entities were properly enforcing\
     \ the intricate rules governing rental assistance. Additionally, some HUD regulations\
     \ added to the complexity and weaknesses in the program design. \n\nUltimately,\
-    \ this work yielded HUD’s first ever unknown payment estimate that incorporated\
+    \ this work yielded HUD's first ever unknown payment estimate that incorporated\
     \ innovative analytical procedures over the payment population\n"
   detail_No_Estimates_Why: null
   detail_Overpayments_Due_To_Data_DNE: null
@@ -701,11 +701,11 @@ Data_By_Year:
       \ payments:\nIncome data (e.g., from W-2 and 1099)\n1099 reporting from the\
       \ Department of the Treasury, including legal entity name and Taxpayer Identification\
       \ Number (TIN) for 1099 reporting \nSocial Security Number (SSN) verification,\
-      \ including the issue date and the individualâ\x80\x99s name, from the Social\
-      \ Security Administration to each tenant\nSupplemental Nutrition Assistance\
-      \ Program (SNAP) benefits and other relevant data from the Department of Agriculture\
-      \ (USDA)\nTemporary Assistance for Needy Families (TANF) and Tribal TANF benefits\
-      \ and other relevant data from the Department of Health and Human Services (HHS)\n\
+      \ including the issue date and the individual's name, from the Social Security\
+      \ Administration to each tenant\nSupplemental Nutrition Assistance Program (SNAP)\
+      \ benefits and other relevant data from the Department of Agriculture (USDA)\n\
+      Temporary Assistance for Needy Families (TANF) and Tribal TANF benefits and\
+      \ other relevant data from the Department of Health and Human Services (HHS)\n\
       Child Support payments and benefits data from HHS\nVeteran benefits information\
       \ from the Department of Veterans Affairs (VA)\nDebts due to the federal government\
       \ from the Department of the Treasury \nSpending patterns of tenants\nImmigration\

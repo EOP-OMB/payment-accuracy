@@ -16,7 +16,7 @@ Hide_Recovery_Info: false
 Hide_Risk_Assessment_Results: false
 Hide_Sparklines: false
 Hide_Supplemental_Info: false
-Hide_Supplemental_Payment_Integrity: true
+Hide_Supplemental_Payment_Integrity: false
 Improper_Payments_Data_Years: '[2022, 2023, 2024, 2025, 2026]'
 Improper_Payments_Rate_Max: 9.3
 Improper_Payments_Rate_Min: 1.1
@@ -948,7 +948,7 @@ PIIA2019_Compliant_Programs:
   Compliant_6: true
   Compliant_Overall: true
   Hide_Compliance_Section: true
-  Name: Veteran Rapid Retraining Assistance Program
+  Name: Veteran Rapid Retraining Assistance Program (VRRAP)
 - Compliant_1A: true
   Compliant_1B: true
   Compliant_2A: true
@@ -1183,7 +1183,7 @@ Risks:
       and Members of the Armed Forces
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Beneficiary Travel
     Slug: va-beneficiary-travel
@@ -1228,7 +1228,7 @@ Risks:
     Program_Name: Compensated Work Therapy
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Compensation
     Slug: va-compensation
@@ -1298,7 +1298,7 @@ Risks:
     Program_Name: Life Insurance for Veterans - Direct Payments for Insurance
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Medical Care Contracts and Agreements
     Slug: va-medical-care-contracts-and-agreements
@@ -1360,7 +1360,7 @@ Risks:
       of Nurses at State Veterans Homes
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Pension
     Slug: va-pension
@@ -1401,11 +1401,11 @@ Risks:
     Program_Name: Prosthetics
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Purchased Long Term Services and Supports
     Slug: va-purchased-long-term-services-and-supports
-    Susceptible: 'Yes'
+    Susceptible: 'No'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Research and Development
@@ -1431,21 +1431,21 @@ Risks:
     Program_Name: Spina Bifida Health Care
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Staff Sergeant Parker Gordon Fox Suicide Prevention Grant Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Station 101 Accounting
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Suicide Mortality Review Cooperative Agreements
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Supplies and Materials
@@ -1471,7 +1471,7 @@ Risks:
     Program_Name: VA Casket or Urn Allowance Program
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: VA Community Care
     Slug: va-va-community-care
@@ -1492,11 +1492,11 @@ Risks:
     Program_Name: VA Outer Burial Receptacle Allowance Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: VA Supportive Services for Veteran Families Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: VA U.S. Paralympics Monthly Assistance Allowance Program
@@ -1519,7 +1519,7 @@ Risks:
     Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
-    Program_Name: Veteran Rapid Retraining Assistance Program
+    Program_Name: Veteran Rapid Retraining Assistance Program (VRRAP)
     Slug: null
     Susceptible: 'No'
   - Fiscal_Year: '2024'
@@ -1619,7 +1619,111 @@ Years_Available:
 - 2024
 - 2023
 - 2022
-detail_Additional_IP_Information: null
+detail_Additional_IP_Information: "VA has invested in payment integrity efforts, where\
+  \ appropriate, to prevent improper payments from occurring. This is evidenced by\
+  \ VA's continued progress in reducing overall improper and unknown payment percentages\
+  \ as well as individual program accomplishments. These efforts have also allowed\
+  \ VA to remove a total of eight programs, from reporting improper and unknown payments\
+  \ since FY 2018. In FY 2026, VA will also remove the Purchased Long Term Services\
+  \ and Supports program from improper and unknown payment reporting requirements\
+  \ due to its reporting under the statutory thresholds. Below are some highlighted\
+  \ activities occurring across the Department to ensure that taxpayer dollars are\
+  \ spent as intended and VA fulfills this nation's promise to its Veterans.\n\nVeterans\
+  \ Health Administration\nVeterans Health Administration has developed effective\
+  \ internal controls to identify potential improper payments on a continual (real-time)\
+  \ basis in multiple systems at multiple levels throughout the life cycle of a claim\
+  \ from when the medical provider/third-party administrator submits the claim, to\
+  \ the claim processing through the VA source system, and when the claim is issued\
+  \ for payment and adjudication. Significant reduction in and prevention of improper\
+  \ and unknown payments are attributed to the development of proactive business rules\
+  \ built into the claims processing systems that allows claims that meet all rules\
+  \ to auto-adjudicate without human intervention. Artificial intelligence and pre-payment\
+  \ control logic is also built in and includes, but is not limited to, duplicate\
+  \ checks, aberrant billing patterns, coding and billing errors, and checks against\
+  \ the List of Excluded Individuals and Entities. Additional checks include service,\
+  \ equipment, or drugs not covered; charge exceeds the maximum allowable rate; or\
+  \ the provider was not certified/eligible to be paid for the procedure/service on\
+  \ the date of service. In addition, VA is moving community nursing home payments\
+  \ to a standardized rate schedule to transition from a legacy system to an automated\
+  \ claims processing system. VA clarified community care contract language, payment\
+  \ methodology, claims processing and timely filing criteria. VA also provided education\
+  \ and training to resolve missing documentation errors related to authorization,\
+  \ payment and Veteran level of care to support the payment process. The following\
+  \ describes the various database matching:\n\nList of Excluded Individuals and Entities\
+  \ - Each month, the Department of Program Integrity downloads the List of Excluded\
+  \ Individuals and Entities from Health and Human Services Office of Inspector General\
+  \ Exclusions Branch and provides the list to administrators for the Provider Profile\
+  \ Management System database that includes all providers available to be contracted\
+  \ for community care within the HealthShare Referral Manager. All matches are deactivated\
+  \ in HealthShare Referral Manager, preventing the submission of referrals to those\
+  \ providers and reducing the possibility for payments being made to ineligible recipients\
+  \ during vendor selection.\n\nThe Social Security Death Master File - The Social\
+  \ Security Administration provides VA a list of deceased individuals. On a weekly\
+  \ basis, records are matched with the Death Master File to identify possible deceased\
+  \ beneficiaries to determine if benefits need to be terminated. The Caregiver Records\
+  \ Management Application provides death notification for Veterans and caregivers\
+  \ participating in the Program of Comprehensive Assistance for Family Caregivers.\
+  \ Caregiver Records Management Application integrates with the Master Person index\
+  \ which pushes death notifications from multiple sources, including Veterans Benefits\
+  \ Administration, Social Security Administration (via Veterans Benefits Administration/Veterans\
+  \ Health Administration interagency sharing agreement), enrollment services, and\
+  \ other integrations used by VA.\n\nVeterans Benefits Administration\nAs part of\
+  \ the Veterans Benefits Administration Do Not Pay - Activities, multiple internal\
+  \ and external activities outside of the Treasury Working System are in place that\
+  \ focus on the prevention of overpayments. Veterans Benefits Administration receives\
+  \ continuous information from several Federal agencies, which it uses to verify\
+  \ the status of Veterans Affairs beneficiaries. This information identifies instances\
+  \ where there may be inconsistencies between VA records and data furnished by other\
+  \ Federal agencies that may affect entitlement to Compensation and Pension benefits.\
+  \ The following describes the various agreements:\n\nFugitive Felon Match - The\
+  \ VA Office of Inspector General entered into a computer matching agreement with\
+  \ law enforcement agencies for a list of individuals with felony arrest warrants\
+  \ to match against VA records, identifying beneficiaries that might be fugitive\
+  \ felons.\n\nSocial Security Verification Match - Quarterly, the Social Security\
+  \ Administration provides information on Social Security Administration rates for\
+  \ recipients of VA Pension and Parents' Dependency and Indemnity Compensation to\
+  \ verify reported income.\n\nSocial Security Administration Prison Match - The Social\
+  \ Security Administration provides VA with information on prisoners. Periodically,\
+  \ data from Compensation and Pension records are run against Social Security's inmate\
+  \ database to identify VA beneficiaries who may be subject to reduction or termination\
+  \ of benefits.\n\nThe Bureau of Prisons Match - Provides Veterans Benefits Administration\
+  \ with information on Federal prisoners. On a monthly basis, Compensation and Pension\
+  \ files are matched with Bureau of Prisons' inmate database to identify incarcerated\
+  \ beneficiaries, which may require a reduction or termination of benefits.\n\nThe\
+  \ Social Security Death Master File - The Social Security Administration provides\
+  \ VA a list of deceased individuals. On a weekly basis, Compensation and Pension\
+  \ records are matched with the Death Master File to identify possible deceased beneficiaries\
+  \ to determine if benefits need to be terminated.  \n\nThe Federal Tax Information\
+  \ Match - Weekly, the Internal Revenue Service provides income and net worth information.\
+  \ Claimant records who are initially applying for VA Pension and Parents' Dependency\
+  \ and Indemnity Compensation are matched to verify reported income and assets. \
+  \ \n\nFinancial Services Center\nFinancial Service Center reviews prepayments scheduled\
+  \ for future payment for all customer field stations against any other scheduled\
+  \ payments and payment history daily. Financial Service Center utilizes the Invoice\
+  \ Payment Processing System and Business Activity Monitoring system as part of the\
+  \ invoice review process, and the data sources contain business rules designed to\
+  \ assist with the identification and prevention of improper payments. Payments determined\
+  \ to be duplicates are denied before the payment is disbursed.\n\nPrograms with\
+  \ Recovery Activities\nIn FY 2026, the VHA community care programs identified and\
+  \ recovered $262.84 million in overpayments, via offset against future reimbursement\
+  \ payments to third-party administrators. These overpayments are largely self-identified\
+  \ or stem from medical prescriptions not collected by beneficiaries, with charges\
+  \ reversed via offset. Due to how offsets are processed, the identified overpayment\
+  \ amount for Community Care Network offsets is reported as equal to the recovered\
+  \ offset amount within VA's overall reporting for Recovery Activities.\n\nPrograms\
+  \ with Recovery Audit Recommendations\nIn FY 2026, VA utilized a recovery audit\
+  \ contractor for Civilian Health and Medical Program of the Department of Veterans\
+  \ Affairs, Purchased Long Term Services and Supports, and VA Community Care. The\
+  \ recovery audit contractor has made one recommendation that could prevent future\
+  \ overpayments, which was for VA to engage or expand the available provider education\
+  \ resources to include the following: documentation standards and billing/coding\
+  \ guidelines. VA's actions taken included establishing a workgroup to create a provider\
+  \ manual for Veteran community care programs and creating an external stakeholder\
+  \ presentation to educate providers on the lifecycle of a claim with guidance on\
+  \ preventing coding rejects. Additionally, VA updated the Alaska Tribal Health Program\
+  \ Guidebook, the Indian Health Services claims guide and the Community Care website,\
+  \ which houses billing slides and provided annual training to both the Alaska Tribal\
+  \ Health and 48 contiguous states to assure proper billing practices."
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: '3.24'
 detail_Compliance_Status: Compliant
 detail_DNP_Discussion: 'VA utilizes the Treasury Working Systems through pre-eligibility
@@ -1648,7 +1752,7 @@ detail_DNP_Discussion: 'VA utilizes the Treasury Working Systems through pre-eli
   Account Verification System and Electronic Verification of Vital Events check on
   all vendor records and any subsequent new ones.
 
-  The Veterans Benefits Administration Life Insurance for Veterans – Direct Payments
+  The Veterans Benefits Administration Life Insurance for Veterans - Direct Payments
   for Insurance program uses Do Not Pay at pre-eligibility to perform single-searches
   within the Treasury Working system daily. The program reviews the data to confirm
   individuals are not deceased. There is no report available within the Treasury Working
@@ -1675,7 +1779,7 @@ detail_Disposition_of_Funds: "VA determined the distribution of overpayments rec
   \ and procurement processes.\n\nIn addition, the recovery rate for FY 2026 is lower\
   \ than previously reported due to a large overpayment identified during September\
   \ 2026 that will not be collected until FY 2027."
-detail_Executive_Summary: "VA’s payment integrity is maintained by a strong network\
+detail_Executive_Summary: "VA's payment integrity is maintained by a strong network\
   \ of internal controls and an emphasis on preventing improper payments before they\
   \ occur. In addition, each program reporting improper and unknown payments above\
   \ statutory thresholds continues to implement and revise corrective actions and\
@@ -1687,20 +1791,20 @@ detail_Executive_Summary: "VA’s payment integrity is maintained by a strong ne
   \ years in FY 2027. Since FY 2018, VA has reduced improper and unknown payments\
   \ by $9.03 billion, or 61.26% while spending subject to improper and unknown payment\
   \ testing increased a total of $112.68 billion and removed a total of 8 programs\
-  \ from reporting requirements. VA’s success was the result of increased payment\
+  \ from reporting requirements. VA's success was the result of increased payment\
   \ integrity efforts that prioritized corrective actions on the largest proportion\
   \ of errors and noncompliance with laws and regulations. In addition, in July 2026,\
   \ the VA Office of Inspector General found VA fully compliant with all payment integrity\
   \ legislation requirements for FY 2025. \n\nIn FY 2026, VA had 62 programs subject\
   \ to risk assessment requirements with 31 programs completing an improper and unknown\
   \ payment risk assessment. VA programs complete risk assessments based on the previous\
-  \ fiscal year’s spending and activity to ensure all spending is captured and thresholds\
+  \ fiscal year's spending and activity to ensure all spending is captured and thresholds\
   \ are correctly identified. In addition, VA programs complete risk assessments no\
   \ less than every three years as required by PIIA but often more frequently than\
   \ that. Annually, VA monitors program changes such as significant changes in legislation\
   \ or spending to determine if programs should complete a full risk assessment earlier\
   \ than the 3-year requirement. Of the 31 programs completing risk assessments in\
-  \ FY 2026, 12 were established as new programs because of VA’s implementation of\
+  \ FY 2026, 12 were established as new programs because of VA's implementation of\
   \ Executive Order 14249, Protecting America's Bank Account Against Fraud, Waste,\
   \ and Abuse, dated March 25, 2025; previously spending for these programs was assessed\
   \ for risk as part of other established programs. For the remaining 19 programs\
@@ -1712,7 +1816,7 @@ detail_Executive_Summary: "VA’s payment integrity is maintained by a strong ne
   \ Compensation, Medical Care Contracts and Agreements, Pension, Purchased Long Term\
   \ Services and Supports, and VA Community Care). This is an overall increase in\
   \ improper and unknown payments of $1.79 billion or 0.61% over reporting in FY 2025.\
-  \ VA’s overall spending subject to testing also increased $21.75 billion or 10.81%\
+  \ VA's overall spending subject to testing also increased $21.75 billion or 10.81%\
   \ in FY 2026.\n\nThe Beneficiary Travel program is reporting an estimated $2.18\
   \ billion (93.15%) in proper payments and $160.01 million (6.85%) in projected improper\
   \ and unknown payments, which was a $4.34 million increase from FY 2025. This increase\
@@ -1759,7 +1863,7 @@ detail_Executive_Summary: "VA’s payment integrity is maintained by a strong ne
   \ an estimated $174.28 billion (97.26%) in proper payments and $4.91 billion (2.74%)\
   \ in projected improper and unknown payments, which is an increase of $2.56 billion\
   \ or 1.25% from FY 2025. This increase was driven by a $21.74 billion or 13.8% increase\
-  \ in spending and refinements to VA’s testing methodology, which improved error\
+  \ in spending and refinements to VA's testing methodology, which improved error\
   \ detection. Improper payments were caused by an incorrect grant or denial of benefits,\
   \ a failure to reduce a rating, a change in marital or dependent status, entitlement\
   \ to a higher or lower evaluation, and missed issues or administrative errors. Additionally,\
@@ -1822,12 +1926,12 @@ detail_Executive_Summary: "VA’s payment integrity is maintained by a strong ne
   \ $2.94 billion (91.71%) in proper payments and $266.14 million (8.29%) in projected\
   \ improper and unknown payments, which was a $88.34 million decrease or 1.70%. Improper\
   \ payments were caused by unreported changes in Social Security Administration (SSA)\
-  \ income, medical‑expense processing errors,  changes in other income, dependency\
+  \ income, medical-expense processing errors,  changes in other income, dependency\
   \ changes, and change in beneficiary status (beneficiary incarcerated, no qualifying\
   \ service, unable to establish basic eligibility,  or deceased). Actions taken included\
-  \ automated data matches identifying discrepancies between SSA‑reported income and\
+  \ automated data matches identifying discrepancies between SSA-reported income and\
   \ the income beneficiaries reported to VA, special audits and focused reviews targeting\
-  \ root causes such as verifying different sources of other income and medical‑expense\
+  \ root causes such as verifying different sources of other income and medical-expense\
   \ verification. VA plans to continue these actions in FY 2027. The program did not\
   \ have any changes in mitigation strategies or corrective actions, nor payment integrity\
   \ methodologies, during this reporting period.\n\nThe Purchased Long Term Services\
@@ -1893,7 +1997,7 @@ detail_Overpayment_Conditions_And_Methods: "VA utilizes various methods to ident
   \ resulted in re-adjudication of the original payments in the claims processing\
   \ system, leading to bills of collections being issued to the community care providers.\
   \ Additional methods used to recover overpayments include internal off-sets and\
-  \ Treasury’s Invoice Payment Processing Payment off-set.\n\nOffice of Revolving\
+  \ Treasury's Invoice Payment Processing Payment off-set.\n\nOffice of Revolving\
   \ Funds \nThe Office of Revolving Funds collaborates with the VA Office of Inspector\
   \ General to perform recovery audits on VA's Supply Fund program. Overpayments identified\
   \ are mostly due to non-compliance with contract billing requirements on federal\

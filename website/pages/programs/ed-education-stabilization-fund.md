@@ -19,7 +19,7 @@ Data_By_Year:
     obtaining and/or providing supporting documentation to the Department, as part
     of its efforts to comply with PIIA. Messaging to grantees will include establishing
     expectations by providing grantees with background on PIIA, the anticipated timeline,
-    the importance of being attentive and responsive to the payment integrity team’s
+    the importance of being attentive and responsive to the payment integrity team's
     communications and requests, and the type of documentation requested under the
     Fiscal Year 2023 methodology to substantiate sampled payments.
   End_Date: 09/2021
@@ -154,7 +154,7 @@ Data_By_Year:
   Outlays_Current_Year_Plus_1_Amount: 64590
   Payment_Accuracy_Rate: 99.99982403949323
   Program_Additional_Information: "Unknown Payments (UPs) were the primary driver\
-    \ of this program’s high estimated Improper Payment (IP) and Unknown Payment (UP)\
+    \ of this program's high estimated Improper Payment (IP) and Unknown Payment (UP)\
     \ rate reported in FY22. The UPs identified in FY22 were the result of lack of\
     \ documentation due to the delayed start of the study and the payment recipients\
     \ not understanding what type of supporting documentation to provide to satisfy\
@@ -164,7 +164,7 @@ Data_By_Year:
     \ implemented are as follows:\n\n1. The Department began the FY23 study earlier\
     \ in the fiscal year, providing sufficient time for State Education Agencies (SEAs)\
     \ to obtain and provide supporting documentation from Local Education Agencies\
-    \ (LEAs) for the program’s payments.\n\n2. The Department also provided SEAs with\
+    \ (LEAs) for the program's payments.\n\n2. The Department also provided SEAs with\
     \ targeted technical assistance and training. This assistance encompassed technical\
     \ assistance meetings with certain states, written guidance, and payment documentation\
     \ criteria guidance. \n\nAdditionally, The Department formally issued its policy\
@@ -375,7 +375,7 @@ Data_By_Year:
     that emphasizes clear and concise documentation submissions. The small amounts
     identified relative to the program outlays does not normally present an opportunity
     to efficiently use resources to prevent overpayments.
-  Corrective_Actions_Proportion: The ESF program’s estimate had IPs and UPs that were
+  Corrective_Actions_Proportion: The ESF program's estimate had IPs and UPs that were
     well below the statutory threshold. According to OMB Circular A-123, Appendix
     C, a program must develop a corrective action plan when the estimate is above
     the statutory threshold. Since most identified overpayments were due to rounding
@@ -433,13 +433,13 @@ Data_By_Year:
   Unknown_Payments_Rate: 0
   Year: 2025
   detail_IP_Causes: 'The ESF program experienced overpayments that were beyond the
-    agency’s control, due to automatic rounding errors and inadequate expenditure
+    agency''s control, due to automatic rounding errors and inadequate expenditure
     data. These discrepancies occurred within Excel and within other system-based
     processes. Preventing rounding within system-based processes is inherently challenging.
     When rounding occurs in a system and is subsequently recalculated in Excel, discrepancies
     can arise, resulting in minor differences in amounts. Consequently, it is difficult
     for states to prevent these rounding errors, which is why these errors are classified
-    as beyond the agency’s control.
+    as beyond the agency''s control.
 
     Additionally, some grantees did not have clear documentation readily available
     to support the full sampled amount.'

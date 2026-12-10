@@ -273,7 +273,7 @@ Risks:
     Program_Name: AmeriCorps State Service Commission Grants
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: AmeriCorps State and National
     Slug: cncs-americorps-state-and-national
@@ -328,7 +328,7 @@ Risks:
     Program_Name: Service and Civic Engagement Research Competition
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: The Foster Grandparent Program (FGP)
     Slug: cncs-the-foster-grandparent-program-fgp
@@ -376,14 +376,14 @@ detail_DNP_Reduced: 'No'
 detail_DNP_Used: 'Yes'
 detail_Disposition_of_Funds: null
 detail_Executive_Summary: "As the federal agency for national service and volunteering,\
-  \ AmeriCorps brings leadership, resources, coordination, focus, and scale to America’s\
+  \ AmeriCorps brings leadership, resources, coordination, focus, and scale to America's\
   \ voluntary and service sector. In addition to meeting our mission and serving Americans\
   \ nationwide, the agency is committed to effective stewardship of federal resources.\n\
   \nIn FY 2026, AmeriCorps reported improper payment rates for two programs in Phase\
   \ 2 including AmeriCorps State and National (ASN) and the Foster Grandparent Program\
   \ (FGP). The scope of testing for ASN and FGP includes grantee partner payments\
   \ made in Q3 and Q4 of FY 2025 and Q1 and Q2 of FY 2026. None of the ASN or FGP\
-  \ improper payments made are within the agency’s control and most improper payments\
+  \ improper payments made are within the agency's control and most improper payments\
   \ are due to inadequate record keeping and calculation errors. \n\nBoth programs\
   \ experienced reductions in their improper payment rates. The ASN program had a\
   \ slight decrease in its improper payment rate from 8.77% ($33.70M) in FY 2025 to\
@@ -395,7 +395,7 @@ detail_Executive_Summary: "As the federal agency for national service and volunt
   \ AmeriCorps has developed new monitoring activities that occur when a routine Payment\
   \ Integrity Information Act (PIIA) testing reveals improper payments. The discovery\
   \ of improper payments will trigger baseline or advanced monitoring, depending on\
-  \ the grant recipient’s organizational risk level. Higher risk grantee partners\
+  \ the grant recipient's organizational risk level. Higher risk grantee partners\
   \ will receive advanced monitoring, while all others will receive baseline monitoring.\
   \ Baseline monitoring activities began in FY26, and advanced monitoring activities\
   \ will be implemented beginning in FY27. Grant recipients who have improper payments\
@@ -415,7 +415,7 @@ detail_Executive_Summary: "As the federal agency for national service and volunt
   \ integrity process. AmeriCorps holds grantee partners accountable for found improper\
   \ payments by disallowing costs, requiring training for National Service Criminal\
   \ History Checks (NSCHC) and Funds Management, using information about improper\
-  \ payments to inform the agency’s grant portfolio risk assessment, and providing\
+  \ payments to inform the agency's grant portfolio risk assessment, and providing\
   \ tools for grant recipients to improve. AmeriCorps has dramatically reduced its\
   \ improper payment rates in recent years via grantee partner accountability mechanisms\
   \ and compliance tools. The agency will continue to recover applicable improper\
@@ -428,7 +428,7 @@ detail_OIG_Recommendations: "AmeriCorps was non-compliant with two of the audit 
   \ it relates to the National Service Trust (NST). \n\nTo help reduce rates, AmeriCorps\
   \ has developed new monitoring activities that occur when a routine Payment Integrity\
   \ Information Act (PIIA) testing reveals improper payments. The discovery of improper\
-  \ payments will trigger baseline or advanced monitoring, depending on the grantee’s\
+  \ payments will trigger baseline or advanced monitoring, depending on the grantee's\
   \ organizational risk level.  Higher risk grantees will receive advanced monitoring,\
   \ while all others will receive baseline monitoring. Baseline monitoring activities\
   \ began in FY26, and advanced monitoring activities will be implemented beginning\
@@ -440,7 +440,7 @@ detail_OIG_Recommendations: "AmeriCorps was non-compliant with two of the audit 
   \ that it did not publish accurate or valid rates for ASN or FGP because it does\
   \ not include differences between filed Federal Financial Reports and general ledgers\
   \ as improper payments. The OIG recommends AmeriCorps reconcile the difference between\
-  \ grantees’ internal account records and Federal Financial Reports or to have the\
+  \ grantees' internal account records and Federal Financial Reports or to have the\
   \ grantees perform the reconciliation during the payment integrity testing cycle\
   \ and report unmatched errors as unknown payments. AmeriCorps does not agree that\
   \ unmatched reporting errors represent improper payments as grantees have until\
@@ -449,8 +449,8 @@ detail_OIG_Recommendations: "AmeriCorps was non-compliant with two of the audit 
   The agency also had audit findings that it did not adequately conclude program risk\
   \ as it relates to the National Service Trust (NST). AmeriCorps does not concur\
   \ with this notice of finding and recommendation. The agency conducted Trust testing\
-  \ and published rates in FY 2024. The agency considers the rate statistically valid\
-  \ and has determined that the Trust is not susceptible to Phase II testing because\
+  \ and published rates in FY 2024. The agency considers the rate statistically valid\
+  \ and has determined that the Trust is not susceptible to Phase II testing because\
   \ the rate is below the statutory threshold. The extrapolated rate published was\
   \ 3.15%. The Trust does not rely solely on information reported by the AmeriCorps\
   \ State and National program, but also information reported by AmeriCorps VISTA\
@@ -462,15 +462,15 @@ detail_PIIA_Incentives: The agency has accountable officials that are responsibl
   drivers and planned corrective actions are presented to accountable officials annually.
   Accountable officials are invited to provide feedback on corrective actions and
   targeted reduction rates.
-detail_PIIA_Official: "Alexander Delaney, Acting Chief Risk Officer – PIIA Compliance\n\
-  Arminda Pappas, Acting Director of AmeriCorps State and National – ASN rates\nRobin\
-  \ Corindo, Acting Director of AmeriCorps Seniors – FGP rates \n"
+detail_PIIA_Official: "Alexander Delaney, Acting Chief Risk Officer - PIIA Compliance\n\
+  Arminda Pappas, Acting Director of AmeriCorps State and National - ASN rates\nRobin\
+  \ Corindo, Acting Director of AmeriCorps Seniors - FGP rates \n"
 detail_Recovery_Audits_Skipped: 'No'
 detail_Recovery_Justifications_Audits: null
-detail_Recovery_Not_Cost_Effective_Justification: AmeriCorps’ analysis determined
+detail_Recovery_Not_Cost_Effective_Justification: AmeriCorps' analysis determined
   payment recapture audits are not cost effective in any program or activity that
   expends over $1M annually. Therefore, no recoveries or distributions related to
-  audit recoveries are applicable. AmeriCorps’ processes include a significant amount
+  audit recoveries are applicable. AmeriCorps' processes include a significant amount
   of manual work required to identify and recapture overpayments. The agency does
   not recover the amount of money necessary to establish a self-funded recovery audit
   program.

@@ -123,22 +123,22 @@ Years_Available:
 detail_Additional_IP_Information: null
 detail_Aging_of_Outstanding_OP_Identified_Remaining_Unrecovered: null
 detail_Compliance_Status: Compliant
-detail_DNP_Discussion: "Executive Order 14249, Protecting America’s Bank Account Against\
+detail_DNP_Discussion: "Executive Order 14249, Protecting America's Bank Account Against\
   \ Waste, Fraud and Abuse outlines several new requirements to improve oversight\
-  \ over federal payments to enhance agencies’ abilities to prevent waste, fraud,\
+  \ over federal payments to enhance agencies' abilities to prevent waste, fraud,\
   \ and abuse. A key component of this EO is requiring agencies to implement the Do\
   \ Not Pay System (DNP), which is maintained by the Department of Treasury (Treasury).\
   \  \n\nNSF has 11 financial assistance programs in the Federal Program Inventory\
-  \ (FPI) aligned to the agency’s major programmatic organizational units (directorates\
+  \ (FPI) aligned to the agency's major programmatic organizational units (directorates\
   \ and offices) and scientific disciplines. The payments for these 11 programs are\
-  \ predominantly disbursed to organizational entities; less than 1% of NSF’s annual\
+  \ predominantly disbursed to organizational entities; less than 1% of NSF's annual\
   \ grant payments are disbursed to individuals (primarily fellowship recipients).\
   \  \n\nNSF also processes disbursements for agency operations and administrative\
   \ functions, with dedicated payment schedules for each function. These functions\
   \ include contract payments (organizations), reimbursements to merit review panelists\
   \ (individuals), purchase card payments (organizations) and other miscellaneous\
   \ payments to individuals (e.g., travel reimbursements). NSF disburses all payments\
-  \ through the Treasury, which integrates with two DNP data sources – the Social\
+  \ through the Treasury, which integrates with two DNP data sources - the Social\
   \ Security Administration Death Master File (SSA DMF) and the System for Award Management\
   \ (SAM) Exclusion Records. NSF will continue to fully implement and expand its DNP\
   \ usage and is conducting analysis on solutions to verify the payments through DNP\
@@ -165,8 +165,8 @@ detail_Executive_Summary: 'The Payment Integrity Information Act of 2019 (PIIA; 
   has leveraged the results of the work performed under PIIA, audits, grant monitoring
   programs, and internal control reviews. All activities consistently demonstrated
   that there is not a significant risk of unallowable costs or improper payments within
-  NSF’s single grant program and other mission support activities. No circumstances
-  have changed within NSF’s grant program or its mission support activities requiring
+  NSF''s single grant program and other mission support activities. No circumstances
+  have changed within NSF''s grant program or its mission support activities requiring
   NSF to reassess its payment recapture cost-effectiveness analysis. NSF is in compliance
   with PIIA, further confirmed by a recent OIG evaluation conducted in 2026.'
 detail_OIG_Recommendations: null
