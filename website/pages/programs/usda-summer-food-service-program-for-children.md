@@ -730,6 +730,7 @@ Scorecard_Links: []
 Technically_Improper_Amounts: '[0]'
 Underpayment_Amounts: '[4.61]'
 Unknown_Amounts: '[0]'
+fpi_link: https://fpi.omb.gov/program/10.559
 layout: program-specific
 permalink: program/usda-summer-food-service-program-for-children
 ---
