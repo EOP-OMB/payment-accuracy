@@ -1187,7 +1187,7 @@ PIIA2019_Compliant_Programs:
   Compliant_Overall: true
   Hide_Compliance_Section: true
   Name: Project Rental Assistance Program of the Section 811 Supportive Housing for
-    Persons with Disabilities (811 PRA).
+    Persons with Disabilities (811 PRA)
 - Compliant_1A: true
   Compliant_1B: true
   Compliant_2A: true
@@ -1924,7 +1924,7 @@ Risks:
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Project Rental Assistance Program of the Section 811 Supportive
-      Housing for Persons with Disabilities (811 PRA).
+      Housing for Persons with Disabilities (811 PRA)
     Slug: null
     Susceptible: 'No'
   - Fiscal_Year: '2026'

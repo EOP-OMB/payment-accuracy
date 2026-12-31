@@ -2342,7 +2342,7 @@ Risks:
     Program_Name: Undergraduate International Studies and Foreign Language Programs
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2025'
+  - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: William D. Ford Federal Direct Loan Program
     Slug: ed-william-d-ford-federal-direct-loan-program

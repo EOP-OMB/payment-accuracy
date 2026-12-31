@@ -171,7 +171,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "CSOSA","2023","Accountability","2023","No"
 "CSOSA","2024","Community Supervision Program",,
 "CSOSA","2025","Community Supervision Program",,
-"CSOSA","2026","Community Supervision Program",,
+"CSOSA","2026","Community Supervision Program","2026","No"
 "CSOSA","2022","Continued Pretrial Release",,
 "CSOSA","2023","Continued Pretrial Release","2023","No"
 "CSOSA","2022","Fair Administration of Justice",,
@@ -186,7 +186,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "CSOSA","2023","Minimize Rearrest","2023","No"
 "CSOSA","2024","Pretrial Services Agency",,
 "CSOSA","2025","Pretrial Services Agency",,
-"CSOSA","2026","Pretrial Services Agency",,
+"CSOSA","2026","Pretrial Services Agency","2026","No"
 "CSOSA","2022","Reduce Recidivism",,
 "CSOSA","2023","Reduce Recidivism","2023","No"
 "DENALI","2025","Denali Commission Program1",,
@@ -4152,7 +4152,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "DOL","2023","Office of Workers' Compensation - Federal Employees' Compensation Act","2023","Yes"
 "DOL","2024","Office of Workers' Compensation - Federal Employees' Compensation Act","2024","Yes"
 "DOL","2025","Office of Workers' Compensation - Federal Employees' Compensation Act","2025","Yes"
-"DOL","2026","Office of Workers' Compensation - Federal Employees' Compensation Act","2026","No"
+"DOL","2026","Office of Workers' Compensation - Federal Employees' Compensation Act","2026","Yes"
 "DOL","2017","Office of Workers' Compensation - Longshore and Harbor Workers Compensation",,
 "DOL","2019","Office of Workers' Compensation - Longshore and Harbor Workers Compensation","2019","No"
 "DOL","2020","Office of Workers' Compensation - Longshore and Harbor Workers Compensation","2019","No"
@@ -4252,53 +4252,53 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "DOT","2024","FAA Operations","2023","No"
 "DOT","2025","FAA Operations","2023","No"
 "DOT","2026","FAA Operations","2026","No"
-"DOT","2026","FHWA Active Transportation Infrastructure Investment Program (ATIIP)",,
+"DOT","2026","FHWA Active Transportation Infrastructure Investment Program (ATIIP)","2026","No"
 "DOT","2026","FHWA Advanced Transportation Technology and Innovation (ATTAIN) Program","2026","No"
-"DOT","2026","FHWA Appalachian Development Highway System",,
-"DOT","2026","FHWA Bridge Formula Program",,
-"DOT","2026","FHWA Bridge Investment Program",,
-"DOT","2026","FHWA Carbon Reduction Program",,
+"DOT","2026","FHWA Appalachian Development Highway System","2026","No"
+"DOT","2026","FHWA Bridge Formula Program","2026","No"
+"DOT","2026","FHWA Bridge Investment Program","2026","No"
+"DOT","2026","FHWA Carbon Reduction Program","2026","No"
 "DOT","2026","FHWA Centers for Surface Transportation Excellence (504h)","2026","No"
-"DOT","2026","FHWA Charging and Fueling Infrastructure Grants",,
-"DOT","2026","FHWA Community Project Funding & Congressionally Directed Spending",,
-"DOT","2026","FHWA Commuter Authority Rail Safety Improvement (CARSI) Grant Program",,
-"DOT","2026","FHWA Competitive Highway Bridge Program (CHBP)",,
-"DOT","2026","FHWA Congestion Mitigation and Air Quality Improvement Program (CMAQ)",,
-"DOT","2026","FHWA Congestion Relief Program",,
-"DOT","2026","FHWA Construction of Ferry Boats and Ferry Terminal Facilities",,
-"DOT","2026","FHWA Disadvantaged Business Enterprises",,
-"DOT","2026","FHWA Emergency Relief",,
-"DOT","2026","FHWA Environmental Review Implementation Fund",,
+"DOT","2026","FHWA Charging and Fueling Infrastructure Grants","2026","No"
+"DOT","2026","FHWA Community Project Funding & Congressionally Directed Spending","2026","No"
+"DOT","2026","FHWA Commuter Authority Rail Safety Improvement (CARSI) Grant Program","2026","No"
+"DOT","2026","FHWA Competitive Highway Bridge Program (CHBP)","2026","No"
+"DOT","2026","FHWA Congestion Mitigation and Air Quality Improvement Program (CMAQ)","2026","No"
+"DOT","2026","FHWA Congestion Relief Program","2026","No"
+"DOT","2026","FHWA Construction of Ferry Boats and Ferry Terminal Facilities","2026","No"
+"DOT","2026","FHWA Disadvantaged Business Enterprises","2026","No"
+"DOT","2026","FHWA Emergency Relief","2026","No"
+"DOT","2026","FHWA Environmental Review Implementation Fund","2026","No"
 "DOT","2026","FHWA Exploratory Advanced Research (EAR) Program","2026","No"
-"DOT","2026","FHWA Federal Lands Access Program",,
-"DOT","2026","FHWA Federal Lands Transportation Program",,
+"DOT","2026","FHWA Federal Lands Access Program","2026","No"
+"DOT","2026","FHWA Federal Lands Transportation Program","2026","No"
 "DOT","2026","FHWA Garrett A. Morgan Technology and Transportation Education Program","2026","No"
-"DOT","2026","FHWA Highway Planning and Construction",,
+"DOT","2026","FHWA Highway Planning and Construction","2026","No"
 "DOT","2026","FHWA Highway Research & Development Program","2026","No"
-"DOT","2026","FHWA Highway Safety Improvement Program",,
+"DOT","2026","FHWA Highway Safety Improvement Program","2026","No"
 "DOT","2026","FHWA Highway Training & Education Local Technical Assistance (504b)","2026","No"
 "DOT","2026","FHWA Highway Training & Education Research Fellowships (504c)","2026","No"
 "DOT","2026","FHWA Highway Training and Education","2026","No"
-"DOT","2026","FHWA Highway Use Tax Evasion Projects",,
-"DOT","2026","FHWA Intelligent Transportation Systems Program",,
-"DOT","2026","FHWA Low-Carbon Transportation Materials Program",,
-"DOT","2026","FHWA Metropolitan Planning Program",,
-"DOT","2026","FHWA National Culvert Removal, Replacement, & Restoration Grant",,
-"DOT","2026","FHWA National Electric Vehicle Infrastructure",,
-"DOT","2026","FHWA National Highway Freight Program",,
+"DOT","2026","FHWA Highway Use Tax Evasion Projects","2026","No"
+"DOT","2026","FHWA Intelligent Transportation Systems Program","2026","No"
+"DOT","2026","FHWA Low-Carbon Transportation Materials Program","2026","No"
+"DOT","2026","FHWA Metropolitan Planning Program","2026","No"
+"DOT","2026","FHWA National Culvert Removal, Replacement, & Restoration Grant","2026","No"
+"DOT","2026","FHWA National Electric Vehicle Infrastructure","2026","No"
+"DOT","2026","FHWA National Highway Freight Program","2026","No"
 "DOT","2026","FHWA National Highway Performance Program","2026","Yes"
-"DOT","2026","FHWA National Scenic Byways Program",,
+"DOT","2026","FHWA National Scenic Byways Program","2026","No"
 "DOT","2026","FHWA National Summer Transportation Institute Grants (NSTI)","2026","No"
-"DOT","2026","FHWA Nationally Significant Federal Lands and Tribal Projects",,
+"DOT","2026","FHWA Nationally Significant Federal Lands and Tribal Projects","2026","No"
 "DOT","2026","FHWA Nationally Significant Freight and Highway Projects (INFRA)","2026","No"
-"DOT","2026","FHWA On-the-Job Training Program Supportive Services",,
-"DOT","2026","FHWA Pollinator-Friendly Practices on Roadsides and Highway Rights-of-Way Discretionary Grant Program",,
-"DOT","2026","FHWA Prioritization Process Pilot Program",,
-"DOT","2026","FHWA Promoting Resilient Operations for Transformative, Efficient, and Cost-Saving Transportation (PROTECT)",,
-"DOT","2026","FHWA Railway-Highway Crossings Program",,
+"DOT","2026","FHWA On-the-Job Training Program Supportive Services","2026","No"
+"DOT","2026","FHWA Pollinator-Friendly Practices on Roadsides and Highway Rights-of-Way Discretionary Grant Program","2026","No"
+"DOT","2026","FHWA Prioritization Process Pilot Program","2026","No"
+"DOT","2026","FHWA Promoting Resilient Operations for Transformative, Efficient, and Cost-Saving Transportation (PROTECT)","2026","No"
+"DOT","2026","FHWA Railway-Highway Crossings Program","2026","No"
 "DOT","2026","FHWA Reconnecting Communities Pilot (RCP) Discretionary Grant Program","2026","No"
-"DOT","2026","FHWA Reduction of Truck Emissions at Port Facilities",,
-"DOT","2026","FHWA Safety Related Activities (Set-aside)",,
+"DOT","2026","FHWA Reduction of Truck Emissions at Port Facilities","2026","No"
+"DOT","2026","FHWA Safety Related Activities (Set-aside)","2026","No"
 "DOT","2017","FHWA Salaries and Expenses",,
 "DOT","2020","FHWA Salaries and Expenses","2020","No"
 "DOT","2021","FHWA Salaries and Expenses","2020","No"
@@ -4311,11 +4311,11 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "DOT","2026","FHWA Surface Transportation Block Grant Program","2026","Yes"
 "DOT","2026","FHWA Surface Transportation Workforce Development, Training, and Education (504e)","2026","No"
 "DOT","2026","FHWA Technology & Innovation Deployment Program","2026","No"
-"DOT","2026","FHWA Territorial and Puerto Rico Highway Program",,
-"DOT","2026","FHWA Transportation Access Pilot Program",,
+"DOT","2026","FHWA Territorial and Puerto Rico Highway Program","2026","No"
+"DOT","2026","FHWA Transportation Access Pilot Program","2026","No"
 "DOT","2026","FHWA Transportation Education and Training Development and Deployment Program (TETDDP) (504f)","2026","No"
-"DOT","2026","FHWA Tribal Transportation Program",,
-"DOT","2026","FHWA Wildlife Crossings Pilot Program",,
+"DOT","2026","FHWA Tribal Transportation Program","2026","No"
+"DOT","2026","FHWA Wildlife Crossings Pilot Program","2026","No"
 "DOT","2026","FMCSA Commercial Driver's License Program Implementation (CDLPI)","2026","No"
 "DOT","2026","FMCSA Commercial Motor Vehicle Operator Safety Training Grants (CMVOST)",,
 "DOT","2026","FMCSA Crash Causal Factors Program (CCFP)",,
@@ -4407,7 +4407,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "DOT","2026","FTA Metropolitan Transportation Planning and State and Non-Metropolitan Planning and Research (Section 5303)","2026","No"
 "DOT","2026","FTA New Freedom Program",,
 "DOT","2026","FTA Passenger Ferry Program","2023","No"
-"DOT","2026","FTA Passenger Ferry Program for Rural Communities",,
+"DOT","2026","FTA Passenger Ferry Program for Rural Communities","2026","No"
 "DOT","2019","FTA Passenger Rail Investment and Improvement Projects for Washington Metropolitan Area Transit Authority","2019","No"
 "DOT","2020","FTA Passenger Rail Investment and Improvement Projects for Washington Metropolitan Area Transit Authority","2019","No"
 "DOT","2021","FTA Passenger Rail Investment and Improvement Projects for Washington Metropolitan Area Transit Authority","2019","No"
@@ -4792,10 +4792,10 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "DOW","2024","Army - Civilian Pay","2024","No"
 "DOW","2025","Army - Civilian Pay","2024","No"
 "DOW","2026","Army - Civilian Pay","2026","No"
+"DOW","2026","Army - Commercial Pay - CAPS-W",,
 "DOW","2024","Army - Commercial Pay - GFEBS",,
 "DOW","2025","Army - Commercial Pay - GFEBS","2025","No"
 "DOW","2026","Army - Commercial Pay - GFEBS","2025","No"
-"DOW","2026","Army - Commerical Pay - CAPS-W",,
 "DOW","2024","Army - DoW Travel Pay - DTS","2024","Yes"
 "DOW","2025","Army - DoW Travel Pay - DTS","2025","Yes"
 "DOW","2026","Army - DoW Travel Pay - DTS","2026","Yes"
@@ -6405,7 +6405,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "ED","2023","William D. Ford Federal Direct Loan Program","2023","Yes"
 "ED","2024","William D. Ford Federal Direct Loan Program","2024","Yes"
 "ED","2025","William D. Ford Federal Direct Loan Program","2025","Yes"
-"ED","2026","William D. Ford Federal Direct Loan Program","2025","Yes"
+"ED","2026","William D. Ford Federal Direct Loan Program","2026","Yes"
 "EEOC","2025","Communications, Utilities, and Misc. Charges",,
 "EEOC","2026","Communications, Utilities, and Misc. Charges",,
 "EEOC","2025","Employment Discrimination Private Bar Program (Private Attorney Referral)",,
@@ -7491,10 +7491,10 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "HHS","2021","ACF Charge Cards",,
 "HHS","2020","ACF Child Support Incentive Payments","2020","No"
 "HHS","2021","ACF Child Support Incentive Payments","2020","No"
-"HHS","2026","ACF Contractual Services and Supplies","2026","No"
+"HHS","2026","ACF Contractual Services and Supplies",,
 "HHS","2021","ACF Family Violence Prevention and Services - Disaster Relief",,
-"HHS","2026","ACF Other","2026","No"
-"HHS","2026","ACF Personnel Compensation and Benefits","2026","No"
+"HHS","2026","ACF Other",,
+"HHS","2026","ACF Personnel Compensation and Benefits",,
 "HHS","2021","ACF Social Services Block Grant - Disaster Relief",,
 "HHS","2020","ACF State Child Support Administrative Costs","2020","No"
 "HHS","2021","ACF State Child Support Administrative Costs","2020","No"
@@ -7890,7 +7890,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "HHS","2019","CDC Pasteur Foundation","2019","No"
 "HHS","2020","CDC Pasteur Foundation","2019","No"
 "HHS","2021","CDC Pasteur Foundation","2019","No"
-"HHS","2026","CDC Personnel Compensation and Benefits","2026","No"
+"HHS","2026","CDC Personnel Compensation and Benefits",,
 "HHS","2014","CDC Research","2014","No"
 "HHS","2015","CDC Research","2015","No"
 "HHS","2017","CDC Research","2015","No"
@@ -7911,7 +7911,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "HHS","2026","CMS Other",,
 "HHS","2026","CMS Personnel Compensation and Benefits",,
 "HHS","2026","Cancer Biology Research","2026","No"
-"HHS","2026","Cancer Cause and Prevention Research","2026","No"
+"HHS","2026","Cancer Cause and Prevention Research",,
 "HHS","2026","Cancer Centers Support Grants","2026","No"
 "HHS","2026","Cancer Control","2026","No"
 "HHS","2026","Cancer Detection and Diagnosis Research","2026","No"
@@ -8360,7 +8360,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "HHS","2023","Community-Based Child Abuse Prevention Grants","2023","No"
 "HHS","2024","Community-Based Child Abuse Prevention Grants","2023","No"
 "HHS","2025","Community-Based Child Abuse Prevention Grants","2023","No"
-"HHS","2026","Community-Based Child Abuse Prevention Grants","2026","No"
+"HHS","2026","Community-Based Child Abuse Prevention Grants","2023","No"
 "HHS","2026","Complementary and Integrative Health - Other Research",,
 "HHS","2026","Complementary and Integrative Health - Research Centers",,
 "HHS","2026","Complementary and Integrative Health - Research Projects",,
@@ -8485,16 +8485,16 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "HHS","2026","FDA Other","2025","No"
 "HHS","2017","FDA Personnel Compensation",,
 "HHS","2021","FDA Personnel Compensation",,
-"HHS","2026","FDA Personnel Compensation and Benefits","2026","No"
+"HHS","2026","FDA Personnel Compensation and Benefits",,
 "HHS","2026","Family Planning Personnel Training","2024","No"
 "HHS","2026","Family Planning Service Delivery Improvement Research",,
 "HHS","2026","Family Planning Services","2024","No"
 "HHS","2026","Family Smoking Prevention and Tobacco Control Act Regulatory Research","2026","No"
-"HHS","2026","Family Violence Prevention and Services/ Sexual Assault/Rape Crisis Services and Supports","2026","No"
+"HHS","2026","Family Violence Prevention and Services/ Sexual Assault/Rape Crisis Services and Supports",,
 "HHS","2022","Family Violence Prevention and Services/Culturally Specific Domestic Violence and Sexual Violence Services",,
 "HHS","2023","Family Violence Prevention and Services/Culturally Specific Domestic Violence and Sexual Violence Services",,
 "HHS","2025","Family Violence Prevention and Services/Culturally Specific Domestic Violence and Sexual Violence Services",,
-"HHS","2026","Family Violence Prevention and Services/Culturally Specific Domestic Violence and Sexual Violence Services","2026","No"
+"HHS","2026","Family Violence Prevention and Services/Culturally Specific Domestic Violence and Sexual Violence Services",,
 "HHS","2026","Family Violence Prevention and Services/Discretionary","2024","No"
 "HHS","2026","Family Violence Prevention and Services/Domestic Violence Shelter and Supportive Services","2024","No"
 "HHS","2026","Family Violence Prevention and Services/State Domestic Violence Coalitions","2024","No"
@@ -8879,7 +8879,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "HHS","2026","Indian Health Service Behavioral Health Programs",,
 "HHS","2024","Indian Health Service Community Health Aide Program",,
 "HHS","2025","Indian Health Service Community Health Aide Program","2025","No"
-"HHS","2026","Indian Health Service Community Health Aide Program",,
+"HHS","2026","Indian Health Service Community Health Aide Program","2025","No"
 "HHS","2026","Indian Health Service Domestic Violence Forensic Healthcare Services",,
 "HHS","2026","Indian Health Service Domestic Violence Prevention Programs",,
 "HHS","2026","Indian Health Service Educational Loan Repayment",,
@@ -9395,7 +9395,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "HHS","2024","Refugee and Entrant Assistance Wilson/Fish Program","2024","No"
 "HHS","2025","Refugee and Entrant Assistance Wilson/Fish Program","2024","No"
 "HHS","2026","Refugee and Entrant Assistance Wilson/Fish Program","2024","No"
-"HHS","2026","Research Infrastructure Programs","2026","No"
+"HHS","2026","Research Infrastructure Programs",,
 "HHS","2026","Research Infrastructure Programs - Construction",,
 "HHS","2026","Research Infrastructure Programs - Other Research",,
 "HHS","2026","Research Infrastructure Programs - Research Centers",,
@@ -9666,7 +9666,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "HHS","2023","Temporary Assistance for Needy Families (TANF)","2019","No"
 "HHS","2024","Temporary Assistance for Needy Families (TANF)","2024","Yes"
 "HHS","2025","Temporary Assistance for Needy Families (TANF)","2024","Yes"
-"HHS","2026","Temporary Assistance for Needy Families (TANF)","2026","No"
+"HHS","2026","Temporary Assistance for Needy Families (TANF)","2024","Yes"
 "HHS","2026","The Healthy Brain Initiative: Technical Assistance to Implement Public Health Actions related to Cognitive Health, Cognitive Impairment, and Caregiving at the State and Local Levels","2026","No"
 "HHS","2026","The National Cardiovascular Health Program","2025","No"
 "HHS","2026","The National Institute of Neurological Disorders and Stroke (NINDS) Helping to End Addiction Long-term® (HEAL) Initiative",,
@@ -10308,7 +10308,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "HUD","2025","Program Account (Mandatory)",,
 "HUD","2026","Program Account (Mandatory)","2024","No"
 "HUD","2023","Program Offices - Other Contractual Services",,
-"HUD","2026","Project Rental Assistance Program of the Section 811 Supportive Housing for Persons with Disabilities (811 PRA).","2026","No"
+"HUD","2026","Project Rental Assistance Program of the Section 811 Supportive Housing for Persons with Disabilities (811 PRA)","2026","No"
 "HUD","2026","Project-Based Rental Assistance (PBRA)","2026","Yes"
 "HUD","2026","Public Housing Capital Fund","2025","No"
 "HUD","2017","Public Housing Operating Fund",,
@@ -10591,7 +10591,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "NARA","2023","Office of the Inspector General","2023","No"
 "NARA","2024","Office of the Inspector General","2023","No"
 "NARA","2025","Office of the Inspector General","2023","No"
-"NARA","2026","Office of the Inspector General",,
+"NARA","2026","Office of the Inspector General","2026","No"
 "NARA","2021","Repairs and Restoration",,
 "NARA","2022","Repairs and Restoration",,
 "NARA","2023","Repairs and Restoration",,
@@ -13623,7 +13623,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "TVA","2024","Supply Chain","2024","No"
 "TVA","2025","Supply Chain","2025","No"
 "TVA","2026","Supply Chain","2026","No"
-"TVA","2026","Treasury",,
+"TVA","2026","Treasury","2026","No"
 "TREASURY","2017","Alcohol and Tobacco Tax and Trade Bureau - Internal Revenue Collection Puerto Rico",,
 "TREASURY","2018","Alcohol and Tobacco Tax and Trade Bureau - Internal Revenue Collection Puerto Rico",,
 "TREASURY","2019","Alcohol and Tobacco Tax and Trade Bureau - Internal Revenue Collection Puerto Rico",,
@@ -13810,7 +13810,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "TREASURY","2020","Internal Revenue Service - Refund-Corporations","2020","No"
 "TREASURY","2017","Internal Revenue Service - Refundable Premium Assistance Tax Credit",,
 "TREASURY","2018","Internal Revenue Service - Refundable Premium Assistance Tax Credit",,
-"TREASURY","2019","Internal Revenue Service - Refundable Premium Assistance Tax Credit","2019","No"
+"TREASURY","2019","Internal Revenue Service - Refundable Premium Assistance Tax Credit","2019","Yes"
 "TREASURY","2017","Internal Revenue Service - Small Business Insurance Tax Credit",,
 "TREASURY","2019","Internal Revenue Service - Special Compliance Personnel Program Account","2019","No"
 "TREASURY","2017","Internal Revenue Service - Tax Law Enforcement",,
@@ -16281,7 +16281,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "USDA","2023","Quality Loss Adjustment Program","2022","Yes"
 "USDA","2024","Quality Loss Adjustment Program","2022","Yes"
 "USDA","2025","Quality Loss Adjustment Program","2022","Yes"
-"USDA","2026","Quality Loss Adjustment Program","2022","Yes"
+"USDA","2026","Quality Loss Adjustment Program",,
 "USDA","2024","Quality Samples Program","2024","No"
 "USDA","2025","Quality Samples Program","2024","No"
 "USDA","2026","Quality Samples Program","2024","No"
@@ -16879,7 +16879,7 @@ Agency,Fiscal_Year,Program_Name,Fiscal_Year_Last_Conducted,Susceptible
 "USDA","2023","Wildfires and Hurricanes Indemnity Program Plus","2023","Yes"
 "USDA","2024","Wildfires and Hurricanes Indemnity Program Plus","2023","Yes"
 "USDA","2025","Wildfires and Hurricanes Indemnity Program Plus","2023","Yes"
-"USDA","2026","Wildfires and Hurricanes Indemnity Program Plus","2023","Yes"
+"USDA","2026","Wildfires and Hurricanes Indemnity Program Plus",,
 "USDA","2005","Wildland Fire Suppression","2005","Yes"
 "USDA","2006","Wildland Fire Suppression","2006","No"
 "USDA","2007","Wildland Fire Suppression","2007","No"

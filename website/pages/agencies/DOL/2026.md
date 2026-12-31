@@ -1039,7 +1039,7 @@ Risks:
     Program_Name: Office of Workers' Compensation - Federal Employees' Compensation
       Act
     Slug: dol-office-of-workers-compensation-federal-employees-compens-3801803f
-    Susceptible: 'No'
+    Susceptible: 'Yes'
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Office of Workers' Compensation - Longshore and Harbor Workers Compensation

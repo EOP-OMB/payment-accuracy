@@ -93,7 +93,7 @@ PIIA2019_Compliant_Programs:
   Compliant_6: true
   Compliant_Overall: true
   Hide_Compliance_Section: true
-  Name: Army - Commercial Pay - GFEBS
+  Name: Army - Commercial Pay - CAPS-W
 - Compliant_1A: true
   Compliant_1B: true
   Compliant_2A: true
@@ -106,7 +106,7 @@ PIIA2019_Compliant_Programs:
   Compliant_6: true
   Compliant_Overall: true
   Hide_Compliance_Section: true
-  Name: Army - Commerical Pay - CAPS-W
+  Name: Army - Commercial Pay - GFEBS
 - Compliant_1A: true
   Compliant_1B: true
   Compliant_2A: true
@@ -1643,16 +1643,16 @@ Risks:
     Program_Name: Army - Civilian Pay
     Slug: null
     Susceptible: 'No'
+  - Fiscal_Year: null
+    MethodologyChanged: 0
+    Program_Name: Army - Commercial Pay - CAPS-W
+    Slug: null
+    Susceptible: null
   - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Army - Commercial Pay - GFEBS
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: null
-    MethodologyChanged: 0
-    Program_Name: Army - Commerical Pay - CAPS-W
-    Slug: null
-    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Army - DoW Travel Pay - DTS

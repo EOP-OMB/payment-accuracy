@@ -9298,21 +9298,21 @@ Risks:
     Program_Name: ACF Acquisition of Assets
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: ACF Contractual Services and Supplies
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: ACF Other
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: ACF Personnel Compensation and Benefits
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: ACL Acquisition of Assets
@@ -9798,11 +9798,11 @@ Risks:
     Program_Name: 'CDC Partnership: Strengthening Public Health Laboratories'
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: CDC Personnel Compensation and Benefits
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: 'CDC Undergraduate Public Health Scholars Program (CUPS): A Public
@@ -9835,11 +9835,11 @@ Risks:
     Program_Name: Cancer Biology Research
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Cancer Cause and Prevention Research
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: Cancer Centers Support Grants
@@ -10105,7 +10105,7 @@ Risks:
     Program_Name: Community Services Block Grant Discretionary Awards
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: '2023'
     MethodologyChanged: 0
     Program_Name: Community-Based Child Abuse Prevention Grants
     Slug: null
@@ -10530,11 +10530,11 @@ Risks:
     Program_Name: FDA Other
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: FDA Personnel Compensation and Benefits
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Family Planning Personnel Training
@@ -10555,18 +10555,18 @@ Risks:
     Program_Name: Family Smoking Prevention and Tobacco Control Act Regulatory Research
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Family Violence Prevention and Services/ Sexual Assault/Rape Crisis
       Services and Supports
     Slug: null
-    Susceptible: 'No'
-  - Fiscal_Year: '2026'
+    Susceptible: null
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Family Violence Prevention and Services/Culturally Specific Domestic
       Violence and Sexual Violence Services
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Family Violence Prevention and Services/Discretionary
@@ -10975,11 +10975,11 @@ Risks:
     Program_Name: Indian Health Service Behavioral Health Programs
     Slug: null
     Susceptible: null
-  - Fiscal_Year: null
+  - Fiscal_Year: '2025'
     MethodologyChanged: 0
     Program_Name: Indian Health Service Community Health Aide Program
     Slug: null
-    Susceptible: null
+    Susceptible: 'No'
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Indian Health Service Domestic Violence Forensic Healthcare Services
@@ -12209,11 +12209,11 @@ Risks:
     Program_Name: Refugee and Entrant Assistance Wilson/Fish Program
     Slug: null
     Susceptible: 'No'
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Research Infrastructure Programs
     Slug: null
-    Susceptible: 'No'
+    Susceptible: null
   - Fiscal_Year: null
     MethodologyChanged: 0
     Program_Name: Research Infrastructure Programs - Construction
@@ -12689,11 +12689,11 @@ Risks:
     Program_Name: Telehealth Training and Workforce Development
     Slug: null
     Susceptible: null
-  - Fiscal_Year: '2026'
+  - Fiscal_Year: '2024'
     MethodologyChanged: 0
     Program_Name: Temporary Assistance for Needy Families (TANF)
     Slug: hhs-temporary-assistance-for-needy-families-tanf
-    Susceptible: 'No'
+    Susceptible: 'Yes'
   - Fiscal_Year: '2026'
     MethodologyChanged: 0
     Program_Name: 'The Healthy Brain Initiative: Technical Assistance to Implement
